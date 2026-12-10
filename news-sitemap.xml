@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/microsoft-ai-safety-warning-running-out-of-time.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:30:00+05:00</news:publication_date>
+      <news:title>Microsoft warns world is running out of time to regulate AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-national-cyber-action-plan-ransomware-ban.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:29:00+05:00</news:publication_date>
+      <news:title>UK launches National Cyber Action Plan with world-first ransomware payment ban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/vietnam-us-trade-talks-concluded.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:28:00+05:00</news:publication_date>
+      <news:title>Vietnam says trade talks with the US are concluded, results to be announced soon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/guterres-human-rights-deliberate-sustained-assault.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:27:00+05:00</news:publication_date>
+      <news:title>UN chief warns human rights face deliberate and sustained assault worldwide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/rubio-no-india-trade-deal-announcement-g20.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:26:00+05:00</news:publication_date>
+      <news:title>Rubio says India-US trade deal will not be announced at G20 summit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-hamaoka-nuclear-data-scandal-inspections.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:25:00+05:00</news:publication_date>
+      <news:title>Japan regulator plans years of inspections at Hamaoka plant after nuclear safety data misconduct</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-laamu-overnight-evacuations-curfews.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
