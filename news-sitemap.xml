@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-cabinet-lineup-announced.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:35:00+05:00</news:publication_date>
+      <news:title>Eisenkot unveils cabinet lineup ahead of Knesset confidence vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lebanon-crisis-deepens-hezbollah-roads-arrests.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:34:00+05:00</news:publication_date>
+      <news:title>Lebanon&#x27;s political system under strain as Hezbollah supporters block roads</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-fierce-battles-yemen.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:33:00+05:00</news:publication_date>
+      <news:title>Fierce battles rage in southern Taiz as Yemen fighting spreads</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-child-dies-wall-collapse-tent.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:32:00+05:00</news:publication_date>
+      <news:title>Child dies in Gaza City after wall collapses onto tent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/anthropic-bars-claude-encryption-breaking.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:31:00+05:00</news:publication_date>
+      <news:title>Anthropic bars Claude from being used to break encryption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taylor-swift-pregnancy-rumours-unconfirmed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:30:00+05:00</news:publication_date>
+      <news:title>Taylor Swift pregnancy rumours swirl, but no announcement has been made</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-one-day-shutdown-flu-fuel-shortages.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:29:00+05:00</news:publication_date>
+      <news:title>Iran orders one-day shutdown to curb flu surge and fuel shortages</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/saudi-arabia-emergency-warnings-lifted-southwest.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
