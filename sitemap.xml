@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Globe Wire HQ - sitemap.xml
+     Final, for https://theglobewirehq.github.io/ - submit to Google Search
+     Console only after the site is live at this address.
+     Stories have no individual article URLs (single-page site), so only
+     crawlable pages are listed. Do not add invented article URLs. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://theglobewirehq.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/contact.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
