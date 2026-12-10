@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nestle-cyberattack-80m-ransom.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:52:00+05:00</news:publication_date>
+      <news:title>Nestle confirms cyberattack after hackers demand $80 million ransom</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-honorary-fbi-agent.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:51:00+05:00</news:publication_date>
+      <news:title>Trump named honorary FBI agent in speech touting anti-crime success</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nccia-karachi-call-centre-raid.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:50:00+05:00</news:publication_date>
+      <news:title>Pakistan cybercrime agency arrests 10 in Karachi call centre raid over fraud targeting US citizens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-nuclear-irreversible-kim-yo-jong.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:49:00+05:00</news:publication_date>
+      <news:title>North Korea says nuclear programme is irreversible, Kim Yo Jong declares</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pillay-slams-us-russia-icc-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:48:00+05:00</news:publication_date>
+      <news:title>Nobel laureate Pillay slams disgraceful US and Russian attacks on the ICC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-spoke-xi-chef-killing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:47:00+05:00</news:publication_date>
+      <news:title>Trump says he spoke to Xi about killing of Chinese immigrant chef in New York</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/egypt-matsaddash-journalists-terrorism-trial.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:46:00+05:00</news:publication_date>
+      <news:title>Egypt refers six Matsaddash journalists to terrorism trial, lawyers say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/dow-plunges-1000-points-ai-fed-selloff.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
