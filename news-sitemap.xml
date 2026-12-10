@@ -1,6 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-house-bans-chinese-cars-until-2042.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:47:00+05:00</news:publication_date>
+      <news:title>US House passes bill banning Chinese cars until at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-agrees-digital-euro-legal-framework.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:46:00+05:00</news:publication_date>
+      <news:title>EU agrees legal framework for a digital euro, clearing way for ECB digital cash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nscale-pauses-45-billion-anthropic-data-centre.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:45:00+05:00</news:publication_date>
+      <news:title>Nvidia-backed Nscale pauses $45 billion Anthropic data centre over financing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/time-person-of-the-year-dario-amodei-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:44:00+05:00</news:publication_date>
+      <news:title>TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bristol-myers-buys-halia-therapeutics-1-8-billion.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:43:00+05:00</news:publication_date>
+      <news:title>Bristol Myers Squibb to buy Halia Therapeutics for $1.8 billion in cash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/usda-probe-jbs-national-beef-meatpackers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:42:00+05:00</news:publication_date>
+      <news:title>USDA opens probe into JBS and National Beef over record beef prices</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/skydance-tops-nielsen-tv-ratings-october.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:41:00+05:00</news:publication_date>
+      <news:title>Skydance tops Nielsen US TV ratings with 14.4 percent share, ahead of YouTube</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/egypt-raises-fuel-prices-bread-unchanged.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:40:00+05:00</news:publication_date>
+      <news:title>Egypt raises fuel prices by about 10 percent, keeps subsidised bread unchanged</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gabby-petito-utah-supreme-court-wrongful-death.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:39:00+05:00</news:publication_date>
+      <news:title>Gabby Petito&#x27;s parents ask Utah Supreme Court to revive wrongful death suit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/centcom-operations-around-clock-iran-blockade.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:38:00+05:00</news:publication_date>
+      <news:title>CENTCOM chief says US forces operating around the clock to enforce Iran blockade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-says-us-reinforcing-military-presence-region.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:37:00+05:00</news:publication_date>
+      <news:title>Iran says US is reinforcing its military presence in the region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jalen-brunson-time-athlete-of-the-year-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:36:00+05:00</news:publication_date>
+      <news:title>Knicks star Jalen Brunson named TIME&#x27;s 2026 Athlete of the Year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pelosi-asked-biden-cognitive-test-2024.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
