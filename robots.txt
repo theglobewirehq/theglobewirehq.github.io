@@ -1,7 +1,5 @@
-# robots.txt - The Globe Wire HQ
-# Served at https://theglobewirehq.github.io/robots.txt
-
 User-agent: *
 Allow: /
 
-Sitemap: https://theglobewirehq.github.io/sitemap.xml
+Sitemap: https://theglobewirehq.github.io/assets/sitemap.xml
+Sitemap: https://theglobewirehq.github.io/assets/news-sitemap.xml
