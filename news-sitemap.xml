@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mitch-mcconnell-farewell-senate-floor-speech.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:02:00+05:00</news:publication_date>
+      <news:title>Mitch McConnell delivers emotional farewell remarks from wheelchair on Senate floor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-congress-lurches-toward-weekend-shutdown.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:01:00+05:00</news:publication_date>
+      <news:title>Divided US Congress lurches toward weekend government shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nfl-suspends-tyreek-hill-remainder-2026-season.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:00:00+05:00</news:publication_date>
+      <news:title>NFL suspends Tyreek Hill for remainder of 2026 season over conduct policy violation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mega-millions-781-million-jackpot-illinois.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:59:00+05:00</news:publication_date>
+      <news:title>Single ticket in Illinois wins 781 million dollar Mega Millions jackpot</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-orange-alert-maldives-crossing-friday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:58:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani nears Maldives under orange alert ahead of Friday crossing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/david-letterman-takes-over-kimmel-desk.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:57:00+05:00</news:publication_date>
+      <news:title>David Letterman takes over Jimmy Kimmel's desk and jokes he is not leaving</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tornado-warning-sarasota-waterspout-siesta-key.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:56:00+05:00</news:publication_date>
+      <news:title>Tornado warning for Sarasota expires after waterspout comes ashore at Siesta Key</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kotor-remake-trailer-leak-xbox-game-pass.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
