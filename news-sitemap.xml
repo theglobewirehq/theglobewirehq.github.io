@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-says-us-will-extend-china-trade-truce.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:10:00+05:00</news:publication_date>
+      <news:title>Trump says US will extend trade truce with China ahead of Xi meeting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/senate-turns-to-house-stopgap-after-funding-failure.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:09:00+05:00</news:publication_date>
+      <news:title>Senate turns to House stopgap after funding package fails 45-50</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-picks-anduril-apache-loyal-wingman-drones.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:08:00+05:00</news:publication_date>
+      <news:title>UK picks Anduril to develop Apache loyal wingman drones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/shots-fired-near-england-cricket-team-south-africa-base.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:07:00+05:00</news:publication_date>
+      <news:title>Shots fired near England cricket team&#x27;s South Africa base, police open attempted murder case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-hours-from-maldives-landfall-emergency.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:06:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani hours from Maldives landfall as Muizzu declares national emergency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kilauea-overflows-continue-overnight-episode-58-nears.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:05:00+05:00</news:publication_date>
+      <news:title>Kilauea lava overflows continue overnight as episode 58 fountaining nears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kimmich-three-match-ban-confirmed-bayern.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:04:00+05:00</news:publication_date>
+      <news:title>German sports court confirms three-match ban for Bayern&#x27;s Kimmich</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-under-16-social-media-ban-200-platforms.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:03:00+05:00</news:publication_date>
+      <news:title>UK under-16 social media ban could cover 200 platforms unless addictive features go</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-november-cpi-inflation-3-7-percent-gasoline-falls.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
