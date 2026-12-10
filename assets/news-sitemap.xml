@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tata-sons-intends-to-list.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:29:00+05:00</news:publication_date>
+      <news:title>India&#x27;s Tata Sons formally tells central bank it intends to list, source says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/putin-backs-nabiullina-central-bank.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:28:00+05:00</news:publication_date>
+      <news:title>Putin backs central bank chief Nabiullina staying on to handle war-hit economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/canada-boosts-foreign-intelligence-capability.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:27:00+05:00</news:publication_date>
+      <news:title>Canada plans to boost foreign intelligence capability amid strains with the US</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-leaders-fiscal-deficit-spending-pledge.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:26:00+05:00</news:publication_date>
+      <news:title>Chinese leaders pledge to maintain proper levels of fiscal deficit and spending</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/switzerland-refuses-play-russia-ice-hockey-worlds.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:25:00+05:00</news:publication_date>
+      <news:title>Switzerland joins nations refusing to play Russia at men&#x27;s ice hockey worlds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nigeria-school-attack-kogi-25-students.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
