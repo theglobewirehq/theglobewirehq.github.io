@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-arabia-emergency-warnings-lifted-southwest.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:22:00+05:00</news:publication_date>
+      <news:title>Saudi Arabia issues then lifts emergency warnings in southwest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-air-strikes-intensify-133-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:21:00+05:00</news:publication_date>
+      <news:title>Air strikes intensify on Sanaa as Saudi Arabia and Houthis trade harsher blows</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nemesiis-mass-exploitation-iis-servers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:20:00+05:00</news:publication_date>
+      <news:title>Critical NemesIIS flaw exploited at scale within hours of patch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-administration-strips-aba-law-school-accreditation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:19:00+05:00</news:publication_date>
+      <news:title>Trump administration strips American Bar Association of law school accreditation authority</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/christian-eriksen-retires-34.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:18:00+05:00</news:publication_date>
+      <news:title>Denmark's Christian Eriksen announces retirement from football at 34</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/real-madrid-beat-arsenal-4-2-mbappe-record.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:17:00+05:00</news:publication_date>
+      <news:title>Mbappe double helps Real Madrid beat Arsenal 4-2 and seal last-16 place</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iaea-chief-grossi-discusses-iran-us-energy-secretary.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T16:16:00+05:00</news:publication_date>
+      <news:title>IAEA chief discusses Iran with top US energy official</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/rubio-calls-zelensky-ungrateful.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
