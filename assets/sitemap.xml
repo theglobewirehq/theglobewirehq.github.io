@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://theglobewirehq.github.io/</loc><lastmod>2026-12-10</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://theglobewirehq.github.io/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/about.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/contact.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/privacy.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/editorial-policy.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/sitemap.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-laamu-overnight-evacuations-curfews.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/canada-north-star-foreign-policy-india-trusted-partner.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/india-eu-fta-council-authorises-signing-dec-16.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/iran-army-us-attack-risk-not-zero.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/argentina-falklands-oil-sanctions-five-more.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/los-angeles-230-aftershocks-nov-28-quake.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
