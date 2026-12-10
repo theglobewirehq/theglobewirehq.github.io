@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/macron-missile-defence-coalition-paris-wednesday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:36:00+05:00</news:publication_date>
+      <news:title>Macron says missile defence coalition will meet in Paris on Wednesday after call with Zelenskyy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ap-el-fasher-sudan-massacre-traces.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:35:00+05:00</news:publication_date>
+      <news:title>AP finds traces of massacre in Sudan&#x27;s el-Fasher as accused group tries to erase them</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/fbi-jobs-portal-hack-100000-shinyhunters.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:34:00+05:00</news:publication_date>
+      <news:title>Hack of FBI jobs portal hit more than 100,000 people, including judges and White House staff, lawmaker says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-speeds-up-laamu-overnight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:33:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani speeds up, now expected to reach Laamu Atoll overnight</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nvidia-filing-no-restatement-huang-policy-violations.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
