@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dow-plunges-1000-points-ai-fed-selloff.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:37:00+05:00</news:publication_date>
+      <news:title>Dow plunges more than 1,000 points in worst day since late November</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/huang-classified-house-intelligence-hearing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:36:00+05:00</news:publication_date>
+      <news:title>Nvidia CEO Jensen Huang faces classified House hearing over China chip smuggling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/principal-financial-sued-401k-outage.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:35:00+05:00</news:publication_date>
+      <news:title>Retirement investors sue Principal Financial over week-long 401(k) outage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pillay-urges-europe-support-icc.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:34:00+05:00</news:publication_date>
+      <news:title>Nobel laureate Pillay urges Europe to give practical support to ICC facing US sanctions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kaani-red-alert-maldives-crossing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:33:00+05:00</news:publication_date>
+      <news:title>Maldives issues red alert as Cyclone Kaani closes in for overnight crossing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-vows-stop-iran-nuclear.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:32:00+05:00</news:publication_date>
+      <news:title>Eisenkot vows to stop Iran acquiring nuclear weapons as Knesset debates new government</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/france-condemns-houthi-attacks-saudi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T21:31:00+05:00</news:publication_date>
+      <news:title>France condemns Houthi attacks on Saudi Arabia as unacceptable</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-suspends-california-coastal-funding.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
