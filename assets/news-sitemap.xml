@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eamonn-holmes-dies-aged-67.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:06:00+05:00</news:publication_date>
+      <news:title>Broadcaster Eamonn Holmes dies aged 67</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/luigi-mangione-state-murder-trial.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:05:00+05:00</news:publication_date>
+      <news:title>Judge rules Luigi Mangione must face state murder trial over UnitedHealthcare CEO killing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-winter-storm-toll.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:04:00+05:00</news:publication_date>
+      <news:title>Gaza winter storm kills four and leaves more than 2,000 buildings at risk of collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ppp-invites-pti-talks-monday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:03:00+05:00</news:publication_date>
+      <news:title>PPP invites PTI-led opposition for talks on Monday as political dialogue opens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pakistan-consumer-confidence-plunges.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:02:00+05:00</news:publication_date>
+      <news:title>Pakistan consumer confidence plunges as five in six say country is heading in wrong direction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/interpol-pakistan-record-red-notices.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:01:00+05:00</news:publication_date>
+      <news:title>Interpol Pakistan issues record 546 red notices in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pakistan-adb-500m-disaster-loans.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:00:00+05:00</news:publication_date>
+      <news:title>Pakistan signs pacts for $500 million disaster resilience loans with ADB</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nestle-cyberattack-80m-ransom.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
