@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-november-cpi-inflation-3-7-percent-gasoline-falls.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:55:00+05:00</news:publication_date>
+      <news:title>US inflation eases to 3.7% in November as gasoline prices fall</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthi-shelling-kills-child-taiz-old-airport.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:54:00+05:00</news:publication_date>
+      <news:title>Houthi shelling kills child in Taiz old airport area</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/air-strikes-target-saada-northwest-yemen.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:53:00+05:00</news:publication_date>
+      <news:title>Air strikes target Saada in northwest Yemen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-air-strike-hits-vehicle-jabalia-camp-casualties.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:52:00+05:00</news:publication_date>
+      <news:title>Israeli air strike hits vehicle in Jabalia camp, casualties reported</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tehran-says-us-strengthening-military-presence-region.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:51:00+05:00</news:publication_date>
+      <news:title>Tehran says US is strengthening military presence in the region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-orange-alerts-storm-315km-male.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:50:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani closes to 315 km from Male as orange alerts stay in force</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/spaceballs-the-new-one-teaser-rick-moranis-returns.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T20:49:00+05:00</news:publication_date>
+      <news:title>Spaceballs teaser brings back Rick Moranis as Dark Helmet after 30 years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/maldives-state-of-disaster-cyclone-kaani-red-alert.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
