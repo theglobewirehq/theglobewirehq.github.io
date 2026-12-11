@@ -1,6 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-votes-85-14-advance-funding-bill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T04:02:00+05:00</news:publication_date>
+      <news:title>US Senate votes 85-14 to advance funding bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-raises-h-1b-green-card-wage-floors.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T04:01:00+05:00</news:publication_date>
+      <news:title>US raises H-1B and green card wage floors</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/french-pm-lecornu-survives-no-confidence-votes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T04:00:00+05:00</news:publication_date>
+      <news:title>French PM Lecornu survives no-confidence votes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-24-month-hormuz-ban-israel-port-ships.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:59:00+05:00</news:publication_date>
+      <news:title>Iran declares 24-month Hormuz ban for Israel port ships</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-says-two-tankers-hit-mines-hormuz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:58:00+05:00</news:publication_date>
+      <news:title>Iran says two tankers hit mines in Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-claims-capture-us-underwater-vessel-downing-drones.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:57:00+05:00</news:publication_date>
+      <news:title>IRGC claims capture of US underwater vessel and downing of drones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-coalition-intercepts-houthi-drones-riyadh.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:56:00+05:00</news:publication_date>
+      <news:title>Saudi-led coalition intercepts Houthi drones targeting Riyadh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-government-accuses-houthis-killing-782-civilians.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:55:00+05:00</news:publication_date>
+      <news:title>Yemen government accuses Houthis of killing 782 civilians since August</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/canada-sanctions-iranian-individuals-entities.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:54:00+05:00</news:publication_date>
+      <news:title>Canada sanctions Iranian individuals and entities</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/two-palestinians-killed-israeli-strike-gaza-city.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:53:00+05:00</news:publication_date>
+      <news:title>Two Palestinians killed in Israeli air strike on Gaza City</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-damage-maldives-5754-evacuated.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:52:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani damage update: 5,754 evacuated, no casualties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zuckerberg-chan-expecting-fourth-child.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T03:51:00+05:00</news:publication_date>
+      <news:title>Zuckerberg and Chan expecting fourth child</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-house-passes-five-year-farm-bill.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
