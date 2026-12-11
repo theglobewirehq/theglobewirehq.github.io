@@ -2,41 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url><loc>https://theglobewirehq.github.io/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/about.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theglobewirehq.github.io/author/fahad-ghuman.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/author-fahad-ghuman.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/contact.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/privacy.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/terms.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/editorial-policy.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/sitemap.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/china-trade-surplus-record-1-16-trillion.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/ebola-drc-6300-deaths-who-truce-call.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/ukraine-record-defence-budget-2027.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/south-sudan-famine-risk-8-7-million.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/cisco-third-exploited-email-gateway-flaw.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/colombia-farc-airstrike-20-killed.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/trump-honorary-fbi-special-agent.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/rushdie-attacker-10-more-years-federal.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/mangione-state-murder-trial-proceeds.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/world.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/middle-east.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/politics.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/business.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/sport.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/health.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/technology.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/science.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/climate.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/weather.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/category/entertainment.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-world.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-middle-east.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-politics.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-business.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-sport.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-health.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-technology.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-science.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-climate.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-weather.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/category-entertainment.html</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/cyber-command-networks-hacked-foreign-adversary.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/russia-overnight-strikes-ukraine-seven-killed.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/japan-deploys-long-range-missiles-hokkaido.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/ethiopia-eritrea-break-diplomatic-ties.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/hrw-ethiopia-tigray-shelling-war-crime.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/uae-bully-un-investigator-sudan-arms-flights.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/microsoft-responds-big-walk-xbox-boycott.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/canada-first-foreign-intelligence-service.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/h5n1-bird-flu-resurges-us-dairy-herds.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/two-palestinians-killed-gaza-city-zeitoun-strike.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/modi-toronto-rally-carney-skips.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/us-inflation-cools-3-7-percent-november.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/canada-sanctions-iranian-individuals-entities.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/yemen-houthis-782-civilians-killed-august.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/iran-24-month-hormuz-ban-israeli-ports.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/irgc-claims-capture-third-us-underwater-vessel.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/north-korea-ballistic-missiles-second-day.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/nvidia-huang-apologises-congress-china-chips.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/mangione-state-murder-trial-proceeds.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/rushdie-attacker-10-more-years-federal.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/trump-honorary-fbi-special-agent.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/colombia-farc-airstrike-20-killed.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/cisco-third-exploited-email-gateway-flaw.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/south-sudan-famine-risk-8-7-million.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/ukraine-record-defence-budget-2027.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/ebola-drc-6300-deaths-who-truce-call.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/china-trade-surplus-record-1-16-trillion.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/uk-investigates-passport-data-breach-royals-leaders.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/india-uk-economic-financial-dialogue-14th.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/putin-strengthen-kaliningrad-defences.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/russian-drone-strikes-kill-two-dnipro.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/nvidia-huang-apologises-congress-china-chips.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/north-korea-ballistic-missiles-second-day.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/irgc-claims-capture-third-us-underwater-vessel.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/iran-24-month-hormuz-ban-israeli-ports.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/yemen-houthis-782-civilians-killed-august.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/canada-sanctions-iranian-individuals-entities.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/us-inflation-cools-3-7-percent-november.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/modi-toronto-rally-carney-skips.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/two-palestinians-killed-gaza-city-zeitoun-strike.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/h5n1-bird-flu-resurges-us-dairy-herds.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/us-house-votes-end-iran-war-213-208.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/world-powers-tussle-arm-west-africa-armies.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/russian-drone-strikes-kill-two-dnipro.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/putin-strengthen-kaliningrad-defences.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/rubio-russia-ukraine-war-likely-continue.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/india-uk-economic-financial-dialogue-14th.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/sindarov-wins-world-chess-championship.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/banksy-michael-caine-tribute-mural.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://theglobewirehq.github.io/assets/articles/rahul-gandhi-launches-haq-ki-ladai-mathura.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/world-powers-tussle-arm-west-africa-armies.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/pakistan-destroys-four-taliban-posts-angoor-ada.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/rahul-gandhi-launches-haq-ki-ladai-mathura.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theglobewirehq.github.io/assets/articles/banksy-michael-caine-tribute-mural.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/south-korea-chief-justice-impeachment-passed.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/un-land-degradation-878-billion-year.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://theglobewirehq.github.io/assets/articles/modi-prague-czech-strategic-partnership.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
