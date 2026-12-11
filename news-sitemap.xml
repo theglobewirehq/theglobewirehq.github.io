@@ -1,6 +1,486 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-chief-justice-impeachment-passed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:32:00+05:00</news:publication_date>
+      <news:title>South Korea passes first impeachment of a chief justice in constitutional history</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-land-degradation-878-billion-year.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:31:00+05:00</news:publication_date>
+      <news:title>Land degradation costs about 878 billion dollars a year, UN report says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-prague-czech-strategic-partnership.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:30:00+05:00</news:publication_date>
+      <news:title>Modi holds talks in Prague as India and Czech Republic elevate ties to Strategic Partnership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-us-energy-security-partnership-launched-puri-wright.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:29:00+05:00</news:publication_date>
+      <news:title>India and US launch Energy Security Partnership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-council-authorises-india-eu-fta-signing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:28:00+05:00</news:publication_date>
+      <news:title>EU Council authorises signing of India-EU free trade agreement for December 16</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-crosses-maldives-first-since-1878.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:27:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani crosses Maldives, first cyclone since 1878, with no casualties reported</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tata-sons-ipo-plan-rahul-gandhi-coerced-listing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:17:00+05:00</news:publication_date>
+      <news:title>Tata Sons tells RBI it will list within 180 days of approval as Rahul Gandhi calls it coerced</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-claim-strike-saudi-base-jizan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:16:00+05:00</news:publication_date>
+      <news:title>Houthis claim strike on Saudi military base in Jizan region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-escalation-saudi-strikes-houthis-retaliation-drones-downed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:02:00+05:00</news:publication_date>
+      <news:title>Saudi-led coalition strikes Yemen after Houthis hit Riyadh tower, two drones downed near Riyadh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/indonesia-parliament-picks-new-vice-president.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:01:00+05:00</news:publication_date>
+      <news:title>Indonesia&#x27;s parliament picks Agriculture Minister Amran Sulaiman as new vice president</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/xi-to-attend-g20-summit-miami.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T14:00:00+05:00</news:publication_date>
+      <news:title>China&#x27;s Xi Jinping will attend G20 summit in Miami from December 13 to 16</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-lands-in-canada-toronto-rally.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:59:00+05:00</news:publication_date>
+      <news:title>PM Narendra Modi lands in Canada for first bilateral visit in 11 years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-calls-protests-against-new-government.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:58:00+05:00</news:publication_date>
+      <news:title>Benjamin Netanyahu calls for protests on Saturday against Israel&#x27;s new government</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-us-defence-working-consultation-beijing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:57:00+05:00</news:publication_date>
+      <news:title>China and US hold defence working consultation in Beijing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-institute-spy-links-funds-research-us-europe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:56:00+05:00</news:publication_date>
+      <news:title>China institute accused of spy links funded research across US and Europe, Reuters finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/von-der-leyen-costa-meet-xi-sunday-g20.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:55:00+05:00</news:publication_date>
+      <news:title>Von der Leyen and Costa to meet China&#x27;s Xi Jinping on Sunday at G20 summit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-vows-countermeasures-us-defense-bill-chip-curbs.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:54:00+05:00</news:publication_date>
+      <news:title>China vows resolute countermeasures if US defense bill chip curbs proceed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-supporters-block-roads-grand-serail.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:53:00+05:00</news:publication_date>
+      <news:title>Hezbollah supporters block roads to government headquarters, forcing cabinet session delay</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nscale-pauses-anthropic-data-center-construction.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:52:00+05:00</news:publication_date>
+      <news:title>Nscale pauses construction of Anthropic data center in US over financing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/putin-vows-strengthen-kaliningrad-defences.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:51:00+05:00</news:publication_date>
+      <news:title>Putin vows to strengthen military defences of Kaliningrad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/rubio-russia-ukraine-war-likely-continue.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:50:00+05:00</news:publication_date>
+      <news:title>Rubio says Russia-Ukraine war likely to continue, urges NATO to prepare</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-rebukes-pakistan-un-water-conference.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:49:00+05:00</news:publication_date>
+      <news:title>India says Indus Waters Treaty will stay in abeyance until Pakistan ends support for terrorism</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-navy-two-oil-tankers-explode-strait-hormuz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:48:00+05:00</news:publication_date>
+      <news:title>Two oil tankers explode and catch fire east of Strait of Hormuz, IRGC navy says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ubs-sees-two-more-fed-rate-hikes-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:47:00+05:00</news:publication_date>
+      <news:title>UBS sees two more Fed rate hikes in 2027, in January and March</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/passport-breach-exposes-world-leaders-royals.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:17:00+05:00</news:publication_date>
+      <news:title>Passport details of world leaders and royals exposed in breach of immigration systems in six countries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/thai-pm-anutin-wins-no-confidence-vote.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:16:00+05:00</news:publication_date>
+      <news:title>Thai Prime Minister Anutin survives no-confidence vote with 346 of 499 votes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gta-vi-wins-game-of-the-year-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:15:00+05:00</news:publication_date>
+      <news:title>Grand Theft Auto VI wins Game of the Year at The Game Awards 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kotor-remake-officially-revealed-game-awards.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:14:00+05:00</news:publication_date>
+      <news:title>Star Wars: Knights of the Old Republic remake officially revealed at The Game Awards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/don-mclean-american-pie-singer-dies-81.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:13:00+05:00</news:publication_date>
+      <news:title>Don McLean, singer of American Pie, dies at 81</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-no-casualties-damage-less-than-feared.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:12:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani causes no casualties in Maldives, damage less than feared</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-claims-capture-third-us-army-underwater-drone.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:11:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s IRGC claims it captured a third US Army underwater drone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-races-to-avoid-shutdown-friday-deadline.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:10:00+05:00</news:publication_date>
+      <news:title>US Senate scrambles to avert Christmas shutdown before Friday midnight deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-fraud-probes-rock-greek-politics.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:09:00+05:00</news:publication_date>
+      <news:title>Two more major EU cash scandals rock Greek politics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-eu-free-trade-deal-signing-december-16.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:08:00+05:00</news:publication_date>
+      <news:title>India-EU free trade agreement to be signed on December 16 in Brussels</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/arctic-report-card-record-low-sea-ice.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:07:00+05:00</news:publication_date>
+      <news:title>Arctic Report Card finds record-low sea ice and first ocean basin turning corrosive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nasa-imap-finds-filament-edge-solar-system.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:06:00+05:00</news:publication_date>
+      <news:title>NASA&#x27;s IMAP probe finds mysterious filament at the edge of the solar system</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-nuclear-irreversible-pay-dearly-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:55:00+05:00</news:publication_date>
+      <news:title>North Korea says nuclear programme irreversible, warns US and South Korea will pay dearly</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-crosses-maldives-no-injuries.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:54:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani crosses Maldives with no injuries reported, around 5,000 people sheltering</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-stocks-plunge-dow-1586-fed-inflation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:53:00+05:00</news:publication_date>
+      <news:title>US stocks plunge as Dow falls 1,586 points after inflation report and Fed rate hike signal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/putin-donetsk-inevitable-year-end-conference.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:52:00+05:00</news:publication_date>
+      <news:title>Putin says taking all of Donetsk is inevitable at year-end news conference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taganrog-death-toll-rises-14-nine-missing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:51:00+05:00</news:publication_date>
+      <news:title>Death toll from Ukrainian attack on Taganrog rises to 14, nine still missing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/game-awards-2026-partial-winners-gta-vi-zelda.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:50:00+05:00</news:publication_date>
+      <news:title>The Game Awards 2026: GTA VI and Zelda lead early winners as ceremony continues</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-congratulates-eisenkot-israel-pm.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:49:00+05:00</news:publication_date>
+      <news:title>Modi congratulates Eisenkot as he takes over as Israel PM, Trump also speaks to him</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-czech-republic-strategic-partnership-modi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:48:00+05:00</news:publication_date>
+      <news:title>India and Czech Republic become strategic partners as Modi visits Prague</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-ratifies-high-seas-treaty.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:47:00+05:00</news:publication_date>
+      <news:title>India ratifies the High Seas Treaty for marine biodiversity</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-us-energy-security-partnership-launched.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T07:46:00+05:00</news:publication_date>
+      <news:title>India and the US launch an Energy Security Partnership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-congratulates-eisenkot-phone-call-us-meeting.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T03:45:00+05:00</news:publication_date>
+      <news:title>Trump congratulates Eisenkot in phone call, meeting expected in US in coming weeks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/senate-poised-pass-shutdown-bill-house-version.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T03:00:00+05:00</news:publication_date>
+      <news:title>Senate poised to pass House funding bill to avoid shutdown before Friday midnight deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-vows-topple-eisenkot-government-trump-meeting.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T02:59:00+05:00</news:publication_date>
+      <news:title>Netanyahu vows to bring down Eisenkot government as Trump meeting eyed this month</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kaani-makes-landfall-maldives-4240-sheltering.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T02:40:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani makes landfall in the Maldives, over 4,240 people sheltering in schools</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/carney-skips-modi-toronto-rally-ottawa-talks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T02:39:00+05:00</news:publication_date>
+      <news:title>Carney to skip Modi&#x27;s Toronto diaspora rally, will meet him in Ottawa instead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-four-nation-tour-czech-canada-us-belgium.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T02:00:00+05:00</news:publication_date>
+      <news:title>Modi begins eight-day, four-nation tour, G20 summit and India-EU trade deal on agenda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kilauea-usgs-december-10-update-episode-58-window.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T01:59:00+05:00</news:publication_date>
+      <news:title>Kilauea episode 58 likely December 10-12, USGS says in new daily update</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bulgaria-government-resigns-mass-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T01:45:00+05:00</news:publication_date>
+      <news:title>Bulgaria&#x27;s government resigns after weeks of mass protests over the budget</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cyclone-kaani-maldives-landfall-state-of-disaster.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T01:30:00+05:00</news:publication_date>
+      <news:title>Cyclone Kaani makes landfall in the Maldives as nationwide state of disaster declared</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-sworn-in-israel-prime-minister.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T01:15:00+05:00</news:publication_date>
+      <news:title>Gadi Eisenkot sworn in as Israel&#x27;s prime minister, ending Netanyahu era</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-house-passes-chinese-car-ban-2042.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:50:00+05:00</news:publication_date>
+      <news:title>US House passes bill to ban Chinese-linked cars until at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-house-passes-stock-trading-ban-officials.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:49:00+05:00</news:publication_date>
+      <news:title>US House votes to ban stock purchases by lawmakers, president and justices</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ai-cyberattacks-17-state-unemployment-systems.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:48:00+05:00</news:publication_date>
+      <news:title>AI cyberattacks hit unemployment systems in at least 17 US states</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-digital-euro-wallet-cap-3000.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T00:47:00+05:00</news:publication_date>
+      <news:title>EU agrees legal framework for digital euro with 3,000 euro wallet cap</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/microsoft-ai-safety-warning-running-out-of-time.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -1269,7 +1749,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:17:00+05:00</news:publication_date>
-      <news:title>Afghanistan and Pakistan trade strikes after deadly attack on Barrick's Reko Diq mine</news:title>
+      <news:title>Afghanistan and Pakistan trade strikes after deadly attack on Barrick&#x27;s Reko Diq mine</news:title>
     </news:news>
   </url>
   <url>
@@ -1285,7 +1765,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:15:00+05:00</news:publication_date>
-      <news:title>Pavan Kapoor appointed India's next Foreign Secretary</news:title>
+      <news:title>Pavan Kapoor appointed India&#x27;s next Foreign Secretary</news:title>
     </news:news>
   </url>
   <url>
@@ -1309,7 +1789,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:12:00+05:00</news:publication_date>
-      <news:title>Gemini and Alex Eala top Filipinos' Google searches in 2026</news:title>
+      <news:title>Gemini and Alex Eala top Filipinos&#x27; Google searches in 2026</news:title>
     </news:news>
   </url>
   <url>
@@ -1317,7 +1797,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:11:00+05:00</news:publication_date>
-      <news:title>Special NIA court rejects Lawrence Bishnoi's interim bail plea to perform father's last rites</news:title>
+      <news:title>Special NIA court rejects Lawrence Bishnoi&#x27;s interim bail plea to perform father&#x27;s last rites</news:title>
     </news:news>
   </url>
   <url>
@@ -1325,7 +1805,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:10:00+05:00</news:publication_date>
-      <news:title>Sachin Pilot demands independent probe into former Punjab minister's death in jail</news:title>
+      <news:title>Sachin Pilot demands independent probe into former Punjab minister&#x27;s death in jail</news:title>
     </news:news>
   </url>
   <url>
@@ -1349,7 +1829,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:07:00+05:00</news:publication_date>
-      <news:title>Bessent says Iran's economy is collapsing with no oil on the water</news:title>
+      <news:title>Bessent says Iran&#x27;s economy is collapsing with no oil on the water</news:title>
     </news:news>
   </url>
   <url>
@@ -1365,7 +1845,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T18:05:00+05:00</news:publication_date>
-      <news:title>Iran's acting oil minister dismisses US claims on Hormuz oil as bluster</news:title>
+      <news:title>Iran&#x27;s acting oil minister dismisses US claims on Hormuz oil as bluster</news:title>
     </news:news>
   </url>
   <url>
@@ -1429,7 +1909,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T17:57:00+05:00</news:publication_date>
-      <news:title>David Letterman takes over Jimmy Kimmel's desk and jokes he is not leaving</news:title>
+      <news:title>David Letterman takes over Jimmy Kimmel&#x27;s desk and jokes he is not leaving</news:title>
     </news:news>
   </url>
   <url>
@@ -2037,7 +2517,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T16:18:00+05:00</news:publication_date>
-      <news:title>Denmark's Christian Eriksen announces retirement from football at 34</news:title>
+      <news:title>Denmark&#x27;s Christian Eriksen announces retirement from football at 34</news:title>
     </news:news>
   </url>
   <url>
@@ -2061,7 +2541,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T16:15:00+05:00</news:publication_date>
-      <news:title>Rubio calls Zelensky 'ungrateful' and says Ukraine war is nowhere near resolution</news:title>
+      <news:title>Rubio calls Zelensky &#x27;ungrateful&#x27; and says Ukraine war is nowhere near resolution</news:title>
     </news:news>
   </url>
   <url>
@@ -2269,7 +2749,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T11:52:00+05:00</news:publication_date>
-      <news:title>Marco Chiesa elected to Switzerland's Federal Council</news:title>
+      <news:title>Marco Chiesa elected to Switzerland&#x27;s Federal Council</news:title>
     </news:news>
   </url>
   <url>
