@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-appeals-court-blocks-pentagon-punishment-mark-kelly.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T15:31:00+05:00</news:publication_date>
+      <news:title>US appeals court blocks Pentagon punishment of Senator Mark Kelly</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-strikes-kill-10-gaza-eisenkot-first-day.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T15:30:00+05:00</news:publication_date>
+      <news:title>Israeli strikes kill 10 in Gaza on Eisenkot first day as PM</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/serbia-explosives-factory-blast-700-injured.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T15:29:00+05:00</news:publication_date>
+      <news:title>Serbia explosives factory blast injures about 700, several dead</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/trump-putin-holiday-ceasefires-ukraine.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>

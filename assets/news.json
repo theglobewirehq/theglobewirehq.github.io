@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 12 December 2026, 10:27 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 10:27 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 10:27 PKT",
+  "edition": "Saturday 12 December 2026, 15:31 PKT",
+  "editionAr": "السبت 12 ديسمبر 2026، 15:31 بتوقيت باكستان",
+  "editionUr": "ہفتہ 12 دسمبر 2026، 15:31 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "15:31 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-court-blocks-punishment-senator-mark-kelly-over-troop-remarks-2026-12-11/",
+      "place": "Washington, United States",
+      "en": "US appeals court blocks Pentagon punishment of Senator Mark Kelly",
+      "ar": "محكمة استئناف أميركية تمنع البنتاغون من معاقبة السيناتور مارك كيلي",
+      "ur": "امریکی اپیل عدالت نے سینیٹر مارک کیلی کے خلاف پینٹاگان کی کارروائی روک دی",
+      "sum": "A US federal appeals court on Friday blocked the Trump administration from punishing Democratic Senator Mark Kelly over a video urging service members to refuse unlawful orders, finding the move likely violated constitutional free speech protections. The DC Circuit panel, in a 2-1 ruling, kept in place a lower court order barring the Defense Department from censuring and demoting the retired Navy captain. Kelly had appeared in a November 2025 video with five other Democratic lawmakers reminding troops of their duty to reject illegal orders.",
+      "sumAr": "منعت محكمة استئناف اتحادية أميركية يوم الجمعة إدارة ترامب من معاقبة السيناتور الديمقراطي مارك كيلي بسبب مقطع فيديو حث فيه أفراد القوات المسلحة على رفض الأوامر غير القانونية، ووجدت أن الإجراء يرجح أنه انتهك حماية حرية التعبير الدستورية. وأبقت هيئة محكمة دائرة مقاطعة كولومبيا، بقرار بأغلبية 2 مقابل 1، على أمر محكمة أدنى يمنع وزارة الدفاع من توبيخ كيلي، وهو نقيب بحري متقاعد، وخفض رتبته. وكان كيلي قد ظهر في مقطع فيديو في نوفمبر 2025 مع خمسة مشرعين ديمقراطيين آخرين يذكرون الجنود بواجبهم في رفض الأوامر غير القانونية.",
+      "sumUr": "ایک امریکی وفاقی اپیل عدالت نے جمعے کو ٹرمپ انتظامیہ کو ڈیموکریٹک سینیٹر مارک کیلی کو اس ویڈیو پر سزا دینے سے روک دیا جس میں فوجی اہلکاروں کو غیر قانونی احکامات ماننے سے انکار کی ترغیب دی گئی تھی، عدالت نے کہا کہ یہ اقدام غالباً آئینی آزادی اظہار کے تحفظ کی خلاف ورزی کرتا ہے۔ ڈی سی سرکٹ کے پینل نے 2 کے مقابلے میں 1 کی اکثریت سے نچلی عدالت کا وہ حکم برقرار رکھا جو محکمہ دفاع کو ریٹائرڈ نیوی کیپٹن کی سرزنش اور تنزلی سے روکتا ہے۔ کیلی نومبر 2025 کی ایک ویڈیو میں پانچ دیگر ڈیموکریٹک قانون سازوں کے ساتھ نمودار ہوئے تھے جس میں فوجیوں کو غیر قانونی احکامات مسترد کرنے کے ان کے فرض کی یاد دہانی کرائی گئی تھی۔",
+      "slug": "us-appeals-court-blocks-pentagon-punishment-mark-kelly",
+      "body": [
+        "A US federal appeals court on Friday blocked the Trump administration from punishing Democratic Senator Mark Kelly over a video urging service members to refuse unlawful orders. The court found the move likely violated constitutional free speech protections.",
+        "The DC Circuit panel ruled 2-1 to keep in place a lower court order barring the Defense Department from censuring and demoting Kelly, a retired Navy captain.",
+        "Kelly had appeared in a November 2025 video alongside five other Democratic lawmakers, reminding troops of their duty to reject illegal orders.",
+        "With the ruling, the lower court order barring the Pentagon from censuring and demoting Kelly remains in place, Reuters reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-appeals-court-blocks-pentagon-punishment-mark-kelly.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "15:30 PKT",
+      "src": "Arab News",
+      "srcUrl": "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123",
+      "place": "Gaza",
+      "en": "Israeli strikes kill 10 in Gaza on Eisenkot first day as PM",
+      "ar": "غارات إسرائيلية تقتل 10 في غزة في أول يوم لأيزنكوت رئيسا للوزراء",
+      "ur": "آئزنکوٹ کے وزیراعظم بننے کے پہلے دن غزہ پر اسرائیلی حملوں میں 10 افراد ہلاک",
+      "sum": "Israeli strikes across Gaza on Friday killed 10 people including a six-year-old girl, emergency workers said, less than a day after Gadi Eisenkot became prime minister. The Israeli military acknowledged three strikes, saying it targeted a Hamas member in northern Gaza and two military operatives in the centre, and said it was looking into other reported deaths. Among the dead were a married couple killed in a drone strike on a tent in Zeitoun and Palestinian basketball player Musa Khaled Musa, killed in the Maghazi refugee camp.",
+      "sumAr": "قتلت غارات إسرائيلية على أنحاء غزة يوم الجمعة 10 أشخاص بينهم طفلة في السادسة من عمرها، وفقا لعمال الطوارئ، بعد أقل من يوم على تولي غادي أيزنكوت منصب رئيس الوزراء. وأقر الجيش الإسرائيلي بثلاث غارات، وقال إنه استهدف عضوا في حماس في شمال غزة ومسلحين اثنين في الوسط، وقال إنه يحقق في وفيات أخرى مبلغ عنها. وكان من بين القتلى زوجان قتلا في غارة بطائرة مسيرة على خيمة في الزيتون ولاعب كرة السلة الفلسطيني موسى خالد موسى، الذي قتل في مخيم المغازي للاجئين.",
+      "sumUr": "ایمرجنسی کارکنوں کے مطابق جمعے کو غزہ بھر میں اسرائیلی حملوں میں ایک چھ سالہ بچی سمیت 10 افراد ہلاک ہو گئے، یہ حملے گادی آئزنکوٹ کے وزیراعظم بننے کے ایک دن سے بھی کم وقت بعد ہوئے۔ اسرائیلی فوج نے تین حملوں کی تصدیق کرتے ہوئے کہا کہ اس نے شمالی غزہ میں حماس کے ایک رکن اور وسط میں دو عسکری کارکنوں کو نشانہ بنایا، اور کہا کہ وہ دیگر رپورٹ شدہ ہلاکتوں کی تحقیقات کر رہی ہے۔ ہلاک ہونے والوں میں زیتون میں ایک خیمے پر ڈرون حملے میں مارا جانے والا ایک شادی شدہ جوڑا اور مغازی پناہ گزین کیمپ میں ہلاک ہونے والے فلسطینی باسکٹ بال کھلاڑی موسیٰ خالد موسیٰ بھی شامل تھے۔",
+      "slug": "israeli-strikes-kill-10-gaza-eisenkot-first-day",
+      "body": [
+        "Israeli strikes across Gaza on Friday killed 10 people, including a six-year-old girl, emergency workers said. The attacks came less than a day after Gadi Eisenkot became prime minister.",
+        "The Israeli military acknowledged three of the strikes. It said it had targeted a Hamas member in northern Gaza and two military operatives in the centre, and that it was looking into the other reported deaths.",
+        "Among those killed were a married couple who died in a drone strike on a tent in Zeitoun.",
+        "Palestinian basketball player Musa Khaled Musa was also among the dead, killed in the Maghazi refugee camp, Arab News reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/israeli-strikes-kill-10-gaza-eisenkot-first-day.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "15:29 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+      "place": "Baric, Serbia",
+      "en": "Serbia explosives factory blast injures about 700, several dead",
+      "ar": "انفجار مصنع متفجرات في صربيا يصيب نحو 700 شخص ويوقع عددا من القتلى",
+      "ur": "سربیا میں دھماکا خیز مواد کی فیکٹری میں دھماکا، تقریباً 700 زخمی، متعدد ہلاک",
+      "sum": "A powerful explosion ripped through the Prva Iskra-Namenska defence industry explosives factory in Baric, about 20 kilometres southwest of Belgrade, at about 3:30am on Saturday, killing several people including a firefighter and injuring about 700. The blast in the explosives drying facility triggered a chain reaction of further explosions, damaging homes across the town of about 6,000 people and forcing evacuations. Belgrade hospitals were put on an emergency footing, and among the injured were 60 children.",
+      "sumAr": "مزق انفجار قوي مصنع برفا إسكرا نامينسكا للمتفجرات التابع للصناعات الدفاعية في باريتش، على بعد نحو 20 كيلومترا جنوب غرب بلغراد، في نحو الساعة 3:30 من صباح السبت، ما أسفر عن مقتل عدد من الأشخاص بينهم رجل إطفاء وإصابة نحو 700 آخرين. وأدى الانفجار في منشأة تجفيف المتفجرات إلى سلسلة من الانفجارات المتتالية، وألحق أضرارا بمنازل في أنحاء البلدة التي يبلغ عدد سكانها نحو 6,000 نسمة وأجبر السكان على الإخلاء. ووضعت مستشفيات بلغراد في حالة طوارئ، وكان من بين المصابين 60 طفلا.",
+      "sumUr": "ہفتے کی صبح تقریباً 3:30 بجے بلغراد سے تقریباً 20 کلومیٹر جنوب مغرب میں واقع باریچ میں دفاعی صنعت کی دھماکا خیز مواد بنانے والی فیکٹری پرڡا اسکرا نامنسکا میں زوردار دھماکے سے ایک فائر فائٹر سمیت متعدد افراد ہلاک اور تقریباً 700 زخمی ہو گئے۔ دھماکا خیز مواد خشک کرنے والی تنصیب میں ہونے والے دھماکے سے مزید دھماکوں کا سلسلہ شروع ہو گیا، جس سے تقریباً 6,000 آبادی والے قصبے بھر میں گھروں کو نقصان پہنچا اور لوگوں کو نقل مکانی کرنا پڑی۔ بلغراد کے اسپتالوں کو ہنگامی حالت میں رکھا گیا، اور زخمیوں میں 60 بچے بھی شامل تھے۔",
+      "slug": "serbia-explosives-factory-blast-700-injured",
+      "body": [
+        "A powerful explosion tore through the Prva Iskra-Namenska explosives factory in Baric, about 20 kilometres southwest of Belgrade, at about 3:30am on Saturday. Several people were killed, among them a firefighter, and about 700 people were injured.",
+        "The blast struck the factory's explosives drying facility and set off a chain reaction of further explosions at the defence industry site.",
+        "Homes across Baric, a town of about 6,000 people, were damaged in the blasts, and residents were forced to evacuate.",
+        "Hospitals in Belgrade were put on an emergency footing to receive the injured, who included 60 children, Al Jazeera reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/serbia-explosives-factory-blast-700-injured.html"
+    },
     {
       "sec": "World",
       "reg": "Europe",
