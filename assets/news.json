@@ -1,8 +1,157 @@
 {
-  "edition": "Saturday 12 December 2026, 04:02 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 04:02 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 04:02 PKT",
+  "edition": "Saturday 12 December 2026, 10:27 PKT",
+  "editionAr": "السبت 12 ديسمبر 2026، 10:27 بتوقيت باكستان",
+  "editionUr": "ہفتہ 12 دسمبر 2026، 10:27 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "10:27 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+      "place": "Ukraine",
+      "en": "Trump says Putin agreed holiday ceasefires in Ukraine",
+      "ar": "ترامب يقول إن بوتين وافق على وقف إطلاق نار في أوكرانيا خلال العطلات",
+      "ur": "ٹرمپ کا کہنا ہے کہ پوٹن یوکرین میں تعطیلات کے دوران جنگ بندی پر راضی ہو گئے",
+      "sum": "President Donald Trump said Russian President Vladimir Putin agreed to holiday ceasefires in Ukraine from December 31 to January 2 and January 6 to 8, after separate calls with Putin and Ukrainian President Volodymyr Zelenskyy. A prisoner exchange of 3,404 people, 1,702 from each side, was also finalised. A December 24 to 26 window was being considered.",
+      "sumAr": "قال الرئيس الأميركي دونالد ترامب إن الرئيس الروسي فلاديمير بوتين وافق على وقف إطلاق نار في أوكرانيا خلال العطلات من 31 ديسمبر إلى 2 يناير ومن 6 إلى 8 يناير، بعد مكالمات منفصلة مع بوتين والرئيس الأوكراني فولوديمير زيلينسكي. كما تم الانتهاء من اتفاق لتبادل أسرى يشمل 3,404 أشخاص، بواقع 1,702 من كل جانب. وكانت فترة من 24 إلى 26 ديسمبر قيد الدراسة.",
+      "sumUr": "صدر ڈونلڈ ٹرمپ نے کہا کہ روسی صدر ولادیمیر پوٹن یوکرین میں 31 دسمبر سے 2 جنوری اور 6 سے 8 جنوری تک تعطیلات کے دوران جنگ بندی پر راضی ہو گئے ہیں، یہ بات پوٹن اور یوکرینی صدر ولودیمیر زیلنسکی سے الگ الگ کالوں کے بعد سامنے آئی۔ 3,404 افراد کے قیدیوں کے تبادلے کو بھی حتمی شکل دی گئی، جن میں ہر فریق کے 1,702 افراد شامل ہیں۔ 24 سے 26 دسمبر کی مدت پر بھی غور کیا جا رہا تھا۔",
+      "slug": "trump-putin-holiday-ceasefires-ukraine",
+      "body": [
+        "President Donald Trump said Russian President Vladimir Putin has agreed to holiday ceasefires in Ukraine, covering two separate windows around the turn of the year. The first pause would run from December 31 to January 2, and the second from January 6 to 8.",
+        "Trump made the announcement after holding separate calls with Putin and with Ukrainian President Volodymyr Zelenskyy. The ceasefire windows were presented as agreed following those conversations with the two leaders.",
+        "Alongside the ceasefires, a prisoner exchange was also finalised. In total, 3,404 people are covered by the exchange, with 1,702 coming from each side.",
+        "A further window, from December 24 to 26, was also being considered, Reuters reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-putin-holiday-ceasefires-ukraine.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "10:26 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+      "place": "Washington, United States",
+      "en": "US Senate passes stopgap funding bill 82-14",
+      "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون التمويل المؤقت بأغلبية 82 مقابل 14",
+      "ur": "امریکی سینیٹ نے عبوری فنڈنگ بل 82 کے مقابلے میں 14 ووٹوں سے منظور کر لیا",
+      "sum": "The US Senate passed the stopgap funding bill 82-14 late Friday, hours before the midnight shutdown deadline, sending it to President Donald Trump to sign. It funds most federal agencies through March 19, 2027, with full-year funding for veterans programmes, military construction and Congress through September 30.",
+      "sumAr": "أقر مجلس الشيوخ الأميركي مشروع قانون التمويل المؤقت بأغلبية 82 صوتا مقابل 14 في وقت متأخر من يوم الجمعة، قبل ساعات من الموعد النهائي عند منتصف الليل لإغلاق الحكومة، وأرسله إلى الرئيس دونالد ترامب للتوقيع عليه. ويمول المشروع معظم الوكالات الفيدرالية حتى 19 مارس 2027، مع تمويل كامل لعام كامل لبرامج المحاربين القدامى والبناء العسكري والكونغرس حتى 30 سبتمبر.",
+      "sumUr": "امریکی سینیٹ نے جمعہ کی دیر رات، حکومتی بندش کی نصف شب کی آخری مہلت سے چند گھنٹے پہلے، عبوری فنڈنگ بل 82 کے مقابلے میں 14 ووٹوں سے منظور کر کے صدر ڈونلڈ ٹرمپ کے پاس دستخط کے لیے بھیج دیا۔ یہ بل زیادہ تر وفاقی اداروں کو 19 مارچ 2027 تک فنڈ فراہم کرتا ہے، جبکہ سابق فوجیوں کے پروگراموں، فوجی تعمیرات اور کانگریس کے لیے 30 ستمبر تک پورے سال کی فنڈنگ شامل ہے۔",
+      "slug": "us-senate-passes-stopgap-funding-bill-82-14",
+      "body": [
+        "The US Senate passed the stopgap funding bill late on Friday by 82 votes to 14, clearing the measure just hours before the midnight deadline for a government shutdown.",
+        "The vote sends the bill to President Donald Trump to sign, the final step after the Senate gave it approval.",
+        "Under the bill, most federal agencies are funded through March 19, 2027, keeping them running into the spring.",
+        "Veterans programmes, military construction and Congress are treated differently, with full-year funding for each of them through September 30, Reuters reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-senate-passes-stopgap-funding-bill-82-14.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "10:25 PKT",
+      "src": "Malay Mail",
+      "srcUrl": "https://www.malaymail.com/amp/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+      "place": "Zaporizhzhia, Ukraine",
+      "en": "Russian strikes on Zaporizhzhia buses kill at least 25",
+      "ar": "ضربات روسية على حافلتين في زابوريجيا تقتل 25 شخصا على الأقل",
+      "ur": "زاپوریژیا میں بسوں پر روسی حملوں میں کم از کم 25 افراد ہلاک",
+      "sum": "Russia struck two buses in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said. Five people were killed in a minibus strike and 20 in an attack on a city bus. Overnight into Friday Moscow launched 36 cruise missiles and 158 drones, Kyiv's military said.",
+      "sumAr": "قال مسؤولون أوكرانيون إن روسيا ضربت حافلتين في مدينة زابوريجيا جنوبي أوكرانيا يوم الجمعة، ما أسفر عن مقتل 25 شخصا على الأقل. وقتل خمسة أشخاص في ضربة على حافلة صغيرة و20 في هجوم على حافلة مدينة. وقال الجيش في كييف إن موسكو أطلقت خلال الليل حتى صباح الجمعة 36 صاروخا مجنحا و158 طائرة مسيرة.",
+      "sumUr": "یوکرینی حکام نے کہا کہ روس نے جمعہ کو جنوبی یوکرینی شہر زاپوریژیا میں دو بسوں کو نشانہ بنایا، جس میں کم از کم 25 افراد ہلاک ہو گئے۔ ایک منی بس پر حملے میں پانچ اور شہر کی بس پر حملے میں 20 افراد ہلاک ہوئے۔ کیف کی فوج نے کہا کہ جمعہ سے پہلے کی رات ماسکو نے 36 کروز میزائل اور 158 ڈرون داغے۔",
+      "slug": "russian-strikes-zaporizhzhia-buses-kill-25",
+      "body": [
+        "Russia struck two buses in Zaporizhzhia, in southern Ukraine, on Friday, killing at least 25 people, Ukrainian officials said.",
+        "The dead were split between the two vehicles. Five people were killed when a minibus was hit, and 20 more died in an attack on a city bus.",
+        "The strikes came after a heavy night of Russian fire. Kyiv's military said Moscow launched 36 cruise missiles and 158 drones overnight into Friday, Malay Mail reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russian-strikes-zaporizhzhia-buses-kill-25.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "10:24 PKT",
+      "src": "The Jerusalem Post",
+      "srcUrl": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-917903",
+      "place": "Kyiv, Ukraine",
+      "en": "Kyiv car bomb kills Brigadier General Sirchenko and three others",
+      "ar": "انفجار سيارة مفخخة في كييف يقتل العميد سيرتشينكو وثلاثة آخرين",
+      "ur": "کیف میں کار بم دھماکے میں بریگیڈیئر جنرل سرچینکو سمیت چار افراد ہلاک",
+      "sum": "A car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three other people on Friday in a rare attack targeting top security personnel, which Ukraine said was a terrorist act by Russia aimed at destabilising the country.",
+      "sumAr": "قتل انفجار سيارة مفخخة في وسط كييف العميد سيرهي سيرتشينكو وثلاثة أشخاص آخرين يوم الجمعة في هجوم نادر استهدف كبار مسؤولي الأمن، وقالت أوكرانيا إنه عمل إرهابي من روسيا يهدف إلى زعزعة استقرار البلاد.",
+      "sumUr": "وسطی کیف میں جمعہ کو کار بم دھماکے میں بریگیڈیئر جنرل سرہی سرچینکو اور تین دیگر افراد ہلاک ہو گئے، یہ اعلیٰ سکیورٹی اہلکاروں کو نشانہ بنانے والا ایک نایاب حملہ تھا، جسے یوکرین نے ملک کو غیر مستحکم کرنے کے لیے روس کی دہشت گرد کارروائی قرار دیا۔",
+      "slug": "kyiv-car-bomb-kills-general-sirchenko",
+      "body": [
+        "A car bomb exploded in central Kyiv on Friday, killing Brigadier General Serhii Sirchenko and three other people.",
+        "The attack was a rare one of its kind, targeting top security personnel in the heart of the capital.",
+        "Ukraine said the bombing was a terrorist act by Russia, carried out with the aim of destabilising the country, The Jerusalem Post reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/kyiv-car-bomb-kills-general-sirchenko.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "10:23 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
+      "place": "Milwaukee, United States",
+      "en": "Gunman kills one in targeted attack on Milwaukee mosque",
+      "ar": "مسلح يقتل شخصا في هجوم مستهدف على مسجد في ميلووكي",
+      "ur": "ملواکی مسجد پر نشانہ بنا کر کیے گئے حملے میں مسلح شخص نے ایک فرد کو ہلاک کر دیا",
+      "sum": "A 19-year-old gunman wearing ballistic armor bearing a swastika killed one person and wounded another outside the Milwaukee Islamic Dawah Center on Friday in what police described as a targeted attack on the Muslim community. An armed person at the scene shot the suspect, who died in hospital.",
+      "sumAr": "قتل مسلح يبلغ من العمر 19 عاما ويرتدي درعا باليستيا يحمل شعار الصليب المعقوف شخصا وأصاب آخر خارج مركز ميلووكي الإسلامي للدعوة يوم الجمعة، في ما وصفته الشرطة بأنه هجوم مستهدف على المجتمع المسلم. وأطلق شخص مسلح في الموقع النار على المشتبه به، الذي توفي في المستشفى.",
+      "sumUr": "سواستیکا کے نشان والے بلٹ پروف بکتر پہنے 19 سالہ مسلح شخص نے جمعہ کو ملواکی اسلامک دعوہ سینٹر کے باہر ایک شخص کو ہلاک اور دوسرے کو زخمی کر دیا، پولیس نے اسے مسلم کمیونٹی پر نشانہ بنا کر کیا گیا حملہ قرار دیا۔ موقع پر موجود ایک مسلح شخص نے مشتبہ حملہ آور کو گولی مار دی، جو اسپتال میں دم توڑ گیا۔",
+      "slug": "milwaukee-mosque-targeted-attack-kills-one",
+      "body": [
+        "A 19-year-old gunman killed one person and wounded another outside the Milwaukee Islamic Dawah Center on Friday. He was wearing ballistic armor bearing a swastika.",
+        "Police described the shooting as a targeted attack on the Muslim community.",
+        "An armed person at the scene shot the suspect, and he later died in hospital, Al Jazeera reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/milwaukee-mosque-targeted-attack-kills-one.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "10:22 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+      "place": "Somalia",
+      "en": "Somali military helicopter crash kills 13",
+      "ar": "تحطم مروحية عسكرية صومالية يقتل 13 شخصا",
+      "ur": "صومالی فوجی ہیلی کاپٹر حادثے میں 13 افراد ہلاک",
+      "sum": "A Somali military helicopter crashed in southern Somalia while returning to Mogadishu from Baidoa, killing all 13 people on board, the Ministry of Defence said. The aircraft had delivered military supplies to Baidoa and reported an engine malfunction before contact was lost.",
+      "sumAr": "قالت وزارة الدفاع إن مروحية عسكرية صومالية تحطمت في جنوبي الصومال أثناء عودتها إلى مقديشو من بيدوا، ما أسفر عن مقتل جميع الأشخاص الثلاثة عشر الذين كانوا على متنها. وكانت الطائرة قد سلمت إمدادات عسكرية إلى بيدوا وأبلغت عن عطل في المحرك قبل انقطاع الاتصال بها.",
+      "sumUr": "وزارت دفاع نے کہا کہ ایک صومالی فوجی ہیلی کاپٹر بیدوا سے موغادیشو واپسی کے دوران جنوبی صومالیہ میں گر کر تباہ ہو گیا، جس میں سوار تمام 13 افراد ہلاک ہو گئے۔ طیارے نے بیدوا میں فوجی سامان پہنچایا تھا اور رابطہ منقطع ہونے سے پہلے انجن کی خرابی کی اطلاع دی تھی۔",
+      "slug": "somali-military-helicopter-crash-kills-13",
+      "body": [
+        "A Somali military helicopter crashed in southern Somalia while flying back to Mogadishu from Baidoa, killing all 13 people on board, the Ministry of Defence said.",
+        "The aircraft had earlier delivered military supplies to Baidoa and was on the return leg of the trip when it went down.",
+        "Before contact was lost, the helicopter reported an engine malfunction, Al Jazeera reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/somali-military-helicopter-crash-kills-13.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "10:21 PKT",
+      "src": "AsiaOne",
+      "srcUrl": "https://www.asiaone.com/world/indias-modi-arrives-canada-trade-deal-sight-2-years-after-diplomatic-expulsions",
+      "place": "Toronto, Canada",
+      "en": "Modi rallies Toronto crowd, credits Carney as trade pact nears",
+      "ar": "مودي يخاطب حشدا في تورونتو ويشيد بكارني مع اقتراب اتفاق تجاري",
+      "ur": "مودی نے ٹورنٹو اجتماع سے خطاب میں تجارتی معاہدے کے قریب ہونے پر کارنی کو سراہا",
+      "sum": "Indian Prime Minister Narendra Modi told a Toronto rally crowd that India and Canada were close to sealing a long-awaited trade pact, crediting Canadian Prime Minister Mark Carney. The leaders meet for talks in Ottawa on December 12, with a target of 70 billion Canadian dollars in bilateral trade by 2030.",
+      "sumAr": "قال رئيس الوزراء الهندي ناريندرا مودي لحشد في تجمع بتورونتو إن الهند وكندا قريبتان من إبرام اتفاق تجاري طال انتظاره، مشيدا برئيس الوزراء الكندي مارك كارني. ويلتقي الزعيمان لإجراء محادثات في أوتاوا في 12 ديسمبر، مع هدف بلوغ 70 مليار دولار كندي من التجارة الثنائية بحلول عام 2030.",
+      "sumUr": "بھارتی وزیر اعظم نریندر مودی نے ٹورنٹو میں ایک اجتماع کے شرکا کو بتایا کہ بھارت اور کینیڈا طویل انتظار کے بعد تجارتی معاہدہ طے کرنے کے قریب ہیں اور انہوں نے کینیڈین وزیر اعظم مارک کارنی کو اس کا سہرا دیا۔ دونوں رہنما 12 دسمبر کو اوٹاوا میں مذاکرات کے لیے ملاقات کریں گے، جبکہ 2030 تک دوطرفہ تجارت 70 ارب کینیڈین ڈالر تک لے جانے کا ہدف ہے۔",
+      "slug": "modi-toronto-rally-credits-carney-trade-pact",
+      "body": [
+        "Indian Prime Minister Narendra Modi told a rally crowd in Toronto that India and Canada are close to sealing a long-awaited trade pact between the two countries.",
+        "Modi credited Canadian Prime Minister Mark Carney as the agreement neared, speaking to supporters gathered for the rally.",
+        "The two leaders meet for talks in Ottawa on December 12, with a target of 70 billion Canadian dollars in bilateral trade by 2030, AsiaOne reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/modi-toronto-rally-credits-carney-trade-pact.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
