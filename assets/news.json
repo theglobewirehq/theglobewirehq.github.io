@@ -1,8 +1,73 @@
 {
-  "edition": "Saturday 12 December 2026, 16:29 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 16:29 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 16:29 PKT",
+  "edition": "Saturday 12 December 2026, 22:31 PKT",
+  "editionAr": "السبت 12 ديسمبر 2026، 22:31 بتوقيت باكستان",
+  "editionUr": "ہفتہ 12 دسمبر 2026، 22:31 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "22:31 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/",
+      "place": "United States",
+      "en": "US judge blocks Trump rule ending housing aid for mixed-status families",
+      "ar": "قاض أميركي يمنع قاعدة لترامب تنهي مساعدات الإسكان للأسر مختلطة الوضع",
+      "ur": "امریکی جج نے مخلوط حیثیت والے خاندانوں کی رہائشی امداد ختم کرنے کا ٹرمپ کا اصول روک دیا",
+      "sum": "A US judge on Saturday blocked a Trump administration rule that would have ended housing aid for families of mixed immigration status, Reuters reported.",
+      "sumAr": "منع قاض أميركي يوم السبت قاعدة لإدارة ترامب كانت ستنهي مساعدات الإسكان للأسر ذات أوضاع الهجرة المختلطة، حسبما أفادت رويترز.",
+      "sumUr": "ایک امریکی جج نے ہفتے کو ٹرمپ انتظامیہ کا وہ اصول روک دیا جس سے مخلوط امیگریشن حیثیت والے خاندانوں کی رہائشی امداد ختم ہو جاتی، روئٹرز نے بتایا۔",
+      "slug": "us-judge-blocks-trump-housing-aid-rule",
+      "body": [
+        "A US judge on Saturday blocked a Trump administration rule that would have ended housing aid for families of mixed immigration status, Reuters reported.",
+        "The rule, put forward by the Trump administration, would have brought housing aid for those mixed-status families to an end.",
+        "The families affected are those whose members hold mixed immigration status, and the assistance at issue is housing aid.",
+        "Reuters reported the judge's decision on Saturday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-judge-blocks-trump-housing-aid-rule.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "22:30 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?update=5239003",
+      "place": "Serbia",
+      "en": "Serbia explosives factory blast death toll rises to at least 11",
+      "ar": "ارتفاع حصيلة قتلى انفجار مصنع متفجرات في صربيا إلى 11 على الأقل",
+      "ur": "سربیا میں دھماکا خیز مواد کی فیکٹری کے دھماکے میں ہلاکتوں کی تعداد کم از کم 11 ہو گئی",
+      "sum": "The death toll from the blasts at a Serbian explosives factory near Belgrade rose to at least 11, with nearly 1,800 people injured, Al Jazeera reported on Saturday, updating earlier figures of several dead and about 700 injured.",
+      "sumAr": "ارتفعت حصيلة قتلى الانفجارات في مصنع متفجرات صربي قرب بلغراد إلى 11 على الأقل، مع إصابة نحو 1,800 شخص، حسبما أفادت الجزيرة يوم السبت، في تحديث لأرقام سابقة تحدثت عن عدد من القتلى ونحو 700 مصاب.",
+      "sumUr": "بلغراد کے قریب سربیا کی دھماکا خیز مواد کی فیکٹری میں دھماکوں سے ہلاکتوں کی تعداد بڑھ کر کم از کم 11 ہو گئی ہے، جب کہ تقریباً 1,800 افراد زخمی ہوئے، الجزیرہ نے ہفتے کو بتایا، یہ پہلے کی ان اطلاعات کی تازہ تعداد ہے جن میں متعدد ہلاکتوں اور تقریباً 700 زخمیوں کا کہا گیا تھا۔",
+      "slug": "serbia-explosives-blast-death-toll-11",
+      "body": [
+        "The death toll from the blasts at a Serbian explosives factory near Belgrade has risen to at least 11, Al Jazeera reported on Saturday.",
+        "Nearly 1,800 people were injured in the blasts, according to the updated figures.",
+        "The new toll updates earlier reporting on the factory blasts, which had put the number of dead at several people and the injured at about 700.",
+        "Al Jazeera carried the updated figures on Saturday as reporting on the blasts continued."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/serbia-explosives-blast-death-toll-11.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "22:29 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/",
+      "place": "Saada, Yemen",
+      "en": "Houthi-run media say 55 killed in Saudi strikes on Saada",
+      "ar": "وسائل إعلام حوثية تقول إن 55 قتلوا في غارات سعودية على صعدة",
+      "ur": "حوثی میڈیا کا کہنا ہے صعدہ پر سعودی حملوں میں 55 افراد ہلاک",
+      "sum": "Houthi-run media said 55 people were killed and 27 injured in Saudi strikes on a security facility in Saada, Yemen, Reuters reported on Saturday.",
+      "sumAr": "قالت وسائل إعلام تابعة للحوثيين إن 55 شخصا قتلوا وأصيب 27 آخرون في غارات سعودية على منشأة أمنية في صعدة باليمن، حسبما أفادت رويترز يوم السبت.",
+      "sumUr": "حوثی میڈیا نے کہا کہ یمن کے صعدہ میں ایک سکیورٹی تنصیب پر سعودی حملوں میں 55 افراد ہلاک اور 27 زخمی ہوئے، روئٹرز نے ہفتے کو بتایا۔",
+      "slug": "saada-saudi-strikes-55-killed-yemen",
+      "body": [
+        "Saudi strikes hit a security facility in Saada, Yemen, and Houthi-run media said 55 people were killed, Reuters reported on Saturday.",
+        "A further 27 people were injured in the strikes, according to the Houthi-run media reports.",
+        "The account of the strikes and the casualty figures came from Houthi-run media, and were reported by Reuters on Saturday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/saada-saudi-strikes-55-killed-yemen.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
