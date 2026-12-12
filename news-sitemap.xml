@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-putin-holiday-ceasefires-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:27:00+05:00</news:publication_date>
+      <news:title>Trump says Putin agreed holiday ceasefires in Ukraine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-passes-stopgap-funding-bill-82-14.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:26:00+05:00</news:publication_date>
+      <news:title>US Senate passes stopgap funding bill 82-14</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-strikes-zaporizhzhia-buses-kill-25.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:25:00+05:00</news:publication_date>
+      <news:title>Russian strikes on Zaporizhzhia buses kill at least 25</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kyiv-car-bomb-kills-general-sirchenko.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:24:00+05:00</news:publication_date>
+      <news:title>Kyiv car bomb kills Brigadier General Sirchenko and three others</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/milwaukee-mosque-targeted-attack-kills-one.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:23:00+05:00</news:publication_date>
+      <news:title>Gunman kills one in targeted attack on Milwaukee mosque</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/somali-military-helicopter-crash-kills-13.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:22:00+05:00</news:publication_date>
+      <news:title>Somali military helicopter crash kills 13</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-toronto-rally-credits-carney-trade-pact.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T10:21:00+05:00</news:publication_date>
+      <news:title>Modi rallies Toronto crowd, credits Carney as trade pact nears</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-senate-votes-85-14-advance-funding-bill.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
