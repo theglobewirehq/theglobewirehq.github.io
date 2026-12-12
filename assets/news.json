@@ -1,8 +1,96 @@
 {
-  "edition": "Saturday 12 December 2026, 22:31 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 22:31 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 22:31 PKT",
+  "edition": "Saturday 12 December 2026, 23:35 PKT",
+  "editionAr": "السبت 12 ديسمبر 2026، 23:35 بتوقيت باكستان",
+  "editionUr": "ہفتہ 12 دسمبر 2026، 23:35 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "23:35 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
+      "place": "Ottawa, Canada",
+      "en": "Canada and India conclude talks on comprehensive trade deal",
+      "ar": "كندا والهند تختتمان محادثات اتفاقية تجارية شاملة",
+      "ur": "کینیڈا اور بھارت نے جامع تجارتی معاہدے پر مذاکرات مکمل کر لیے",
+      "sum": "Canada and India concluded talks on a comprehensive trade deal cutting tariffs on 95% of trade, Prime Minister Mark Carney said on Saturday alongside Indian Prime Minister Narendra Modi in Ottawa.",
+      "sumAr": "اختتمت كندا والهند محادثات حول اتفاقية تجارية شاملة تخفض الرسوم الجمركية على 95 بالمئة من التجارة، حسبما قال رئيس الوزراء مارك كارني يوم السبت إلى جانب رئيس الوزراء الهندي ناريندرا مودي في أوتاوا.",
+      "sumUr": "کینیڈا اور بھارت نے ایک جامع تجارتی معاہدے پر مذاکرات مکمل کر لیے ہیں جس سے 95 فیصد تجارت پر محصولات کم ہوں گے، وزیر اعظم مارک کارنی نے ہفتے کو اوٹاوا میں بھارتی وزیر اعظم نریندر مودی کے ساتھ کہا۔",
+      "slug": "canada-india-conclude-trade-deal-talks",
+      "body": [
+        "Canada and India have concluded talks on a comprehensive trade deal, Prime Minister Mark Carney said on Saturday.",
+        "Carney made the announcement alongside Indian Prime Minister Narendra Modi in Ottawa, where the two leaders appeared together.",
+        "The deal cuts tariffs on 95% of trade between the two countries, according to Carney.",
+        "Reuters reported the conclusion of the talks on Saturday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/canada-india-conclude-trade-deal-talks.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "23:34 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
+      "place": "Belgium",
+      "en": "Belgian government collapses as PM De Wever resigns",
+      "ar": "انهيار الحكومة البلجيكية مع استقالة رئيس الوزراء دي ويفر",
+      "ur": "بیلجیم کی حکومت گر گئی، وزیر اعظم ڈی ویور مستعفی",
+      "sum": "Belgian Prime Minister Bart De Wever resigned on Saturday after his five-party coalition failed to agree next year's budget. King Philippe accepted the resignation and asked for a caretaker government.",
+      "sumAr": "استقال رئيس الوزراء البلجيكي بارت دي ويفر يوم السبت بعد فشل ائتلافه المكون من خمسة أحزاب في الاتفاق على ميزانية العام المقبل. وقبل الملك فيليب الاستقالة وطلب تشكيل حكومة تصريف أعمال.",
+      "sumUr": "بیلجیم کے وزیر اعظم بارٹ ڈی ویور نے ہفتے کو اس وقت استعفیٰ دے دیا جب ان کا پانچ جماعتی اتحاد اگلے سال کے بجٹ پر متفق نہ ہو سکا۔ بادشاہ فلپ نے استعفیٰ قبول کر لیا اور نگراں حکومت کا کہا۔",
+      "slug": "belgium-pm-de-wever-resigns",
+      "body": [
+        "Belgian Prime Minister Bart De Wever resigned on Saturday, and his government collapsed with his departure.",
+        "De Wever stepped down after his five-party coalition failed to agree on next year's budget.",
+        "King Philippe accepted the resignation.",
+        "The king also asked for a caretaker government, Reuters reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/belgium-pm-de-wever-resigns.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:33 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "place": "Aden, Yemen",
+      "en": "Four killed in drone attack on coastguard HQ in Yemen's Aden",
+      "ar": "مقتل أربعة في هجوم بطائرة مسيرة على مقر خفر السواحل في عدن باليمن",
+      "ur": "یمن کے عدن میں کوسٹ گارڈ ہیڈکوارٹر پر ڈرون حملے میں چار افراد ہلاک",
+      "sum": "Four people were killed, three injured and two left missing in a drone attack on the Yemen coastguard headquarters in Aden, authorities said on Saturday. The army blamed the Houthis.",
+      "sumAr": "قتل أربعة أشخاص وأصيب ثلاثة وفقد اثنان في هجوم بطائرة مسيرة على مقر خفر السواحل اليمني في عدن، حسبما قالت السلطات يوم السبت. وحمل الجيش الحوثيين المسؤولية.",
+      "sumUr": "عدن میں یمن کوسٹ گارڈ کے ہیڈکوارٹر پر ڈرون حملے میں چار افراد ہلاک، تین زخمی اور دو لاپتا ہو گئے، حکام نے ہفتے کو بتایا۔ فوج نے حوثیوں کو ذمہ دار ٹھہرایا۔",
+      "slug": "aden-coastguard-hq-drone-attack",
+      "body": [
+        "Four people were killed in a drone attack on the Yemen coastguard headquarters in Aden, authorities said on Saturday.",
+        "Three people were injured in the attack, and two others were left missing.",
+        "The army blamed the Houthis for the attack on the headquarters.",
+        "Authorities gave the casualty figures on Saturday, Al Jazeera reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/aden-coastguard-hq-drone-attack.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "23:32 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/peruvian-senate-votes-end-informal-mining-scheme-despite-protests-2026-12-12/",
+      "place": "Peru",
+      "en": "Peru Senate votes to end informal mining scheme REINFO",
+      "ar": "مجلس الشيوخ في بيرو يصوت على إنهاء مخطط التعدين غير الرسمي رينفو",
+      "ur": "پیرو کی سینیٹ نے غیر رسمی کان کنی اسکیم رینفو ختم کرنے کے حق میں ووٹ دیا",
+      "sum": "Peru's Senate voted 40-13 on Saturday to end the informal mining formalisation scheme REINFO on December 31, despite protests, Reuters reported.",
+      "sumAr": "صوت مجلس الشيوخ في بيرو بأغلبية 40 مقابل 13 يوم السبت على إنهاء مخطط إضفاء الطابع الرسمي على التعدين غير الرسمي رينفو في 31 ديسمبر، رغم الاحتجاجات، حسبما أفادت رويترز.",
+      "sumUr": "پیرو کی سینیٹ نے ہفتے کو 40 کے مقابلے میں 13 ووٹوں سے غیر رسمی کان کنی کو باقاعدہ بنانے کی اسکیم رینفو کو 31 دسمبر کو ختم کرنے کے حق میں ووٹ دیا، احتجاج کے باوجود، روئٹرز نے بتایا۔",
+      "slug": "peru-senate-ends-reinfo-mining-scheme",
+      "body": [
+        "Peru's Senate voted on Saturday to end REINFO, the informal mining formalisation scheme.",
+        "The vote was 40 to 13 in favour of ending the scheme.",
+        "Under the decision, REINFO will come to an end on December 31.",
+        "The Senate voted to end the scheme despite protests, Reuters reported."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/peru-senate-ends-reinfo-mining-scheme.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
