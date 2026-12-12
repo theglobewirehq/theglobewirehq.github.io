@@ -1,8 +1,94 @@
 {
-  "edition": "Saturday 12 December 2026, 15:31 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 15:31 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 15:31 PKT",
+  "edition": "Saturday 12 December 2026, 16:29 PKT",
+  "editionAr": "السبت 12 ديسمبر 2026، 16:29 بتوقيت باكستان",
+  "editionUr": "ہفتہ 12 دسمبر 2026، 16:29 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "16:29 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?update=5237519",
+      "place": "Gaza",
+      "en": "Israel kills 13 Palestinians in Gaza in two days",
+      "ar": "إسرائيل تقتل 13 فلسطينيا في غزة خلال يومين",
+      "ur": "غزہ میں دو دن کے اسرائیلی حملوں میں 13 فلسطینی شہید",
+      "sum": "Israeli attacks across the Gaza Strip over two days killed 13 people, with five killed since dawn on Saturday including a pregnant woman, medical sources told Al Jazeera, as attacks continued under new Prime Minister Gadi Eisenkot.",
+      "sumAr": "قتلت الهجمات الإسرائيلية على قطاع غزة على مدى يومين 13 شخصا، بينهم خمسة قتلوا منذ فجر السبت ومن بينهم امرأة حامل، حسبما أفادت مصادر طبية للجزيرة، فيما تواصلت الهجمات في عهد رئيس الوزراء الجديد غادي آيزنكوت.",
+      "sumUr": "غزہ کی پٹی پر دو دن کے اسرائیلی حملوں میں 13 افراد شہید ہوئے، جن میں ہفتے کی صبح سے شہید ہونے والے پانچ افراد بھی شامل ہیں جن میں ایک حاملہ خاتون بھی تھی، طبی ذرائع نے الجزیرہ کو بتایا، جب کہ نئے وزیر اعظم گادی آئزنکوٹ کے دور میں حملے جاری رہے۔",
+      "slug": "israel-kills-13-palestinians-gaza-two-days",
+      "body": [
+        "Israeli attacks across the Gaza Strip over two days killed 13 people, medical sources told Al Jazeera.",
+        "Five of those killed died since dawn on Saturday, and among them was a pregnant woman.",
+        "The attacks continued under new Prime Minister Gadi Eisenkot."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/israel-kills-13-palestinians-gaza-two-days.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "16:28 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/catalan-separatist-puigdemont-heads-back-spain-belgian-exile-after-amnesty-2026-12-12/",
+      "place": "Spain",
+      "en": "Catalan separatist Puigdemont heads back to Spain after amnesty ruling",
+      "ar": "الزعيم الانفصالي الكتالوني بوجديمون يعود إلى إسبانيا بعد حكم بالعفو",
+      "ur": "کتالان علیحدگی پسند رہنما پوجدمون معافی کے فیصلے کے بعد اسپین واپس روانہ",
+      "sum": "Former Catalan regional leader Carles Puigdemont embarked on a return journey to Spain on Saturday from Belgian exile after an amnesty ruling, hoping to build a new push for independence. He has promised to unveil plans for a new independence drive on December 17.",
+      "sumAr": "بدأ الزعيم الإقليمي الكتالوني السابق كارليس بوجديمون يوم السبت رحلة عودته إلى إسبانيا من منفاه في بلجيكا بعد حكم بالعفو، آملا في بناء دفعة جديدة نحو الاستقلال. وقد وعد بالكشف عن خطط لحملة استقلال جديدة في 17 ديسمبر.",
+      "sumUr": "کتالونیا کے سابق علاقائی رہنما کارلس پوجدمون ہفتے کو بیلجیم کی جلاوطنی سے معافی کے فیصلے کے بعد اسپین واپسی کے سفر پر روانہ ہو گئے، وہ آزادی کے لیے نئی تحریک کھڑی کرنے کے خواہاں ہیں۔ انہوں نے 17 دسمبر کو آزادی کی نئی مہم کے منصوبے پیش کرنے کا وعدہ کیا ہے۔",
+      "slug": "puigdemont-returns-spain-belgian-exile",
+      "body": [
+        "Former Catalan regional leader Carles Puigdemont embarked on a return journey to Spain on Saturday, leaving his exile in Belgium after an amnesty ruling.",
+        "Puigdemont hopes to build a new push for independence on his return.",
+        "He has promised to unveil plans for a new independence drive on December 17."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/puigdemont-returns-spain-belgian-exile.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "16:27 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/government/us-prosecutors-seek-life-sentence-mangione-over-health-insurance-executive-2026-12-12/",
+      "place": "New York, United States",
+      "en": "US prosecutors seek life sentence for Mangione",
+      "ar": "الادعاء الأميركي يطالب بالسجن المؤبد لمانجيوني",
+      "ur": "امریکی استغاثہ کا مانجیونے کے لیے عمر قید کی سزا کا مطالبہ",
+      "sum": "Federal prosecutors urged a judge on Saturday to sentence Luigi Mangione to life in prison for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk, a crime they described as akin to terrorism. Sentencing is set for December 18.",
+      "sumAr": "حث مدعون اتحاديون قاضيا يوم السبت على الحكم على لويجي مانجيوني بالسجن المؤبد بتهمة مطاردة الرئيس التنفيذي لشركة يونايتد هيلث كير برايان طومسون وإطلاق النار عليه وقتله على رصيف في مانهاتن، وهي جريمة وصفوها بأنها تشبه الإرهاب. ومن المقرر النطق بالحكم في 18 ديسمبر.",
+      "sumUr": "وفاقی استغاثہ نے ہفتے کو جج سے لوئیجی مانجیونے کو عمر قید کی سزا دینے کی استدعا کی، جس نے یونائیٹڈ ہیلتھ کیئر کے سی ای او برائن تھامپسن کا تعاقب کر کے مین ہیٹن کی ایک فٹ پاتھ پر گولی مار کر ہلاک کیا تھا، اور استغاثہ نے اس جرم کو دہشت گردی جیسا قرار دیا۔ سزا 18 دسمبر کو سنائی جائے گی۔",
+      "slug": "us-prosecutors-seek-life-sentence-mangione",
+      "body": [
+        "Federal prosecutors urged a judge on Saturday to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
+        "Mangione stalked Thompson and fatally shot him on a Manhattan sidewalk.",
+        "Prosecutors described the crime as akin to terrorism.",
+        "Sentencing is set for December 18."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-prosecutors-seek-life-sentence-mangione.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "16:26 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/japan-fans-mourn-death-punch-lonely-monkey-with-flowers-2026-12-12/",
+      "place": "Ichikawa, Japan",
+      "en": "Japan fans mourn death of Punch, the lonely monkey",
+      "ar": "محبون في اليابان ينعون وفاة بانش، القرد الوحيد",
+      "ur": "جاپان میں تنہا بندر پنچ کی موت پر مداح سوگوار",
+      "sum": "Fans with flowers and fruit thronged Ichikawa City Zoo near Tokyo on Saturday to mourn Punch, a young Japanese macaque whose abandonment by his mother and attachment to a stuffed orangutan captured hearts worldwide. Punch died on Friday aged 1 year and 4 months while being treated for a suspected intestinal infection.",
+      "sumAr": "احتشد محبون يحملون الزهور والفاكهة في حديقة حيوان مدينة إيتشيكاوا قرب طوكيو يوم السبت حدادا على بانش، وهو مكاك ياباني صغير هجرته أمه وتعلق بدمية أورانغوتان محشوة فأسر قلوب الناس حول العالم. وتوفي بانش يوم الجمعة عن عمر سنة وأربعة أشهر أثناء تلقيه العلاج من عدوى معوية مشتبه بها.",
+      "sumUr": "ٹوکیو کے قریب اچی کاوا سٹی چڑیا گھر میں ہفتے کو مداح پھول اور پھل لے کر پنچ کے سوگ میں جمع ہوئے۔ پنچ ایک نوجوان جاپانی مکاک تھا جسے اس کی ماں نے چھوڑ دیا تھا اور ایک بھرے ہوئے اورنگوٹان کھلونے سے اس کی لگن نے دنیا بھر کے دل جیت لیے تھے۔ پنچ جمعے کو ایک سال اور چار ماہ کی عمر میں مشتبہ آنتوں کے انفیکشن کے علاج کے دوران چل بسا۔",
+      "slug": "japan-fans-mourn-punch-monkey-death",
+      "body": [
+        "Fans carrying flowers and fruit thronged Ichikawa City Zoo near Tokyo on Saturday to mourn Punch, a young Japanese macaque whose story had captured hearts around the world.",
+        "Punch had been abandoned by his mother, and his attachment to a stuffed orangutan drew affection far beyond the zoo.",
+        "He died on Friday, aged 1 year and 4 months, while being treated for a suspected intestinal infection.",
+        "The crowds that gathered at the zoo on Saturday reflected the affection Punch had inspired worldwide."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/japan-fans-mourn-punch-monkey-death.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
