@@ -1,11 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/vietnam-tariffs-us-goods-zero.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:44:00+05:00</news:publication_date>
+      <news:title>Vietnam to cut tariffs on US industrial goods to zero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-children-killed-houthi-shelling.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:43:00+05:00</news:publication_date>
+      <news:title>Two children killed by Houthi shelling in Taiz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-burnham-g20-putin-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:42:00+05:00</news:publication_date>
+      <news:title>UK PM Burnham vows to call out Putin over Ukraine at G20</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-eisenkot-mar-a-lago-talks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:41:00+05:00</news:publication_date>
+      <news:title>Trump to host Israel PM Eisenkot at Mar-a-Lago for Iran war talks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-albanese-ai-cyberattacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:40:00+05:00</news:publication_date>
+      <news:title>Australia PM Albanese urges human control of AI amid cyberattacks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-six-killed-sunday-strikes.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T22:39:00+05:00</news:publication_date>
-      <news:title>Six Palestinians killed in Israeli air strikes across Gaza since dawn</news:title>
+      <news:title>Seven Palestinians killed in Israeli attacks across Gaza since dawn</news:title>
     </news:news>
   </url>
   <url>
