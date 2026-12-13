@@ -1,8 +1,96 @@
 {
-  "edition": "Sunday 13 December 2026, 10:38 PKT",
-  "editionAr": "الأحد 13 ديسمبر 2026، 10:38 بتوقيت باكستان",
-  "editionUr": "اتوار 13 دسمبر 2026، 10:38 PKT",
+  "edition": "Sunday 13 December 2026, 16:38 PKT",
+  "editionAr": "الأحد 13 ديسمبر 2026، 16:38 بتوقيت باكستان",
+  "editionUr": "اتوار 13 دسمبر 2026، 16:38 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "16:38 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/",
+      "place": "Belgrade, Serbia",
+      "en": "Serbia acting president calls National Security Council meeting over blasts",
+      "ar": "الرئيس الصربي بالإنابة يدعو لاجتماع مجلس الأمن القومي على خلفية الانفجارات",
+      "ur": "سربیا کے قائم مقام صدر نے دھماکوں پر قومی سلامتی کونسل کا اجلاس بلا لیا",
+      "sum": "Serbia's acting president has called a National Security Council meeting as investigators seek the cause of blasts at an explosives plant near Belgrade that killed 11 people and injured more than 1,700, Reuters reported on Sunday.",
+      "sumAr": "دعا الرئيس الصربي بالإنابة إلى اجتماع لمجلس الأمن القومي بينما يبحث المحققون عن سبب انفجارات في مصنع للمتفجرات قرب بلغراد أسفرت عن مقتل 11 شخصا وإصابة أكثر من 1700، بحسب ما أفادت رويترز يوم الأحد.",
+      "sumUr": "سربیا کے قائم مقام صدر نے قومی سلامتی کونسل کا اجلاس بلا لیا ہے جبکہ تفتیش کار بلغراد کے قریب دھماکہ خیز مواد کے کارخانے میں ہونے والے دھماکوں کی وجہ تلاش کر رہے ہیں جن میں 11 افراد ہلاک اور 1700 سے زائد زخمی ہوئے، رائٹرز نے اتوار کو رپورٹ کیا۔",
+      "slug": "serbia-security-council-explosives-blasts",
+      "body": [
+        "Serbia's acting president has called a meeting of the National Security Council as investigators work to establish what caused a series of blasts at an explosives plant near Belgrade.",
+        "The explosions killed 11 people and injured more than 1,700, and residents living near the plant have been sifting through rubble in the aftermath.",
+        "The National Security Council brings together the country's senior leadership, and the meeting puts the response to the disaster at the top of the government's agenda while the investigation continues.",
+        "Reuters reported the developments on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/serbia-security-council-explosives-blasts.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Middle East",
+      "time": "16:37 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/dubai-ruler-says-he-approved-record-110-billion-budget-2027-2029-2026-12-13/",
+      "place": "Dubai, United Arab Emirates",
+      "en": "Dubai approves record $110 billion budget for 2027 to 2029",
+      "ar": "دبي تعتمد ميزانية قياسية بقيمة 110 مليارات دولار للأعوام 2027 إلى 2029",
+      "ur": "دبئی نے 2027 سے 2029 کے لیے ریکارڈ 110 ارب ڈالر کے بجٹ کی منظوری دے دی",
+      "sum": "Dubai has approved a record $110 billion budget for 2027 to 2029, the largest in the emirate's history, its ruler Sheikh Mohammed bin Rashid Al Maktoum said, Reuters reported on Sunday.",
+      "sumAr": "اعتمدت دبي ميزانية قياسية بقيمة 110 مليارات دولار للأعوام 2027 إلى 2029، وهي الأكبر في تاريخ الإمارة، بحسب ما أعلنه حاكمها الشيخ محمد بن راشد آل مكتوم، وفق ما أفادت رويترز يوم الأحد.",
+      "sumUr": "دبئی نے 2027 سے 2029 کے لیے ریکارڈ 110 ارب ڈالر کے بجٹ کی منظوری دے دی ہے، جو امارت کی تاریخ کا سب سے بڑا بجٹ ہے، اس کے حکمران شیخ محمد بن راشد آل مکتوم نے کہا، رائٹرز نے اتوار کو رپورٹ کیا۔",
+      "slug": "dubai-record-budget-110-billion",
+      "body": [
+        "Dubai has approved a budget of $110 billion covering the years 2027 to 2029, the largest budget in the emirate's history.",
+        "The record spending plan was announced by Dubai's ruler, Sheikh Mohammed bin Rashid Al Maktoum, who said he had approved the budget for the three year period.",
+        "The plan sets the emirate's spending framework from 2027 through 2029 and underlines the scale of Dubai's ambitions for the years ahead.",
+        "Reuters reported the announcement on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/dubai-record-budget-110-billion.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "16:36 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+      "place": "Strait of Hormuz",
+      "en": "IRGC says three tankers hit naval mines in Strait of Hormuz",
+      "ar": "الحرس الثوري الإيراني: ثلاث ناقلات تصطدم بألغام بحرية في مضيق هرمز",
+      "ur": "ایرانی پاسداران انقلاب: آبنائے ہرمز میں تین ٹینکر بحری بارودی سرنگوں سے ٹکرائے",
+      "sum": "Iran's Islamic Revolutionary Guard Corps said three tankers have hit naval mines in the Strait of Hormuz since Saturday night, Al Jazeera reported on Sunday.",
+      "sumAr": "قال الحرس الثوري الإيراني إن ثلاث ناقلات اصطدمت بألغام بحرية في مضيق هرمز منذ ليلة السبت، بحسب ما أفادت الجزيرة يوم الأحد.",
+      "sumUr": "ایران کے پاسداران انقلاب نے کہا ہے کہ ہفتے کی رات سے آبنائے ہرمز میں تین ٹینکر بحری بارودی سرنگوں سے ٹکرا چکے ہیں، الجزیرہ نے اتوار کو رپورٹ کیا۔",
+      "slug": "irgc-tankers-mines-strait-hormuz",
+      "body": [
+        "Iran's Islamic Revolutionary Guard Corps said three tankers have hit naval mines in the Strait of Hormuz since Saturday night.",
+        "The claim, carried in Al Jazeera's live coverage on Sunday, points to a sharp rise in the danger facing commercial shipping moving through the waterway.",
+        "The Strait of Hormuz is one of the world's most important energy shipping routes, carrying oil and gas from Gulf producers to markets in Asia and beyond.",
+        "Al Jazeera reported the IRGC statement on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/irgc-tankers-mines-strait-hormuz.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "16:35 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/",
+      "place": "Odesa, Ukraine",
+      "en": "Russia says it struck three cargo ships near Odesa",
+      "ar": "روسيا تقول إنها قصفت ثلاث سفن شحن قرب أوديسا",
+      "ur": "روس کا کہنا ہے کہ اس نے اوڈیسا کے قریب تین کارگو جہازوں کو نشانہ بنایا",
+      "sum": "Russia said it struck three cargo ships near Ukraine's Odesa port in overnight drone attacks, along with energy and industrial facilities, Reuters reported on Sunday.",
+      "sumAr": "قالت روسيا إنها قصفت ثلاث سفن شحن قرب ميناء أوديسا الأوكراني في هجمات بطائرات مسيرة خلال الليل، إلى جانب منشآت للطاقة ومنشآت صناعية، بحسب ما أفادت رويترز يوم الأحد.",
+      "sumUr": "روس نے کہا ہے کہ اس نے رات بھر ڈرون حملوں میں یوکرین کی اوڈیسا بندرگاہ کے قریب تین کارگو جہازوں کو نشانہ بنایا، ساتھ ہی توانائی اور صنعتی تنصیبات کو بھی، رائٹرز نے اتوار کو رپورٹ کیا۔",
+      "slug": "russia-strikes-cargo-ships-odesa",
+      "body": [
+        "Russia said on Sunday that its forces struck three cargo ships near Ukraine's port of Odesa in overnight drone attacks.",
+        "The strikes also hit energy and industrial facilities, according to the Russian account of the overnight attacks.",
+        "Odesa is Ukraine's principal Black Sea port, and its terminals handle much of the country's seaborne trade, which makes the area a repeated target in the war.",
+        "Reuters reported the Russian statement on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russia-strikes-cargo-ships-odesa.html"
+    },
     {
       "sec": "Sport",
       "reg": "Americas",
