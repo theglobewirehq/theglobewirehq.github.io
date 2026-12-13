@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 12 December 2026, 23:35 PKT",
-  "editionAr": "السبت 12 ديسمبر 2026، 23:35 بتوقيت باكستان",
-  "editionUr": "ہفتہ 12 دسمبر 2026، 23:35 PKT",
+  "edition": "Sunday 13 December 2026, 10:38 PKT",
+  "editionAr": "الأحد 13 ديسمبر 2026، 10:38 بتوقيت باكستان",
+  "editionUr": "اتوار 13 دسمبر 2026، 10:38 PKT",
   "stories": [
+    {
+      "sec": "Sport",
+      "reg": "Americas",
+      "time": "10:38 PKT",
+      "src": "Sportsnet",
+      "srcUrl": "https://www.sportsnet.ca/ufc/article/lopes-claims-bmf-title-with-knockout-win-over-oliveira-at-ufc-335/",
+      "place": "Las Vegas, United States",
+      "en": "Diego Lopes knocks out Charles Oliveira in 58 seconds to win BMF title",
+      "ar": "دييغو لوبيز يطيح بتشارلز أوليفيرا بالضربة القاضية في 58 ثانية ويفوز بلقب بي إم إف",
+      "ur": "ڈیاگو لوپس نے 58 سیکنڈ میں چارلس اولیویرا کو ناک آؤٹ کر کے بی ایم ایف خطاب جیت لیا",
+      "sum": "Diego Lopes knocked out Charles Oliveira in 58 seconds to win the BMF title at UFC 335 in Las Vegas on Sunday.",
+      "sumAr": "أطاح دييغو لوبيز بتشارلز أوليفيرا بالضربة القاضية في 58 ثانية ليفوز بلقب بي إم إف في بطولة يو إف سي 335 في لاس فيغاس يوم الأحد.",
+      "sumUr": "ڈیاگو لوپس نے اتوار کو لاس ویگاس میں یو ایف سی 335 میں 58 سیکنڈ میں چارلس اولیویرا کو ناک آؤٹ کر کے بی ایم ایف خطاب جیت لیا۔",
+      "slug": "diego-lopes-knocks-out-oliveira-ufc-335",
+      "body": [
+        "Diego Lopes knocked out Charles Oliveira in 58 seconds on Sunday to win the BMF title at UFC 335 in Las Vegas.",
+        "The finish came inside the first minute of the fight, ending the contest almost as soon as it had begun.",
+        "The knockout victory gives Lopes the BMF title, claimed at the UFC 335 event in Las Vegas.",
+        "Sportsnet reported the win on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/diego-lopes-knocks-out-oliveira-ufc-335.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "10:37 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us/right-wing-firebrand-lang-detained-after-fleeing-riot-site-deadly-shooting-2026-12-13/",
+      "place": "Milwaukee, United States",
+      "en": "Jake Lang detained after confronting gathering outside Milwaukee mosque",
+      "ar": "احتجاز جيك لانغ بعد مواجهة تجمع خارج مسجد في ميلووكي",
+      "ur": "ملواکی مسجد کے باہر اجتماع سے ٹکراؤ کے بعد جیک لینگ حراست میں",
+      "sum": "Right-wing firebrand Jake Lang was detained near Milwaukee after confronting a gathering outside a mosque, a day after a deadly shooting at an Islamic centre there, Reuters reported on Sunday.",
+      "sumAr": "احتجز جيك لانغ، المثير للجدل من اليمين، قرب ميلووكي بعد مواجهة تجمع خارج مسجد، وذلك بعد يوم من إطلاق نار مميت في مركز إسلامي هناك، حسبما أفادت رويترز يوم الأحد.",
+      "sumUr": "دائیں بازو کے متنازع شخص جیک لینگ کو ملواکی کے قریب ایک مسجد کے باہر اجتماع سے ٹکراؤ کے بعد حراست میں لے لیا گیا، یہ واقعہ وہاں ایک اسلامی مرکز پر مہلک فائرنگ کے ایک دن بعد پیش آیا، روئٹرز نے اتوار کو بتایا۔",
+      "slug": "jake-lang-detained-milwaukee-mosque",
+      "body": [
+        "Right-wing firebrand Jake Lang was detained near Milwaukee after confronting a gathering outside a mosque, Reuters reported on Sunday.",
+        "The detention came a day after a deadly shooting at an Islamic centre in the area.",
+        "Lang had confronted the gathering outside the mosque before he was detained near Milwaukee.",
+        "Reuters reported the detention on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/jake-lang-detained-milwaukee-mosque.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "10:36 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/litigation/judge-deals-blow-trumps-washington-golf-course-project-2026-12-13/",
+      "place": "Washington, United States",
+      "en": "US judge indefinitely blocks Trump East Potomac Park golf course plan",
+      "ar": "قاض أميركي يمنع لأجل غير مسمى خطة ترامب لبناء ملعب غولف في إيست بوتوماك بارك",
+      "ur": "امریکی جج نے ایسٹ پوٹوماک پارک میں ٹرمپ کے گولف کورس کے منصوبے کو غیر معینہ مدت کے لیے روک دیا",
+      "sum": "A US judge on Sunday indefinitely blocked President Donald Trump's plan to close East Potomac Park near the White House for a golf course, Reuters reported.",
+      "sumAr": "منع قاض أميركي يوم الأحد لأجل غير مسمى خطة الرئيس دونالد ترامب لإغلاق متنزه إيست بوتوماك بارك قرب البيت الأبيض من أجل إقامة ملعب غولف، حسبما أفادت رويترز.",
+      "sumUr": "ایک امریکی جج نے اتوار کو صدر ڈونلڈ ٹرمپ کے وائٹ ہاؤس کے قریب ایسٹ پوٹوماک پارک کو گولف کورس کے لیے بند کرنے کے منصوبے کو غیر معینہ مدت کے لیے روک دیا، روئٹرز نے بتایا۔",
+      "slug": "judge-blocks-trump-east-potomac-golf-course",
+      "body": [
+        "A US judge on Sunday indefinitely blocked President Donald Trump's plan to close East Potomac Park near the White House for a golf course, Reuters reported.",
+        "The plan would have closed the park, which sits near the White House, so that it could be used for a golf course.",
+        "The ruling blocks the plan with no set end date, leaving the proposal stopped for now.",
+        "Reuters reported the decision on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/judge-blocks-trump-east-potomac-golf-course.html"
+    },
     {
       "sec": "Business",
       "reg": "Americas",
