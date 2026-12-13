@@ -1,11 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-six-killed-sunday-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:39:00+05:00</news:publication_date>
+      <news:title>Six Palestinians killed in Israeli air strikes across Gaza since dawn</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/syria-aleppo-is-operation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:38:00+05:00</news:publication_date>
+      <news:title>Syrian security forces member killed in Aleppo operation against Islamic State</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/atiku-convoy-fired-on-nigeria.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:37:00+05:00</news:publication_date>
+      <news:title>Armed men fire on Atiku Abubakar convoy in Nigeria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-msf-plaine-savo-fighting.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:36:00+05:00</news:publication_date>
+      <news:title>Fighting reaches MSF health post at Congo displacement camp</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lee-majors-dies-87.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:35:00+05:00</news:publication_date>
+      <news:title>Lee Majors, star of The Six Million Dollar Man, dies at 87</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/serbia-security-council-explosives-blasts.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T16:38:00+05:00</news:publication_date>
-      <news:title>Serbia acting president calls National Security Council meeting over blasts</news:title>
+      <news:title>Serbia blasts death toll rises to 13 as acting president calls security council meeting</news:title>
     </news:news>
   </url>
   <url>
@@ -21,7 +61,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T16:36:00+05:00</news:publication_date>
-      <news:title>IRGC says three tankers hit naval mines in Strait of Hormuz</news:title>
+      <news:title>IRGC says five tankers hit naval mines and caught fire in Strait of Hormuz</news:title>
     </news:news>
   </url>
   <url>
