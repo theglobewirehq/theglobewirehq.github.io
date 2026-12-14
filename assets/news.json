@@ -1,8 +1,96 @@
 {
-  "edition": "Monday 14 December 2026, 18:41 PKT",
-  "editionAr": "الاثنين 14 ديسمبر 2026، 18:41 بتوقيت باكستان",
-  "editionUr": "پیر 14 دسمبر 2026، 18:41 PKT",
+  "edition": "Monday 14 December 2026, 19:51 PKT",
+  "editionAr": "الاثنين 14 ديسمبر 2026، 19:51 بتوقيت باكستان",
+  "editionUr": "پیر 14 دسمبر 2026، 19:51 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "19:51 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/least-13-killed-seven-injured-southwest-colombia-attack-2026-12-14/",
+      "place": "Southwest Colombia",
+      "en": "At least 13 killed in attack in southwest Colombia",
+      "ar": "مقتل 13 شخصا على الأقل في هجوم بجنوب غرب كولومبيا",
+      "ur": "جنوب مغربی کولمبیا میں حملے میں کم از کم 13 افراد ہلاک",
+      "sum": "At least 13 people have been killed and seven injured in an attack involving an illegal armed group in southwest Colombia, President Abelardo De la Espriella said, Reuters reported on Monday.",
+      "sumAr": "قتل 13 شخصا على الأقل وأصيب سبعة آخرون في هجوم شاركت فيه جماعة مسلحة غير قانونية في جنوب غرب كولومبيا، بحسب ما قال الرئيس أبيلاردو دي لا إسبرييلا، وفق ما أفادت رويترز يوم الاثنين.",
+      "sumUr": "جنوب مغربی کولمبیا میں ایک غیر قانونی مسلح گروہ کے حملے میں کم از کم 13 افراد ہلاک اور سات زخمی ہو گئے ہیں، صدر ابیلارڈو ڈی لا ایسپریلا نے کہا، رائٹرز نے پیر کو رپورٹ کیا۔",
+      "slug": "colombia-attack-13-killed-southwest",
+      "body": [
+        "At least 13 people have been killed in an attack in southwest Colombia, in violence the country's president linked to an illegal armed group.",
+        "Seven other people were injured in the attack, President Abelardo De la Espriella said, as the first details of the incident emerged.",
+        "Illegal armed groups remain active in parts of Colombia's southwest, where attacks on communities and security forces have continued despite years of efforts to curb the violence.",
+        "Reuters reported the president's account of the attack and the casualties on Monday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/colombia-attack-13-killed-southwest.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "19:50 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+      "place": "Strait of Hormuz",
+      "en": "Four tankers ablaze in Strait of Hormuz, Iran says",
+      "ar": "إيران تقول إن النيران اشتعلت في أربع ناقلات بمضيق هرمز",
+      "ur": "آبنائے ہرمز میں چار ٹینکرز میں آگ لگ گئی، ایران",
+      "sum": "Four tankers caught fire in the eastern Strait of Hormuz on Monday after striking naval mines, Iran's navy said, adding that the strait remains mined and closed, Reuters reported.",
+      "sumAr": "اشتعلت النيران في أربع ناقلات في شرق مضيق هرمز يوم الاثنين بعد اصطدامها بألغام بحرية، بحسب ما أفادت البحرية الإيرانية، مضيفة أن المضيق لا يزال ملغوما ومغلقا، وفق ما نقلت رويترز.",
+      "sumUr": "ایران کی بحریہ نے کہا ہے کہ پیر کو آبنائے ہرمز کے مشرقی حصے میں بحری بارودی سرنگوں سے ٹکرانے کے بعد چار ٹینکرز میں آگ لگ گئی، اور مزید کہا کہ آبنائے اب بھی بارودی سرنگوں سے بھری اور بند ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "four-tankers-ablaze-strait-hormuz-monday",
+      "body": [
+        "Four tankers have caught fire in the eastern Strait of Hormuz after striking naval mines, Iran's navy said on Monday.",
+        "The navy said the strait remains mined and closed, a stark warning for shipping in one of the world's most important oil routes, through which a large share of global crude passes.",
+        "The blazes are the latest in a string of incidents involving tankers in and around the strait, where tensions involving Iran have repeatedly threatened commercial shipping.",
+        "Reuters reported the Iranian navy's account of the fires on Monday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/four-tankers-ablaze-strait-hormuz-monday.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "19:49 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people-2026-12-14/",
+      "place": "Hodeidah, Yemen",
+      "en": "Houthis say Saudi strike on Hodeidah hospital kills seven",
+      "ar": "الحوثيون يقولون إن ضربة سعودية على مستشفى في الحديدة قتلت سبعة أشخاص",
+      "ur": "حوثیوں کا کہنا ہے کہ حدیدہ کے اسپتال پر سعودی حملے میں سات افراد ہلاک",
+      "sum": "Yemen's Houthis said a Saudi airstrike on a hospital in Hodeidah province killed seven people and wounded nine others, and Saudi authorities have not commented, Reuters reported on Monday.",
+      "sumAr": "قال الحوثيون في اليمن إن غارة جوية سعودية على مستشفى في محافظة الحديدة قتلت سبعة أشخاص وأصابت تسعة آخرين، ولم تعلق السلطات السعودية على الأمر، بحسب ما أفادت رويترز يوم الاثنين.",
+      "sumUr": "یمن کے حوثیوں نے کہا ہے کہ صوبہ حدیدہ میں ایک اسپتال پر سعودی فضائی حملے میں سات افراد ہلاک اور نو دیگر زخمی ہو گئے ہیں، اور سعودی حکام نے کوئی تبصرہ نہیں کیا، رائٹرز نے پیر کو رپورٹ کیا۔",
+      "slug": "hodeidah-hospital-strike-seven-killed",
+      "body": [
+        "Yemen's Houthis say a Saudi airstrike has hit a hospital in Hodeidah province, killing seven people.",
+        "Nine other people were wounded in the strike on the hospital, according to the Houthi account of the attack.",
+        "Saudi authorities have not commented on the claim, leaving the Houthi statement as the only account of the incident so far.",
+        "Reuters reported the Houthi statement and the absence of a Saudi response on Monday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/hodeidah-hospital-strike-seven-killed.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "19:48 PKT",
+      "src": "The Straits Times",
+      "srcUrl": "https://www.straitstimes.com/asia/east-asia/earthquake-in-northwest-china-kills-14-chinese-state-media-reports?ref=top-stories",
+      "place": "Gansu, China",
+      "en": "Death toll from Gansu earthquake in China rises to at least 62",
+      "ar": "ارتفاع حصيلة قتلى زلزال قانسو في الصين إلى 62 على الأقل",
+      "ur": "چین کے گانسو زلزلے میں ہلاکتوں کی تعداد کم از کم 62 ہو گئی",
+      "sum": "The death toll from the magnitude 5.8 earthquake in China's Gansu province has risen to at least 62, with 129 people injured, as rescuers search collapsed buildings in freezing snow, Xinhua reported, via The Straits Times, on Monday.",
+      "sumAr": "ارتفعت حصيلة قتلى الزلزال الذي بلغت قوته 5.8 درجة في مقاطعة قانسو الصينية إلى 62 قتيلا على الأقل، مع إصابة 129 آخرين، بينما تبحث فرق الإنقاذ في المباني المنهارة وسط ثلوج متجمدة، بحسب ما أفادت وكالة شينخوا، وفق ما نقلت صحيفة ذا ستريتس تايمز يوم الاثنين.",
+      "sumUr": "چین کے صوبہ گانسو میں 5.8 شدت کے زلزلے سے ہلاکتوں کی تعداد کم از کم 62 ہو گئی ہے اور 129 افراد زخمی ہیں، جبکہ امدادی کارکن جمی ہوئی برف میں منہدم عمارتوں میں تلاش کر رہے ہیں، شنہوا نے بتایا، اسٹریٹس ٹائمز نے پیر کو رپورٹ کیا۔",
+      "slug": "china-gansu-earthquake-kills-14",
+      "body": [
+        "The death toll from the magnitude 5.8 earthquake in China's northwestern Gansu province has risen to at least 62, the state news agency Xinhua reported.",
+        "Another 129 people were injured in the quake, which struck the province in the country's northwest on Monday.",
+        "Rescuers are searching collapsed buildings in freezing snow for survivors, working in bitter conditions as the operation continues across the affected area.",
+        "The Straits Times reported the updated figures from Xinhua as rescue work continued in the province."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-gansu-earthquake-kills-14.html"
+    },
     {
       "sec": "Sport",
       "reg": "Europe",
@@ -48,28 +136,6 @@
         "Reuters and Al Jazeera reported Trump's comments on Monday."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/trump-may-veto-defence-bill-iran.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Asia",
-      "time": "13:48 PKT",
-      "src": "Reuters",
-      "srcUrl": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
-      "place": "Gansu, China",
-      "en": "Magnitude 5.8 earthquake kills 14 in China's Gansu province",
-      "ar": "زلزال بقوة 5.8 درجة يودي بحياة 14 شخصا في مقاطعة قانسو الصينية",
-      "ur": "چین کے صوبہ گانسو میں 5.8 شدت کے زلزلے سے 14 افراد ہلاک",
-      "sum": "A magnitude 5.8 earthquake has killed 14 people in China's northwestern Gansu province, state news agency Xinhua reported, via Reuters, on Monday.",
-      "sumAr": "أدى زلزال بقوة 5.8 درجة إلى مقتل 14 شخصا في مقاطعة قانسو بشمال غرب الصين، بحسب ما أفادت وكالة أنباء شينخوا الرسمية، وفق ما نقلت رويترز يوم الاثنين.",
-      "sumUr": "چین کے شمال مغربی صوبہ گانسو میں 5.8 شدت کے زلزلے سے 14 افراد ہلاک ہو گئے ہیں، سرکاری خبر رساں ایجنسی شنہوا نے بتایا، رائٹرز نے پیر کو رپورٹ کیا۔",
-      "slug": "china-gansu-earthquake-kills-14",
-      "body": [
-        "A magnitude 5.8 earthquake has struck China's northwestern Gansu province, killing 14 people, the state news agency Xinhua reported.",
-        "The quake hit the province in the country's northwest, and the reported death toll stood at 14 as the first accounts came in.",
-        "Details of damage and rescue work were still emerging as authorities assessed the impact of the tremor.",
-        "Reuters carried Xinhua's report of the earthquake and the deaths on Monday."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/china-gansu-earthquake-kills-14.html"
     },
     {
       "sec": "World",
