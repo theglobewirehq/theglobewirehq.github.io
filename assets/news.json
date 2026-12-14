@@ -1,8 +1,32 @@
 {
-  "edition": "Monday 14 December 2026, 13:49 PKT",
-  "editionAr": "الاثنين 14 ديسمبر 2026، 13:49 بتوقيت باكستان",
-  "editionUr": "پیر 14 دسمبر 2026، 13:49 PKT",
+  "edition": "Monday 14 December 2026, 18:41 PKT",
+  "editionAr": "الاثنين 14 ديسمبر 2026، 18:41 بتوقيت باكستان",
+  "editionUr": "پیر 14 دسمبر 2026، 18:41 PKT",
   "stories": [
+    {
+      "sec": "Sport",
+      "reg": "Europe",
+      "time": "18:41 PKT",
+      "src": "Arab News",
+      "srcUrl": "https://www.arabnews.com/football/real-hit-five-past-osasuna-as-atletico-stumble-again-3016371",
+      "place": "Madrid, Spain",
+      "en": "Real Madrid rout Osasuna 5-0 at the Bernabeu",
+      "ar": "ريال مدريد يسحق أوساسونا 5-0 في البرنابيو",
+      "ur": "ریال میڈرڈ نے برنابیو میں اوساسونا کو 5-0 سے شکست دے دی",
+      "sum": "Real Madrid beat Osasuna 5-0 at the Bernabeu on Sunday, with goals from Kylian Mbappe, Bernardo Silva, Arda Guler, Vinicius Junior and Carlos Espi, to stay second in La Liga on 40 points, eight behind Barcelona, Arab News reported.",
+      "sumAr": "فاز ريال مدريد على أوساسونا 5-0 في البرنابيو يوم الأحد، بأهداف كيليان مبابي وبرناردو سيلفا وأردا غولر وفينيسيوس جونيور وكارلوس إسبي، ليبقى في المركز الثاني في الدوري الإسباني برصيد 40 نقطة، بفارق ثماني نقاط خلف برشلونة، بحسب ما أفادت عرب نيوز.",
+      "sumUr": "ریال میڈرڈ نے اتوار کو برنابیو میں اوساسونا کو 5-0 سے شکست دی، کیلیان ایمباپے، برنارڈو سلوا، آردا گولر، وینیشیئس جونیئر اور کارلوس ایسی کے گولوں کی بدولت، اور لا لیگا میں 40 پوائنٹس کے ساتھ دوسرے نمبر پر رہا، بارسلونا سے آٹھ پوائنٹس پیچھے، عرب نیوز نے رپورٹ کیا۔",
+      "slug": "real-madrid-osasuna-5-0-bernabeu",
+      "body": [
+        "Real Madrid produced a ruthless display at the Bernabeu on Sunday, beating Osasuna 5-0 to keep the pressure on at the top of La Liga.",
+        "Kylian Mbappe opened the scoring from the penalty spot in the 23rd minute, giving the home side a lead they never looked like giving up as the Bernabeu crowd sensed a comfortable afternoon.",
+        "Bernardo Silva doubled the advantage in the 51st minute, and Arda Guler made it three in the 69th minute as Madrid took complete control of the match and Osasuna struggled to contain wave after wave of attacks.",
+        "Vinicius Junior added a fourth for the hosts before Carlos Espi completed the scoring late on, his goal standing after a VAR check confirmed it.",
+        "The win leaves Madrid second in La Liga on 40 points, eight points behind leaders Barcelona, while Osasuna leave the capital empty handed after a difficult night.",
+        "Arab News reported the result on Sunday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/real-madrid-osasuna-5-0-bernabeu.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
