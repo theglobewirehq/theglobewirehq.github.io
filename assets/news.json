@@ -1,8 +1,118 @@
 {
-  "edition": "Monday 14 December 2026, 19:51 PKT",
-  "editionAr": "الاثنين 14 ديسمبر 2026، 19:51 بتوقيت باكستان",
-  "editionUr": "پیر 14 دسمبر 2026، 19:51 PKT",
+  "edition": "Tuesday 15 December 2026, 01:53 PKT",
+  "editionAr": "الثلاثاء 15 ديسمبر 2026، 01:53 بتوقيت باكستان",
+  "editionUr": "منگل 15 دسمبر 2026، 01:53 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:53 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
+      "place": "Tehran, Iran",
+      "en": "Iran issues orders to break US naval blockade",
+      "ar": "إيران تصدر أوامر لكسر الحصار البحري الأميركي",
+      "ur": "ایران نے امریکی بحری ناکہ بندی توڑنے کے احکامات جاری کر دیے",
+      "sum": "Iran has issued orders aimed at breaking the US naval blockade, telling its forces to strike US ships if they come within a certain distance, top security official Mohsen Rezaei said, Reuters reported.",
+      "sumAr": "أصدرت إيران أوامر تهدف إلى كسر الحصار البحري الأميركي، وأبلغت قواتها بضرب السفن الأميركية إذا اقتربت ضمن مسافة معينة، بحسب ما قال المسؤول الأمني البارز محسن رضائي، وفق ما أفادت رويترز.",
+      "sumUr": "ایران نے امریکی بحری ناکہ بندی توڑنے کے احکامات جاری کر دیے ہیں اور اپنی افواج کو کہا ہے کہ اگر امریکی جہاز ایک خاص فاصلے کے اندر آئیں تو انہیں نشانہ بنائیں، اعلی سکیورٹی عہدیدار محسن رضائی نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "iran-orders-break-us-naval-blockade",
+      "body": [
+        "Iran has issued orders aimed at breaking the US naval blockade, in a direct challenge to the American naval presence around the country.",
+        "Top security official Mohsen Rezaei said Iranian forces have been told to strike US ships if they come within a certain distance, raising the risk of a direct confrontation at sea.",
+        "The orders come as tensions between Tehran and Washington remain high, with the blockade at the centre of the standoff between the two sides.",
+        "Reuters reported the comments by Rezaei, one of the most senior figures in the Iranian security establishment."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-orders-break-us-naval-blockade.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "01:52 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5245037",
+      "place": "Florida, United States",
+      "en": "Trump says Russia and Ukraine agreed Christmas ceasefire",
+      "ar": "ترامب يقول إن روسيا وأوكرانيا اتفقتا على هدنة عيد الميلاد",
+      "ur": "ٹرمپ کا کہنا ہے کہ روس اور یوکرین کرسمس جنگ بندی پر متفق ہو گئے",
+      "sum": "US President Donald Trump said Russia and Ukraine have agreed a three-day Christmas ceasefire from December 24 to 26, along with a prisoner exchange of about 3,400 soldiers, speaking at the G20, Al Jazeera reported.",
+      "sumAr": "قال الرئيس الأميركي دونالد ترامب إن روسيا وأوكرانيا اتفقتا على هدنة لمدة ثلاثة أيام بمناسبة عيد الميلاد من 24 إلى 26 ديسمبر، إلى جانب تبادل نحو 3400 أسير، وذلك خلال حديثه في قمة مجموعة العشرين، وفق ما أفادت الجزيرة.",
+      "sumUr": "امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ روس اور یوکرین 24 سے 26 دسمبر تک تین روزہ کرسمس جنگ بندی پر متفق ہو گئے ہیں، اس کے ساتھ تقریبا 3400 فوجیوں کے تبادلے پر بھی اتفاق ہوا ہے، یہ بات انہوں نے جی 20 میں خطاب کرتے ہوئے کہی، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "ukraine-russia-christmas-ceasefire-trump",
+      "body": [
+        "US President Donald Trump has said Russia and Ukraine have agreed a three-day Christmas ceasefire, in what would be a rare pause in the fighting.",
+        "Trump said the ceasefire would run from December 24 to 26, covering the Christmas period, as he spoke at the G20 summit.",
+        "Alongside the pause in fighting, the two sides have also agreed a prisoner exchange involving about 3,400 soldiers, according to the president.",
+        "Al Jazeera reported the remarks by Trump from the G20."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-russia-christmas-ceasefire-trump.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "01:51 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/india/trump-says-he-will-sign-trade-deal-with-india-g20-2026-12-14/",
+      "place": "Florida, United States",
+      "en": "Trump says he will sign trade deals with India and Vietnam at G20",
+      "ar": "ترامب يقول إنه سيوقع اتفاقيات تجارية مع الهند وفيتنام في قمة العشرين",
+      "ur": "ٹرمپ کا کہنا ہے کہ وہ جی 20 میں بھارت اور ویتنام کے ساتھ تجارتی معاہدوں پر دستخط کریں گے",
+      "sum": "US President Donald Trump said he will sign trade deals with India and Vietnam at the G20 summit in Florida, Reuters reported.",
+      "sumAr": "قال الرئيس الأميركي دونالد ترامب إنه سيوقع اتفاقيات تجارية مع الهند وفيتنام خلال قمة مجموعة العشرين في فلوريدا، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ وہ فلوریڈا میں جی 20 سربراہی اجلاس میں بھارت اور ویتنام کے ساتھ تجارتی معاہدوں پر دستخط کریں گے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "trump-sign-india-vietnam-trade-deals-g20",
+      "body": [
+        "US President Donald Trump has said he will sign trade deals with India and Vietnam at the G20 summit in Florida.",
+        "The signings are expected on the sidelines of the summit, where leaders of the world's biggest economies have gathered with trade high on the agenda.",
+        "India and Vietnam are both important trading partners for the United States in Asia, and the deals would deepen Washington's economic ties with the two countries.",
+        "Reuters reported the comments by Trump from the G20."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-sign-india-vietnam-trade-deals-g20.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "01:50 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/brazilian-indigenous-chief-raoni-metuktire-has-died-g1-reports-2026-12-14/",
+      "place": "Brazil",
+      "en": "Brazilian indigenous chief Raoni Metuktire dies",
+      "ar": "وفاة الزعيم الأصلي البرازيلي راوني ميتوكتير",
+      "ur": "برازیل کے مقامی سردار راونی میتوکتیرے انتقال کر گئے",
+      "sum": "Brazilian indigenous chief Raoni Metuktire, known worldwide for his Amazon environmental campaigning alongside Sting in the 1980s, has died after a battle with cancer, G1 reported, via Reuters.",
+      "sumAr": "توفي الزعيم الأصلي البرازيلي راوني ميتوكتير، المعروف عالميا بحملاته البيئية دفاعا عن الأمازون إلى جانب المغني ستينغ في الثمانينيات، بعد صراع مع السرطان، بحسب ما أفاد موقع جي 1، وفق ما نقلت رويترز.",
+      "sumUr": "برازیل کے مقامی سردار راونی میتوکتیرے، جو 1980 کی دہائی میں اسٹنگ کے ساتھ ایمازون کے تحفظ کی مہم کے لیے دنیا بھر میں جانے جاتے تھے، کینسر سے لڑائی کے بعد انتقال کر گئے ہیں، جی 1 نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "raoni-metuktire-dies-amazon-chief",
+      "body": [
+        "Brazilian indigenous chief Raoni Metuktire, one of the most recognisable defenders of the Amazon rainforest, has died after a battle with cancer.",
+        "Raoni became known around the world in the 1980s, when he campaigned alongside the musician Sting to draw attention to the threats facing the Amazon and its indigenous peoples.",
+        "For decades he spoke out for the protection of indigenous lands in Brazil, and he became a symbol of the fight to save the rainforest.",
+        "Reuters reported his death, citing the Brazilian outlet G1."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/raoni-metuktire-dies-amazon-chief.html"
+    },
+    {
+      "sec": "Climate",
+      "reg": "Americas",
+      "time": "01:49 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/",
+      "place": "Ecuador and Peru",
+      "en": "Ecuador and Peru declare emergencies over El Nino",
+      "ar": "الإكوادور وبيرو تعلنان حالة الطوارئ بسبب إل نينيو",
+      "ur": "ایکواڈور اور پیرو نے ایل نینیو کے باعث ہنگامی حالت کا اعلان کر دیا",
+      "sum": "Ecuador and Peru have declared 90-day states of emergency over severe El Nino impacts, with Peru also declaring a health emergency over rising dengue cases and deaths, Reuters reported.",
+      "sumAr": "أعلنت الإكوادور وبيرو حالتي طوارئ لمدة 90 يوما بسبب الآثار الشديدة لظاهرة إل نينيو، كما أعلنت بيرو حالة طوارئ صحية بسبب ارتفاع حالات حمى الضنك والوفيات الناجمة عنها، وفق ما أفادت رويترز.",
+      "sumUr": "ایکواڈور اور پیرو نے ایل نینیو کے شدید اثرات کے باعث 90 روزہ ہنگامی حالت کا اعلان کر دیا ہے، جبکہ پیرو نے ڈینگی کے بڑھتے کیسز اور اموات کے باعث صحت کی ہنگامی حالت کا بھی اعلان کیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "ecuador-peru-el-nino-emergencies",
+      "body": [
+        "Ecuador and Peru have declared 90-day states of emergency in response to severe impacts from the El Nino weather pattern.",
+        "The emergency declarations give both governments wider powers to respond to the damage and disruption caused by the extreme weather linked to El Nino.",
+        "Peru has also declared a separate health emergency, as dengue cases and deaths rise in the country.",
+        "Reuters reported the declarations by the two governments."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ecuador-peru-el-nino-emergencies.html"
+    },
     {
       "sec": "World",
       "reg": "Americas",
