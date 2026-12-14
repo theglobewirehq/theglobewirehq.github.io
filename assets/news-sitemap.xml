@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-may-veto-defence-bill-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:49:00+05:00</news:publication_date>
+      <news:title>Trump says he may veto defence bill if it restricts action against Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-gansu-earthquake-kills-14.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:48:00+05:00</news:publication_date>
+      <news:title>Magnitude 5.8 earthquake kills 14 in China's Gansu province</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-traps-40-west-bengal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:47:00+05:00</news:publication_date>
+      <news:title>India mine blast traps about 40 workers in West Bengal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-targeted-us-drone-centre-kuwait.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:46:00+05:00</news:publication_date>
+      <news:title>IRGC says it targeted US drone centre in Kuwait</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-hosts-g20-south-florida.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:45:00+05:00</news:publication_date>
+      <news:title>Trump hosts G20 leaders in south Florida for trade talks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/voronezh-drone-blaze-doused.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:44:00+05:00</news:publication_date>
+      <news:title>Voronezh drone blaze doused as Russia says 248 Ukrainian drones downed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-protesters-block-roads-beirut.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:43:00+05:00</news:publication_date>
+      <news:title>Pro-Hezbollah protesters block roads in Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-hit-projectile-hormuz-limah.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:42:00+05:00</news:publication_date>
+      <news:title>Tanker struck by unknown projectile in Strait of Hormuz off Oman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/vietnam-tariffs-us-goods-zero.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
