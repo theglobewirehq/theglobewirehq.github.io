@@ -1,8 +1,140 @@
 {
-  "edition": "Tuesday 15 December 2026, 13:58 PKT",
-  "editionAr": "الثلاثاء 15 ديسمبر 2026، 13:58 بتوقيت باكستان",
-  "editionUr": "منگل 15 دسمبر 2026، 13:58 PKT",
+  "edition": "Tuesday 15 December 2026, 20:01 PKT",
+  "editionAr": "الثلاثاء 15 ديسمبر 2026، 20:01 بتوقيت باكستان",
+  "editionUr": "منگل 15 دسمبر 2026، 20:01 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "20:01 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/russia-ukraine-exchange-500-pows-each-tuesday-russian-defence-ministry-says-2026-12-15/",
+      "place": "Moscow, Russia",
+      "en": "Russia and Ukraine exchange 500 prisoners of war each",
+      "ar": "روسيا وأوكرانيا تتبادلان 500 أسير حرب لكل منهما",
+      "ur": "روس اور یوکرین نے 500، 500 جنگی قیدیوں کا تبادلہ کر لیا",
+      "sum": "Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, with the United States and the United Arab Emirates mediating, Russia's Defence Ministry said, Reuters reported.",
+      "sumAr": "تبادلت روسيا وأوكرانيا 500 أسير حرب لكل منهما يوم الثلاثاء، بوساطة الولايات المتحدة والإمارات العربية المتحدة، بحسب ما أفادت وزارة الدفاع الروسية، وفق ما نقلت رويترز.",
+      "sumUr": "روس اور یوکرین نے منگل کو 500، 500 جنگی قیدیوں کا تبادلہ کیا، جس میں امریکہ اور متحدہ عرب امارات نے ثالثی کی، روس کی وزارت دفاع نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "russia-ukraine-exchange-500-pows",
+      "body": [
+        "Russia and Ukraine have exchanged 500 prisoners of war each, in one of the largest swaps of the war, with the United States and the United Arab Emirates acting as mediators.",
+        "Russia's Defence Ministry announced the exchange on Tuesday, confirming that 500 Russian servicemen had returned in return for 500 Ukrainian prisoners handed over by Moscow.",
+        "Prisoner exchanges have remained one of the few areas of direct cooperation between the two sides, even as fighting continues along the front line and wider peace talks stay stalled.",
+        "Reuters reported the ministry's announcement of the exchange."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russia-ukraine-exchange-500-pows.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "20:00 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/aerospace-defense/belarus-interested-north-korean-military-technology-lukashenko-says-2026-12-15/",
+      "place": "Minsk, Belarus",
+      "en": "Belarus wants North Korean military technology, Lukashenko says",
+      "ar": "بيلاروس تريد التكنولوجيا العسكرية الكورية الشمالية، بحسب لوكاشينكو",
+      "ur": "بیلاروس شمالی کوریا کی فوجی ٹیکنالوجی چاہتا ہے، لوکاشینکو",
+      "sum": "Belarus wants North Korea's military expertise and defence technologies as the two countries deepen ties, President Alexander Lukashenko said, Reuters reported.",
+      "sumAr": "قال الرئيس ألكسندر لوكاشينكو إن بيلاروس تريد الخبرات العسكرية الكورية الشمالية وتقنياتها الدفاعية في ظل تعميق البلدين لعلاقاتهما، وفق ما نقلت رويترز.",
+      "sumUr": "صدر الکساندر لوکاشینکو نے کہا ہے کہ بیلاروس شمالی کوریا کی فوجی مہارت اور دفاعی ٹیکنالوجیز چاہتا ہے کیونکہ دونوں ممالک اپنے تعلقات گہرے کر رہے ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "belarus-north-korea-military-tech",
+      "body": [
+        "Belarus is seeking North Korea's military expertise and defence technologies, President Alexander Lukashenko has said, as Minsk and Pyongyang draw closer together.",
+        "Lukashenko set out his interest in North Korean know how as the two countries deepen their ties, building on a relationship that has grown steadily in recent years.",
+        "Belarus is a close ally of Russia, and its outreach to North Korea adds another link between states that have all faced Western sanctions and pressure.",
+        "Reuters reported Lukashenko's remarks on Belarusian interest in North Korean military technology."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/belarus-north-korea-military-tech.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "19:59 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/",
+      "place": "Strait of Hormuz",
+      "en": "LNG tanker hit in Strait of Hormuz",
+      "ar": "ناقلة غاز طبيعي مسال تصاب في مضيق هرمز",
+      "ur": "آبنائے ہرمز میں ایل این جی ٹینکر کو نشانہ بنایا گیا",
+      "sum": "An LNG tanker was hit by an unidentified projectile in the Strait of Hormuz on Monday, sparking an engine room fire, and Iran said two tankers struck naval mines overnight, Reuters reported.",
+      "sumAr": "أصيبت ناقلة غاز طبيعي مسال بمقذوف مجهول في مضيق هرمز يوم الاثنين، ما أدى إلى اندلاع حريق في غرفة المحركات، وقالت إيران إن ناقلتين اصطدمتا بألغام بحرية خلال الليل، وفق ما أفادت رويترز.",
+      "sumUr": "پیر کو آبنائے ہرمز میں ایک ایل این جی ٹینکر نامعلوم پروجیکٹائل سے ٹکرا گیا، جس سے انجن روم میں آگ لگ گئی، اور ایران نے کہا کہ رات بھر دو ٹینکر بحری بارودی سرنگوں سے ٹکرائے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "lng-tanker-hit-strait-hormuz",
+      "body": [
+        "A liquefied natural gas tanker has been hit by an unidentified projectile while transiting the Strait of Hormuz, in the latest attack on shipping through the vital waterway.",
+        "The strike on Monday sparked a fire in the vessel's engine room, as crews worked to bring the blaze under control and assess the damage to the ship.",
+        "Iran said separately that two tankers struck naval mines overnight, adding to a string of incidents that have kept tensions high around the strait.",
+        "Reuters reported the hit on the LNG tanker and Iran's account of the mine strikes."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/lng-tanker-hit-strait-hormuz.html"
+    },
+    {
+      "sec": "Technology",
+      "reg": "Europe",
+      "time": "19:58 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/czech-pm-babis-says-not-clear-who-was-behind-large-scale-cyberattack-2026-12-15/",
+      "place": "Prague, Czech Republic",
+      "en": "Czech PM says culprit behind large-scale cyberattack unclear",
+      "ar": "رئيس الوزراء التشيكي يقول إن المسؤول عن الهجوم السيبراني واسع النطاق غير معروف",
+      "ur": "چیک وزیر اعظم کا کہنا ہے کہ بڑے سائبر حملے کا ذمہ دار واضح نہیں",
+      "sum": "Czech Prime Minister Andrej Babis said it is not clear who was behind a large-scale cyberattack on the interior ministry that came close to paralysing state systems, Reuters reported.",
+      "sumAr": "قال رئيس الوزراء التشيكي أندريه بابيش إنه ليس من الواضح من يقف وراء هجوم سيبراني واسع النطاق استهدف وزارة الداخلية وكاد يشل أنظمة الدولة، وفق ما أفادت رويترز.",
+      "sumUr": "چیک وزیر اعظم آندرے بابش نے کہا ہے کہ یہ واضح نہیں کہ وزارت داخلہ پر بڑے پیمانے پر سائبر حملے کے پیچھے کون تھا، جو ریاستی نظام کو مفلوج کرنے کے قریب پہنچ گیا تھا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "czech-cyberattack-interior-ministry",
+      "body": [
+        "Czech Prime Minister Andrej Babis has said it remains unclear who carried out a large-scale cyberattack on the country's interior ministry.",
+        "The attack came close to paralysing state systems, underlining how deeply the breach reached into the government's core networks before it was contained.",
+        "Investigators are still working to establish who was responsible, and Babis stopped short of pointing the finger at any state or group while that work continues.",
+        "Reuters reported the prime minister's remarks on the attack and the ongoing investigation."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/czech-cyberattack-interior-ministry.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "19:57 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+      "place": "Yobe, Nigeria",
+      "en": "13,000 nomads expelled from Niger seek refuge in Nigeria",
+      "ar": "13 ألفا من البدو المطرودين من النيجر يلتمسون اللجوء في نيجيريا",
+      "ur": "نائجر سے بے دخل کیے گئے 13 ہزار خانہ بدوش نائیجیریا میں پناہ کے متلاشی",
+      "sum": "About 13,000 nomads expelled from Niger on security grounds are seeking refuge in Nigeria's northeastern Yobe state, with more expected, Nigerian authorities said, Reuters reported.",
+      "sumAr": "يلتمس نحو 13 ألفا من البدو الذين طردوا من النيجر لأسباب أمنية اللجوء في ولاية يوبي بشمال شرق نيجيريا، مع توقع وصول المزيد، بحسب ما أفادت السلطات النيجيرية، وفق ما نقلت رويترز.",
+      "sumUr": "نائجر سے سکیورٹی وجوہات کی بنا پر بے دخل کیے گئے تقریبا 13 ہزار خانہ بدوش نائیجیریا کی شمال مشرقی ریاست یوبے میں پناہ تلاش کر رہے ہیں، اور مزید کی آمد متوقع ہے، نائیجیرین حکام نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "nigeria-nomads-expelled-niger-refuge",
+      "body": [
+        "About 13,000 nomads expelled from Niger are seeking refuge across the border in Nigeria, after being forced out on security grounds.",
+        "The displaced families have been arriving in Yobe state in Nigeria's northeast, where authorities are dealing with the sudden influx along the border.",
+        "Nigerian officials said more people are expected to follow, raising pressure on communities and aid supplies in an area already stretched by years of insecurity.",
+        "Reuters reported the figures and the warning from Nigerian authorities."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nigeria-nomads-expelled-niger-refuge.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "19:56 PKT",
+      "src": "CNN",
+      "srcUrl": "https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl?cid=external-feeds_iluminar_meta",
+      "place": "Jerusalem, Israel",
+      "en": "Israel approves state inquiry into October 7 failures",
+      "ar": "إسرائيل توافق على تحقيق رسمي في إخفاقات 7 أكتوبر",
+      "ur": "اسرائیل نے 7 اکتوبر کی ناکامیوں کی سرکاری تحقیقات کی منظوری دے دی",
+      "sum": "Israel's new government unanimously approved a state commission of inquiry into the failures around Hamas' October 7, 2023 attack, CNN reported.",
+      "sumAr": "وافقت الحكومة الإسرائيلية الجديدة بالإجماع على تشكيل لجنة تحقيق رسمية في الإخفاقات المحيطة بهجوم حماس في 7 أكتوبر 2023، وفق ما أفادت شبكة سي إن إن.",
+      "sumUr": "اسرائیل کی نئی حکومت نے حماس کے 7 اکتوبر 2023 کے حملے کے گرد ناکامیوں کی سرکاری کمیشن آف انکوائری کی متفقہ منظوری دے دی، سی این این نے رپورٹ کیا۔",
+      "slug": "israel-october-7-state-inquiry-approved",
+      "body": [
+        "Israel's new government has unanimously approved a state commission of inquiry into the failures that allowed Hamas' October 7, 2023 attack to happen.",
+        "The decision gives the inquiry the full standing of a state commission, the most powerful form of investigation available under Israeli law.",
+        "The October 7 attack and the intelligence and military failures around it have remained one of the most contested questions in Israeli politics ever since.",
+        "CNN reported the government's unanimous approval of the commission."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/israel-october-7-state-inquiry-approved.html"
+    },
     {
       "sec": "Technology",
       "reg": "Asia",
