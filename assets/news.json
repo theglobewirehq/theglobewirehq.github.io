@@ -1,8 +1,140 @@
 {
-  "edition": "Tuesday 15 December 2026, 20:01 PKT",
-  "editionAr": "الثلاثاء 15 ديسمبر 2026، 20:01 بتوقيت باكستان",
-  "editionUr": "منگل 15 دسمبر 2026، 20:01 PKT",
+  "edition": "Wednesday 16 December 2026, 02:05 PKT",
+  "editionAr": "الأربعاء 16 ديسمبر 2026، 02:05 بتوقيت باكستان",
+  "editionUr": "بدھ 16 دسمبر 2026، 02:05 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "02:05 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/",
+      "place": "Pasni, Pakistan",
+      "en": "Militants kill 10 civilians and a soldier in Pasni",
+      "ar": "مسلحون يقتلون 10 مدنيين وجندياً في باسني",
+      "ur": "پسنی میں عسکریت پسندوں نے 10 شہری اور ایک فوجی ہلاک کر دیا",
+      "sum": "Separatist militants killed at least 10 civilians and a soldier in Pasni, Balochistan, days after attacking Barrick's Reko Diq project, Pakistan's army said, Reuters reported.",
+      "sumAr": "قتل مسلحون انفصاليون ما لا يقل عن 10 مدنيين وجندي في باسني في بلوشستان، بعد أيام من مهاجمة مشروع ريكو ديك التابع لشركة باريك، بحسب ما قال الجيش الباكستاني، وفق ما نقلت رويترز.",
+      "sumUr": "علیحدگی پسند عسکریت پسندوں نے بلوچستان کے علاقے پسنی میں کم از کم 10 شہریوں اور ایک فوجی کو ہلاک کر دیا، یہ حملہ بیرک کے ریکو ڈک منصوبے پر حملے کے چند روز بعد ہوا، پاک فوج نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "pasni-balochistan-attack-10-civilians-killed",
+      "body": [
+        "Separatist militants have killed at least 10 civilians and a soldier in Pasni, a coastal town in Pakistan's southwestern Balochistan province, the army said.",
+        "The attack came days after militants targeted Barrick's Reko Diq project, a major copper and gold mining development in the province, in a sign of the widening reach of the insurgency.",
+        "Balochistan, Pakistan's largest province, has faced a separatist insurgency for years, with armed groups attacking security forces and projects they accuse of taking the region's resources without benefiting local people.",
+        "Reuters reported the army's account of the killings in Pasni."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/pasni-balochistan-attack-10-civilians-killed.html"
+    },
+    {
+      "sec": "Technology",
+      "reg": "Europe",
+      "time": "02:04 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+      "place": "Moscow, Russia",
+      "en": "Russian firm used AI to lure foreign fighters, companies say",
+      "ar": "شركة روسية استخدمت الذكاء الاصطناعي لاستدراج مقاتلين أجانب، بحسب شركات تقنية",
+      "ur": "روسی فرم نے غیر ملکی لڑاکوں کو لالچ دینے کے لیے اے آئی استعمال کی، کمپنیاں",
+      "sum": "A Russian firm used AI tools from Anthropic, OpenAI and Meta to lure foreign men to fight for Russia in Ukraine, the AI companies said, Reuters reported.",
+      "sumAr": "استخدمت شركة روسية أدوات ذكاء اصطناعي من أنثروبيك وأوبن إيه آي وميتا لاستدراج رجال أجانب للقتال لصالح روسيا في أوكرانيا، بحسب ما قالت شركات الذكاء الاصطناعي، وفق ما نقلت رويترز.",
+      "sumUr": "ایک روسی فرم نے اینتھروپک، اوپن اے آئی اور میٹا کے اے آئی ٹولز استعمال کر کے غیر ملکی مردوں کو یوکرین میں روس کے لیے لڑنے کا لالچ دیا، اے آئی کمپنیوں نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "russian-firm-ai-lure-foreign-fighters",
+      "body": [
+        "A Russian firm used artificial intelligence tools made by Anthropic, OpenAI and Meta to lure foreign men into fighting for Russia in Ukraine, the three AI companies have said.",
+        "The tools were used to draw men from abroad toward recruitment into Russia's war effort, according to the companies, in a case that shows how easily commercial AI can be turned to military recruitment.",
+        "The disclosure adds to pressure on leading AI firms to police how their products are used in war and influence operations, as governments warn the technology is being exploited by state linked actors.",
+        "Reuters reported the AI companies' account of the Russian firm's activities."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russian-firm-ai-lure-foreign-fighters.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "02:03 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/uganda-arrests-former-military-chief-turned-opposition-leader-subversion-2026-12-15/",
+      "place": "Kampala, Uganda",
+      "en": "Uganda arrests opposition leader Mugisha Muntu",
+      "ar": "أوغندا تعتقل زعيم المعارضة موغيشا مونتو",
+      "ur": "یوگنڈا نے اپوزیشن رہنما موگیشا مونتو کو گرفتار کر لیا",
+      "sum": "Uganda's military arrested former army chief and opposition leader Mugisha Muntu on suspicion of subversion, Reuters reported.",
+      "sumAr": "اعتقل الجيش الأوغندي قائد الجيش السابق وزعيم المعارضة موغيشا مونتو للاشتباه في تورطه في أنشطة تخريبية، وفق ما نقلت رويترز.",
+      "sumUr": "یوگنڈا کی فوج نے سابق آرمی چیف اور اپوزیشن رہنما موگیشا مونتو کو تخریب کاری کے شبے میں گرفتار کر لیا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "uganda-arrests-mugisha-muntu",
+      "body": [
+        "Uganda's military has arrested Mugisha Muntu, a former army chief who became a prominent opposition leader, on suspicion of subversion.",
+        "Muntu once led Uganda's armed forces before breaking with the government and moving into opposition politics, where he went on to lead his own party and contest the presidency.",
+        "His arrest is likely to deepen tensions between the government and the opposition, whose leaders have repeatedly accused the authorities of using security charges to silence critics.",
+        "Reuters reported the military's arrest of Muntu."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/uganda-arrests-mugisha-muntu.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "02:02 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/autos-transportation/mexico-leaves-g20-without-us-trade-deal-tariffs-weigh-manufacturers-2026-12-15/",
+      "place": "Miami, United States",
+      "en": "Mexico leaves G20 without US trade deal",
+      "ar": "المكسيك تغادر قمة العشرين دون اتفاق تجاري مع الولايات المتحدة",
+      "ur": "میکسیکو جی 20 سے امریکہ کے ساتھ تجارتی معاہدے کے بغیر واپس",
+      "sum": "Mexico is leaving the G20 summit in Miami without a trade deal with the United States, as Washington threatens fresh tariffs that weigh on manufacturers, Reuters reported.",
+      "sumAr": "تغادر المكسيك قمة مجموعة العشرين في ميامي دون التوصل إلى اتفاق تجاري مع الولايات المتحدة، في وقت تهدد فيه واشنطن بفرض رسوم جمركية جديدة تلقي بثقلها على المصنعين، وفق ما نقلت رويترز.",
+      "sumUr": "میکسیکو میامی میں جی 20 اجلاس سے امریکہ کے ساتھ کسی تجارتی معاہدے کے بغیر واپس جا رہا ہے، جبکہ واشنگٹن نئے ٹیرف کی دھمکی دے رہا ہے جس کا بوجھ مینوفیکچررز پر پڑ رہا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "mexico-leaves-g20-no-us-trade-deal",
+      "body": [
+        "Mexico is leaving the G20 summit in Miami without a trade deal with the United States, after talks failed to produce an agreement between the two neighbours.",
+        "The outcome leaves Mexican manufacturers exposed to fresh tariffs threatened by Washington, a risk that hangs over factories closely tied to supply chains running across the US border.",
+        "Mexico is among the United States' biggest trading partners, and prolonged uncertainty over tariffs threatens investment and jobs on both sides of the border.",
+        "Reuters reported that Mexico ended the summit without a deal with Washington."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/mexico-leaves-g20-no-us-trade-deal.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "02:01 PKT",
+      "src": "CNN",
+      "srcUrl": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk?cid=external-feeds_iluminar_meta",
+      "place": "New York, United States",
+      "en": "Two planes collide at JFK Airport, three injured",
+      "ar": "تصادم طائرتين في مطار جون كنيدي بنيويورك وإصابة ثلاثة أشخاص",
+      "ur": "جے ایف کے ایئرپورٹ پر دو طیارے ٹکرا گئے، تین زخمی",
+      "sum": "Two planes collided on the tarmac at New York's JFK Airport, injuring three people, after an El Al jet struck a Delta regional jet during pushback, officials said, CNN reported.",
+      "sumAr": "اصطدمت طائرتان على مدرج مطار جون كنيدي في نيويورك، ما أسفر عن إصابة ثلاثة أشخاص، بعد أن ضربت طائرة تابعة لشركة العال طائرة إقليمية تابعة لشركة دلتا أثناء عملية الدفع، بحسب ما قال مسؤولون، وفق ما نقلت سي إن إن.",
+      "sumUr": "نیویارک کے جے ایف کے ایئرپورٹ پر دو طیارے ٹکرا گئے جس سے تین افراد زخمی ہو گئے، حکام کے مطابق ایل ال کے طیارے نے پش بیک کے دوران ڈیلٹا کے علاقائی طیارے کو ٹکر ماری، سی این این نے رپورٹ کیا۔",
+      "slug": "jfk-planes-collide-3-injured",
+      "body": [
+        "Two planes collided on the tarmac at New York's John F. Kennedy International Airport, injuring three people, officials said.",
+        "An El Al jet struck a Delta regional jet during pushback, the stage of departure in which an aircraft is pushed away from the gate before taxiing to the runway.",
+        "Collisions on the ground are rare, but at one of the busiest airports in the United States even a low speed impact can cause serious damage and long delays.",
+        "CNN reported the collision at JFK, citing officials."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/jfk-planes-collide-3-injured.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "02:00 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia",
+      "place": "Inza, Colombia",
+      "en": "More than 50 injured in Colombia festival explosion",
+      "ar": "إصابة أكثر من 50 شخصاً في انفجار طائرة مسيرة بمهرجان في كولومبيا",
+      "ur": "کولمبیا میں میلے میں ڈرون دھماکے سے 50 سے زائد زخمی",
+      "sum": "More than 50 people were injured in a drone explosion at a festival in Inza, Colombia, local authorities said, Al Jazeera reported.",
+      "sumAr": "أصيب أكثر من 50 شخصاً في انفجار طائرة مسيرة خلال مهرجان في بلدة إنزا بكولومبيا، بحسب ما قالت السلطات المحلية، وفق ما نقلت الجزيرة.",
+      "sumUr": "کولمبیا کے شہر انزا میں ایک میلے کے دوران ڈرون دھماکے میں 50 سے زائد افراد زخمی ہو گئے، مقامی حکام نے بتایا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "colombia-inza-drone-explosion-50-injured",
+      "body": [
+        "More than 50 people have been injured in a drone explosion at a festival in Inza, in southwestern Colombia, local authorities said.",
+        "The explosion tore through the gathering as crowds attended the festival, sending dozens of injured people to local hospitals.",
+        "Armed groups in Colombia have made growing use of drones carrying explosives in recent years, a tactic that has added a new danger to the country's long running internal conflict.",
+        "Al Jazeera reported the explosion in Inza and the injury toll given by local authorities."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/colombia-inza-drone-explosion-50-injured.html"
+    },
     {
       "sec": "World",
       "reg": "Europe",
