@@ -1,8 +1,96 @@
 {
-  "edition": "Tuesday 15 December 2026, 01:53 PKT",
-  "editionAr": "الثلاثاء 15 ديسمبر 2026، 01:53 بتوقيت باكستان",
-  "editionUr": "منگل 15 دسمبر 2026، 01:53 PKT",
+  "edition": "Tuesday 15 December 2026, 07:55 PKT",
+  "editionAr": "الثلاثاء 15 ديسمبر 2026، 07:55 بتوقيت باكستان",
+  "editionUr": "منگل 15 دسمبر 2026، 07:55 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "07:55 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/",
+      "place": "Riyadh, Saudi Arabia",
+      "en": "Saudi coalition intercepts Houthi missile fired at Riyadh",
+      "ar": "التحالف بقيادة السعودية يعترض صاروخا حوثيا أطلق على الرياض",
+      "ur": "سعودی اتحاد نے ریاض پر داغا گیا حوثی میزائل روک لیا",
+      "sum": "The Saudi-led coalition said it intercepted and destroyed a Houthi ballistic missile fired at Riyadh early on Tuesday, after a loud boom was heard in the capital and a civil defence alert was issued, Reuters reported.",
+      "sumAr": "قال التحالف بقيادة السعودية إنه اعترض ودمر صاروخا باليستيا حوثيا أطلق على الرياض فجر الثلاثاء، بعد سماع دوي قوي في العاصمة وصدور تنبيه من الدفاع المدني، وفق ما أفادت رويترز.",
+      "sumUr": "سعودی قیادت والے اتحاد نے کہا ہے کہ اس نے منگل کی صبح ریاض پر داغا گیا حوثی بیلسٹک میزائل روک کر تباہ کر دیا، اس سے قبل دارالحکومت میں زوردار دھماکے کی آواز سنی گئی اور سول ڈیفنس کا الرٹ جاری ہوا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "riyadh-houthi-missile-intercepted",
+      "body": [
+        "The Saudi-led coalition said it intercepted and destroyed a Houthi ballistic missile fired at Riyadh early on Tuesday, in the latest attack aimed at the Saudi capital.",
+        "The interception came after a loud boom was heard across the city and a civil defence alert was issued in the capital, as residents were warned while the missile was brought down.",
+        "The Houthis in Yemen have repeatedly fired missiles and drones at Saudi Arabia during the long war in Yemen, and Riyadh has often been among their targets.",
+        "Reuters reported the coalition statement on the interception early on Tuesday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/riyadh-houthi-missile-intercepted.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "07:54 PKT",
+      "src": "Arab News",
+      "srcUrl": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
+      "place": "Khasab, Oman",
+      "en": "Tanker struck by projectile in Strait of Hormuz near Khasab",
+      "ar": "ناقلة تصاب بمقذوف في مضيق هرمز قرب خصب",
+      "ur": "آبنائے ہرمز میں خصب کے قریب ٹینکر کو پروجیکٹائل لگا",
+      "sum": "A tanker transiting the Strait of Hormuz near Khasab in Oman was struck by an unknown projectile on Monday, the second tanker hit that day, with the crew safe and the ship sailing on, the UK Maritime Trade Operations agency said, Arab News reported.",
+      "sumAr": "أصيبت ناقلة تعبر مضيق هرمز قرب خصب في عمان بمقذوف مجهول يوم الاثنين، وهي الناقلة الثانية التي تتعرض لإصابة في ذلك اليوم، وطاقمها بخير وواصلت إبحارها، بحسب ما أفادت هيئة عمليات التجارة البحرية البريطانية، وفق ما نقلت عرب نيوز.",
+      "sumUr": "عمان کے خصب کے قریب آبنائے ہرمز سے گزرنے والے ایک ٹینکر کو پیر کو نامعلوم پروجیکٹائل لگا، یہ اس دن نشانہ بننے والا دوسرا ٹینکر تھا، عملہ محفوظ ہے اور جہاز آگے بڑھ گیا، برطانوی میری ٹائم ٹریڈ آپریشنز ایجنسی نے کہا، عرب نیوز نے رپورٹ کیا۔",
+      "slug": "tanker-hit-projectile-hormuz-khasab",
+      "body": [
+        "A tanker transiting the Strait of Hormuz near Khasab in Oman was struck by an unknown projectile on Monday.",
+        "The ship was the second tanker hit in the strait that day, underlining the risks facing commercial shipping in one of the world's most important oil routes.",
+        "The crew are safe and the vessel sailed on after the strike, the UK Maritime Trade Operations agency said, and no one has claimed responsibility for firing the projectile.",
+        "Arab News reported the UK Maritime Trade Operations account of the incident on Monday."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/tanker-hit-projectile-hormuz-khasab.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "07:53 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+      "place": "Florida, United States",
+      "en": "US and India sign trade deal at G20",
+      "ar": "الولايات المتحدة والهند توقعان اتفاقية تجارية في قمة العشرين",
+      "ur": "امریکہ اور بھارت نے جی 20 میں تجارتی معاہدے پر دستخط کر دیے",
+      "sum": "The United States and India have signed a trade deal at the G20 summit in Florida, with President Donald Trump saying it is worth at least $500 billion and includes Indian purchases of Boeing aircraft, Al Jazeera reported.",
+      "sumAr": "وقعت الولايات المتحدة والهند اتفاقية تجارية خلال قمة مجموعة العشرين في فلوريدا، وقال الرئيس دونالد ترامب إن قيمتها لا تقل عن 500 مليار دولار وتشمل شراء الهند طائرات بوينغ، وفق ما أفادت الجزيرة.",
+      "sumUr": "امریکہ اور بھارت نے فلوریڈا میں جی 20 سربراہی اجلاس میں تجارتی معاہدے پر دستخط کر دیے ہیں، صدر ڈونلڈ ٹرمپ نے کہا ہے کہ اس کی مالیت کم از کم 500 ارب ڈالر ہے اور اس میں بھارت کی بوئنگ طیاروں کی خریداری بھی شامل ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "us-india-trade-deal-500-billion-g20",
+      "body": [
+        "The United States and India have signed a trade deal at the G20 summit in Florida, sealing an agreement between the world's largest economy and one of its fastest growing major markets.",
+        "President Donald Trump said the deal is worth at least $500 billion, a figure that would make it one of the biggest trade agreements of his presidency.",
+        "The agreement includes Indian purchases of Boeing aircraft, giving the American planemaker a major order as part of the wider package agreed between the two countries.",
+        "Al Jazeera reported the signing at the G20 summit in Florida."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-india-trade-deal-500-billion-g20.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Middle East",
+      "time": "07:52 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/trump-says-turkey-wants-buy-large-number-f-35s-talks-ongoing-2026-12-14/",
+      "place": "Ankara, Turkey",
+      "en": "Trump says Turkey deal on S-400 opens path to F-35 jets",
+      "ar": "ترامب يقول إن اتفاق تركيا بشأن إس-400 يفتح الطريق أمام مقاتلات إف-35",
+      "ur": "ٹرمپ کا کہنا ہے کہ ایس-400 پر ترکی کے معاہدے سے ایف-35 طیاروں کی راہ کھل گئی",
+      "sum": "US President Donald Trump said Turkey has made a deal to get rid of its Russian S-400 missile defences, paving the way for a possible US sale of F-35 jets to Ankara, with talks ongoing, Reuters reported.",
+      "sumAr": "قال الرئيس الأميركي دونالد ترامب إن تركيا أبرمت اتفاقا للتخلص من منظومات الدفاع الصاروخي الروسية إس-400، ما يمهد الطريق أمام بيع محتمل لمقاتلات إف-35 الأميركية لأنقرة، مع استمرار المحادثات، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ ترکی نے اپنے روسی ایس-400 میزائل دفاعی نظام سے چھٹکارا پانے کا معاہدہ کر لیا ہے، جس سے انقرہ کو امریکی ایف-35 طیاروں کی ممکنہ فروخت کی راہ ہموار ہو گئی ہے، اور مذاکرات جاری ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "turkey-s400-deal-f35-path-trump",
+      "body": [
+        "US President Donald Trump has said Turkey has made a deal to get rid of its Russian S-400 missile defence systems, removing the obstacle that has blocked American arms sales to Ankara for years.",
+        "Turkey's purchase of the S-400 from Russia led Washington to expel Ankara from the F-35 programme and impose sanctions, in one of the deepest rifts between the two NATO allies in recent years.",
+        "Trump said the agreement paves the way for a possible US sale of F-35 jets to Turkey, and that talks between the two sides are ongoing.",
+        "Reuters reported Trump's comments on the deal and the F-35 talks."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/turkey-s400-deal-f35-path-trump.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
