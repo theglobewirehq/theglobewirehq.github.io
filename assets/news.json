@@ -1,8 +1,140 @@
 {
-  "edition": "Tuesday 15 December 2026, 07:55 PKT",
-  "editionAr": "الثلاثاء 15 ديسمبر 2026، 07:55 بتوقيت باكستان",
-  "editionUr": "منگل 15 دسمبر 2026، 07:55 PKT",
+  "edition": "Tuesday 15 December 2026, 13:58 PKT",
+  "editionAr": "الثلاثاء 15 ديسمبر 2026، 13:58 بتوقيت باكستان",
+  "editionUr": "منگل 15 دسمبر 2026، 13:58 PKT",
   "stories": [
+    {
+      "sec": "Technology",
+      "reg": "Asia",
+      "time": "13:58 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "place": "China",
+      "en": "Nvidia halts China shipments of AI chips",
+      "ar": "إنفيديا توقف شحنات رقائق الذكاء الاصطناعي إلى الصين",
+      "ur": "اینویڈیا نے چین کو اے آئی چپس کی ترسیل روک دی",
+      "sum": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, in a major reversal for the chipmaker, sources said, Reuters reported.",
+      "sumAr": "أبلغت شركة إنفيديا عملاءها الصينيين بأنها تعلق شحنات عدة رقائق ذكاء اصطناعي تمتثل لضوابط التصدير الأميركية، في تراجع كبير للشركة المصنعة للرقائق، بحسب ما أفادت مصادر، وفق ما نقلت رويترز.",
+      "sumUr": "اینویڈیا نے چینی صارفین کو بتایا ہے کہ وہ کئی اے آئی چپس کی ترسیل معطل کر رہی ہے جو امریکی برآمدی کنٹرولز کے مطابق ہیں، یہ چپ ساز کمپنی کے لیے بڑا الٹ پھیر ہے، ذرائع نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "nvidia-halts-china-ai-chip-shipments",
+      "body": [
+        "Nvidia has told its customers in China that it is suspending shipments of several of its artificial intelligence chips, in a major reversal for the world's most valuable chipmaker.",
+        "The chips affected are models that comply with United States export controls, the rules Washington put in place to limit China's access to advanced American technology.",
+        "The halt marks a sharp turn for Nvidia, which had continued selling the compliant chips into the Chinese market even as tighter controls narrowed what it could offer there.",
+        "Reuters reported the suspension, citing sources familiar with the matter."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nvidia-halts-china-ai-chip-shipments.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "13:57 PKT",
+      "src": "Japan Times",
+      "srcUrl": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
+      "place": "Pyongyang, North Korea",
+      "en": "North Korea to revise nuclear goals, warns Japan is a target",
+      "ar": "كوريا الشمالية تعتزم مراجعة أهدافها النووية وتحذر من أن اليابان أصبحت هدفا",
+      "ur": "شمالی کوریا جوہری اہداف پر نظرثانی کرے گا، جاپان کو ہدف قرار دے دیا",
+      "sum": "North Korea plans to revise its nuclear buildup goals over what it calls growing threats from the United States, South Korea and Japan, warning that Japan has made itself a target, state media said, The Japan Times reported.",
+      "sumAr": "تعتزم كوريا الشمالية مراجعة أهداف بناء ترسانتها النووية بسبب ما تصفه بتهديدات متزايدة من الولايات المتحدة وكوريا الجنوبية واليابان، محذرة من أن اليابان جعلت من نفسها هدفا، بحسب ما أفادت وسائل إعلام رسمية، وفق ما نقلت صحيفة جابان تايمز.",
+      "sumUr": "شمالی کوریا امریکہ، جنوبی کوریا اور جاپان کی جانب سے بڑھتے خطرات کے پیش نظر اپنے جوہری اضافے کے اہداف پر نظرثانی کا ارادہ رکھتا ہے، اور خبردار کیا ہے کہ جاپان نے خود کو ہدف بنا لیا ہے، سرکاری میڈیا نے بتایا، جاپان ٹائمز نے رپورٹ کیا۔",
+      "slug": "north-korea-nuclear-revision-japan-target",
+      "body": [
+        "North Korea plans to revise the goals of its nuclear buildup, citing what it calls growing threats from the United States, South Korea and Japan.",
+        "State media carried the warning as Pyongyang set out its case for changing course, linking the revision directly to the security moves of the three countries.",
+        "In a pointed message to Tokyo, North Korea said Japan has made itself a target, language that raises tensions in a region already on edge over missile tests and military drills.",
+        "The Japan Times reported the state media statements from Pyongyang."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/north-korea-nuclear-revision-japan-target.html"
+    },
+    {
+      "sec": "Weather",
+      "reg": "Asia",
+      "time": "13:56 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/environment/blizzards-freezing-rain-paralyse-travel-across-central-eastern-china-2026-12-15/",
+      "place": "China",
+      "en": "Blizzards paralyse travel across central and eastern China",
+      "ar": "عواصف ثلجية تشل حركة السفر في وسط الصين وشرقها",
+      "ur": "برفانی طوفانوں نے وسطی اور مشرقی چین میں سفر مفلوج کر دیا",
+      "sum": "Blizzards and freezing rain have paralysed travel across central and eastern China, forcing hundreds of flight cancellations and closing schools, railways and highways, Reuters reported.",
+      "sumAr": "شلت العواصف الثلجية والأمطار المتجمدة حركة السفر في وسط الصين وشرقها، ما أدى إلى إلغاء مئات الرحلات الجوية وإغلاق المدارس والسكك الحديدية والطرق السريعة، وفق ما أفادت رويترز.",
+      "sumUr": "برفانی طوفانوں اور جمنے والی بارش نے وسطی اور مشرقی چین میں سفر مفلوج کر دیا ہے، جس سے سینکڑوں پروازیں منسوخ ہو گئیں اور اسکول، ریلوے اور شاہراہیں بند ہو گئیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "china-blizzards-paralyse-travel",
+      "body": [
+        "Blizzards and freezing rain have brought travel to a standstill across central and eastern China, in one of the harshest winter storms to hit the region this season.",
+        "Hundreds of flights have been cancelled as snow and ice disrupted operations at airports, while rail services were suspended on affected lines.",
+        "Schools have closed and highways have been shut across the worst hit areas, as authorities dealt with dangerous conditions on roads and runways.",
+        "Reuters reported the cancellations and closures across central and eastern China."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-blizzards-paralyse-travel.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "13:55 PKT",
+      "src": "The Daily Star",
+      "srcUrl": "https://www.thedailystar.net/news/world/news/venezuelas-interim-president-pardons-1200-people-including-political-prisoners-4361321",
+      "place": "Caracas, Venezuela",
+      "en": "Venezuela pardons about 1,200 people including political prisoners",
+      "ar": "فنزويلا تعفو عن نحو 1200 شخص بينهم سجناء سياسيون",
+      "ur": "وینزویلا نے سیاسی قیدیوں سمیت تقریبا 1200 افراد کو معافی دے دی",
+      "sum": "Venezuela's acting President Delcy Rodriguez has pardoned about 1,200 people, including political prisoners, with about 300 of them currently in custody, AP reported, via The Daily Star.",
+      "sumAr": "أصدرت الرئيسة الفنزويلية بالوكالة ديلسي رودريغيز عفوا عن نحو 1200 شخص، بينهم سجناء سياسيون، ونحو 300 منهم قيد الاحتجاز حاليا، بحسب ما أفادت وكالة أسوشيتد برس، وفق ما نقلت صحيفة ذا ديلي ستار.",
+      "sumUr": "وینزویلا کی قائم مقام صدر ڈیلسی روڈریگز نے سیاسی قیدیوں سمیت تقریبا 1200 افراد کو معافی دے دی ہے، جن میں سے تقریبا 300 اس وقت حراست میں ہیں، اے پی نے بتایا، ڈیلی اسٹار نے رپورٹ کیا۔",
+      "slug": "venezuela-pardons-1200-political-prisoners",
+      "body": [
+        "Venezuela's acting President Delcy Rodriguez has pardoned about 1,200 people, in a sweeping move that includes political prisoners held by the state.",
+        "About 300 of those pardoned are currently in custody, meaning the decision could lead directly to their release from detention.",
+        "The pardons extend well beyond the prison population, covering about 1,200 people in total across the country.",
+        "AP reported the pardons, in coverage carried by The Daily Star."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/venezuela-pardons-1200-political-prisoners.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "13:54 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
+      "place": "Florida, United States",
+      "en": "Putin tells G20 Ukraine war was not an invasion",
+      "ar": "بوتين يخبر قادة مجموعة العشرين أن حرب أوكرانيا ليست غزوا",
+      "ur": "پوتن نے جی 20 رہنماؤں کو بتایا کہ یوکرین جنگ کوئی حملہ نہیں",
+      "sum": "Russian President Vladimir Putin told G20 leaders that Russia's war in Ukraine is not an invasion, drawing sharp pushback from European leaders who urged him to end the killing, AP reported, via Al Jazeera.",
+      "sumAr": "قال الرئيس الروسي فلاديمير بوتين لقادة مجموعة العشرين إن حرب روسيا في أوكرانيا ليست غزوا، ما أثار ردود فعل حادة من قادة أوروبيين حثوه على وقف القتل، بحسب ما أفادت وكالة أسوشيتد برس، وفق ما نقلت الجزيرة.",
+      "sumUr": "روسی صدر ولادیمیر پوتن نے جی 20 رہنماؤں کو بتایا کہ یوکرین میں روس کی جنگ کوئی حملہ نہیں ہے، جس پر یورپی رہنماؤں نے سخت ردعمل دیتے ہوئے ان پر قتل عام روکنے پر زور دیا، اے پی نے بتایا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "putin-g20-ukraine-not-invasion",
+      "body": [
+        "Russian President Vladimir Putin has told leaders at the G20 summit that Russia's war in Ukraine is not an invasion, restating Moscow's framing of the conflict in front of the world's biggest economies.",
+        "European leaders pushed back sharply against the claim, urging Putin to end the killing in Ukraine as the exchange played out at the summit.",
+        "The confrontation put the war at the centre of the G20 gathering, where Ukraine has dominated exchanges between Russia and Western leaders.",
+        "Al Jazeera reported Putin's remarks and the European response, citing AP."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/putin-g20-ukraine-not-invasion.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "13:53 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+      "place": "Bogota, Colombia",
+      "en": "Colombia cuts ties with Cuba and Nicaragua",
+      "ar": "كولومبيا تقطع العلاقات مع كوبا ونيكاراغوا",
+      "ur": "کولمبیا نے کیوبا اور نکاراگوا سے تعلقات ختم کر دیے",
+      "sum": "Colombia has formally severed diplomatic ties with Cuba and Nicaragua and given their diplomats 24 hours to leave the country, President Abelardo de la Espriella said, Al Jazeera reported.",
+      "sumAr": "قطعت كولومبيا رسميا علاقاتها الدبلوماسية مع كوبا ونيكاراغوا ومنحت دبلوماسييهما 24 ساعة لمغادرة البلاد، بحسب ما قال الرئيس أبيلاردو دي لا إسبرييلا، وفق ما أفادت الجزيرة.",
+      "sumUr": "کولمبیا نے باضابطہ طور پر کیوبا اور نکاراگوا سے سفارتی تعلقات ختم کر دیے ہیں اور ان کے سفارت کاروں کو ملک چھوڑنے کے لیے 24 گھنٹے دیے ہیں، صدر ابیلارڈو ڈی لا ایسپریلا نے کہا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "colombia-cuts-ties-cuba-nicaragua",
+      "body": [
+        "Colombia has formally severed diplomatic ties with Cuba and Nicaragua, in a sudden break that ends relations between Bogota and the two governments.",
+        "President Abelardo de la Espriella announced the move and said diplomats from both countries have been given 24 hours to leave Colombia.",
+        "The expulsion order takes effect immediately, leaving the embassies of Cuba and Nicaragua in the capital with a day to withdraw their staff.",
+        "Al Jazeera reported the president's announcement of the break in ties."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/colombia-cuts-ties-cuba-nicaragua.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
