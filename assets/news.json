@@ -1,8 +1,140 @@
 {
-  "edition": "Wednesday 16 December 2026, 08:07 PKT",
-  "editionAr": "الأربعاء 16 ديسمبر 2026، 08:07 بتوقيت باكستان",
-  "editionUr": "بدھ 16 دسمبر 2026، 08:07 PKT",
+  "edition": "Wednesday 16 December 2026, 12:28 PKT",
+  "editionAr": "الأربعاء 16 ديسمبر 2026، 12:28 بتوقيت باكستان",
+  "editionUr": "بدھ 16 دسمبر 2026، 12:28 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "12:28 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/cuba-pardon-709-prisoners-before-christmas-2026-12-16/",
+      "place": "Havana, Cuba",
+      "en": "Cuba to pardon 709 prisoners before Christmas",
+      "ar": "كوبا تعفو عن 709 سجناء قبل عيد الميلاد",
+      "ur": "کیوبا کرسمس سے قبل 709 قیدیوں کو معافی دے گا",
+      "sum": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, the state-run newspaper Granma said, in a decision the government said it had communicated to Pope Leo, Reuters reported.",
+      "sumAr": "أعلنت كوبا عن عفو رئاسي عن 709 سجناء قبل عيد الميلاد، بحسب ما ذكرت صحيفة غرانما الرسمية، في قرار قالت الحكومة إنها أبلغته إلى البابا ليو، وفق ما أفادت رويترز.",
+      "sumUr": "کیوبا نے کرسمس سے قبل 709 قیدیوں کے لیے صدارتی معافی کا اعلان کیا ہے، سرکاری اخبار گرانما نے بتایا، حکومت کا کہنا ہے کہ اس فیصلے سے پوپ لیو کو آگاہ کر دیا گیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "cuba-pardon-709-prisoners-christmas",
+      "body": [
+        "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, in a seasonal decision published by the state-run newspaper Granma.",
+        "The government said the decision had been communicated to Pope Leo, linking the pardons to the Christmas period, when such releases carry particular symbolic weight on the island.",
+        "Presidential pardons in Cuba are typically announced in batches and apply to prisoners selected under terms set by the authorities, though the Granma announcement did not set out the full criteria for those included this time.",
+        "Reuters reported the announcement by Granma and the government's statement that the decision had been communicated to Pope Leo."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/cuba-pardon-709-prisoners-christmas.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "12:27 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-opens-factory-shopping-mall-near-chinese-border-2026-12-16/",
+      "place": "Sinuiju, North Korea",
+      "en": "Kim opens factory and shopping mall near Chinese border",
+      "ar": "كيم يفتتح مصنعا ومركزا تجاريا قرب الحدود الصينية",
+      "ur": "کم نے چینی سرحد کے قریب فیکٹری اور شاپنگ مال کا افتتاح کر دیا",
+      "sum": "North Korean leader Kim Jong Un has attended the opening of a vegetable processing factory and a leisure complex in the border city of Sinuiju, state media KCNA said, ahead of a ruling party plenum, Reuters reported.",
+      "sumAr": "حضر الزعيم الكوري الشمالي كيم جونغ أون افتتاح مصنع لمعالجة الخضروات ومجمع ترفيهي في مدينة سينويجو الحدودية، بحسب ما أفادت وكالة الأنباء المركزية الكورية، وذلك قبل اجتماع عام للحزب الحاكم، وفق ما نقلت رويترز.",
+      "sumUr": "شمالی کوریا کے رہنما کم جونگ ان نے سرحدی شہر سینوئیجو میں سبزیوں کی پروسیسنگ فیکٹری اور تفریحی کمپلیکس کے افتتاح میں شرکت کی، سرکاری میڈیا کے سی این اے نے بتایا، یہ افتتاح حکمران جماعت کے اجلاس سے قبل ہوا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "kim-opens-factory-mall-chinese-border",
+      "body": [
+        "North Korean leader Kim Jong Un has attended the opening of a vegetable processing factory and a leisure complex in Sinuiju, the city on North Korea's border with China, state media KCNA said.",
+        "The openings put a spotlight on Sinuiju, which sits across the Yalu River from the Chinese city of Dandong and serves as one of North Korea's main gateways for trade with its largest economic partner.",
+        "Kim's appearance at the ceremonies came ahead of a plenum of the ruling Workers' Party, the gathering at which the leadership typically sets out its policy priorities for the period ahead.",
+        "Reuters reported the KCNA account of the openings in Sinuiju."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/kim-opens-factory-mall-chinese-border.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "12:26 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?update=5250120",
+      "place": "Taiz, Yemen",
+      "en": "Houthi shelling kills 23 civilians in Yemen's Taiz",
+      "ar": "قصف حوثي يقتل 23 مدنيا في تعز باليمن",
+      "ur": "تعز میں حوثی گولہ باری سے 23 شہری ہلاک",
+      "sum": "Twenty-three civilians have been killed and 138 injured in recent days as Houthi shelling and the siege of Taiz intensified, with 161 civilians killed or injured between December 10 and 15, the Taiz Human Rights Centre said, Al Jazeera reported.",
+      "sumAr": "قتل 23 مدنيا وأصيب 138 آخرون في الأيام الأخيرة مع اشتداد قصف الحوثيين وحصارهم لمدينة تعز، إذ بلغ عدد المدنيين الذين قتلوا أو أصيبوا بين 10 و15 ديسمبر 161 شخصا، بحسب ما أفاد مركز تعز لحقوق الإنسان، وفق ما نقلت الجزيرة.",
+      "sumUr": "حالیہ دنوں میں حوثی گولہ باری اور تعز کے محاصرے میں شدت آنے سے 23 شہری ہلاک اور 138 زخمی ہو گئے، 10 سے 15 دسمبر کے درمیان 161 شہری ہلاک یا زخمی ہوئے، تعز انسانی حقوق مرکز نے بتایا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "houthi-shelling-taiz-23-killed",
+      "body": [
+        "Houthi shelling has killed 23 civilians in Taiz in recent days, the Taiz Human Rights Centre said, as the long siege of the southwestern Yemeni city tightened once again.",
+        "Another 138 civilians were injured in the same period, taking the total number of civilians killed or injured between December 10 and 15 to 161, according to the centre's count.",
+        "Taiz has been divided and besieged for years, with residents facing shelling and severe restrictions on movement and supplies on one of the most gruelling fronts of Yemen's war.",
+        "Al Jazeera reported the figures released by the Taiz Human Rights Centre."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/houthi-shelling-taiz-23-killed.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "12:25 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?update=5249910",
+      "place": "Western Yemen",
+      "en": "More than 400,000 displaced in western Yemen, UN says",
+      "ar": "أكثر من 400 ألف نازح في غرب اليمن، بحسب الأمم المتحدة",
+      "ur": "مغربی یمن میں 4 لاکھ سے زائد افراد بے گھر، اقوام متحدہ",
+      "sum": "More than 400,000 people have been displaced since hostilities escalated in western Yemen, the International Organization for Migration said, Al Jazeera reported.",
+      "sumAr": "نزح أكثر من 400 ألف شخص منذ تصاعد الأعمال القتالية في غرب اليمن، بحسب ما أفادت المنظمة الدولية للهجرة، وفق ما نقلت الجزيرة.",
+      "sumUr": "مغربی یمن میں لڑائی میں شدت آنے کے بعد سے 4 لاکھ سے زائد افراد بے گھر ہو چکے ہیں، عالمی ادارہ برائے مہاجرت نے بتایا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "yemen-400000-displaced-west",
+      "body": [
+        "More than 400,000 people have been displaced in western Yemen since hostilities escalated there, the International Organization for Migration has said, as fighting empties towns and villages along the Red Sea coast.",
+        "The displacement adds to one of the largest humanitarian crises in the world, with families fleeing their homes in search of safety, food and basic services that the war has steadily stripped away.",
+        "Aid agencies have repeatedly warned that each new wave of displacement stretches camps and host communities that are already struggling to cope after years of conflict.",
+        "Al Jazeera reported the IOM figure for western Yemen."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/yemen-400000-displaced-west.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "12:24 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?update=5250120",
+      "place": "Tokyo, Japan",
+      "en": "Japan oil import cost hits record high in yen terms",
+      "ar": "تكلفة واردات النفط اليابانية تسجل رقما قياسيا بالين",
+      "ur": "جاپان کی تیل درآمدی لاگت ین میں ریکارڈ بلند سطح پر پہنچ گئی",
+      "sum": "Japan's crude oil import price hit a record high in yen terms in November as the Middle East conflict drove up energy prices, Finance Ministry data showed, up 82.1 percent from a year earlier, Al Jazeera reported.",
+      "sumAr": "سجل سعر واردات اليابان من النفط الخام رقما قياسيا بالين في نوفمبر مع ارتفاع أسعار الطاقة بسبب الصراع في الشرق الأوسط، إذ أظهرت بيانات وزارة المالية ارتفاعه بنسبة 82.1 بالمئة مقارنة بالعام السابق، وفق ما نقلت الجزيرة.",
+      "sumUr": "جاپان کی خام تیل کی درآمدی قیمت نومبر میں ین کے حساب سے ریکارڈ بلند سطح پر پہنچ گئی کیونکہ مشرق وسطیٰ کے تنازع نے توانائی کی قیمتیں بڑھا دیں، وزارت خزانہ کے اعداد و شمار کے مطابق یہ قیمت ایک سال پہلے کے مقابلے میں 82.1 فیصد زیادہ رہی، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "japan-oil-import-cost-record",
+      "body": [
+        "Japan's crude oil import price rose to a record high in yen terms in November, Finance Ministry data showed, as the conflict in the Middle East pushed energy costs sharply higher.",
+        "The price was up 82.1 percent from a year earlier, a jump that underlines how exposed Japan remains to turmoil in the Gulf, the source of most of the crude oil it imports.",
+        "Japan imports almost all of the oil it consumes, so sustained high prices feed directly into fuel costs, electricity bills and inflation across the economy.",
+        "Al Jazeera reported the Finance Ministry figures on Japan's November import costs."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/japan-oil-import-cost-record.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "12:23 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/energy/belgian-parliament-clears-outgoing-government-continue-engie-nuclear-deal-talks-2026-12-15/",
+      "place": "Brussels, Belgium",
+      "en": "Belgian parliament clears government to continue Engie nuclear talks",
+      "ar": "البرلمان البلجيكي يسمح للحكومة بمواصلة محادثات إنجي النووية",
+      "ur": "بیلجیئم کی پارلیمنٹ نے حکومت کو اینجی جوہری مذاکرات جاری رکھنے کی اجازت دے دی",
+      "sum": "Belgium's outgoing government has secured parliamentary approval to continue negotiations with energy company Engie over its nuclear assets, despite its limited powers after the government's collapse, Reuters reported.",
+      "sumAr": "حصلت الحكومة البلجيكية المنتهية ولايتها على موافقة البرلمان لمواصلة المفاوضات مع شركة الطاقة إنجي بشأن أصولها النووية، رغم صلاحياتها المحدودة بعد انهيار الحكومة، وفق ما أفادت رويترز.",
+      "sumUr": "بیلجیئم کی سبکدوش ہونے والی حکومت نے توانائی کمپنی اینجی کے ساتھ اس کے جوہری اثاثوں پر مذاکرات جاری رکھنے کے لیے پارلیمنٹ کی منظوری حاصل کر لی ہے، حکومت کے خاتمے کے بعد اس کے محدود اختیارات کے باوجود، رائٹرز نے رپورٹ کیا۔",
+      "slug": "belgium-engie-nuclear-deal-talks",
+      "body": [
+        "Belgium's parliament has cleared the outgoing government to continue negotiations with energy company Engie over its nuclear assets in the country.",
+        "The approval matters because the government is operating with limited powers after its collapse, leaving major decisions in the hands of a caretaker administration that would normally avoid binding commitments.",
+        "The talks concern the future of Engie's nuclear operations in Belgium, a long running question for a country that has repeatedly debated how long to keep its reactors running.",
+        "Reuters reported the parliamentary decision in Brussels."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/belgium-engie-nuclear-deal-talks.html"
+    },
     {
       "sec": "Business",
       "reg": "Asia",
