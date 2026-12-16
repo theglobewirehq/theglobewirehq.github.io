@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/indonesia-central-bank-hikes-rate-rupiah.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:10:00+05:00</news:publication_date>
+      <news:title>Indonesia hikes rates again to support rupiah</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-coal-mine-blast-toll-18.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:09:00+05:00</news:publication_date>
+      <news:title>India coal mine blast death toll rises to 18</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/salvadoran-soldiers-killed-haiti.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:08:00+05:00</news:publication_date>
+      <news:title>Three Salvadoran soldiers killed in Haiti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-inflation-holds-36-november.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:07:00+05:00</news:publication_date>
+      <news:title>UK inflation holds at 3.6% in November</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sudan-darfur-drone-strikes-160-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:06:00+05:00</news:publication_date>
+      <news:title>Sudan drone strikes kill at least 160 in Darfur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-africa-rape-law-court-ruling.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:05:00+05:00</news:publication_date>
+      <news:title>South Africa top court strikes down rape law loophole</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/cuba-pardon-709-prisoners-christmas.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
