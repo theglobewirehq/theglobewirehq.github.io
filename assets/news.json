@@ -1,8 +1,118 @@
 {
-  "edition": "Wednesday 16 December 2026, 20:12 PKT",
-  "editionAr": "الأربعاء 16 ديسمبر 2026، 20:12 بتوقيت باكستان",
-  "editionUr": "بدھ 16 دسمبر 2026، 20:12 PKT",
+  "edition": "Thursday 17 December 2026, 02:14 PKT",
+  "editionAr": "الخميس 17 ديسمبر 2026، 02:14 بتوقيت باكستان",
+  "editionUr": "جمعرات 17 دسمبر 2026، 02:14 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "02:14 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/",
+      "place": "Strait of Hormuz",
+      "en": "Iran says four oil tankers on fire in Strait of Hormuz, declares new phase of control",
+      "ar": "إيران تقول إن أربع ناقلات نفط تشتعل في مضيق هرمز وتعلن مرحلة جديدة من السيطرة",
+      "ur": "ایران کا کہنا ہے کہ آبنائے ہرمز میں چار تیل ٹینکروں کو آگ لگی ہے اور سمندری ٹریفک پر کنٹرول کے نئے مرحلے کا اعلان کر دیا",
+      "sum": "Iran's Revolutionary Guards say four oil tankers are on fire in the Strait of Hormuz and have declared a new phase of control over maritime traffic in the waterway, Reuters reported.",
+      "sumAr": "قال الحرس الثوري الإيراني إن أربع ناقلات نفط تشتعل في مضيق هرمز وأعلن مرحلة جديدة من السيطرة على حركة الملاحة في الممر المائي، وفق ما أفادت رويترز.",
+      "sumUr": "ایران کے پاسداران انقلاب نے کہا ہے کہ آبنائے ہرمز میں چار تیل ٹینکروں کو آگ لگی ہوئی ہے اور انہوں نے اس آبی گزرگاہ میں سمندری ٹریفک پر کنٹرول کے نئے مرحلے کا اعلان کر دیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "hormuz-four-tankers-fire-new-phase",
+      "body": [
+        "Iran's Revolutionary Guards say four oil tankers are on fire in the Strait of Hormuz, in a sharp escalation in the waterway that carries a large share of the world's oil and gas shipments.",
+        "The Guards declared what they called a new phase of control over maritime traffic in the strait, signalling that vessels moving through the narrow passage between Iran and Oman will face a tighter Iranian grip on who passes and on what terms.",
+        "Hormuz is the single most important choke point in global energy trade, and any sustained disruption there pushes up oil prices and forces shipping companies to weigh the risk of sending tankers through.",
+        "Reuters reported the Guards' account of the four tankers on fire and the announcement of a new phase of control over traffic in the strait."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/hormuz-four-tankers-fire-new-phase.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "02:13 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
+      "place": "Syria",
+      "en": "Two UN peacekeepers killed after shell hit UN facility in Syria",
+      "ar": "مقتل جنديين من قوات حفظ السلام الأممية بعد سقوط قذيفة على منشأة للأمم المتحدة في سوريا",
+      "ur": "شام میں اقوام متحدہ کی تنصیب پر گولہ گرنے سے امن فوج کے دو اہلکار ہلاک",
+      "sum": "Two UN peacekeepers have been killed after a shell fired by the Israeli military hit a UN facility in Syria, Israeli media reported, according to Reuters.",
+      "sumAr": "قُتل جنديان من قوات حفظ السلام التابعة للأمم المتحدة بعد أن أصابت قذيفة أطلقها الجيش الإسرائيلي منشأة للأمم المتحدة في سوريا، بحسب ما أفادت وسائل إعلام إسرائيلية، وفق ما نقلت رويترز.",
+      "sumUr": "شام میں اقوام متحدہ کی ایک تنصیب پر اسرائیلی فوج کا داغا گیا گولہ گرنے سے امن فوج کے دو اہلکار ہلاک ہو گئے، اسرائیلی میڈیا نے رپورٹ کیا، رائٹرز کے مطابق۔",
+      "slug": "un-peacekeepers-killed-syria",
+      "body": [
+        "Two United Nations peacekeepers have been killed after a shell fired by the Israeli military struck a UN facility in Syria, in an incident that puts fresh strain on the already tense line between Israel and its northern neighbours.",
+        "Israeli media reported that the shell was fired by the Israeli military and hit the UN facility where the peacekeepers were serving, killing both of them.",
+        "UN peacekeepers operate in some of the most exposed positions in the region, monitoring ceasefire lines and buffer zones, and attacks on their facilities have drawn condemnation in the past for putting unarmed observers in the line of fire.",
+        "Reuters reported the deaths, citing Israeli media accounts of the shell striking the UN facility in Syria."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/un-peacekeepers-killed-syria.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "02:12 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/",
+      "place": "Washington, United States",
+      "en": "Epstein files law set to take effect at midnight without Trump action",
+      "ar": "قانون ملفات إبستين يدخل حيز التنفيذ منتصف الليل دون تحرك من ترامب",
+      "ur": "ایپسٹین فائلز قانون ٹرمپ کے اقدام کے بغیر بھی آدھی رات سے نافذ ہو جائے گا",
+      "sum": "A law forcing the release of more Jeffrey Epstein records is set to take effect at midnight on Thursday even without action from President Donald Trump, Reuters reported.",
+      "sumAr": "من المقرر أن يدخل قانون يفرض نشر مزيد من سجلات جيفري إبستين حيز التنفيذ عند منتصف ليل الخميس حتى دون تحرك من الرئيس دونالد ترامب، وفق ما أفادت رويترز.",
+      "sumUr": "جیفری ایپسٹین کے مزید ریکارڈ جاری کرنے پر مجبور کرنے والا قانون صدر ڈونلڈ ٹرمپ کے کسی اقدام کے بغیر بھی جمعرات کی آدھی رات سے نافذ ہو جائے گا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "epstein-files-law-midnight",
+      "body": [
+        "A law that forces the release of more records from the Jeffrey Epstein case is set to take effect at midnight on Thursday, whether or not President Donald Trump acts on it.",
+        "The measure was written so that its deadline does not depend on a presidential signature, meaning the clock runs out at midnight and the obligation to release the files takes hold on its own.",
+        "The Epstein records have been fought over for years, with survivors, lawmakers and the public pressing for the fullest possible account of how the disgraced financier operated and who dealt with him.",
+        "Reuters reported that the law is set to take effect at midnight on Thursday even without action from President Trump."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/epstein-files-law-midnight.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "02:11 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/venezuela-frees-least-225-prisoners-rights-group-says-2026-12-16/",
+      "place": "Caracas, Venezuela",
+      "en": "Venezuela frees at least 225 prisoners, rights group says",
+      "ar": "فنزويلا تفرج عن 225 سجينا على الأقل، بحسب جماعة حقوقية",
+      "ur": "وینزویلا نے کم از کم 225 قیدیوں کو رہا کر دیا، حقوق کی تنظیم",
+      "sum": "Venezuela has freed at least 225 prisoners, a rights group said, though the legal status of some of those released remains uncertain, Reuters reported.",
+      "sumAr": "أفرجت فنزويلا عن ما لا يقل عن 225 سجينا، بحسب ما قالت جماعة حقوقية، رغم أن الوضع القانوني لبعض المفرج عنهم لا يزال غير واضح، وفق ما أفادت رويترز.",
+      "sumUr": "وینزویلا نے کم از کم 225 قیدیوں کو رہا کر دیا ہے، ایک حقوق کی تنظیم نے بتایا، تاہم رہا ہونے والوں میں سے بعض کی قانونی حیثیت ابھی غیر یقینی ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "venezuela-frees-225-prisoners",
+      "body": [
+        "Venezuela has freed at least 225 prisoners, a rights group said, in one of the largest releases reported in the country in recent months.",
+        "The releases were counted by the rights group monitoring detentions in Venezuela, which has long tracked the cases of people held after protests and in politically charged prosecutions.",
+        "For some of those released, however, freedom comes with a catch, because their legal status remains uncertain and the cases against them have not clearly been closed.",
+        "Reuters reported the rights group's count of at least 225 prisoners freed and the uncertainty hanging over the legal position of some of those released."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/venezuela-frees-225-prisoners.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "02:10 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/french-government-survives-no-confidence-votes-2026-12-16/",
+      "place": "Paris, France",
+      "en": "French government survives no-confidence votes over budget",
+      "ar": "الحكومة الفرنسية تنجو من تصويتات حجب الثقة بشأن الميزانية",
+      "ur": "فرانسیسی حکومت بجٹ پر عدم اعتماد کی تحریکوں سے بچ گئی",
+      "sum": "France's government under Prime Minister Sebastien Lecornu has survived no-confidence votes in the lower house of parliament, brought over budget bills passed without a vote, Reuters reported.",
+      "sumAr": "نجت الحكومة الفرنسية برئاسة رئيس الوزراء سيباستيان ليكورنو من تصويتات لحجب الثقة في الجمعية الوطنية، أثيرت بسبب مشاريع قوانين الميزانية التي مررت دون تصويت، وفق ما أفادت رويترز.",
+      "sumUr": "وزیر اعظم سیباسٹین لیکورنو کی فرانسیسی حکومت ایوان زیریں میں عدم اعتماد کی تحریکوں سے بچ گئی، یہ تحریکیں بغیر ووٹ کے منظور کیے گئے بجٹ بلوں پر لائی گئی تھیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "france-lecornu-survives-no-confidence",
+      "body": [
+        "The French government of Prime Minister Sebastien Lecornu has survived no-confidence votes in the National Assembly, holding on after a challenge triggered by its handling of the budget.",
+        "The votes were brought over budget bills that the government passed without a vote in the lower house, a constitutional route that lets a prime minister force legislation through but exposes the government to exactly this kind of censure motion.",
+        "Surviving the votes keeps Lecornu in office and his budget on track, but the margin of the fight underlines how fragile his position remains in a parliament where he commands no outright majority.",
+        "Reuters reported the outcome of the no-confidence votes in Paris."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/france-lecornu-survives-no-confidence.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
