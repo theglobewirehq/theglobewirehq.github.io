@@ -1,8 +1,140 @@
 {
-  "edition": "Wednesday 16 December 2026, 12:28 PKT",
-  "editionAr": "الأربعاء 16 ديسمبر 2026، 12:28 بتوقيت باكستان",
-  "editionUr": "بدھ 16 دسمبر 2026، 12:28 PKT",
+  "edition": "Wednesday 16 December 2026, 14:10 PKT",
+  "editionAr": "الأربعاء 16 ديسمبر 2026، 14:10 بتوقيت باكستان",
+  "editionUr": "بدھ 16 دسمبر 2026، 14:10 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "14:10 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/",
+      "place": "Jakarta, Indonesia",
+      "en": "Indonesia hikes rates again to support rupiah",
+      "ar": "إندونيسيا ترفع أسعار الفائدة مجددا لدعم الروبية",
+      "ur": "انڈونیشیا نے روپیہ کو سہارا دینے کے لیے شرح سود میں دوبارہ اضافہ کر دیا",
+      "sum": "Indonesia's central bank has raised its benchmark interest rate by 25 basis points to 6.25 percent for a second straight month, moving to defend the rupiah after the currency slid to a record low, Reuters reported.",
+      "sumAr": "رفع البنك المركزي الإندونيسي سعر الفائدة القياسي بمقدار 25 نقطة أساس إلى 6.25 بالمئة للشهر الثاني على التوالي، في خطوة للدفاع عن الروبية بعد أن هبطت العملة إلى مستوى قياسي منخفض، وفق ما أفادت رويترز.",
+      "sumUr": "انڈونیشیا کے مرکزی بینک نے مسلسل دوسرے مہینے بینچ مارک شرح سود میں 25 بیسس پوائنٹس کا اضافہ کر کے اسے 6.25 فیصد کر دیا ہے تاکہ روپیہ کو سہارا دیا جا سکے، کرنسی ریکارڈ کم ترین سطح پر گرنے کے بعد یہ قدم اٹھایا گیا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "indonesia-central-bank-hikes-rate-rupiah",
+      "body": [
+        "Bank Indonesia raised its benchmark interest rate by 25 basis points to 6.25 percent on Wednesday, tightening policy for a second consecutive month as it moved to shore up the rupiah.",
+        "The currency has fallen to a record low, putting the central bank under pressure to act even as higher borrowing costs risk weighing on growth in Southeast Asia's largest economy.",
+        "The back to back hikes signal that defending the rupiah has become the bank's priority, with policymakers choosing to support the currency now rather than wait for the pressure on it to ease on its own.",
+        "Reuters reported the 25 basis point increase to 6.25 percent, the second straight monthly hike, and the central bank's aim of supporting the rupiah after its fall to a record low."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/indonesia-central-bank-hikes-rate-rupiah.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:09 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+      "place": "West Bengal, India",
+      "en": "India coal mine blast death toll rises to 18",
+      "ar": "ارتفاع حصيلة انفجار منجم فحم في الهند إلى 18 قتيلا",
+      "ur": "بھارت میں کوئلے کی کان کے دھماکے میں ہلاکتوں کی تعداد 18 ہو گئی",
+      "sum": "The death toll from a coal mine explosion in India's West Bengal state has risen to 18, with around 40 miners still trapped underground, officials said, Al Jazeera reported.",
+      "sumAr": "ارتفعت حصيلة قتلى انفجار منجم فحم في ولاية البنغال الغربية الهندية إلى 18 قتيلا، بينما لا يزال نحو 40 عاملا محاصرين تحت الأرض، بحسب ما قال مسؤولون، وفق ما أفادت الجزيرة.",
+      "sumUr": "بھارت کی ریاست مغربی بنگال میں کوئلے کی کان میں دھماکے سے ہلاکتوں کی تعداد بڑھ کر 18 ہو گئی ہے جبکہ تقریباً 40 کان کن اب بھی زیر زمین پھنسے ہوئے ہیں، حکام نے بتایا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "india-coal-mine-blast-toll-18",
+      "body": [
+        "The death toll from the coal mine explosion in West Bengal has risen to 18, officials said, as rescue teams continued to search for the miners still trapped underground.",
+        "Around 40 miners remain trapped beneath the surface, and rescuers have been working through debris and unstable ground to reach them since the blast tore through the mine.",
+        "Families of the missing miners have gathered near the site while officials coordinate the rescue effort and work to confirm the identities of those who have died.",
+        "Al Jazeera reported that officials put the confirmed toll at 18, with around 40 miners still trapped underground in West Bengal."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/india-coal-mine-blast-toll-18.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "14:08 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+      "place": "Port-au-Prince, Haiti",
+      "en": "Three Salvadoran soldiers killed in Haiti",
+      "ar": "مقتل ثلاثة جنود سلفادوريين في هايتي",
+      "ur": "ہیٹی میں تین سلواڈور کے فوجی ہلاک",
+      "sum": "Three Salvadoran soldiers have been killed and two wounded in clashes with armed gangs in Haiti, El Salvador's military said, as a UN-backed offensive against the gangs continues near Port-au-Prince, Al Jazeera reported.",
+      "sumAr": "قُتل ثلاثة جنود سلفادوريين وأصيب اثنان آخران في اشتباكات مع عصابات مسلحة في هايتي، بحسب ما أعلن الجيش السلفادوري، في وقت تتواصل فيه عملية مدعومة من الأمم المتحدة ضد العصابات قرب بورت أو برانس، وفق ما أفادت الجزيرة.",
+      "sumUr": "ہیٹی میں مسلح گینگز کے ساتھ جھڑپوں میں تین سلواڈور کے فوجی ہلاک اور دو زخمی ہو گئے ہیں، ایل سلواڈور کی فوج نے بتایا، جبکہ پورٹ او پرنس کے قریب گینگز کے خلاف اقوام متحدہ کی حمایت یافتہ کارروائی جاری ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "salvadoran-soldiers-killed-haiti",
+      "body": [
+        "Three Salvadoran soldiers have been killed in Haiti during clashes with armed gangs, El Salvador's military said, in one of the deadliest incidents yet for the foreign force deployed to help restore order in the country.",
+        "Two more soldiers were wounded in the fighting, which came as a UN-backed offensive against the gangs continues in and around the capital, Port-au-Prince.",
+        "El Salvador sent troops to join the multinational effort supporting Haitian security forces, who have struggled for years to contain gangs that control large parts of the capital and its key roads.",
+        "Al Jazeera reported the military's account of three soldiers killed and two wounded in the clashes, as the anti-gang offensive near Port-au-Prince goes on."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/salvadoran-soldiers-killed-haiti.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Europe",
+      "time": "14:07 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.lse.co.uk/news/uk-inflation-unexpectedly-holds-at-36-in-november-o68tm3xo9zmlx8p.html",
+      "place": "London, UK",
+      "en": "UK inflation holds at 3.6% in November",
+      "ar": "التضخم في بريطانيا يستقر عند 3.6 بالمئة في نوفمبر",
+      "ur": "برطانیہ میں نومبر میں مہنگائی 3.6 فیصد پر برقرار",
+      "sum": "UK inflation unexpectedly held at 3.6 percent in November, as cheaper petrol helped offset rising clothing and food prices, official figures showed, a day before the Bank of England's latest rate decision, Reuters reported.",
+      "sumAr": "استقر التضخم في بريطانيا على نحو غير متوقع عند 3.6 بالمئة في نوفمبر، إذ ساعد انخفاض أسعار البنزين في تعويض ارتفاع أسعار الملابس والمواد الغذائية، وذلك قبل يوم واحد من قرار بنك إنجلترا بشأن أسعار الفائدة، وفق ما أفادت رويترز.",
+      "sumUr": "برطانیہ میں مہنگائی نومبر میں غیر متوقع طور پر 3.6 فیصد پر برقرار رہی، سستے پیٹرول نے کپڑوں اور خوراک کی بڑھتی قیمتوں کا اثر کم کر دیا، یہ اعداد و شمار بینک آف انگلینڈ کے شرح سود کے فیصلے سے ایک دن قبل سامنے آئے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "uk-inflation-holds-36-november",
+      "body": [
+        "British inflation held steady at 3.6 percent in November, defying expectations of a move either way, as cheaper petrol balanced out more expensive clothing and food.",
+        "The unchanged reading lands a day before the Bank of England announces its latest decision on interest rates, and it gives policymakers a mixed picture as they weigh price pressures across the economy.",
+        "Falling fuel costs pulled the overall rate down while the prices of clothes and food rose, leaving the headline figure exactly where it stood the month before.",
+        "Reuters reported the official figures showing inflation at 3.6 percent in November, with cheaper petrol offsetting higher clothing and food prices ahead of the Bank of England decision."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/uk-inflation-holds-36-november.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "14:06 PKT",
+      "src": "Arab News",
+      "srcUrl": "https://www.arabnews.com/middle-east/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say-3016584",
+      "place": "Nyala, Sudan",
+      "en": "Sudan drone strikes kill at least 160 in Darfur",
+      "ar": "غارات سودانية بالمسيرات تقتل 160 على الأقل في دارفور",
+      "ur": "سوڈان میں ڈرون حملوں میں دارفور میں کم از کم 160 ہلاک",
+      "sum": "Sudanese army drone strikes on a training camp of the paramilitary Rapid Support Forces outside Nyala in Darfur have killed at least 160 fighters and wounded about 200, officials said, according to AP reporting carried by Arab News.",
+      "sumAr": "قتلت غارات بطائرات مسيرة شنها الجيش السوداني على معسكر تدريب لقوات الدعم السريع خارج نيالا في دارفور ما لا يقل عن 160 مقاتلا وأصابت نحو 200 آخرين، بحسب ما قال مسؤولون، وفق ما نقلت وكالة أسوشيتد برس وأوردته عرب نيوز.",
+      "sumUr": "سوڈانی فوج کے ڈرون حملوں میں دارفور کے شہر نیالا کے باہر نیم فوجی ریپڈ سپورٹ فورسز کے تربیتی کیمپ میں کم از کم 160 جنگجو ہلاک اور تقریباً 200 زخمی ہو گئے، حکام نے بتایا، اے پی کی رپورٹ عرب نیوز نے شائع کی۔",
+      "slug": "sudan-darfur-drone-strikes-160-killed",
+      "body": [
+        "Drone strikes by the Sudanese army on a Rapid Support Forces training camp outside Nyala have killed at least 160 fighters, officials said, in one of the deadliest single attacks of the war in Darfur.",
+        "About 200 more fighters were wounded in the strikes on the camp near Nyala, the capital of South Darfur and one of the RSF's main strongholds in the region.",
+        "The army and the RSF have been at war since April 2023, and Darfur has seen some of the conflict's worst fighting as both sides battle for control of the west of the country.",
+        "Arab News, citing AP, reported the officials' account of at least 160 killed and about 200 wounded in the drone strikes on the RSF camp outside Nyala."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/sudan-darfur-drone-strikes-160-killed.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "14:05 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/south-africas-top-court-strikes-down-rape-law-loophole-over-consent-2026-12-15/",
+      "place": "Johannesburg, South Africa",
+      "en": "South Africa top court strikes down rape law loophole",
+      "ar": "المحكمة العليا في جنوب أفريقيا تلغي ثغرة في قانون الاغتصاب",
+      "ur": "جنوبی افریقہ کی اعلیٰ عدالت نے عصمت دری قانون کی خامی ختم کر دی",
+      "sum": "South Africa's Constitutional Court has ruled parts of the country's rape law unconstitutional, striking down a loophole that allowed an accused person to rely on a mistaken belief in consent, and giving Parliament two years to fix the law, Reuters reported.",
+      "sumAr": "قضت المحكمة الدستورية في جنوب أفريقيا بعدم دستورية أجزاء من قانون الاغتصاب في البلاد، وألغت ثغرة كانت تتيح للمتهم الاستناد إلى اعتقاد خاطئ بوجود الموافقة، ومنحت البرلمان عامين لإصلاح القانون، وفق ما أفادت رويترز.",
+      "sumUr": "جنوبی افریقہ کی آئینی عدالت نے ملک کے عصمت دری قانون کے بعض حصوں کو غیر آئینی قرار دے دیا ہے اور رضامندی کے بارے میں غلط اعتقاد پر انحصار کی گنجائش ختم کر دی ہے، پارلیمنٹ کو قانون درست کرنے کے لیے دو سال دیے گئے ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "south-africa-rape-law-court-ruling",
+      "body": [
+        "South Africa's Constitutional Court has struck down parts of the country's rape law, ruling that a provision allowing an accused person to escape conviction by claiming a mistaken belief in consent is unconstitutional.",
+        "The loophole meant a case could fail if the accused said they believed the other person had consented, even when that belief was unreasonable, a defence that campaigners have long argued undermined prosecutions.",
+        "The court gave Parliament two years to amend the law, suspending the full effect of its ruling in the meantime so lawmakers can rewrite the provision in line with the constitution.",
+        "Reuters reported the Constitutional Court's ruling against the consent belief loophole and the two year deadline it set Parliament to fix the law."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/south-africa-rape-law-court-ruling.html"
+    },
     {
       "sec": "World",
       "reg": "Americas",
