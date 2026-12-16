@@ -1,0 +1,4 @@
+Contact: mailto:fahad.7788@outlook.com
+Expires: 2027-12-16T23:59:59.000Z
+Preferred-Languages: en, ur, ar
+Canonical: https://theglobewirehq.github.io/.well-known/security.txt
