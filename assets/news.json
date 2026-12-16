@@ -1,8 +1,96 @@
 {
-  "edition": "Wednesday 16 December 2026, 14:10 PKT",
-  "editionAr": "الأربعاء 16 ديسمبر 2026، 14:10 بتوقيت باكستان",
-  "editionUr": "بدھ 16 دسمبر 2026، 14:10 PKT",
+  "edition": "Wednesday 16 December 2026, 20:12 PKT",
+  "editionAr": "الأربعاء 16 ديسمبر 2026، 20:12 بتوقيت باكستان",
+  "editionUr": "بدھ 16 دسمبر 2026، 20:12 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "20:12 PKT",
+      "src": "Korea JoongAng Daily",
+      "srcUrl": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
+      "place": "Seoul, South Korea",
+      "en": "North Korea fires several close range ballistic missiles toward Yellow Sea",
+      "ar": "كوريا الشمالية تطلق عدة صواريخ باليستية قريبة المدى باتجاه البحر الأصفر",
+      "ur": "شمالی کوریا نے بحیرہ اصفر کی جانب کئی قریبی فاصلے کے بیلسٹک میزائل داغ دیے",
+      "sum": "North Korea fired several close range ballistic missiles toward the Yellow Sea on Wednesday, its third launch day in a week, South Korea's military said, the Korea JoongAng Daily reported.",
+      "sumAr": "أطلقت كوريا الشمالية عدة صواريخ باليستية قريبة المدى باتجاه البحر الأصفر يوم الأربعاء، في ثالث يوم إطلاق خلال أسبوع، بحسب ما أعلن الجيش الكوري الجنوبي، وفق ما أفادت صحيفة كوريا جونغ أنغ ديلي.",
+      "sumUr": "شمالی کوریا نے بدھ کو بحیرہ اصفر کی جانب کئی قریبی فاصلے کے بیلسٹک میزائل داغے، یہ ایک ہفتے میں اس کا تیسرا یوم لانچ تھا، جنوبی کوریا کی فوج نے بتایا، کوریا جونگ آنگ ڈیلی نے رپورٹ کیا۔",
+      "slug": "north-korea-missiles-yellow-sea",
+      "body": [
+        "North Korea fired several close range ballistic missiles toward the Yellow Sea on Wednesday, South Korea's military said, in a fresh show of force on the Korean Peninsula.",
+        "The launches marked the third day of missile firings by the North in the space of a week, a pace that underlines how quickly tensions around its weapons programme have been building again.",
+        "Missiles aimed toward the Yellow Sea, the waters between the Korean Peninsula and China, are closely watched in Seoul, where each new launch is assessed for what it reveals about the range and readiness of the North's arsenal.",
+        "The Korea JoongAng Daily reported the military's account of the launches toward the Yellow Sea and noted that Wednesday was the North's third launch day in a week."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/north-korea-missiles-yellow-sea.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "20:11 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
+      "place": "Kyiv, Ukraine",
+      "en": "Zelenskiy says he is ready to step aside if Russia stops war",
+      "ar": "زيلينسكي يقول إنه مستعد للتنحي إذا أوقفت روسيا الحرب",
+      "ur": "زیلنسکی کا کہنا ہے کہ روس جنگ روکے تو وہ عہدہ چھوڑنے کے لیے تیار ہیں",
+      "sum": "Ukrainian President Volodymyr Zelenskiy has said he is ready to step aside and not contest future elections if Russia agrees to stop its war against Ukraine, Reuters reported.",
+      "sumAr": "قال الرئيس الأوكراني فولوديمير زيلينسكي إنه مستعد للتنحي وعدم خوض الانتخابات المقبلة إذا وافقت روسيا على وقف حربها ضد أوكرانيا، وفق ما أفادت رويترز.",
+      "sumUr": "یوکرین کے صدر ولادیمیر زیلنسکی نے کہا ہے کہ اگر روس یوکرین کے خلاف اپنی جنگ روکنے پر رضامند ہو جائے تو وہ عہدہ چھوڑنے اور آئندہ انتخابات میں حصہ نہ لینے کے لیے تیار ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "zelenskiy-ready-step-aside",
+      "body": [
+        "Ukrainian President Volodymyr Zelenskiy has said he is ready to step aside if Russia agrees to stop its war against Ukraine, tying his own political future directly to an end to the fighting.",
+        "Zelenskiy said he would not contest future elections in that event, a pledge that puts the question of Ukraine's leadership after the war at the centre of any discussion about how the conflict might be brought to a close.",
+        "His position in Kyiv has been bound up with the war since Russia launched its full scale invasion, and talk of elections in Ukraine has repeatedly run into the reality of a country still under attack.",
+        "Reuters reported Zelenskiy's remarks, in which he linked stepping aside and staying out of future elections to Russia agreeing to stop the war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/zelenskiy-ready-step-aside.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "20:10 PKT",
+      "src": "CNN",
+      "srcUrl": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis?cid=external-feeds_iluminar_meta",
+      "place": "Minneapolis, United States",
+      "en": "Nationwide warrant issued for Border Patrol agent over Alex Pretti shooting",
+      "ar": "إصدار مذكرة توقيف على مستوى البلاد لعنصر في دوريات الحدود في قضية إطلاق النار على أليكس بريتي",
+      "ur": "الیکس پریٹی پر فائرنگ کے معاملے میں بارڈر پیٹرول اہلکار کے ملک گیر وارنٹ گرفتاری جاری",
+      "sum": "A nationwide arrest warrant has been issued for US Border Patrol agent Jesus Ochoa, who has been charged with two counts of second degree murder in the fatal shooting of Alex Pretti in Minneapolis, CNN reported.",
+      "sumAr": "صدرت مذكرة توقيف على مستوى البلاد بحق عنصر دوريات الحدود الأميركية خيسوس أوتشوا، الذي وجهت إليه تهمتا قتل من الدرجة الثانية في إطلاق النار المميت على أليكس بريتي في مينيابوليس، وفق ما أفادت شبكة سي إن إن.",
+      "sumUr": "امریکی بارڈر پیٹرول اہلکار جیسس اوچوا کے ملک گیر وارنٹ گرفتاری جاری کر دیے گئے ہیں، ان پر منیاپولس میں الیکس پریٹی کی جان لیوا فائرنگ میں قتل عمد کی دوسری درجے کی دو دفعات کے تحت الزام عائد کیا گیا ہے، سی این این نے رپورٹ کیا۔",
+      "slug": "alex-pretti-agent-warrant",
+      "body": [
+        "A nationwide arrest warrant has been issued for US Border Patrol agent Jesus Ochoa in connection with the fatal shooting of Alex Pretti in Minneapolis.",
+        "Ochoa has been charged with two counts of second degree murder over the shooting, which has drawn intense scrutiny of the federal agent's actions and of how the encounter with Pretti unfolded.",
+        "The nationwide warrant means law enforcement agencies across the United States are authorised to take Ochoa into custody wherever he is found, as prosecutors move the case toward a court appearance.",
+        "CNN reported the charges against Ochoa and the issuing of the nationwide arrest warrant in the Pretti case in Minneapolis."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/alex-pretti-agent-warrant.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "20:09 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/china/china-jails-south-korean-chip-engineer-8-years-espionage-charges-daughter-says-2026-12-16/",
+      "place": "Beijing, China",
+      "en": "China jails South Korean chip engineer for eight years on espionage charges",
+      "ar": "الصين تسجن مهندس رقائق كوري جنوبي ثماني سنوات بتهم التجسس",
+      "ur": "چین نے جنوبی کوریا کے چپ انجینئر کو جاسوسی کے الزامات میں آٹھ سال قید کی سزا سنا دی",
+      "sum": "China has jailed a South Korean former Samsung chip engineer for eight years on espionage charges, his daughter said, Reuters reported.",
+      "sumAr": "سجنت الصين مهندس رقائق كوري جنوبي سابق في شركة سامسونغ لمدة ثماني سنوات بتهم التجسس، بحسب ما قالت ابنته، وفق ما أفادت رويترز.",
+      "sumUr": "چین نے جنوبی کوریا کے سام سنگ کے سابق چپ انجینئر کو جاسوسی کے الزامات میں آٹھ سال قید کی سزا سنا دی ہے، ان کی بیٹی نے بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "china-jails-south-korean-chip-engineer",
+      "body": [
+        "China has jailed a South Korean former Samsung chip engineer for eight years on espionage charges, his daughter said, in a case that touches the most sensitive corner of the rivalry over semiconductor technology.",
+        "The engineer had worked at Samsung, one of the world's biggest chipmakers, and his case has been followed closely in South Korea, where engineers moving between the two countries' technology sectors work under growing legal and political pressure.",
+        "Espionage cases involving chip expertise carry particular weight because semiconductors sit at the heart of the economic and strategic competition between China and its rivals, and both sides guard their technology jealously.",
+        "Reuters reported the eight year sentence, as described by the engineer's daughter."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-jails-south-korean-chip-engineer.html"
+    },
     {
       "sec": "Business",
       "reg": "Asia",
