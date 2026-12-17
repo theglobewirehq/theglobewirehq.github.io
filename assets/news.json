@@ -1,8 +1,140 @@
 {
-  "edition": "Thursday 17 December 2026, 20:23 PKT",
-  "editionAr": "الخميس 17 ديسمبر 2026، 20:23 بتوقيت باكستان",
-  "editionUr": "جمعرات 17 دسمبر 2026، 20:23 PKT",
+  "edition": "Friday 18 December 2026, 02:25 PKT",
+  "editionAr": "الجمعة 18 ديسمبر 2026، 02:25 بتوقيت باكستان",
+  "editionUr": "جمعہ 18 دسمبر 2026، 02:25 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "02:25 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-senate-track-override-trump-veto-epstein-bill-2026-12-17/",
+      "place": "Washington, United States",
+      "en": "Senate on track to override Trump veto of Epstein files bill after House votes to overturn it",
+      "ar": "مجلس الشيوخ في طريقه لتجاوز فيتو ترامب على قانون ملفات إبستين بعد تصويت مجلس النواب لإلغائه",
+      "ur": "سینیٹ ایپسٹین فائلوں پر ٹرمپ کے ویٹو کو ختم کرنے کی راہ پر، ایوان نے ویٹو مسترد کر دیا",
+      "sum": "The US Senate is on track to override President Donald Trump's veto of the bill requiring the release of more Jeffrey Epstein files, after the House of Representatives voted to overturn the veto, Reuters reported.",
+      "sumAr": "يسير مجلس الشيوخ الأميركي نحو تجاوز حق النقض الذي استخدمه الرئيس دونالد ترامب ضد قانون إلزام نشر المزيد من ملفات جيفري إبستين، بعد أن صوت مجلس النواب على إلغاء الفيتو، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی سینیٹ صدر ڈونلڈ ٹرمپ کے ایپسٹین فائلوں کی اشاعت کے قانون پر ویٹو کو ختم کرنے کی راہ پر ہے، جبکہ ایوان نمائندگان نے ویٹو مسترد کرنے کے حق میں ووٹ دے دیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "senate-override-trump-epstein-veto",
+      "body": [
+        "The US Senate is on track to override President Donald Trump's veto of the legislation requiring the release of more records from the Jeffrey Epstein case, after the House of Representatives voted to overturn the veto and sent the fight to the upper chamber.",
+        "Overriding a presidential veto takes a two thirds majority in both chambers of Congress, a bar the House has now cleared, and senators say the votes are lining up to do the same when the measure reaches the floor of the Senate.",
+        "The bill would compel the Justice Department to release additional files on Epstein, the disgraced financier who died in jail in 2019 while awaiting trial on sex trafficking charges, a case that has driven years of public pressure for the fullest possible disclosure.",
+        "Reuters reported that the Senate is on track to override the veto following the House vote, a step that would put the release law into effect over the president's objection."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/senate-override-trump-epstein-veto.html"
+    },
+    {
+      "sec": "Technology",
+      "reg": "Europe",
+      "time": "02:24 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+      "place": "Brussels, Belgium",
+      "en": "EU fines TikTok a record 1.91 billion euros over addictive design, orders endless scrolling disabled for minors at night",
+      "ar": "الاتحاد الأوروبي يغرم تيك توك مبلغا قياسيا قدره 1.91 مليار يورو بسبب التصميم المسبب للإدمان",
+      "ur": "یورپی یونین نے نشہ آور ڈیزائن پر ٹک ٹاک پر ریکارڈ 1.91 ارب یورو جرمانہ عائد کر دیا",
+      "sum": "The European Union has fined TikTok a record 1.91 billion euros over its addictive design and ordered the platform to disable endless scrolling for minors at night, Al Jazeera reported.",
+      "sumAr": "فرض الاتحاد الأوروبي غرامة قياسية على تيك توك قدرها 1.91 مليار يورو بسبب تصميمه المسبب للإدمان، وأمر المنصة بتعطيل التمرير اللانهائي للقاصرين ليلا، وفق ما أفادت الجزيرة.",
+      "sumUr": "یورپی یونین نے نشہ آور ڈیزائن پر ٹک ٹاک پر ریکارڈ 1.91 ارب یورو جرمانہ عائد کیا ہے اور پلیٹ فارم کو رات کے وقت نابالغوں کے لیے لامتناہی اسکرولنگ بند کرنے کا حکم دیا ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "eu-fines-tiktok-addictive-design",
+      "body": [
+        "The European Union has fined TikTok a record 1.91 billion euros over features that regulators say are designed to keep users, and children in particular, hooked on the app, in the largest penalty of its kind imposed by Brussels.",
+        "Alongside the fine, the EU ordered TikTok to disable endless scrolling for minors at night, taking aim at the infinite feed that serves video after video with no natural stopping point and that critics say keeps young users on the platform long past bedtime.",
+        "The decision lands on one of the most popular apps in the world and signals that European regulators are ready to treat addictive design itself, and not only harmful content, as a breach of their digital rules.",
+        "Al Jazeera reported the record 1.91 billion euro fine and the order requiring TikTok to switch off endless scrolling for underage users at night."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/eu-fines-tiktok-addictive-design.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "02:23 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+      "place": "Washington, United States",
+      "en": "US State Department takes some systems offline after potential security incident, second breach in two weeks",
+      "ar": "الخارجية الأميركية توقف بعض أنظمتها عن العمل بعد حادث أمني محتمل، في ثاني اختراق خلال أسبوعين",
+      "ur": "امریکی محکمہ خارجہ نے ممکنہ سکیورٹی واقعے کے بعد کچھ سسٹم آف لائن کر دیے، دو ہفتوں میں دوسرا واقعہ",
+      "sum": "The US State Department has taken some of its systems offline following a potential security incident, the second breach to hit the department in two weeks, Reuters reported.",
+      "sumAr": "أوقفت وزارة الخارجية الأميركية بعض أنظمتها عن العمل إثر حادث أمني محتمل، في ثاني اختراق يطال الوزارة خلال أسبوعين، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی محکمہ خارجہ نے ایک ممکنہ سکیورٹی واقعے کے بعد اپنے کچھ سسٹم آف لائن کر دیے ہیں، یہ دو ہفتوں میں وزارت کو پیش آنے والا دوسرا ایسا واقعہ ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "state-department-systems-offline",
+      "body": [
+        "The US State Department has taken some of its computer systems offline after detecting a potential security incident, pulling parts of its network out of service while officials work out whether any data was reached.",
+        "It is the second breach to hit the department in two weeks, a repeat that raises fresh questions about the security of systems that carry diplomatic communications and sensitive information from US missions around the world.",
+        "Taking systems offline is a standard containment step after a suspected intrusion, but it disrupts the daily work of diplomats and staff who rely on the networks for everything from visa processing to internal reporting.",
+        "Reuters reported that the department took some systems offline following the potential security incident, the second breach in a fortnight."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/state-department-systems-offline.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "02:22 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/",
+      "place": "Moscow, Russia",
+      "en": "Russia says holiday ceasefires with Ukraine will extend to Black Sea if Kyiv does not strike, Peskov says",
+      "ar": "روسيا تقول إن هدن الأعياد مع أوكرانيا ستمتد إلى البحر الأسود إذا لم تضرب كييف",
+      "ur": "روس کا کہنا ہے کہ یوکرین کے ساتھ تعطیلات کی جنگ بندی بحیرہ اسود تک پھیلے گی اگر کییف حملہ نہ کرے",
+      "sum": "Russia has said the holiday ceasefires agreed with Ukraine will extend to the Black Sea if Kyiv does not strike, Kremlin spokesman Dmitry Peskov said, Reuters reported.",
+      "sumAr": "قالت روسيا إن هدن الأعياد المتفق عليها مع أوكرانيا ستمتد إلى البحر الأسود إذا لم توجه كييف ضربات، بحسب ما قال المتحدث باسم الكرملين دميتري بيسكوف، وفق ما أفادت رويترز.",
+      "sumUr": "روس نے کہا ہے کہ یوکرین کے ساتھ طے پانے والی تعطیلات کی جنگ بندیاں بحیرہ اسود تک پھیل جائیں گی اگر کییف حملہ نہ کرے، کریملن کے ترجمان دمتری پیسکوف نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "russia-black-sea-ceasefire",
+      "body": [
+        "Russia has said that the holiday ceasefires agreed with Ukraine will extend to the Black Sea, provided Kyiv does not launch strikes during the pause, Kremlin spokesman Dmitry Peskov said.",
+        "The Black Sea is a vital corridor for Ukrainian grain exports and for shipping across the region, and fighting at sea and around the ports has repeatedly threatened vessels and coastal cities through the war.",
+        "Extending the truce to the sea would widen a pause that Ukrainian President Volodymyr Zelenskiy has described as a possible stepping stone toward a longer peace, though earlier short truces have often broken down amid mutual accusations of violations.",
+        "Reuters reported Peskov's remarks setting out the condition that the ceasefires will cover the Black Sea if Kyiv refrains from striking."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russia-black-sea-ceasefire.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "02:21 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/media-telecom/france-braces-potential-unrest-ahead-december-19-protests-2026-12-17/",
+      "place": "Paris, France",
+      "en": "France to deploy 70,000 security forces and ban city centre protests ahead of December 19 demonstrations",
+      "ar": "فرنسا تنشر 70 ألفا من قوات الأمن وتحظر الاحتجاجات في مراكز المدن قبل مظاهرات 19 ديسمبر",
+      "ur": "فرانس 19 دسمبر کے مظاہروں سے قبل 70 ہزار سکیورٹی اہلکار تعینات کرے گا، شہری مراکز میں احتجاج پر پابندی",
+      "sum": "France will deploy 70,000 security forces and ban protests in city centres as it braces for potential unrest ahead of demonstrations planned for December 19, Reuters reported.",
+      "sumAr": "ستنشر فرنسا 70 ألفا من قوات الأمن وستحظر الاحتجاجات في مراكز المدن استعدادا لاضطرابات محتملة قبل المظاهرات المقررة في 19 ديسمبر، وفق ما أفادت رويترز.",
+      "sumUr": "فرانس 19 دسمبر کو ہونے والے مظاہروں سے قبل ممکنہ بدامنی کی تیاری کے تحت 70 ہزار سکیورٹی اہلکار تعینات کرے گا اور شہری مراکز میں احتجاج پر پابندی لگائے گا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "france-deploys-70000-protests",
+      "body": [
+        "France will deploy 70,000 security forces across the country and ban protests in city centres as it prepares for the demonstrations planned for December 19 and the unrest officials fear could come with them.",
+        "The ban on gathering in city centres is meant to keep marchers away from shopping districts and government buildings at the height of the holiday season, when earlier waves of protest in France have at times turned into clashes and damage to property.",
+        "The scale of the deployment underlines how seriously the government is taking the day of action, with police and gendarmes set to guard transport hubs, public buildings and the routes the demonstrators are expected to take.",
+        "Reuters reported the planned deployment of 70,000 security personnel and the city centre protest bans ahead of the December 19 demonstrations."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/france-deploys-70000-protests.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "02:20 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/trump-fires-deputy-un-envoy-after-reports-friction-us-mission-2026-12-17/",
+      "place": "Washington, United States",
+      "en": "Trump fires deputy UN ambassador Tammy Bruce after reports of clashes with colleagues",
+      "ar": "ترامب يقيل نائبة السفيرة لدى الأمم المتحدة تامي بروس بعد تقارير عن خلافات مع زملائها",
+      "ur": "ٹرمپ نے اقوام متحدہ میں نائب سفیر ٹیمی بروس کو ساتھیوں سے اختلافات کی رپورٹس کے بعد برطرف کر دیا",
+      "sum": "President Donald Trump has fired Tammy Bruce, the deputy US ambassador to the United Nations, after reports of friction and clashes with colleagues at the US mission, Reuters reported.",
+      "sumAr": "أقال الرئيس دونالد ترامب تامي بروس من منصبها كنائبة للسفيرة الأميركية لدى الأمم المتحدة، بعد تقارير عن خلافات واحتكاكات مع زملائها في البعثة الأميركية، وفق ما أفادت رويترز.",
+      "sumUr": "صدر ڈونلڈ ٹرمپ نے اقوام متحدہ میں امریکہ کی نائب سفیر ٹیمی بروس کو امریکی مشن میں ساتھیوں کے ساتھ اختلافات اور کشیدگی کی رپورٹس کے بعد برطرف کر دیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "trump-fires-tammy-bruce",
+      "body": [
+        "President Donald Trump has fired Tammy Bruce from her post as deputy US ambassador to the United Nations, removing a senior member of his diplomatic team after reports of friction inside the mission.",
+        "Bruce, a former State Department spokeswoman, had faced reports of clashes with colleagues at the US mission to the UN, and her dismissal follows accounts of a working relationship that had badly broken down.",
+        "The deputy ambassador is the number two figure in the US mission in New York, working alongside the ambassador on Security Council business and the day to day diplomacy of the United States at the world body.",
+        "Reuters reported that Trump fired Bruce as deputy UN envoy after reports of friction at the US mission."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-fires-tammy-bruce.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
