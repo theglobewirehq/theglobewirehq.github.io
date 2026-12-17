@@ -1,8 +1,140 @@
 {
-  "edition": "Thursday 17 December 2026, 02:14 PKT",
-  "editionAr": "الخميس 17 ديسمبر 2026، 02:14 بتوقيت باكستان",
-  "editionUr": "جمعرات 17 دسمبر 2026، 02:14 PKT",
+  "edition": "Thursday 17 December 2026, 08:17 PKT",
+  "editionAr": "الخميس 17 ديسمبر 2026، 08:17 بتوقيت باكستان",
+  "editionUr": "جمعرات 17 دسمبر 2026، 08:17 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "08:17 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/",
+      "place": "Tokyo, Japan",
+      "en": "Asian stocks rise after Wall Street rally as dollar holds near 21-month high",
+      "ar": "الأسهم الآسيوية ترتفع والدولار قرب أعلى مستوى في 21 شهرا",
+      "ur": "ایشیائی اسٹاکس میں اضافہ، ڈالر 21 ماہ کی بلند ترین سطح کے قریب",
+      "sum": "Asian stocks rose on Thursday after a rally on Wall Street, with Taiwan shares jumping 3.2 percent, while the dollar held near a 21-month high ahead of interest rate decisions by the European Central Bank and the Bank of England, Reuters reported.",
+      "sumAr": "ارتفعت الأسهم الآسيوية يوم الخميس بعد صعود وول ستريت، إذ قفزت أسهم تايوان بنسبة 3.2 بالمئة، بينما استقر الدولار قرب أعلى مستوى له في 21 شهرا قبل قراري البنك المركزي الأوروبي وبنك إنجلترا بشأن أسعار الفائدة، وفق ما أفادت رويترز.",
+      "sumUr": "جمعرات کو وال اسٹریٹ میں تیزی کے بعد ایشیائی اسٹاکس میں اضافہ ہوا، تائیوان کے حصص 3.2 فیصد بڑھ گئے، جبکہ یورپی مرکزی بینک اور بینک آف انگلینڈ کے شرح سود کے فیصلوں سے قبل ڈالر 21 ماہ کی بلند ترین سطح کے قریب رہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "asian-stocks-rise-dollar-high",
+      "body": [
+        "Asian stocks rose on Thursday, taking their cue from a strong session on Wall Street, as investors moved back into shares after days of nerves over interest rates and technology valuations.",
+        "Taiwan led the region higher, with its benchmark index jumping 3.2 percent as chip and technology shares surged, while gains elsewhere in Asia were steadier as traders waited for central bank decisions in Europe.",
+        "The dollar held near a 21-month high against a basket of major currencies, keeping pressure on regional currencies and on borrowers with dollar debts, while the euro and sterling traded cautiously ahead of the policy announcements.",
+        "The European Central Bank and the Bank of England both decide on interest rates later on Thursday, and Reuters reported that markets are watching the two decisions closely for signals on how far borrowing costs will move in the year ahead."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/asian-stocks-rise-dollar-high.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Europe",
+      "time": "08:16 PKT",
+      "src": "Straits Times",
+      "srcUrl": "https://www.straitstimes.com/world/europe/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-european-central-bank",
+      "place": "Brussels, Belgium",
+      "en": "EU leaders appoint Pablo Hernandez de Cos as next ECB president",
+      "ar": "قادة الاتحاد الأوروبي يعينون بابلو هيرنانديز دي كوس رئيسا مقبلا للبنك المركزي الأوروبي",
+      "ur": "یورپی رہنماؤں نے پابلو ہرنینڈز ڈی کوس کو ای سی بی کا اگلا صدر مقرر کر دیا",
+      "sum": "European Union leaders have appointed Pablo Hernandez de Cos as the next president of the European Central Bank, to succeed Christine Lagarde on February 8 for an eight-year term, the Straits Times reported.",
+      "sumAr": "عين قادة الاتحاد الأوروبي بابلو هيرنانديز دي كوس رئيسا مقبلا للبنك المركزي الأوروبي ليخلف كريستين لاغارد في 8 فبراير لفترة ثماني سنوات، وفق ما أفادت صحيفة ستريتس تايمز.",
+      "sumUr": "یورپی یونین کے رہنماؤں نے پابلو ہرنینڈز ڈی کوس کو یورپی مرکزی بینک کا اگلا صدر مقرر کر دیا ہے، وہ 8 فروری کو کرسٹین لیگارڈ کی جگہ آٹھ سالہ مدت کے لیے عہدہ سنبھالیں گے، اسٹریٹس ٹائمز نے رپورٹ کیا۔",
+      "slug": "de-cos-next-ecb-president",
+      "body": [
+        "European Union leaders have appointed Pablo Hernandez de Cos as the next president of the European Central Bank, handing one of the most powerful jobs in global finance to the former governor of the Bank of Spain.",
+        "De Cos will succeed Christine Lagarde on February 8 and serve a single eight-year term, the length fixed for the post so that the central bank chief sits above the electoral cycles of the euro zone member states.",
+        "He takes over an institution that sets interest rates for the 20 countries that use the euro, at a moment when inflation, slow growth and pressure on public finances are pulling its decisions in different directions.",
+        "The Straits Times reported the appointment by EU leaders and the February 8 start date for the eight-year term of de Cos at the head of the ECB."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/de-cos-next-ecb-president.html"
+    },
+    {
+      "sec": "Technology",
+      "reg": "Americas",
+      "time": "08:15 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "place": "Washington, United States",
+      "en": "Google to pay $1 billion in FTC settlement over AI tools and children",
+      "ar": "غوغل تدفع مليار دولار لتسوية دعاوى أميركية بشأن الذكاء الاصطناعي والأطفال",
+      "ur": "گوگل اے آئی اور بچوں کے دعووں پر ایف ٹی سی تصفیے میں 1 ارب ڈالر ادا کرے گا",
+      "sum": "Google has agreed to pay $1 billion and let parents and schools switch off its AI mode and Gemini features to settle US Federal Trade Commission claims over its AI products and children, Reuters reported.",
+      "sumAr": "وافقت غوغل على دفع مليار دولار والسماح للأهالي والمدارس بإيقاف وضع الذكاء الاصطناعي وميزات جيميناي لتسوية دعاوى لجنة التجارة الفيدرالية الأميركية بشأن منتجاتها للذكاء الاصطناعي والأطفال، وفق ما أفادت رويترز.",
+      "sumUr": "گوگل نے 1 ارب ڈالر ادا کرنے اور والدین و اسکولوں کو اے آئی موڈ اور جیمینائی بند کرنے کی اجازت دینے پر اتفاق کیا ہے تاکہ اے آئی مصنوعات اور بچوں سے متعلق امریکی فیڈرل ٹریڈ کمیشن کے دعووں کا تصفیہ ہو سکے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "google-pay-1-billion-ftc-ai-children",
+      "body": [
+        "Google has agreed to pay $1 billion to settle claims by the US Federal Trade Commission over how its artificial intelligence products affect children, in one of the largest technology settlements of its kind.",
+        "Under the deal, parents and schools will be able to switch off Google's AI mode and its Gemini features, giving families and teachers a direct way to keep the tools away from children rather than relying on the company to police their use.",
+        "The FTC claims centred on concerns that AI chatbots and search features can expose children to unsuitable content and collect their data, an argument that has put the whole industry under closer scrutiny in Washington.",
+        "Reuters reported the $1 billion payment and the opt-out rights for parents and schools at the heart of the settlement with the FTC."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/google-pay-1-billion-ftc-ai-children.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "08:14 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/supreme-court-takes-up-justice-department-appeal-trump-loss-e-jean-carroll-2026-12-16/",
+      "place": "Washington, United States",
+      "en": "Supreme Court to hear Trump bid over $83.3 million Carroll defamation verdict",
+      "ar": "المحكمة العليا الأميركية تنظر طعن ترامب في حكم تعويض كارول البالغ 83.3 مليون دولار",
+      "ur": "سپریم کورٹ ٹرمپ کو 83.3 ملین ڈالر کے کیرول فیصلے سے بچانے کی درخواست سنے گی",
+      "sum": "The US Supreme Court has agreed to hear a Trump administration bid to shield President Donald Trump from the $83.3 million defamation verdict won by writer E. Jean Carroll, Reuters reported.",
+      "sumAr": "وافقت المحكمة العليا الأميركية على النظر في مسعى إدارة ترامب لحماية الرئيس دونالد ترامب من حكم تعويض التشهير البالغ 83.3 مليون دولار الذي فازت به الكاتبة إي جين كارول، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی سپریم کورٹ نے صدر ڈونلڈ ٹرمپ کو مصنفہ ای جین کیرول کے حق میں دیے گئے 83.3 ملین ڈالر کے ہتک عزت فیصلے سے بچانے کی ٹرمپ انتظامیہ کی کوشش کی سماعت پر اتفاق کر لیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "supreme-court-trump-carroll-verdict",
+      "body": [
+        "The US Supreme Court has agreed to hear a bid by the Trump administration to shield President Donald Trump from the $83.3 million defamation verdict won by the writer E. Jean Carroll.",
+        "The Justice Department has asked the justices to step in on Trump's behalf, arguing that the case against him should not have proceeded in the way it did and that the damages awarded by the jury cannot stand.",
+        "Carroll won the verdict after a jury found that Trump had defamed her when he denied her account of a sexual assault in the 1990s, an allegation he continues to reject, and the case has followed him through his return to the White House.",
+        "Reuters reported that the Supreme Court will hear the administration's appeal, setting up a closely watched test of how far presidential protection from civil lawsuits extends."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/supreme-court-trump-carroll-verdict.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "08:13 PKT",
+      "src": "Anadolu Agency",
+      "srcUrl": "https://www.aa.com.tr/en/middle-east/iran-threatens-offensive-operations-if-us-continues-naval-blockade/4161322",
+      "place": "Tehran, Iran",
+      "en": "Iran warns it may launch preemptive operations against US vessels enforcing blockade",
+      "ar": "إيران تحذر من عمليات استباقية ضد سفن أميركية تفرض حصارا بحريا",
+      "ur": "ایران کی بحری ناکہ بندی نافذ کرنے والے امریکی جہازوں کے خلاف پیشگی کارروائی کی وارننگ",
+      "sum": "Iran may carry out preemptive operations against US vessels enforcing a naval blockade in the near future, a senior Iranian military official has warned, Anadolu Agency reported.",
+      "sumAr": "قد تنفذ إيران عمليات استباقية ضد سفن أميركية تفرض حصارا بحريا في المستقبل القريب، بحسب ما حذر مسؤول عسكري إيراني رفيع، وفق ما أفادت وكالة الأناضول.",
+      "sumUr": "ایران مستقبل قریب میں بحری ناکہ بندی نافذ کرنے والے امریکی جہازوں کے خلاف پیشگی کارروائیاں کر سکتا ہے، ایک سینئر ایرانی فوجی اہلکار نے خبردار کیا ہے، انادولو ایجنسی نے رپورٹ کیا۔",
+      "slug": "iran-preemptive-us-vessels-blockade",
+      "body": [
+        "Iran may carry out preemptive operations against US vessels that are enforcing a naval blockade, a senior Iranian military official has warned, raising the prospect of a direct clash at sea in the near future.",
+        "The warning frames any Iranian move as a response to the blockade itself, which Tehran says unlawfully restricts its shipping and its ability to move oil and goods through regional waters.",
+        "US naval forces enforcing a blockade operate in crowded sea lanes shared with commercial tankers, so even a limited operation against them would carry a serious risk of escalation and of disruption to global energy supplies.",
+        "Anadolu Agency reported the senior official's warning that preemptive operations against the US vessels are possible if the blockade continues."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-preemptive-us-vessels-blockade.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "08:12 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/ukraines-zelenskiy-calls-efforts-support-holiday-ceasefires-step-peace-2026-12-16/",
+      "place": "Kyiv, Ukraine",
+      "en": "Zelenskiy says holiday ceasefires could be a stepping stone to lasting peace",
+      "ar": "زيلينسكي يقول إن هدن الأعياد قد تكون خطوة نحو سلام طويل الأمد",
+      "ur": "زیلنسکی کا کہنا ہے کہ تعطیلات کی جنگ بندیاں دیرپا امن کی جانب قدم ثابت ہو سکتی ہیں",
+      "sum": "Ukrainian President Volodymyr Zelenskiy has said agreed holiday ceasefires with Russia could be a stepping stone to long-term peace and urged partners to support the effort, Reuters reported.",
+      "sumAr": "قال الرئيس الأوكراني فولوديمير زيلينسكي إن هدن الأعياد المتفق عليها مع روسيا قد تكون خطوة نحو سلام طويل الأمد وحث الشركاء على دعم هذا الجهد، وفق ما أفادت رويترز.",
+      "sumUr": "یوکرین کے صدر ولادیمیر زیلنسکی نے کہا ہے کہ روس کے ساتھ طے پانے والی تعطیلات کی جنگ بندیاں دیرپا امن کی جانب قدم ثابت ہو سکتی ہیں اور انہوں نے شراکت داروں سے اس کوشش کی حمایت کی اپیل کی ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "zelenskiy-holiday-ceasefires-peace",
+      "body": [
+        "Ukrainian President Volodymyr Zelenskiy has said that the holiday ceasefires agreed with Russia could serve as a stepping stone toward a long-term peace, if both sides honour them and build on the pause.",
+        "Zelenskiy urged Ukraine's partners to support the ceasefires and the wider effort behind them, arguing that a truce that holds over the holiday period would prove that a longer halt to the fighting is possible.",
+        "Previous short truces in the war have often broken down within days amid mutual accusations of violations, which is why Kyiv and its backers are treating this round as a test of intent as much as a break in the fighting.",
+        "Reuters reported Zelenskiy's remarks linking the holiday ceasefires to a possible path toward long-term peace and his call for support from Ukraine's partners."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/zelenskiy-holiday-ceasefires-peace.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
