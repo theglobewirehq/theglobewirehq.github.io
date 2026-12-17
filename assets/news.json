@@ -1,8 +1,140 @@
 {
-  "edition": "Thursday 17 December 2026, 08:17 PKT",
-  "editionAr": "الخميس 17 ديسمبر 2026، 08:17 بتوقيت باكستان",
-  "editionUr": "جمعرات 17 دسمبر 2026، 08:17 PKT",
+  "edition": "Thursday 17 December 2026, 14:20 PKT",
+  "editionAr": "الخميس 17 ديسمبر 2026، 14:20 بتوقيت باكستان",
+  "editionUr": "جمعرات 17 دسمبر 2026، 14:20 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "14:20 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/trump-vetoes-legislation-requiring-release-epstein-files-2026-12-17/",
+      "place": "Washington, United States",
+      "en": "Trump vetoes bill requiring release of more Epstein files",
+      "ar": "ترامب يستخدم الفيتو ضد قانون إلزام نشر المزيد من ملفات إبستين",
+      "ur": "ٹرمپ نے ایپسٹین فائلوں کی مزید اشاعت کے قانون پر ویٹو کر دیا",
+      "sum": "President Donald Trump has vetoed legislation that would have required the Justice Department to release more records related to Jeffrey Epstein, the House press gallery said, Reuters reported.",
+      "sumAr": "استخدم الرئيس دونالد ترامب حق النقض ضد تشريع كان سيلزم وزارة العدل بنشر المزيد من السجلات المتعلقة بجيفري إبستين، بحسب ما ذكرت قاعة الصحافة في مجلس النواب، وفق ما أفادت رويترز.",
+      "sumUr": "صدر ڈونلڈ ٹرمپ نے اس قانون سازی پر ویٹو کر دیا ہے جس کے تحت محکمہ انصاف کو جیفری ایپسٹین سے متعلق مزید ریکارڈ جاری کرنا پڑتا، ایوان کی پریس گیلری نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "trump-vetoes-epstein-files-law",
+      "body": [
+        "President Donald Trump has vetoed legislation that would have required the Justice Department to release more records related to Jeffrey Epstein, blocking a measure that had drawn wide attention in Washington.",
+        "The bill would have compelled the department to hand over additional files on Epstein, the disgraced financier who died in jail in 2019 while awaiting trial on sex trafficking charges, a case that has fuelled years of public demands for full disclosure.",
+        "Word of the veto came from the House press gallery, which noted the president's action on the legislation, setting up a possible fight in Congress over whether lawmakers will try to override it.",
+        "Reuters reported the veto of the legislation requiring the release of the Epstein files, a move that keeps the remaining records out of public view for now."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-vetoes-epstein-files-law.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:19 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/",
+      "place": "Kathmandu, Nepal",
+      "en": "Nepal demands probe after four Nepali UN peacekeepers killed in Syria",
+      "ar": "نيبال تطالب بتحقيق بعد مقتل أربعة من جنودها لحفظ السلام في سوريا",
+      "ur": "نیپال کا شام میں اپنے چار امن فوجیوں کی ہلاکت پر تحقیقات کا مطالبہ",
+      "sum": "Nepal has demanded an investigation after four Nepali UN peacekeepers were killed and 11 injured when an Israeli shell hit a UN facility in southern Syria, Reuters reported.",
+      "sumAr": "طالبت نيبال بإجراء تحقيق بعد مقتل أربعة من جنودها في قوات حفظ السلام التابعة للأمم المتحدة وإصابة 11 آخرين عندما أصابت قذيفة إسرائيلية منشأة للأمم المتحدة في جنوب سوريا، وفق ما أفادت رويترز.",
+      "sumUr": "نیپال نے جنوبی شام میں اقوام متحدہ کی تنصیب کو اسرائیلی گولہ لگنے سے اپنے چار امن فوجیوں کی ہلاکت اور 11 کے زخمی ہونے کے بعد تحقیقات کا مطالبہ کیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "nepal-demands-probe-peacekeepers-syria",
+      "body": [
+        "Nepal has demanded an investigation after four Nepali peacekeepers serving with the United Nations were killed and 11 others injured when an Israeli shell hit a UN facility in southern Syria.",
+        "The dead and wounded were part of the Nepali contingent deployed with the UN mission in the area, and the strike on the facility has drawn a sharp response from Kathmandu, which contributes troops to several UN peacekeeping operations around the world.",
+        "Nepal called for a full inquiry into how the shell came to strike a UN position, and for those responsible to be held to account, while arrangements were under way to treat the injured and to return the bodies of the dead.",
+        "Reuters reported Nepal's demand for an investigation into the deadly strike on the UN facility in southern Syria."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nepal-demands-probe-peacekeepers-syria.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "14:18 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
+      "place": "Zaporizhzhia, Ukraine",
+      "en": "Russian strikes on Zaporizhzhia kill one, injure more than 20 including two children",
+      "ar": "ضربات روسية على زابوريجيا تقتل شخصا وتصيب أكثر من 20 بينهم طفلان",
+      "ur": "زاپوریژیا پر روسی حملوں میں ایک شخص ہلاک، دو بچوں سمیت 20 سے زائد زخمی",
+      "sum": "Russian strikes on Zaporizhzhia have killed one person and injured more than 20 others, including two children, Ukraine's regional governor said, Reuters reported.",
+      "sumAr": "قتلت ضربات روسية على زابوريجيا شخصا واحدا وأصابت أكثر من 20 آخرين، بينهم طفلان، بحسب ما قال حاكم المنطقة الأوكراني، وفق ما أفادت رويترز.",
+      "sumUr": "زاپوریژیا پر روسی حملوں میں ایک شخص ہلاک اور دو بچوں سمیت 20 سے زائد افراد زخمی ہو گئے، یوکرین کے علاقائی گورنر نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "russian-strikes-zaporizhzhia-20-injured",
+      "body": [
+        "Russian strikes on the southeastern Ukrainian city of Zaporizhzhia have killed one person and injured more than 20 others, including two children, the regional governor said.",
+        "The strikes battered the city as rescue workers moved through damaged areas looking for survivors and helping the wounded, with the injured taken to hospital for treatment.",
+        "Zaporizhzhia, which sits close to the front line, has faced repeated Russian attacks through the war, and local officials say residential areas are frequently among the places hit.",
+        "Reuters reported the casualty figures given by the regional governor after the latest strikes on the city."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russian-strikes-zaporizhzhia-20-injured.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:17 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/china-complains-japan-over-taiwan-economic-agreement-2026-12-17/",
+      "place": "Beijing, China",
+      "en": "China protests to Japan over economic pact with Taiwan",
+      "ar": "الصين تحتج لدى اليابان على اتفاق اقتصادي مع تايوان",
+      "ur": "چین کا جاپان کے تائیوان سے اقتصادی معاہدے پر احتجاج",
+      "sum": "China has made solemn representations to Japan over its economic pact with Taiwan, urging Tokyo to stick to the one-China principle, Reuters reported.",
+      "sumAr": "قدمت الصين احتجاجات رسمية شديدة إلى اليابان بشأن اتفاق اقتصادي أبرمته مع تايوان، وحثت طوكيو على الالتزام بمبدأ الصين الواحدة، وفق ما أفادت رويترز.",
+      "sumUr": "چین نے جاپان کے تائیوان سے اقتصادی معاہدے پر جاپان سے شدید احتجاج کیا ہے اور ٹوکیو پر ون چائنا اصول پر قائم رہنے پر زور دیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "china-protests-japan-taiwan-pact",
+      "body": [
+        "China has made solemn representations to Japan over an economic agreement Japan reached with Taiwan, pressing Tokyo to stick to the one-China principle.",
+        "Beijing regards Taiwan as part of its territory and objects to official dealings between the island and other governments, and it made clear that it sees the pact as a step that cuts across that position.",
+        "In its representations, China urged Japan to honour the one-China principle, under which countries maintain formal ties with Beijing rather than Taipei, and warned against sending what it called the wrong signals on Taiwan.",
+        "Reuters reported China's complaint to Japan over the Taiwan economic agreement."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-protests-japan-taiwan-pact.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:16 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/south-korean-president-lees-approval-rating-falls-below-30-three-polls-2026-12-17/",
+      "place": "Seoul, South Korea",
+      "en": "South Korea President Lee approval falls below 30 percent in three polls",
+      "ar": "شعبية الرئيس الكوري الجنوبي لي تنخفض إلى ما دون 30 بالمئة في ثلاثة استطلاعات",
+      "ur": "جنوبی کوریا کے صدر لی کی مقبولیت تین سروے میں 30 فیصد سے نیچے گر گئی",
+      "sum": "South Korean President Lee Jae Myung's approval rating has fallen below 30 percent in three opinion polls released over two days, Reuters reported.",
+      "sumAr": "انخفضت نسبة تأييد الرئيس الكوري الجنوبي لي جاي ميونغ إلى ما دون 30 بالمئة في ثلاثة استطلاعات رأي نشرت خلال يومين، وفق ما أفادت رويترز.",
+      "sumUr": "جنوبی کوریا کے صدر لی جے میونگ کی مقبولیت دو دنوں میں جاری ہونے والے تین سروے میں 30 فیصد سے نیچے گر گئی ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "lee-approval-below-30-polls",
+      "body": [
+        "South Korean President Lee Jae Myung has seen his approval rating fall below 30 percent in three separate opinion polls released over two days, a sharp slide for the leader.",
+        "The three surveys, published within a short span, each put support for Lee under the 30 percent mark, pointing to broad public unease rather than the result of a single polling house.",
+        "Approval below that level adds pressure on a president's party and government, making it harder to push legislation through and easier for opponents to challenge the direction of the administration.",
+        "Reuters reported the three polls showing Lee's approval rating dropping below 30 percent."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/lee-approval-below-30-polls.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:15 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/north-koreas-kim-pushes-expand-weapons-production-during-factory-visit-kcna-says-2026-12-17/",
+      "place": "Pyongyang, North Korea",
+      "en": "Kim Jong Un calls for steady expansion of key weapons production",
+      "ar": "كيم جونغ أون يدعو إلى توسيع مطرد لإنتاج الأسلحة الرئيسية",
+      "ur": "کم جونگ ان کا اہم ہتھیاروں کی پیداوار میں مسلسل توسیع پر زور",
+      "sum": "North Korean leader Kim Jong Un has inspected a munitions factory and called for the steady expansion of key weapons production, KCNA said, Reuters reported.",
+      "sumAr": "تفقد الزعيم الكوري الشمالي كيم جونغ أون مصنعا للذخائر ودعا إلى توسيع مطرد في إنتاج الأسلحة الرئيسية، بحسب ما ذكرت وكالة الأنباء المركزية الكورية، وفق ما أفادت رويترز.",
+      "sumUr": "شمالی کوریا کے رہنما کم جونگ ان نے اسلحہ سازی کے ایک کارخانے کا معائنہ کیا اور اہم ہتھیاروں کی پیداوار میں مسلسل توسیع کا مطالبہ کیا، کے سی این اے نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "kim-expands-weapons-production",
+      "body": [
+        "North Korean leader Kim Jong Un has inspected a munitions factory and called for the steady expansion of production of key weapons, state media KCNA reported.",
+        "During the visit, Kim reviewed the factory's output and stressed that building up the country's weapons production on a continuing basis was central to strengthening its armed forces.",
+        "The inspection is the latest in a series of visits by Kim to defence industry sites, through which Pyongyang has signalled that expanding its arsenal remains a top priority.",
+        "Reuters reported the KCNA account of Kim's factory visit and his call to expand key weapons production."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/kim-expands-weapons-production.html"
+    },
     {
       "sec": "Business",
       "reg": "Asia",
