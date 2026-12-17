@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/asian-stocks-rise-dollar-high.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:17:00+05:00</news:publication_date>
+      <news:title>Asian stocks rise after Wall Street rally as dollar holds near 21-month high</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/de-cos-next-ecb-president.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:16:00+05:00</news:publication_date>
+      <news:title>EU leaders appoint Pablo Hernandez de Cos as next ECB president</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/google-pay-1-billion-ftc-ai-children.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:15:00+05:00</news:publication_date>
+      <news:title>Google to pay $1 billion in FTC settlement over AI tools and children</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/supreme-court-trump-carroll-verdict.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:14:00+05:00</news:publication_date>
+      <news:title>Supreme Court to hear Trump bid over $83.3 million Carroll defamation verdict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-preemptive-us-vessels-blockade.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:13:00+05:00</news:publication_date>
+      <news:title>Iran warns it may launch preemptive operations against US vessels enforcing blockade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zelenskiy-holiday-ceasefires-peace.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:12:00+05:00</news:publication_date>
+      <news:title>Zelenskiy says holiday ceasefires could be a stepping stone to lasting peace</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/hormuz-four-tankers-fire-new-phase.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
