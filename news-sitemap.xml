@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/senate-override-trump-epstein-veto.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:25:00+05:00</news:publication_date>
+      <news:title>Senate on track to override Trump veto of Epstein files bill after House votes to overturn it</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-fines-tiktok-addictive-design.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:24:00+05:00</news:publication_date>
+      <news:title>EU fines TikTok a record 1.91 billion euros over addictive design, orders endless scrolling disabled for minors at night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/state-department-systems-offline.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:23:00+05:00</news:publication_date>
+      <news:title>US State Department takes some systems offline after potential security incident, second breach in two weeks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-black-sea-ceasefire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:22:00+05:00</news:publication_date>
+      <news:title>Russia says holiday ceasefires with Ukraine will extend to Black Sea if Kyiv does not strike, Peskov says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/france-deploys-70000-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:21:00+05:00</news:publication_date>
+      <news:title>France to deploy 70,000 security forces and ban city centre protests ahead of December 19 demonstrations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-fires-tammy-bruce.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T02:20:00+05:00</news:publication_date>
+      <news:title>Trump fires deputy UN ambassador Tammy Bruce after reports of clashes with colleagues</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-hits-eight-oil-tankers.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
