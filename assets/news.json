@@ -1,8 +1,140 @@
 {
-  "edition": "Friday 18 December 2026, 08:28 PKT",
-  "editionAr": "الجمعة 18 ديسمبر 2026، 08:28 بتوقيت باكستان",
-  "editionUr": "جمعہ 18 دسمبر 2026، 08:28 PKT",
+  "edition": "Friday 18 December 2026, 14:30 PKT",
+  "editionAr": "الجمعة 18 ديسمبر 2026، 14:30 بتوقيت باكستان",
+  "editionUr": "جمعہ 18 دسمبر 2026، 14:30 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "14:30 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
+      "place": "Crimea",
+      "en": "Ukraine attacks bridge linking Russia to Crimea, suspending traffic, Moscow installed governor says",
+      "ar": "أوكرانيا تهاجم جسر القرم وتوقف حركة المرور والحاكم المعين من موسكو يقول إن الأضرار غير واضحة",
+      "ur": "یوکرین کا کریمیا پل پر حملہ، ٹریفک معطل، ماسکو کے مقرر کردہ گورنر کے مطابق نقصان واضح نہیں",
+      "sum": "Ukraine has attacked the bridge linking Russia to Crimea, suspending traffic across the crossing, the Moscow installed governor of Crimea said, adding that the extent of the damage was not yet clear, Reuters reported.",
+      "sumAr": "هاجمت أوكرانيا الجسر الذي يربط روسيا بشبه جزيرة القرم، ما أدى إلى تعليق حركة المرور عبره، بحسب ما قال الحاكم الذي عينته موسكو في القرم، مضيفا أن حجم الأضرار لم يتضح بعد، وفق ما أفادت رويترز.",
+      "sumUr": "یوکرین نے روس کو کریمیا سے جوڑنے والے پل پر حملہ کیا ہے جس سے پل پر ٹریفک معطل ہو گئی ہے، کریمیا کے ماسکو کے مقرر کردہ گورنر نے کہا اور مزید کہا کہ نقصان کی حد ابھی واضح نہیں ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "ukraine-attacks-crimean-bridge",
+      "body": [
+        "Ukraine attacked the bridge that links Russia to Crimea on Friday, forcing traffic across the strategic crossing to be suspended, the Moscow installed governor of the peninsula said.",
+        "The governor said the extent of the damage was still unclear as officials assessed the crossing, which carries both road and rail traffic between the Russian mainland and Crimea, the peninsula Russia seized from Ukraine in 2014.",
+        "The Crimean Bridge, also known as the Kerch Bridge, is a vital supply route for Russian forces in occupied parts of southern Ukraine and a prized symbol of Moscow's control over the peninsula, and it has been targeted by Ukrainian attacks several times since the full scale invasion began in 2022.",
+        "Reuters reported the governor's account of the attack and the suspension of traffic, noting that the scale of the damage to the bridge had yet to become clear."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-attacks-crimean-bridge.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "14:29 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/europe/ukrainian-attacks-kill-four-russian-controlled-luhansk-zaporizhzhia-regions-2026-12-18/",
+      "place": "Luhansk, Ukraine",
+      "en": "Ukrainian attacks kill four and injure 11 in Russian controlled Luhansk and Zaporizhzhia regions",
+      "ar": "هجمات أوكرانية تقتل أربعة وتصيب 11 في منطقتي لوغانسك وزابوريجيا الخاضعتين لسيطرة روسيا",
+      "ur": "روسی کنٹرول والے لوہانسک اور زاپوریژیا علاقوں پر یوکرینی حملوں میں چار ہلاک، 11 زخمی",
+      "sum": "Four people have been killed and 11 injured in Ukrainian attacks on the Russian controlled Luhansk and Zaporizhzhia regions, Reuters reported.",
+      "sumAr": "قتل أربعة أشخاص وأصيب 11 آخرون في هجمات أوكرانية على منطقتي لوغانسك وزابوريجيا الخاضعتين للسيطرة الروسية، وفق ما أفادت رويترز.",
+      "sumUr": "روس کے زیر کنٹرول لوہانسک اور زاپوریژیا علاقوں پر یوکرینی حملوں میں چار افراد ہلاک اور 11 زخمی ہو گئے ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "ukrainian-attacks-luhansk-zaporizhzhia-four",
+      "body": [
+        "Ukrainian attacks on the Russian controlled parts of the Luhansk and Zaporizhzhia regions have killed four people and injured 11 others, officials in the occupied territories said.",
+        "The strikes hit areas that Russia has held since its full scale invasion of Ukraine in 2022, in two of the four Ukrainian regions Moscow claims to have annexed, and the wounded were taken for treatment after the attacks.",
+        "Luhansk in the east and Zaporizhzhia in the south both sit along an active front line, and settlements behind Russian lines have repeatedly come under Ukrainian fire as Kyiv targets supply routes, depots and positions deep in occupied territory.",
+        "Reuters reported the toll of four dead and 11 injured from the attacks on the Russian controlled regions."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukrainian-attacks-luhansk-zaporizhzhia-four.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "14:28 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/",
+      "place": "New Delhi, India",
+      "en": "Canada agrees to invest 250 billion dollars in India over 15 years as trade deal advances, Indian minister says",
+      "ar": "كندا توافق على استثمار 250 مليار دولار في الهند على مدى 15 عاما مع تقدم اتفاق تجاري",
+      "ur": "کینیڈا 15 سال میں بھارت میں 250 ارب ڈالر سرمایہ کاری پر متفق، تجارتی معاہدہ آگے بڑھ رہا ہے",
+      "sum": "Canada has agreed to commit 250 billion dollars in foreign direct investment in India over the next 15 years as the two countries work on a trade deal, India's trade minister said, Reuters reported.",
+      "sumAr": "وافقت كندا على الالتزام باستثمارات أجنبية مباشرة بقيمة 250 مليار دولار في الهند على مدى السنوات الخمس عشرة المقبلة، مع عمل البلدين على اتفاق تجاري، بحسب ما قال وزير التجارة الهندي، وفق ما أفادت رويترز.",
+      "sumUr": "کینیڈا نے اگلے 15 سالوں میں بھارت میں 250 ارب ڈالر کی براہ راست غیر ملکی سرمایہ کاری کا عہد کیا ہے جبکہ دونوں ممالک تجارتی معاہدے پر کام کر رہے ہیں، بھارت کے وزیر تجارت نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "canada-invest-250-billion-india",
+      "body": [
+        "Canada has agreed to commit 250 billion dollars of foreign direct investment in India over the next 15 years, India's trade minister said, as the two countries push ahead with work on a trade deal.",
+        "The commitment, spread over a decade and a half, would make Canada one of the larger sources of long term investment into India, flowing into an economy that has been courting foreign capital for manufacturing, infrastructure and clean energy.",
+        "The announcement follows a reset in relations between Ottawa and New Delhi and renewed negotiations on a trade agreement, with both sides looking to deepen economic ties and diversify their markets.",
+        "Reuters reported the minister's remarks setting out the 250 billion dollar investment commitment tied to the trade deal effort."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/canada-invest-250-billion-india.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "14:27 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/",
+      "place": "Lampedusa, Italy",
+      "en": "Four migrants die and 32 are rescued in shipwreck off Italy's Lampedusa, ANSA says",
+      "ar": "وفاة أربعة مهاجرين وإنقاذ 32 في غرق قارب قبالة لامبيدوزا الإيطالية",
+      "ur": "اٹلی کے لامپیدوسا کے قریب کشتی ڈوبنے سے چار تارکین وطن ہلاک، 32 بچا لیے گئے",
+      "sum": "Four migrants have died and 32 others were rescued after a shipwreck off the Italian island of Lampedusa, the ANSA news agency said, Reuters reported.",
+      "sumAr": "توفي أربعة مهاجرين وأنقذ 32 آخرون بعد غرق قارب قبالة جزيرة لامبيدوزا الإيطالية، بحسب ما ذكرت وكالة أنسا للأنباء، وفق ما أفادت رويترز.",
+      "sumUr": "اطالوی جزیرے لامپیدوسا کے قریب کشتی ڈوبنے سے چار تارکین وطن ہلاک ہو گئے اور 32 دیگر کو بچا لیا گیا، انسا نیوز ایجنسی نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "lampedusa-shipwreck-four-dead",
+      "body": [
+        "Four migrants have died and 32 others were rescued after their boat was wrecked off the Italian island of Lampedusa, the ANSA news agency reported.",
+        "The survivors were brought to safety after the vessel got into trouble near the island, which sits closer to North Africa than to mainland Italy and is often the first landfall for boats making the central Mediterranean crossing.",
+        "The route from North Africa to Lampedusa remains one of the deadliest migration paths in the world, with overcrowded and unseaworthy boats regularly capsizing or sinking before rescuers can reach them.",
+        "Reuters reported, citing ANSA, that four people died in the shipwreck and 32 survivors were rescued off Lampedusa."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/lampedusa-shipwreck-four-dead.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "14:26 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+      "place": "Tokyo, Japan",
+      "en": "Bank of Japan raises policy rate to 1.5 percent, a 31 year high, in 7-2 vote",
+      "ar": "بنك اليابان يرفع سعر الفائدة إلى 1.5 بالمئة، الأعلى منذ 31 عاما، بتصويت 7 مقابل 2",
+      "ur": "بینک آف جاپان نے شرح سود بڑھا کر 1.5 فیصد کر دی، 31 سال کی بلند ترین سطح، 7-2 ووٹ سے فیصلہ",
+      "sum": "The Bank of Japan has raised its policy rate by 25 basis points to 1.5 percent, the highest level in 31 years, in a 7-2 vote by its board, Reuters reported.",
+      "sumAr": "رفع بنك اليابان سعر الفائدة الأساسي بمقدار 25 نقطة أساس إلى 1.5 بالمئة، وهو أعلى مستوى منذ 31 عاما، بتصويت مجلسه بأغلبية 7 مقابل 2، وفق ما أفادت رويترز.",
+      "sumUr": "بینک آف جاپان نے پالیسی ریٹ میں 25 بنیادی پوائنٹس کا اضافہ کر کے اسے 1.5 فیصد کر دیا ہے، جو 31 سال کی بلند ترین سطح ہے، یہ فیصلہ بورڈ کے 7-2 ووٹ سے ہوا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "bank-of-japan-raises-1-5",
+      "body": [
+        "The Bank of Japan has raised its policy interest rate by 25 basis points to 1.5 percent, taking borrowing costs to their highest level in 31 years as the central bank continues its long move away from decades of ultra loose policy.",
+        "The decision was taken by a 7-2 vote of the bank's policy board, with two members dissenting, a split that shows the debate inside the bank over how fast to tighten while the economy and markets adjust to higher rates.",
+        "Markets reacted quickly to the decision, with the yen paring an earlier advance and Nikkei futures extending their gains slightly as investors weighed what the new rate path means for Japanese assets.",
+        "Reuters reported the quarter point rise to 1.5 percent, the 31 year high and the 7-2 board vote behind it."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bank-of-japan-raises-1-5.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "14:25 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5256900",
+      "place": "Tehran, Iran",
+      "en": "Iran will not back down from a dignified agreement with US that guarantees its interests and prevents war, Araghchi says",
+      "ar": "عراقجي يقول إن إيران لن تتراجع عن اتفاق مشرف مع أميركا يضمن مصالحها ويمنع الحرب",
+      "ur": "ایران امریکہ سے باوقار معاہدے سے پیچھے نہیں ہٹے گا جو اس کے مفادات کی ضمانت دے اور جنگ روکے، عراقچی",
+      "sum": "Iran will not back down from reaching a dignified agreement with the United States that guarantees its national interests and prevents war, Foreign Minister Abbas Araghchi has said, Al Jazeera reported.",
+      "sumAr": "قال وزير الخارجية عباس عراقجي إن إيران لن تتراجع عن التوصل إلى اتفاق مشرف مع الولايات المتحدة يضمن مصالحها الوطنية ويمنع الحرب، وفق ما أفادت الجزيرة.",
+      "sumUr": "ایران کے وزیر خارجہ عباس عراقچی نے کہا ہے کہ ایران امریکہ کے ساتھ ایک باوقار معاہدے سے پیچھے نہیں ہٹے گا جو اس کے قومی مفادات کی ضمانت دے اور جنگ کو روکے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "araghchi-dignified-agreement-us",
+      "body": [
+        "Iran will not back down from its pursuit of a dignified agreement with the United States, Foreign Minister Abbas Araghchi has said, setting out Tehran's terms as an arrangement that guarantees Iran's national interests and prevents a return to war.",
+        "Araghchi's remarks frame any deal with Washington as one that must respect Iran's position rather than impose terms on it, language Tehran has used throughout the confrontation that has gripped the region since the war began.",
+        "The comments come as shipping in and around the Strait of Hormuz faces its heaviest attacks of the conflict, raising the stakes for any diplomatic track that could pull the two sides back from further escalation.",
+        "Al Jazeera reported Araghchi's statement that Iran would not retreat from a dignified agreement guaranteeing its interests and preventing war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/araghchi-dignified-agreement-us.html"
+    },
     {
       "sec": "World",
       "reg": "Americas",
