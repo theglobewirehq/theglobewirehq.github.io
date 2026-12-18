@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-party-plenary-kim.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:08:00+05:00</news:publication_date>
+      <news:title>North Korea convenes ruling party plenary chaired by Kim Jong Un to review 2026 policies and set 2027 priorities, including strengthening nuclear forces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-seizes-500-weapons.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:07:00+05:00</news:publication_date>
+      <news:title>Iran says it seized 500 weapons in a month and accuses the US of arming dissidents inside the country</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sudan-world-cup-2030-berth.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:06:00+05:00</news:publication_date>
+      <news:title>Sudan asks FIFA for automatic 2030 World Cup place on humanitarian grounds amid civil war</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-al-mawasi-drone-attack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:05:00+05:00</news:publication_date>
+      <news:title>Israeli drone attack kills at least one person in Al-Mawasi, northwest of Khan Younis in Gaza</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/india-us-submarine-rescue-pact.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
