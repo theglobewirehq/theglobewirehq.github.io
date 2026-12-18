@@ -1,8 +1,52 @@
 {
-  "edition": "Saturday 19 December 2026, 03:08 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 03:08 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 03:08 PKT",
+  "edition": "Saturday 19 December 2026, 03:42 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 03:42 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 03:42 PKT",
   "stories": [
+    {
+      "sec": "Health",
+      "reg": "Americas",
+      "time": "03:42 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-22-measles-deaths-2026-2026-12-18/",
+      "place": "Atlanta, United States",
+      "en": "US measles deaths rise to 22 in 2026 as confirmed cases reach 9,210 across 47 jurisdictions, CDC says",
+      "ar": "ارتفاع وفيات الحصبة في الولايات المتحدة إلى 22 في عام 2026، مع تسجيل 9210 إصابات مؤكدة في 47 ولاية قضائية حتى 17 ديسمبر، وفقا لمراكز السيطرة على الأمراض والوقاية منها",
+      "ur": "امریکا میں خسرہ سے اموات 2026 میں 22 ہو گئیں، 47 علاقوں میں 9,210 تصدیق شدہ کیسز، سی ڈی سی",
+      "sum": "Measles deaths in the United States have risen to 22 in 2026, with 9,210 confirmed cases recorded across 47 jurisdictions as of December 17, the Centers for Disease Control and Prevention said, Reuters reported.",
+      "sumAr": "ارتفعت وفيات الحصبة في الولايات المتحدة إلى 22 حالة في عام 2026، مع تسجيل 9210 إصابات مؤكدة في 47 ولاية قضائية حتى 17 ديسمبر، وفقا لمراكز السيطرة على الأمراض والوقاية منها، حسبما أفادت رويترز.",
+      "sumUr": "امریکا میں خسرہ سے اموات 2026 میں بڑھ کر 22 ہو گئی ہیں، جبکہ 17 دسمبر تک 47 علاقوں میں 9,210 تصدیق شدہ کیسز سامنے آئے ہیں، بیماریوں کے کنٹرول اور روک تھام کے مراکز نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "us-measles-deaths-22-2026",
+      "body": [
+        "The United States has recorded 22 measles deaths in 2026, the Centers for Disease Control and Prevention has said, as the country works through one of its most serious years for the disease in decades.",
+        "The agency counted 9,210 confirmed cases across 47 jurisdictions as of December 17, a scale of spread that has kept health officials warning about gaps in vaccination coverage, particularly among children in communities where immunisation rates have slipped.",
+        "Measles was declared eliminated in the United States in 2000, but falling vaccination rates in some areas have allowed the virus to regain a foothold, with outbreaks spreading quickly where coverage drops below the level needed to protect a population.",
+        "Health officials say the measles, mumps and rubella vaccine remains highly effective and continue to urge parents to make sure their children are fully vaccinated. Reuters reported the CDC figures for deaths and confirmed cases in 2026."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-measles-deaths-22-2026.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Australia",
+      "time": "03:41 PKT",
+      "src": "The Pasifika",
+      "srcUrl": "https://www.thepasifika.com/oceania-today-19-december-2026/",
+      "place": "Port Moresby, Papua New Guinea",
+      "en": "ExxonMobil, TotalEnergies and Santos commit $14 billion to Papua LNG in Papua New Guinea, taking final investment decision after more than a decade",
+      "ar": "إكسون موبيل وتوتال إنرجيز وسانتوس تلتزم بـ14 مليار دولار لمشروع بابوا للغاز الطبيعي المسال في بابوا غينيا الجديدة، مع اتخاذ قرار الاستثمار النهائي بعد أكثر من عقد",
+      "ur": "ایگزون موبل، ٹوٹل انرجیز اور سینٹوس نے پاپوا نیو گنی میں پاپوا ایل این جی کے لیے 14 ارب ڈالر کی سرمایہ کاری کا عزم کیا، ایک دہائی سے زائد عرصے کے بعد حتمی سرمایہ کاری کا فیصلہ",
+      "sum": "ExxonMobil, TotalEnergies and Santos have committed US$14 billion to the Papua LNG project in Papua New Guinea, taking a final investment decision on the liquefied natural gas development after more than a decade of planning, The Pasifika reported.",
+      "sumAr": "التزمت شركات إكسون موبيل وتوتال إنرجيز وسانتوس بمبلغ 14 مليار دولار لمشروع بابوا للغاز الطبيعي المسال في بابوا غينيا الجديدة، مع اتخاذ قرار الاستثمار النهائي للمشروع بعد أكثر من عقد من التخطيط، وفق ما أفاد موقع ذا باسيفيكا.",
+      "sumUr": "ایگزون موبل، ٹوٹل انرجیز اور سینٹوس نے پاپوا نیو گنی میں پاپوا ایل این جی منصوبے کے لیے 14 ارب امریکی ڈالر کی سرمایہ کاری کا عزم کیا ہے اور ایک دہائی سے زائد کی منصوبہ بندی کے بعد منصوبے کا حتمی سرمایہ کاری فیصلہ کر لیا ہے، دی پاسیفیکا نے رپورٹ کیا۔",
+      "slug": "papua-lng-14-billion-commitment",
+      "body": [
+        "ExxonMobil, TotalEnergies and Santos have committed US$14 billion to Papua LNG, taking the final investment decision that moves the liquefied natural gas project in Papua New Guinea into development after more than a decade of planning.",
+        "The decision is one of the largest energy investments in the Pacific nation's history and is expected to bring construction jobs, government revenue and export earnings to a country where gas exports already play a central role in the economy.",
+        "Papua LNG has been under discussion for years, delayed by negotiations over fiscal terms, landowner agreements and the financing needed to build gas processing and export facilities in a remote part of the country.",
+        "The partners will now move ahead with building the project, which is designed to produce liquefied natural gas for export to Asian markets. The Pasifika reported the US$14 billion commitment and the final investment decision."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/papua-lng-14-billion-commitment.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
@@ -233,15 +277,16 @@
       "en": "Houthis attack power plant in Saudi city of Jazan, coalition says, with no damage and no casualties",
       "ar": "التحالف بقيادة السعودية يقول إن الحوثيين هاجموا محطة كهرباء في جازان دون أضرار أو إصابات",
       "ur": "سعودی قیادت والے اتحاد کا کہنا ہے حوثیوں نے جازان کے پاور پلانٹ پر حملہ کیا، کوئی نقصان اور کوئی جانی نقصان نہیں ہوا",
-      "sum": "The Saudi-led coalition has said Yemen's Houthis attacked a power plant in the southern Saudi city of Jazan, and that the attack caused no damage and no casualties, Al Jazeera reported.",
-      "sumAr": "قال التحالف الذي تقوده السعودية إن حوثيي اليمن هاجموا محطة لتوليد الكهرباء في مدينة جازان جنوب السعودية، وإن الهجوم لم يسفر عن أي أضرار أو إصابات، وفق ما أفادت الجزيرة.",
-      "sumUr": "سعودی قیادت والے اتحاد نے کہا ہے کہ یمن کے حوثیوں نے جنوبی سعودی شہر جازان میں ایک پاور پلانٹ پر حملہ کیا، اور اس حملے میں کوئی نقصان اور کوئی جانی نقصان نہیں ہوا، الجزیرہ نے رپورٹ کیا۔",
+      "sum": "The Saudi-led coalition has said Yemen's Houthis attacked a power plant in the southern Saudi city of Jazan, and that the attack caused no damage and no casualties, Al Jazeera reported. Saudi Civil Defence later lifted the emergency alert in the Jazan region, saying the danger had passed about an hour after it was issued, Gulf News reported.",
+      "sumAr": "قال التحالف الذي تقوده السعودية إن حوثيي اليمن هاجموا محطة لتوليد الكهرباء في مدينة جازان جنوب السعودية، وإن الهجوم لم يسفر عن أي أضرار أو إصابات، وفق ما أفادت الجزيرة. ورفع الدفاع المدني السعودي لاحقا حالة الطوارئ في منطقة جازان، قائلا إن الخطر قد زال بعد نحو ساعة من إصدار التنبيه، وفق ما أفادت غلف نيوز.",
+      "sumUr": "سعودی قیادت والے اتحاد نے کہا ہے کہ یمن کے حوثیوں نے جنوبی سعودی شہر جازان میں ایک پاور پلانٹ پر حملہ کیا، اور اس حملے میں کوئی نقصان اور کوئی جانی نقصان نہیں ہوا، الجزیرہ نے رپورٹ کیا۔ سعودی سول ڈیفنس نے بعد میں جازان کے علاقے میں ہنگامی الرٹ ختم کر دیا اور کہا کہ الرٹ جاری ہونے کے تقریبا ایک گھنٹے بعد خطرہ ٹل گیا ہے، گلف نیوز نے رپورٹ کیا۔",
       "slug": "houthis-attack-jazan-power-plant",
       "body": [
         "The Saudi-led coalition fighting in Yemen has said that the Houthi movement attacked a power plant in Jazan, the city in the south of Saudi Arabia close to the Yemeni border.",
         "The coalition said the attack caused no damage to the plant and no casualties, a limited outcome for a strike on energy infrastructure in a region where such facilities have repeatedly been targeted during the long war in Yemen.",
         "Jazan sits near the frontier and has faced missile and drone attacks before, as the Houthis have used strikes on Saudi territory to press their campaign and to answer coalition operations inside Yemen.",
-        "The claim came as the conflict widened across the region, with attacks reported on shipping and energy sites on several fronts at the same time. Al Jazeera reported the coalition's statement on the Jazan attack in its live coverage of the war."
+        "The claim came as the conflict widened across the region, with attacks reported on shipping and energy sites on several fronts at the same time. Al Jazeera reported the coalition's statement on the Jazan attack in its live coverage of the war.",
+        "In a later update, Saudi Civil Defence lifted the emergency alert in the Jazan region, saying the danger had passed about an hour after the alert was issued, a sign that authorities judged the immediate threat from the attack to be over, Gulf News reported."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-power-plant.html"
     },
