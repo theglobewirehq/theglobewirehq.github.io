@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:59:00+05:00</news:publication_date>
+      <news:title>UN Security Council members fail to agree on a new secretary-general and will pick a caretaker chief, with Catherine Pollard put forward, diplomat says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-soldier-polymarket-convicted.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:58:00+05:00</news:publication_date>
+      <news:title>US soldier who won over $400,000 betting on Polymarket on Maduro&#x27;s ouster using secret capture plans convicted at insider trading trial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-measles-deaths-22-2026.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -93,7 +109,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T01:45:00+05:00</news:publication_date>
-      <news:title>Oil tanker catches fire after hitting a naval mine in the eastern Strait of Hormuz, as Iran's navy hid the mine's location and ignored warnings</news:title>
+      <news:title>Second oil tanker catches fire after hitting a naval mine in the eastern Strait of Hormuz, Iran&#x27;s navy says</news:title>
     </news:news>
   </url>
   <url>
