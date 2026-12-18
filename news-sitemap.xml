@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-shelling-two-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:17:00+05:00</news:publication_date>
+      <news:title>Houthi shelling in Taiz, Yemen kills two people, including a child, and injures six others, local authorities say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-traffic-80-percent-below.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:16:00+05:00</news:publication_date>
+      <news:title>Shipping traffic in the Strait of Hormuz is about 80% below pre-war levels, with 174 crossings in seven days, UKMTO says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -117,7 +133,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T01:44:00+05:00</news:publication_date>
-      <news:title>Houthis attack power plant in Saudi city of Jazan, coalition says, with no damage and no casualties</news:title>
+      <news:title>Houthi attack on Jazan power plant caused a small fire, no injuries and limited disruption, Saudi energy ministry says</news:title>
     </news:news>
   </url>
   <url>
