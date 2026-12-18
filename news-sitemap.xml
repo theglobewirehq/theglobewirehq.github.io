@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-shujayea-drone-two-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T21:35:00+05:00</news:publication_date>
+      <news:title>Israeli drone strike kills at least two Palestinian teenagers in Gaza City&#x27;s Shujayea neighbourhood</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-ship-to-ship-transfer-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T21:34:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s Revolutionary Guards Navy warns unauthorised ship to ship crude transfers face closer surveillance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/thai-recruits-russia-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T21:33:00+05:00</news:publication_date>
+      <news:title>At least 35 Thai nationals recruited or deceived into fighting in Russia&#x27;s war in Ukraine, one dead and one missing, foreign minister says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iraq-forces-jurf-al-sakhar.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
