@@ -1,8 +1,96 @@
 {
-  "edition": "Saturday 19 December 2026, 00:43 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 00:43 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 00:43 PKT",
+  "edition": "Saturday 19 December 2026, 01:45 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 01:45 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 01:45 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:45 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258395",
+      "place": "Strait of Hormuz, Iran",
+      "en": "Oil tanker catches fire after hitting a naval mine in the eastern Strait of Hormuz, as Iran's navy hid the mine's location and ignored warnings",
+      "ar": "ناقلة نفط تشتعل بعد اصطدامها بلغم بحري شرقي مضيق هرمز، والبحرية الإيرانية أخفت موقع اللغم وتجاهلت التحذيرات",
+      "ur": "مشرقی آبنائے ہرمز میں بحری بارودی سرنگ سے ٹکرانے کے بعد آئل ٹینکر میں آگ لگ گئی، ایرانی بحریہ نے سرنگ کا مقام چھپایا اور انتباہات نظر انداز کیے",
+      "sum": "An oil tanker has caught fire after striking a naval mine in the eastern Strait of Hormuz, after Iran's navy hid the location of the mine and ignored warnings about the danger it posed to shipping, Al Jazeera reported.",
+      "sumAr": "اشتعلت ناقلة نفط بعد اصطدامها بلغم بحري في شرق مضيق هرمز، بعد أن أخفت البحرية الإيرانية موقع اللغم وتجاهلت التحذيرات بشأن الخطر الذي يشكله على الملاحة، وفق ما أفادت الجزيرة.",
+      "sumUr": "مشرقی آبنائے ہرمز میں ایک آئل ٹینکر بحری بارودی سرنگ سے ٹکرانے کے بعد آگ کی لپیٹ میں آ گیا، ایرانی بحریہ نے سرنگ کا مقام چھپایا تھا اور اس کے خطرے سے متعلق انتباہات کو نظر انداز کیا تھا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "hormuz-tanker-hits-mine",
+      "body": [
+        "An oil tanker has caught fire after hitting a naval mine in the eastern Strait of Hormuz, in one of the most serious incidents in a day that saw a record number of tankers struck in the vital waterway.",
+        "The mine had been laid in the shipping lanes, and Iran's navy knew where it was but hid its location, ignoring warnings raised about the danger it posed to the commercial ships passing through the strait.",
+        "The Strait of Hormuz is the narrow mouth of the Gulf, through which around a fifth of the world's oil and large volumes of liquefied natural gas pass every day. Any mine threat there raises fears of a wider disruption to global energy supplies and a sharp rise in prices.",
+        "The tanker fire came on a day when eight oil tankers were hit in Hormuz, a record single day toll that has deepened alarm among shipping companies and the governments that rely on the route. Al Jazeera reported the tanker fire and the claims about the hidden mine in its live coverage of the war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-mine.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:44 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258395",
+      "place": "Jazan, Saudi Arabia",
+      "en": "Houthis attack power plant in Saudi city of Jazan, coalition says, with no damage and no casualties",
+      "ar": "التحالف بقيادة السعودية يقول إن الحوثيين هاجموا محطة كهرباء في جازان دون أضرار أو إصابات",
+      "ur": "سعودی قیادت والے اتحاد کا کہنا ہے حوثیوں نے جازان کے پاور پلانٹ پر حملہ کیا، کوئی نقصان اور کوئی جانی نقصان نہیں ہوا",
+      "sum": "The Saudi-led coalition has said Yemen's Houthis attacked a power plant in the southern Saudi city of Jazan, and that the attack caused no damage and no casualties, Al Jazeera reported.",
+      "sumAr": "قال التحالف الذي تقوده السعودية إن حوثيي اليمن هاجموا محطة لتوليد الكهرباء في مدينة جازان جنوب السعودية، وإن الهجوم لم يسفر عن أي أضرار أو إصابات، وفق ما أفادت الجزيرة.",
+      "sumUr": "سعودی قیادت والے اتحاد نے کہا ہے کہ یمن کے حوثیوں نے جنوبی سعودی شہر جازان میں ایک پاور پلانٹ پر حملہ کیا، اور اس حملے میں کوئی نقصان اور کوئی جانی نقصان نہیں ہوا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "houthis-attack-jazan-power-plant",
+      "body": [
+        "The Saudi-led coalition fighting in Yemen has said that the Houthi movement attacked a power plant in Jazan, the city in the south of Saudi Arabia close to the Yemeni border.",
+        "The coalition said the attack caused no damage to the plant and no casualties, a limited outcome for a strike on energy infrastructure in a region where such facilities have repeatedly been targeted during the long war in Yemen.",
+        "Jazan sits near the frontier and has faced missile and drone attacks before, as the Houthis have used strikes on Saudi territory to press their campaign and to answer coalition operations inside Yemen.",
+        "The claim came as the conflict widened across the region, with attacks reported on shipping and energy sites on several fronts at the same time. Al Jazeera reported the coalition's statement on the Jazan attack in its live coverage of the war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-power-plant.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "01:43 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258395",
+      "place": "Berlin, Germany",
+      "en": "Foreign ministers of eight nations meet in Berlin to push diplomacy to end the Iran war and protect shipping in Hormuz, the Red Sea and the Black Sea",
+      "ar": "وزراء خارجية ثماني دول يجتمعون في برلين لدفع الدبلوماسية لإنهاء حرب إيران وحماية الملاحة في هرمز والبحر الأحمر والبحر الأسود",
+      "ur": "آٹھ ممالک کے وزرائے خارجہ برلن میں ملے، ایران جنگ کے خاتمے کے لیے سفارت کاری اور ہرمز، بحیرہ احمر اور بحیرہ اسود میں جہاز رانی کے تحفظ پر زور",
+      "sum": "The foreign ministers of eight nations have met in Berlin to press for a diplomatic end to the war with Iran and to protect shipping through the Strait of Hormuz, the Red Sea and the Black Sea, Al Jazeera reported.",
+      "sumAr": "اجتمع وزراء خارجية ثماني دول في برلين للضغط من أجل إنهاء الحرب مع إيران بالدبلوماسية وحماية الملاحة في مضيق هرمز والبحر الأحمر والبحر الأسود، وفق ما أفادت الجزيرة.",
+      "sumUr": "آٹھ ممالک کے وزرائے خارجہ برلن میں جمع ہوئے تاکہ ایران کے ساتھ جنگ کے سفارتی خاتمے پر زور دیا جا سکے اور آبنائے ہرمز، بحیرہ احمر اور بحیرہ اسود میں جہاز رانی کا تحفظ یقینی بنایا جا سکے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "berlin-eight-nations-iran-diplomacy",
+      "body": [
+        "Foreign ministers from eight nations have gathered in Berlin for talks aimed at finding a diplomatic path to end the war with Iran, as attacks on shipping and energy infrastructure widen the conflict well beyond the battlefield.",
+        "Protecting commercial shipping stood at the centre of the meeting. The ministers focused on keeping three of the world's most sensitive waterways open, the Strait of Hormuz, the Red Sea and the Black Sea, each of them hit by the fighting or by its fallout.",
+        "The Hormuz strait carries a large share of the world's oil trade, Red Sea routes link Europe and Asia through the Suez Canal, and the Black Sea is vital for grain and energy exports, so disruption on any one of them is felt quickly in markets and supply chains around the world.",
+        "The Berlin meeting adds to a growing diplomatic push to halt the fighting before it closes key trade routes for a longer period. Al Jazeera reported the ministers' talks and their focus on diplomacy and shipping security."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/berlin-eight-nations-iran-diplomacy.html"
+    },
+    {
+      "sec": "Sport",
+      "reg": "Americas",
+      "time": "01:42 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/media-telecom/us-lawmakers-press-fifa-details-netflix-world-cup-deal-2026-12-18/",
+      "place": "Washington, United States",
+      "en": "US lawmakers press FIFA for details of Netflix World Cup deal and safeguards for public access to the 2030 and 2034 tournaments",
+      "ar": "مشرعون أميركيون يضغطون على الفيفا للحصول على تفاصيل صفقة نتفليكس لكأس العالم وضمانات وصول الجمهور إلى نسختي 2030 و2034",
+      "ur": "امریکی قانون سازوں کا فیفا سے نیٹ فلکس ورلڈ کپ معاہدے کی تفصیلات کا مطالبہ، 2030 اور 2034 کے ٹورنامنٹس تک عوامی رسائی پر سوالات",
+      "sum": "US lawmakers are pressing FIFA for details of its World Cup deal with Netflix, raising questions about how the agreement will affect public access to the 2030 and 2034 tournaments, Reuters reported.",
+      "sumAr": "يضغط مشرعون أميركيون على الاتحاد الدولي لكرة القدم (فيفا) للحصول على تفاصيل صفقته مع نتفليكس بشأن كأس العالم، ويثيرون تساؤلات حول أثر الاتفاق على وصول الجمهور إلى بطولتي 2030 و2034، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی قانون ساز فیفا سے ورلڈ کپ کے نیٹ فلکس معاہدے کی تفصیلات مانگ رہے ہیں اور یہ سوالات اٹھا رہے ہیں کہ یہ معاہدہ 2030 اور 2034 کے ٹورنامنٹس تک عوامی رسائی پر کیسے اثر ڈالے گا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "fifa-netflix-lawmakers",
+      "body": [
+        "US lawmakers are pressing FIFA for details of its deal with Netflix covering the World Cup, asking the world football body to explain how the agreement was reached and what it means for fans who follow the tournament.",
+        "Public access sits at the heart of the lawmakers' questions. The World Cup has traditionally been carried widely on free to air and mainstream broadcast channels, and members of Congress want to know whether matches at the 2030 and 2034 tournaments will remain easy for ordinary viewers to watch.",
+        "Moving major World Cup rights towards a streaming platform would mark a big shift in how the tournament reaches its audience, at a time when live sport has become one of the most contested prizes in the fight between broadcasters and streaming services.",
+        "FIFA has steadily expanded the commercial reach of the World Cup in recent cycles, and the Netflix deal is among its most closely watched agreements. Reuters reported the lawmakers' push for answers on the deal and on public access to the 2030 and 2034 tournaments."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/fifa-netflix-lawmakers.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
