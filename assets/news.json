@@ -1,8 +1,96 @@
 {
-  "edition": "Saturday 19 December 2026, 03:04 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 03:04 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 03:04 PKT",
+  "edition": "Saturday 19 December 2026, 03:08 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 03:08 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 03:08 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "03:08 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/north-korea-says-it-convened-key-party-plenary-meeting-2026-12-18/",
+      "place": "Pyongyang, North Korea",
+      "en": "North Korea convenes ruling party plenary chaired by Kim Jong Un to review 2026 policies and set 2027 priorities, including strengthening nuclear forces",
+      "ar": "كوريا الشمالية تعقد اجتماعا عاما للحزب الحاكم برئاسة كيم جونغ أون لمراجعة سياسات 2026 وتحديد أولويات 2027، بما في ذلك تعزيز القوات النووية",
+      "ur": "شمالی کوریا نے حکمران جماعت کا اجلاس کم جونگ ان کی صدارت میں طلب کر لیا، 2026 کی پالیسیوں کا جائزہ اور 2027 کی ترجیحات طے، جوہری قوت مضبوط بنانے کے اقدامات بھی شامل",
+      "sum": "North Korea has convened a plenary meeting of its ruling party, chaired by Kim Jong Un, to review the country's policies for 2026 and set priorities for 2027, including measures to strengthen its nuclear forces, the state news agency KCNA said, Reuters reported.",
+      "sumAr": "عقدت كوريا الشمالية اجتماعا عاما لحزب العمال الحاكم برئاسة كيم جونغ أون لمراجعة سياسات البلاد لعام 2026 وتحديد أولويات عام 2027، بما في ذلك إجراءات لتعزيز قواتها النووية، وفق ما ذكرت وكالة الأنباء المركزية الكورية، حسبما أفادت رويترز.",
+      "sumUr": "شمالی کوریا نے حکمران ورکرز پارٹی کا مکمل اجلاس کم جونگ ان کی صدارت میں طلب کیا ہے تاکہ 2026 کی پالیسیوں کا جائزہ لیا جائے اور 2027 کی ترجیحات طے کی جائیں، جن میں جوہری قوت کو مضبوط بنانے کے اقدامات بھی شامل ہیں، سرکاری خبر رساں ایجنسی کے سی این اے نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "north-korea-party-plenary-kim",
+      "body": [
+        "North Korea has convened a plenary meeting of the ruling Workers' Party, chaired by Kim Jong Un, to review the country's policies through 2026 and set its priorities for 2027, the state news agency KCNA said.",
+        "The agenda includes measures to strengthen the country's nuclear forces, a sign that Pyongyang intends to keep expanding the arsenal it views as the core guarantee of its security despite long running international pressure to give it up.",
+        "Party plenaries are among the most important gatherings in North Korea's political calendar, bringing together senior officials to assess the year that has passed and to fix the direction of economic, military and foreign policy for the year ahead.",
+        "Decisions taken at the meeting are expected to shape the work of the party, the government and the military through 2027. Reuters reported KCNA's account of the plenary and the plan to strengthen the nuclear forces."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/north-korea-party-plenary-kim.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "03:07 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258488",
+      "place": "Tehran, Iran",
+      "en": "Iran says it seized 500 weapons in a month and accuses the US of arming dissidents inside the country",
+      "ar": "إيران تقول إنها ضبطت 500 قطعة سلاح خلال شهر وتتهم الولايات المتحدة بتسليح المعارضين داخل البلاد",
+      "ur": "ایران کا کہنا ہے ایک ماہ میں 500 ہتھیار ضبط کر لیے، امریکہ پر ملک کے اندر مخالفین کو مسلح کرنے کا الزام",
+      "sum": "Iran says it has seized 500 weapons within a month and accuses the United States of continuing to arm dissidents inside the country, the state broadcaster IRIB has claimed, Al Jazeera reported.",
+      "sumAr": "تقول إيران إنها ضبطت 500 قطعة سلاح خلال شهر واحد وتتهم الولايات المتحدة بمواصلة تسليح المعارضين داخل البلاد، وفق ما زعم التلفزيون الرسمي الإيراني، حسبما أفادت الجزيرة.",
+      "sumUr": "ایران کا کہنا ہے کہ اس نے ایک ماہ کے اندر 500 ہتھیار ضبط کیے ہیں اور امریکہ پر الزام لگایا ہے کہ وہ ملک کے اندر مخالفین کو مسلح کرنا جاری رکھے ہوئے ہے، سرکاری نشریاتی ادارے آئی آر آئی بی نے دعوی کیا، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "iran-seizes-500-weapons",
+      "body": [
+        "Iran says its security forces have seized 500 weapons within a single month, as the authorities press a wide campaign against what they describe as armed unrest inside the country, the state broadcaster IRIB has claimed.",
+        "Tehran accuses the United States of continuing to arm dissidents inside Iran, an allegation it has repeated for years and one that Washington has consistently rejected.",
+        "The reported seizures were presented as evidence of a foreign backed effort to stir instability, and officials said the weapons were taken in operations across the country over the past month.",
+        "No independent confirmation of the figure was immediately available. Al Jazeera reported IRIB's claim of 500 seized weapons and Iran's accusation that the US is arming dissidents."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-seizes-500-weapons.html"
+    },
+    {
+      "sec": "Sport",
+      "reg": "Africa",
+      "time": "03:06 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/sports/soccer/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-2026-12-18/",
+      "place": "Khartoum, Sudan",
+      "en": "Sudan asks FIFA for automatic 2030 World Cup place on humanitarian grounds amid civil war",
+      "ar": "السودان يطلب من الفيفا مكانا تلقائيا في كأس العالم 2030 لأسباب إنسانية وسط الحرب الأهلية",
+      "ur": "سوڈان نے فیفا سے انسانی بنیادوں پر 2030 ورلڈ کپ میں خودکار جگہ مانگ لی، خانہ جنگی کے بحران کا حوالہ",
+      "sum": "Sudan has asked FIFA to grant it an automatic place at the 2030 World Cup on humanitarian grounds, citing the crisis caused by its ongoing civil war, Reuters reported.",
+      "sumAr": "طلب السودان من الاتحاد الدولي لكرة القدم فيفا منحه مكانا تلقائيا في كأس العالم 2030 لأسباب إنسانية، مشيرا إلى الأزمة الناجمة عن الحرب الأهلية المستمرة، وفق ما أفادت رويترز.",
+      "sumUr": "سوڈان نے فیفا سے درخواست کی ہے کہ جاری خانہ جنگی سے پیدا ہونے والے بحران کا حوالہ دیتے ہوئے اسے انسانی بنیادوں پر 2030 ورلڈ کپ میں خودکار جگہ دی جائے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "sudan-world-cup-2030-berth",
+      "body": [
+        "Sudan has asked FIFA to grant its national team an automatic place at the 2030 World Cup on humanitarian grounds, citing the crisis that has gripped the country since its civil war began.",
+        "The war between the Sudanese army and the paramilitary Rapid Support Forces has displaced millions of people, wrecked stadiums and leagues, and forced the national team to play its home matches abroad.",
+        "Sudanese football officials argue that the scale of the catastrophe puts their players at a disadvantage no qualifying campaign can fairly overcome, and that a place at the tournament would offer a rare moment of unity for a divided nation.",
+        "FIFA has not publicly responded to the request, and automatic places at the World Cup are rarely granted outside the host nations. Reuters reported Sudan's appeal for a humanitarian berth at the 2030 tournament."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/sudan-world-cup-2030-berth.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "03:05 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258407",
+      "place": "Khan Younis, Gaza",
+      "en": "Israeli drone attack kills at least one person in Al-Mawasi, northwest of Khan Younis in Gaza",
+      "ar": "هجوم إسرائيلي بطائرة مسيرة يقتل شخصا على الأقل في المواصي شمال غرب خان يونس في غزة",
+      "ur": "غزہ کے علاقے المواصی، خان یونس کے شمال مغرب میں اسرائیلی ڈرون حملے میں کم از کم ایک شخص جاں بحق",
+      "sum": "At least one person has been killed and others injured in an Israeli drone attack on a group of people in Al-Mawasi, northwest of Khan Younis in Gaza, Al Jazeera reported.",
+      "sumAr": "قتل شخص واحد على الأقل وأصيب آخرون في هجوم بطائرة مسيرة إسرائيلية على مجموعة من الأشخاص في المواصي، شمال غرب خان يونس في غزة، وفق ما أفادت الجزيرة.",
+      "sumUr": "غزہ میں خان یونس کے شمال مغرب میں واقع المواصی میں لوگوں کے ایک گروہ پر اسرائیلی ڈرون حملے میں کم از کم ایک شخص جاں بحق اور دیگر زخمی ہو گئے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "gaza-al-mawasi-drone-attack",
+      "body": [
+        "At least one person has been killed and others injured in an Israeli drone attack on a group of people in Al-Mawasi, northwest of Khan Younis in southern Gaza, according to reports from the scene.",
+        "Al-Mawasi is a coastal area where large numbers of displaced Palestinians have been sheltering in tents after fleeing fighting elsewhere in the enclave, and it has been struck repeatedly despite being designated by Israel as a humanitarian zone.",
+        "Medical sources said the injured were taken for treatment after the strike, which hit the group in an area crowded with displaced families.",
+        "There was no immediate comment from the Israeli military on the attack. Al Jazeera reported the drone strike in Al-Mawasi and the casualties among those gathered there."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/gaza-al-mawasi-drone-attack.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
