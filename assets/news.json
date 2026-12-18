@@ -1,8 +1,74 @@
 {
-  "edition": "Friday 18 December 2026, 22:38 PKT",
-  "editionAr": "الجمعة 18 ديسمبر 2026، 22:38 بتوقيت باكستان",
-  "editionUr": "جمعہ 18 دسمبر 2026، 22:38 PKT",
+  "edition": "Friday 18 December 2026, 23:40 PKT",
+  "editionAr": "الجمعة 18 ديسمبر 2026، 23:40 بتوقيت باكستان",
+  "editionUr": "جمعہ 18 دسمبر 2026، 23:40 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:40 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18/",
+      "place": "Washington, United States",
+      "en": "US issues new Iran sanctions targeting petroleum and petrochemical trade, hitting Indian, Pakistani and Turkish entities",
+      "ar": "الولايات المتحدة تفرض عقوبات جديدة على إيران تستهدف تجارة النفط والبتروكيماويات وتشمل كيانات هندية وباكستانية وتركية",
+      "ur": "امریکہ نے ایران پر نئی پابندیاں لگا دیں، پٹرولیم اور پیٹروکیمیکل تجارت نشانے پر، بھارتی، پاکستانی اور ترک ادارے بھی شامل",
+      "sum": "The United States has issued new Iran related sanctions targeting Tehran's petroleum and petrochemical products trade, with Indian, Pakistani and Turkish entities among those hit, Reuters reported.",
+      "sumAr": "أصدرت الولايات المتحدة عقوبات جديدة مرتبطة بإيران تستهدف تجارة طهران في النفط والمنتجات البتروكيماوية، وشملت كيانات هندية وباكستانية وتركية، وفق ما أفادت رويترز.",
+      "sumUr": "امریکہ نے ایران سے متعلق نئی پابندیاں جاری کی ہیں جن کا نشانہ تہران کی پٹرولیم اور پیٹروکیمیکل مصنوعات کی تجارت ہے، اور متاثر ہونے والوں میں بھارتی، پاکستانی اور ترک ادارے بھی شامل ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "us-iran-sanctions-petroleum",
+      "body": [
+        "The United States has imposed a fresh round of Iran related sanctions aimed squarely at Tehran's petroleum and petrochemical products trade, as Washington steps up its effort to squeeze the revenue streams that flow from Iran's energy exports.",
+        "The State Department said the measures included sanctioning a customs broker, a shipping agent, two vessel management companies and three individuals for enabling trade in Iranian petroleum products, and it confirmed that Indian, Pakistani and Turkish entities were among those targeted on Friday.",
+        "Eight further entities and another individual were also sanctioned over trade in Iranian origin petroleum and petrochemical products. The department said the sanctions are aimed at cutting off Iran's access to the funds generated from such trade.",
+        "Reuters reported the new US sanctions on Iran's petroleum and petrochemical trade, the latest step in Washington's campaign to pressure Tehran by targeting the networks that move its oil and petrochemical products around the world."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-iran-sanctions-petroleum.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:39 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/",
+      "place": "Hajiabad, Iran",
+      "en": "At least four killed and nine injured in shooting at Friday prayers in Hajiabad in eastern Iran",
+      "ar": "مقتل أربعة على الأقل وإصابة تسعة في إطلاق نار أثناء صلاة الجمعة في حاجي آباد شرقي إيران",
+      "ur": "مشرقی ایران کے حاجی آباد میں نماز جمعہ کے دوران فائرنگ، کم از کم چار افراد جاں بحق اور نو زخمی",
+      "sum": "At least four people have been killed and nine injured in a shooting at Friday prayers in the town of Hajiabad in eastern Iran, near the border with Afghanistan, and authorities are investigating, Reuters reported.",
+      "sumAr": "قتل أربعة أشخاص على الأقل وأصيب تسعة آخرون في إطلاق نار أثناء صلاة الجمعة في بلدة حاجي آباد شرقي إيران قرب الحدود مع أفغانستان، والسلطات تحقق في الحادث، وفق ما أفادت رويترز.",
+      "sumUr": "مشرقی ایران کے قصبے حاجی آباد میں، جو افغانستان کی سرحد کے قریب ہے، نماز جمعہ کے دوران فائرنگ سے کم از کم چار افراد جاں بحق اور نو زخمی ہو گئے ہیں اور حکام تحقیقات کر رہے ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "iran-friday-prayers-shooting",
+      "body": [
+        "Iranian authorities are investigating a shooting at Friday prayers in the town of Hajiabad in eastern Iran, near the border with Afghanistan, which killed at least four people and injured nine others.",
+        "Ali Amini, the regional governor, announced a day of mourning on Saturday after the shooting, and said the suspect had been handed over to law enforcement to undergo legal procedures, according to the state news agency IRNA, while the semi-official news agency ISNA reported the toll of four dead and nine injured.",
+        "Some officials initially said the shooting was not a terror attack and that the suspect suffered from a mental illness, but authorities later said the findings of the investigation were yet to be announced, leaving the motive behind the attack unclear.",
+        "The shooting took place in an area near Iran's restive southeast, a region that has often been hit by clashes between security forces and armed groups, including Sunni militants and separatists. Reuters reported that the investigation into the Hajiabad shooting is continuing."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-friday-prayers-shooting.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "23:38 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+      "place": "Washington, United States",
+      "en": "US adds 47 entities in China and other countries to trade blacklist over diversion of advanced chips and servers",
+      "ar": "الولايات المتحدة تضيف 47 كيانا في الصين ودول أخرى إلى القائمة التجارية السوداء بسبب تحويل رقائق وخوادم متقدمة",
+      "ur": "امریکہ نے چین اور دیگر ممالک کے 47 ادارے تجارتی بلیک لسٹ میں شامل کر لیے، جدید چپس اور سرورز کی غیر مجاز منتقلی وجہ بنی",
+      "sum": "The US Commerce Department has added 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over concerns that advanced semiconductors and servers were diverted to unauthorised end users, Reuters reported.",
+      "sumAr": "أضافت وزارة التجارة الأمريكية 47 كيانا في الصين ودول أخرى، من بينها ميغاسبيد إندونيسيا، إلى قائمتها التجارية السوداء بسبب مخاوف من تحويل أشباه موصلات وخوادم متقدمة إلى مستخدمين غير مصرح لهم، وفق ما أفادت رويترز.",
+      "sumUr": "امریکی محکمہ تجارت نے چین اور دیگر ممالک کے 47 ادارے، جن میں میگا اسپیڈ انڈونیشیا بھی شامل ہے، اپنی تجارتی بلیک لسٹ میں شامل کر لیے ہیں، کیونکہ خدشہ ہے کہ جدید سیمی کنڈکٹرز اور سرورز غیر مجاز صارفین تک پہنچائے گئے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "us-blacklist-47-entities",
+      "body": [
+        "The US Commerce Department has added 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over national security and diversion concerns, according to a Federal Register notice published on Friday.",
+        "The department said the additions were made because the entities are involved in the diversion to unauthorised end users of advanced semiconductors and servers used to develop cutting edge artificial intelligence technology, which the notice described using President Donald Trump's preferred term for AI, super intelligence.",
+        "The move comes as the Commerce Department plans new chip tracking requirements to help prevent diversion to China, following reports that Nvidia AI chips were smuggled into China despite export controls meant to keep the most advanced technology out of Chinese hands.",
+        "Megaspeed, the Singapore based cloud provider whose Indonesian business was among those listed, is suspected of diverting chips to China and has said it conducts lawful business. Reuters reported the blacklist additions as Washington widens its crackdown on the routes by which advanced chips reach China."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-blacklist-47-entities.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
