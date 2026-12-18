@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-forces-jurf-al-sakhar.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:33:00+05:00</news:publication_date>
+      <news:title>Iraqi forces deploy to Jurf al-Sakhar as Kataib Hezbollah faces deadline to withdraw, disband and hand over weapons</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/chagos-roadmap-mauritius-britain.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:32:00+05:00</news:publication_date>
+      <news:title>Mauritius and Britain agree roadmap to resolve Chagos status within two months, PM Ramgoolam says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-central-bank-holds-14.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:31:00+05:00</news:publication_date>
+      <news:title>Russia central bank holds key rate at 14 percent and warns of 2027 hikes as drone attacks drive inflation to 7.7 percent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/romania-missing-tanker-captain.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:30:00+05:00</news:publication_date>
+      <news:title>Romania searches for missing Turkish captain after tanker catches fire in Black Sea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:29:00+05:00</news:publication_date>
+      <news:title>Death toll from West Bengal coal mine blast rises to 42 with more than a dozen still trapped</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanzania-floods-eight-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:28:00+05:00</news:publication_date>
+      <news:title>Eight die in Dar es Salaam flooding as heavy rain swamps homes and roads</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-baby-dies-extreme-cold.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T20:27:00+05:00</news:publication_date>
+      <news:title>Baby girl aged 33 days dies of extreme cold in Gaza as rain floods displacement camps, Health Ministry says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-attacks-crimean-bridge.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -77,7 +133,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T02:25:00+05:00</news:publication_date>
-      <news:title>Senate on track to override Trump veto of Epstein files bill after House votes to overturn it</news:title>
+      <news:title>Epstein records bill becomes law as Congress overrides Trump veto, Senate voting 98-1 and House 415-5</news:title>
     </news:news>
   </url>
   <url>
