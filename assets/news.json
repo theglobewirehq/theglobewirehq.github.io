@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 19 December 2026, 04:17 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 04:17 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 04:17 PKT",
+  "edition": "Saturday 19 December 2026, 04:34 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 04:34 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 04:34 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "04:34 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/media-telecom/former-ukrainian-commander-zaluzhnyi-resigns-ambassador-britain-2026-12-18/",
+      "place": "Kyiv, Ukraine",
+      "en": "Valeriy Zaluzhnyi resigns as Ukraine ambassador to Britain, top Ukrainian official says",
+      "ar": "فاليري زالوجني يستقيل من منصب سفير أوكرانيا لدى بريطانيا، حسب مسؤول أوكراني كبير",
+      "ur": "ویلری زالوژنی نے برطانیہ میں یوکرین کے سفیر کے عہدے سے استعفیٰ دے دیا، اعلیٰ یوکرینی اہلکار",
+      "sum": "Valeriy Zaluzhnyi, Ukraine's former top commander, has resigned as ambassador to Britain, a top Ukrainian official has said, Reuters reported.",
+      "sumAr": "استقال فاليري زالوجني، القائد العسكري السابق لأوكرانيا، من منصب سفير بلاده لدى بريطانيا، حسبما قال مسؤول أوكراني كبير، وفق ما أفادت رويترز.",
+      "sumUr": "یوکرین کے سابق اعلیٰ فوجی کمانڈر ویلری زالوژنی نے برطانیہ میں سفیر کے عہدے سے استعفیٰ دے دیا ہے، ایک اعلیٰ یوکرینی اہلکار نے کہا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "zaluzhnyi-resigns-ambassador-britain",
+      "body": [
+        "Valeriy Zaluzhnyi, Ukraine's former top commander, has resigned as ambassador to Britain, a top Ukrainian official has said, bringing his time as Kyiv's envoy in London to an end.",
+        "Zaluzhnyi led Ukraine's armed forces from July 2021 until February 2024, and he won wide respect at home for his leadership when Ukrainian forces halted the first Russian advance on Kyiv after Russia's full scale invasion in February 2022.",
+        "He was dismissed as commander after a series of disagreements with President Volodymyr Zelenskiy and was replaced in the role, and he was then named ambassador to London, where he has served since.",
+        "Zaluzhnyi remains popular in Ukraine, and opinion polls have kept him among the country's most trusted public figures, although he has not publicly said that he wants to run for office. Reuters reported the resignation, citing a top Ukrainian official."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/zaluzhnyi-resigns-ambassador-britain.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "04:33 PKT",
+      "src": "Anadolu Agency",
+      "srcUrl": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-616-houthi-fighters-neutralized-in-nationwide-operations/4164144",
+      "place": "Yemen",
+      "en": "Yemeni army says 1,016 operations against Houthis neutralised 616 fighters and commanders",
+      "ar": "الجيش اليمني يقول إنه نفذ 1,016 عملية ضد الحوثيين، بينها 59 غارة جوية، وحيد 616 من المقاتلين والقادة",
+      "ur": "یمنی فوج کا کہنا ہے کہ حوثیوں کے خلاف 1,016 کارروائیوں میں 616 جنگجو اور کمانڈر ناکارہ بنائے گئے",
+      "sum": "Yemen's army has said it carried out 1,016 operations against the Houthis, including 59 airstrikes, and neutralised 616 fighters and commanders, Anadolu Agency reported.",
+      "sumAr": "قال الجيش اليمني إنه نفذ 1,016 عملية ضد الحوثيين، بينها 59 غارة جوية، وحيد 616 من المقاتلين والقادة الميدانيين، وفق ما أفادت وكالة الأناضول.",
+      "sumUr": "یمن کی فوج نے کہا ہے کہ اس نے حوثیوں کے خلاف 1,016 کارروائیاں کیں، جن میں 59 فضائی حملے شامل ہیں، اور 616 جنگجو اور کمانڈر ناکارہ بنائے گئے، انادولو ایجنسی نے رپورٹ کیا۔",
+      "slug": "yemen-army-1016-operations-houthis",
+      "body": [
+        "Yemen's army has said it carried out 1,016 operations against the Houthis, including 59 airstrikes, and neutralised 616 fighters and commanders in fighting across several provinces.",
+        "The army said the operations also included 794 artillery strikes, 35 drone attacks, 23 rocket launcher attacks and 105 sniper operations, and that 124 military vehicles and pieces of equipment were destroyed or damaged. It did not say how many of the fighters were killed and how many were wounded.",
+        "In Taiz, in the southwest of the country, government forces said they repelled Houthi attempts to advance and thwarted an infiltration attempt, and the army said 511 Houthi fighters and commanders were neutralised in Taiz alone. Positions were also targeted in Marib, Al-Jawf, Hajjah, Lahj, Abyan, Shabwa and Al-Dhale.",
+        "The announcement came as fierce fighting continued around Taiz, a city that has been under siege for years, and after military escalation resumed following a period of relative calm. Anadolu Agency reported the army statement and the breakdown of the operations."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/yemen-army-1016-operations-houthis.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "04:32 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/offered-job-not-war-southeast-asians-duped-into-russias-fight-2026-12-18/",
+      "place": "Southeast Asia",
+      "en": "Russia recruited about 500 Southeast Asian nationals, most this year, many duped by job offers into fighting in Ukraine",
+      "ar": "روسيا جندت نحو 500 من مواطني جنوب شرق آسيا، كثير منهم خدعوا بعروض عمل للقتال في أوكرانيا",
+      "ur": "روس نے تقریبا 500 جنوب مشرقی ایشیائی شہری بھرتی کیے، کئی ملازمت کی پیشکشوں کے جھانسے میں یوکرین میں لڑنے پر مجبور",
+      "sum": "Russia has recruited about 500 Southeast Asian nationals, most of them this year, with many duped by job offers into fighting in Ukraine, Reuters reported.",
+      "sumAr": "جندت روسيا نحو 500 من مواطني دول جنوب شرق آسيا، معظمهم هذا العام، وخدع كثير منهم بعروض عمل لينتهي بهم الأمر للقتال في أوكرانيا، وفق ما أفادت رويترز.",
+      "sumUr": "روس نے تقریبا 500 جنوب مشرقی ایشیائی شہری بھرتی کیے ہیں، ان میں سے بیشتر اسی سال بھرتی ہوئے، اور کئی کو ملازمت کی پیشکشوں کے جھانسے میں یوکرین میں لڑنے پر مجبور کیا گیا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "southeast-asians-duped-russia-ukraine",
+      "body": [
+        "Russia has recruited about 500 Southeast Asian nationals to fight in its war in Ukraine, most of them this year, according to the Ukrainian government, as Moscow turns to foreign contract soldiers to fill its depleted ranks.",
+        "In many cases the men travelled to Russia after being promised well paid work away from the fighting, and were then pressured to sign contracts with the Russian armed forces and trained as fighters, according to family members who spoke to Reuters. Many had no military experience and little knowledge of the war they were sent into.",
+        "One recruit, a 46-year-old Filipino barber who had been working in Dubai, accepted what he was told was construction work in Russia. Within days of arriving he was in a border area learning to handle weapons, and his wife said he has since asked the family to arrange a rescue before his unit is deployed.",
+        "The Philippine, Thai and Cambodian governments have said they are seeking the return of nationals who were duped, and Indonesia has urged Russia to stop recruiting its citizens. Reuters reported the recruitment figures from the Ukrainian government and the accounts of the recruits and their families."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/southeast-asians-duped-russia-ukraine.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
