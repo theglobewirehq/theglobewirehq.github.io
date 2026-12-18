@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-mine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T01:45:00+05:00</news:publication_date>
+      <news:title>Oil tanker catches fire after hitting a naval mine in the eastern Strait of Hormuz, as Iran's navy hid the mine's location and ignored warnings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-power-plant.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T01:44:00+05:00</news:publication_date>
+      <news:title>Houthis attack power plant in Saudi city of Jazan, coalition says, with no damage and no casualties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/berlin-eight-nations-iran-diplomacy.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T01:43:00+05:00</news:publication_date>
+      <news:title>Foreign ministers of eight nations meet in Berlin to push diplomacy to end the Iran war and protect shipping in Hormuz, the Red Sea and the Black Sea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/fifa-netflix-lawmakers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T01:42:00+05:00</news:publication_date>
+      <news:title>US lawmakers press FIFA for details of Netflix World Cup deal and safeguards for public access to the 2030 and 2034 tournaments</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/unifil-lebanon-withdrawal-2027.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
