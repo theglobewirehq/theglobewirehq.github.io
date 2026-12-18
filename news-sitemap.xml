@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-attacks-crimean-bridge.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:30:00+05:00</news:publication_date>
+      <news:title>Ukraine attacks bridge linking Russia to Crimea, suspending traffic, Moscow installed governor says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukrainian-attacks-luhansk-zaporizhzhia-four.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:29:00+05:00</news:publication_date>
+      <news:title>Ukrainian attacks kill four and injure 11 in Russian controlled Luhansk and Zaporizhzhia regions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/canada-invest-250-billion-india.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:28:00+05:00</news:publication_date>
+      <news:title>Canada agrees to invest 250 billion dollars in India over 15 years as trade deal advances, Indian minister says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lampedusa-shipwreck-four-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:27:00+05:00</news:publication_date>
+      <news:title>Four migrants die and 32 are rescued in shipwreck off Italy&#x27;s Lampedusa, ANSA says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bank-of-japan-raises-1-5.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:26:00+05:00</news:publication_date>
+      <news:title>Bank of Japan raises policy rate to 1.5 percent, a 31 year high, in 7-2 vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/araghchi-dignified-agreement-us.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T14:25:00+05:00</news:publication_date>
+      <news:title>Iran will not back down from a dignified agreement with US that guarantees its interests and prevents war, Araghchi says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/cuba-bolsters-defences-us-surveillance.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
