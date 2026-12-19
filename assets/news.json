@@ -1,8 +1,30 @@
 {
-  "edition": "Saturday 19 December 2026, 08:45 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 08:45 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 08:45 PKT",
+  "edition": "Saturday 19 December 2026, 09:03 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 09:03 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 09:03 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Europe",
+      "time": "09:03 PKT",
+      "src": "Reuters (via Haaretz)",
+      "srcUrl": "https://www.haaretz.com/world-news/europe/2026-12-18/ty-article/german-upper-house-backs-review-that-could-lead-to-afd-ban/000001a2-8a86-de99-a1bb-8effe7dd0000",
+      "place": "Berlin, Germany",
+      "en": "Germany's Bundesrat backs review that could lead to ban on far-right AfD, with 12 of 16 states voting in favour",
+      "ar": "مجلس الولايات الألماني يؤيد مراجعة قد تؤدي إلى حظر حزب البديل من أجل ألمانيا اليميني المتطرف، بتأييد 12 من 16 ولاية",
+      "ur": "جرمنی کے بنڈسرات نے انتہائی دائیں بازو کی جماعت اے ایف ڈی پر پابندی کا باعث بننے والے جائزے کی حمایت کر دی، 16 میں سے 12 ریاستوں نے حق میں ووٹ دیا",
+      "sum": "Germany's Bundesrat has backed a non-binding motion for a review that could lead to a ban on the far-right Alternative for Germany, with 12 of the country's 16 states voting in favour, Reuters reported.",
+      "sumAr": "أيد مجلس الولايات الألماني اقتراحا غير ملزم لإجراء مراجعة قد تؤدي إلى حظر حزب البديل من أجل ألمانيا اليميني المتطرف، إذ صوتت 12 من ولايات البلاد الست عشرة لصالحه، بحسب رويترز.",
+      "sumUr": "جرمنی کے بنڈسرات نے ایک غیر پابند قرارداد کی حمایت کی ہے جس کے تحت ایسا جائزہ لیا جائے گا جو انتہائی دائیں بازو کی جماعت الٹرنیٹو فار جرمنی پر پابندی کا باعث بن سکتا ہے، ملک کی 16 میں سے 12 ریاستوں نے حق میں ووٹ دیا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "germany-bundesrat-afd-ban-review",
+      "body": [
+        "Germany's upper house of parliament on Friday backed a non-binding motion seeking a review that could lead to a ban on the far-right Alternative for Germany, Reuters reported, as splits within the mainstream parties emerge over how best to confront the party's rise. The Bundesrat, made up of leaders and delegates of Germany's 16 federal states, secured a majority of 12 states to commission the review, which would look at constitutional and administrative measures that could be taken against the AfD.",
+        "It is unclear whether the government will comply with the motion, as Chancellor Friedrich Merz has distanced himself from calls for a ban for now, saying he would first wait for a court ruling on whether the AfD is formally classified as extremist, with hearings scheduled to begin in March. Any ban, if pursued, would have to be decided by the country's constitutional court in a process that could take years, while other measures under consideration could include withholding public funding and preventing members from owning weapons.",
+        "The motion was submitted by four states led by the centre-right CDU, five led by the centre-left Social Democrats and one led by the Greens, and Brandenburg and Thuringia joined them in voting in favour, in a break from Merz's public stance. Interior Minister Alexander Dobrindt, from Merz's conservatives, remains sceptical of a ban and argues it is better to defeat the AfD through good governance, while Schleswig-Holstein premier Daniel Guenther said even those sceptical of a ban should support a thorough legal review, and Bundesrat president Hendrik Wuest said a formal ban is not the primary goal but could be an outcome of such a review.",
+        "Protesters outside the Bundesrat in Berlin chanted against the AfD as state leaders gathered inside, including Ulrich Siegmund of Saxony-Anhalt, who last week became the first far-right leader of a German state since the Nazi era and called the motion an attack on democracy. The AfD has surged to top national opinion polls and aims to lead at national level in elections due by 2029, while mainstream parties maintain their firewall policy of refusing to cooperate with it, and the party's regional branches in five states have been classified as right-wing extremist by state domestic intelligence agencies, Reuters reported, with the full report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/germany-bundesrat-afd-ban-review.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
