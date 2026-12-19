@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-200-ship-attacks-afp.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:53:00+05:00</news:publication_date>
+      <news:title>At least 200 ship attacks confirmed in Strait of Hormuz since start of war, killing 27 seafarers, AFP tally shows</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/france-passes-2027-budget.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:52:00+05:00</news:publication_date>
+      <news:title>France government passes 2027 budget after surviving final no-confidence votes, Macron&#x27;s last before presidential election</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zelenskiy-push-us-support.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T04:51:00+05:00</news:publication_date>
+      <news:title>Ukraine&#x27;s Zelenskiy says he will continue to push for US defence support and tougher sanctions on Russia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/zaluzhnyi-resigns-ambassador-britain.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
