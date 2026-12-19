@@ -1,8 +1,29 @@
 {
-  "edition": "Saturday 19 December 2026, 09:56 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 09:56 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 09:56 PKT",
+  "edition": "Saturday 19 December 2026, 10:12 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 10:12 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 10:12 PKT",
   "stories": [
+    {
+      "sec": "Weather",
+      "reg": "Americas",
+      "time": "10:12 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/environment/death-toll-rises-21-perus-andes-landslide-2026-12-18/",
+      "place": "Huancavelica, Peru",
+      "en": "Death toll rises to 21 in landslide in Peru's Huancavelica region after heavy rains",
+      "ar": "ارتفاع حصيلة قتلى انهيار أرضي في منطقة هوانكافيليكا في بيرو إلى 21 بعد أمطار غزيرة",
+      "ur": "شدید بارشوں کے بعد پیرو کے علاقے ہوانکاویلیکا میں لینڈ سلائیڈنگ سے ہلاکتوں کی تعداد 21 ہو گئی",
+      "sum": "At least 21 people were killed in a landslide in Peru's Andean region of Huancavelica after heavy rains, local authorities said on Friday, Reuters reported.",
+      "sumAr": "قتل ما لا يقل عن 21 شخصا في انهيار أرضي في منطقة هوانكافيليكا في جبال الأنديز في بيرو بعد أمطار غزيرة، بحسب ما قالته السلطات المحلية يوم الجمعة، وفقا لرويترز.",
+      "sumUr": "پیرو کے اینڈیز خطے ہوانکاویلیکا میں شدید بارشوں کے بعد لینڈ سلائیڈنگ میں کم از کم 21 افراد ہلاک ہو گئے، مقامی حکام نے جمعے کو بتایا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "peru-landslide-toll-21",
+      "body": [
+        "At least 21 people were killed in a landslide in Peru's Andean region of Huancavelica, local authorities said on Friday, Reuters reported. The updated toll came after heavy rains in the area, and officials gave the figure as the scale of the disaster became clearer.",
+        "The landslide struck the Ascension district on Wednesday night following the heavy rains, about 240 kilometres southeast of the capital Lima, Reuters reported. Huancavelica sits in Peru's Andes, where steep terrain can leave communities exposed when intense rain loosens slopes above homes and roads.",
+        "Peru is under a nationwide state of emergency to address the effects of the El Nino weather phenomenon, Reuters reported. The emergency was already in place as the rains hit Huancavelica, and the landslide has added to the strain on local authorities dealing with severe weather across the country, with the full Reuters report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/peru-landslide-toll-21.html"
+    },
     {
       "sec": "World",
       "reg": "Americas",
