@@ -1,8 +1,54 @@
 {
- "edition": "Sunday 20 December 2026, 01:19 PKT",
- "editionAr": "الأحد 20 ديسمبر 2026، 01:19 بتوقيت باكستان",
- "editionUr": "اتوار 20 دسمبر 2026، 01:19 PKT",
+ "edition": "Sunday 20 December 2026, 01:35 PKT",
+ "editionAr": "الأحد 20 ديسمبر 2026، 01:35 بتوقيت باكستان",
+ "editionUr": "اتوار 20 دسمبر 2026، 01:35 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Americas",
+   "time": "01:35 PKT",
+   "src": "Wall Street Journal (via Reuters)",
+   "srcUrl": "https://www.reuters.com/world/americas/three-people-rescued-after-us-strike-suspected-drug-boat-wsj-reports-2026-12-19/",
+   "place": "Off the coast of South America",
+   "en": "Three people survive US military strike on suspected drug boat off South America and are rescued by a nearby commercial vessel, Wall Street Journal reports",
+   "ar": "ثلاثة أشخاص ينجون من ضربة عسكرية أمريكية على قارب يشتبه في تهريبه المخدرات قبالة أمريكا الجنوبية، وسفينة تجارية قريبة تنقذهم، بحسب وول ستريت جورنال",
+   "ur": "جنوبی امریکا کے ساحل کے قریب مشتبہ منشیات کشتی پر امریکی فوجی حملے میں تین افراد بچ گئے، قریبی تجارتی جہاز نے انہیں بچا لیا، وال اسٹریٹ جرنل کی خبر",
+   "sum": "Three people survived a US military strike on a suspected drug boat off the coast of South America on Friday evening and were rescued by a nearby commercial vessel, the Wall Street Journal reported on Saturday, citing US officials familiar with the matter, according to Reuters. All three were transferred to the Coast Guard Cutter Spencer, which will coordinate with Colombia on a further transfer.",
+   "sumAr": "نجا ثلاثة أشخاص من ضربة عسكرية أمريكية استهدفت قاربا يشتبه في تهريبه المخدرات قبالة ساحل أمريكا الجنوبية مساء الجمعة، وأنقذتهم سفينة تجارية كانت قريبة، بحسب ما نقلته رويترز عن وول ستريت جورنال التي استندت إلى مسؤولين أمريكيين مطلعين. ونقل الثلاثة إلى سفينة خفر السواحل سبنسر، التي ستنسق مع كولومبيا بشأن نقلهم لاحقا.",
+   "sumUr": "جمعے کی شام جنوبی امریکا کے ساحل کے قریب ایک مشتبہ منشیات کشتی پر امریکی فوجی حملے میں تین افراد زندہ بچ گئے اور قریب موجود ایک تجارتی جہاز نے انہیں بچا لیا، وال اسٹریٹ جرنل نے ہفتے کو معاملے سے واقف امریکی حکام کے حوالے سے بتایا، رائٹرز کے مطابق۔ تینوں کو کوسٹ گارڈ کٹر اسپنسر پر منتقل کر دیا گیا ہے، جو مزید منتقلی کے لیے کولمبیا سے رابطہ کرے گا۔",
+   "slug": "us-drug-boat-survivors-rescued",
+   "body": [
+    "Three people came through a US military strike on a suspected drug boat off the coast of South America on Friday evening, and a commercial vessel that happened to be nearby pulled them from the water. The Wall Street Journal reported the rescue on Saturday, citing US officials familiar with the matter, and Reuters carried the account without adding detail of its own. Strikes like this usually reach the public as a short official statement and a death toll, so the fact that anyone survived, and that a civilian crew was close enough to reach them, makes this one different from the pattern readers have come to expect.",
+    "What happened after the rescue is the clearest part of the story. A Coast Guard official told the Journal that all three people were transferred to the Coast Guard Cutter Spencer, and that the cutter will coordinate with Colombia on a further transfer. That single sentence does a lot of quiet work, because it places the survivors in US custody for now while pointing to Colombia as the country they may be handed to next. It does not say whether they are Colombian, whether they were injured, or what, if anything, they are accused of beyond being aboard a boat the United States suspected of carrying drugs.",
+    "Almost everything about the strike itself remains unstated in the reporting so far. Neither the Journal account, as Reuters relayed it, nor any official quoted in it gave a location more precise than the coast of South America, said how many people were on the boat in total, or explained whether anyone else aboard was killed. The name of the commercial vessel that carried out the rescue has not been published either, and there has been no word on what cargo, if any, was recovered from the water. Those gaps matter, because suspicion is doing heavy lifting in this story, and a boat described only as a suspected drug boat has not been shown to the public to be anything more than that.",
+    "The survivors themselves may eventually fill in some of what officials have not. People who live through a strike can say who they are, where they set out from and what they were carrying, and a transfer to Colombia would put them in the hands of authorities who may question them or charge them in a process that produces a public record. For now, though, the honest version of this story is a short one. A US strike hit a boat on Friday evening, three people lived, a passing commercial crew rescued them, and the Coast Guard now holds them while it talks to Colombia. The desk will update this report if US or Colombian officials release names, a location or an account of what was aboard.",
+    "The Reuters report of the Wall Street Journal story is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/us-drug-boat-survivors-rescued.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "01:32 PKT",
+   "src": "Jordanian state media (via Reuters)",
+   "srcUrl": "https://www.reuters.com/business/media-telecom/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
+   "place": "Jordan",
+   "en": "Jordan says three men who carried out October's deadly church attack will be executed tonight, state media reports",
+   "ar": "الأردن يقول إن ثلاثة رجال نفذوا هجوما داميا على كنيسة في أكتوبر سيعدمون الليلة، بحسب وسائل إعلام رسمية",
+   "ur": "اردن کا کہنا ہے کہ اکتوبر میں گرجا گھر پر مہلک حملہ کرنے والے تین مردوں کو آج رات پھانسی دی جائے گی، سرکاری میڈیا کی خبر",
+   "sum": "Jordan said on Saturday that three men who carried out October's deadly attack on a church will be executed tonight, Jordanian state media reported, according to Reuters, in a brief announcement that gave no names and few other details.",
+   "sumAr": "قال الأردن يوم السبت إن ثلاثة رجال نفذوا الهجوم الدامي على كنيسة في أكتوبر سيعدمون الليلة، بحسب ما نقلته رويترز عن وسائل إعلام أردنية رسمية، في إعلان مقتضب لم يذكر أسماء ولم يقدم تفاصيل أخرى تذكر.",
+   "sumUr": "اردن نے ہفتے کو کہا کہ اکتوبر میں گرجا گھر پر مہلک حملہ کرنے والے تین مردوں کو آج رات پھانسی دی جائے گی، اردن کے سرکاری میڈیا نے بتایا، رائٹرز کے مطابق۔ یہ اعلان مختصر تھا اور اس میں نہ نام بتائے گئے اور نہ ہی کوئی اور خاص تفصیل دی گئی۔",
+   "slug": "jordan-execute-three-church-attack",
+   "body": [
+    "Jordan said on Saturday that three men who carried out October's deadly attack on a church will be executed tonight. Jordanian state media reported the announcement, and Reuters carried it in a brief dispatch that ran to little more than that single fact. An execution announced for the same night it is due to happen leaves almost no room for the public to learn anything in between, and in this case the authorities do not appear to have offered much to learn from.",
+    "The dispatch did not name the three men, say which church was attacked in October or how many people were killed there, or describe the trial that must have ended in death sentences. Reuters reported the state's position in the state's own terms, that these men carried out the attack, without independent detail against which readers could weigh the claim. That is not a reason to doubt that a deadly church attack happened or that Jordan intends to carry out these executions, but it does mean the public record on this story is, for the moment, almost entirely what Jordanian state media chose to say on Saturday.",
+    "The speed of the timeline deserves attention on its own. An attack in October has led to executions announced in the second half of December, which is a matter of weeks from crime to punishment, with arrest, investigation, trial and any appeal all fitted inside that span or set aside somewhere along the way. Jordan may regard that pace as a sign of resolve after an attack on a place of worship, and families of the dead may welcome it. Others will ask what a process that fast can realistically have examined, and the announcement, as reported, answers none of those questions.",
+    "For now the desk is treating this as a developing story with a thin public record. If Jordanian authorities or state media release the men's names, the charges they were convicted on, or further detail about the October attack itself, this report will be updated with it, and the same goes for any confirmation that the executions have been carried out.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
