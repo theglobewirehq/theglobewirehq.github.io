@@ -1,8 +1,53 @@
 {
- "edition": "Saturday 19 December 2026, 17:18 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 17:18 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 17:18 PKT",
+ "edition": "Saturday 19 December 2026, 17:35 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 17:35 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 17:35 PKT",
  "stories": [
+  {
+   "sec": "Entertainment",
+   "reg": "Asia",
+   "time": "17:35 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/media-telecom/china-cancels-premiere-early-screenings-dune-part-three-over-reported-dalai-lama-2026-12-19/",
+   "place": "Beijing, China",
+   "en": "China cancels premiere and early screenings of Dune: Part Three after costume designer says key robe was inspired by the Dalai Lama",
+   "ar": "الصين تلغي العرض الأول والعروض المبكرة لفيلم Dune: Part Three بعد قول مصممة الأزياء إن رداء شخصية رئيسية مستوحى من الدالاي لاما",
+   "ur": "چین نے Dune: Part Three کا پریمیئر اور ابتدائی اسکریننگ منسوخ کر دی، ملبوسات کی ڈیزائنر نے اہم کردار کے جبے کو دلائی لاما سے متاثر قرار دیا تھا",
+   "sum": "China has cancelled the premiere and early screenings of Dune: Part Three after the film's costume designer said in an interview that a robe worn by a key character was inspired by the Dalai Lama, Reuters reported on Saturday, leaving the film's December 31 release in the world's second-largest film market in doubt.",
+   "sumAr": "ألغت الصين العرض الأول والعروض المبكرة لفيلم Dune: Part Three بعدما قالت مصممة أزياء الفيلم في مقابلة إن رداء ترتديه شخصية رئيسية مستوحى من الدالاي لاما، بحسب ما أفادت رويترز يوم السبت، ما يترك إصدار الفيلم المقرر في 31 ديسمبر في ثاني أكبر سوق سينمائية في العالم موضع شك.",
+   "sumUr": "چین نے Dune: Part Three کا پریمیئر اور ابتدائی اسکریننگ منسوخ کر دی ہے، فلم کی ملبوسات کی ڈیزائنر نے ایک انٹرویو میں کہا تھا کہ اہم کردار کا جبہ دلائی لاما سے متاثر تھا، رائٹرز نے ہفتے کو یہ خبر دی، جس کے بعد دنیا کی دوسری بڑی فلمی منڈی میں 31 دسمبر کو فلم کی ریلیز غیر یقینی ہو گئی ہے۔",
+   "slug": "china-cancels-dune-part-three",
+   "body": [
+    "China has cancelled the premiere and early screenings of Dune: Part Three after the film's costume designer said in an interview that a costume worn by a key character was inspired by the Dalai Lama, Reuters reported on Saturday. The premiere and its related screening events, which had been scheduled for December 21 and 22, have all been called off, according to a Saturday post on the film's official account on the Chinese social media platform Weibo, and the China National Film Museum said separately that it had been notified that advance screenings planned at the museum for December 19 and 20 would not go ahead either. Neither the film's account nor the museum gave a specific reason for the cancellations.",
+    "Behind the scenes, the Film Bureau, which regulates China's film industry, told local cinemas on Friday to call off the early screenings of Denis Villeneuve's latest film because a \"red line\" had been crossed, The Hollywood Reporter reported, according to Reuters. The bureau did not immediately respond to a request for comment, and neither did Legendary Entertainment, which distributes films in China through its Legendary East arm.",
+    "The remark at the centre of the row came from costume designer Jacqueline West, who told the entertainment outlet W Magazine that the robe worn by a key character was \"inspired by a design I saw the Dalai Lama wear,\" in an article the magazine published last week. Beijing regards the exiled Tibetan spiritual leader, who is 91 and a Nobel Peace Prize winner, as a separatist, and the state-run Global Times noted on Saturday that a Chinese Foreign Ministry spokesperson has previously described him not as a purely religious figure but as a political exile engaged in anti-China separatist activities under the cloak of religion.",
+    "The cancellations are a major setback for Legendary in the world's second-largest film market, and it remains unclear whether China also plans to pull the film's full release there, which is scheduled for December 31. Villeneuve's planned trip to Beijing early next week to promote the film is now in doubt as well. The series has been a solid earner in China until now, with the first Dune taking 268 million yuan, about $40 million, in 2021 and Dune: Part Two bringing in 359 million yuan in 2024, according to data from the ticketing platform Maoyan.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/china-cancels-dune-part-three.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "17:33 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5259688",
+   "place": "Najran, Saudi Arabia",
+   "en": "Saudi Civil Defence briefly issues then lifts danger alert for Najran province near Yemen, second such warning on Saturday",
+   "ar": "الدفاع المدني السعودي يصدر لفترة وجيزة ثم يرفع تنبيها بالخطر في منطقة نجران قرب اليمن، وهو التحذير الثاني من نوعه يوم السبت",
+   "ur": "سعودی شہری دفاع نے یمن کے قریب نجران صوبے کے لیے خطرے کا الرٹ مختصر وقت کے لیے جاری کر کے واپس لے لیا، ہفتے کو یہ دوسری ایسی وارننگ تھی",
+   "sum": "Saudi Arabia's Civil Defence briefly issued and then lifted a danger alert for the southern Najran province near Yemen on Saturday, urging people to find shelter before confirming that the danger had passed, Al Jazeera reported, in the second such warning of the day after an earlier one covering Jazan province.",
+   "sumAr": "أصدر الدفاع المدني السعودي لفترة وجيزة ثم رفع تنبيها بالخطر في منطقة نجران الجنوبية قرب اليمن يوم السبت، ودعا الناس إلى الاحتماء قبل أن يؤكد زوال الخطر، بحسب ما أفادت الجزيرة، في ثاني تحذير من نوعه خلال اليوم بعد تحذير سابق شمل منطقة جازان.",
+   "sumUr": "سعودی عرب کے شہری دفاع نے ہفتے کو یمن کے قریب جنوبی نجران صوبے کے لیے خطرے کا الرٹ مختصر وقت کے لیے جاری کر کے واپس لے لیا، لوگوں کو پناہ لینے کی ہدایت کے بعد تصدیق کی گئی کہ خطرہ ٹل گیا ہے، الجزیرہ نے یہ خبر دی، یہ دن کی دوسری ایسی وارننگ تھی جس سے پہلے جازان صوبے کے لیے الرٹ جاری ہوا تھا۔",
+   "slug": "najran-alert-lifted",
+   "body": [
+    "Saudi Arabia's Civil Defence briefly issued, and then lifted, a danger alert for the southern Najran province near Yemen on Saturday, Al Jazeera reported in its live coverage of the regional war. The authorities urged people in the province to find shelter while the warning was in force, before confirming shortly afterwards that the \"danger had passed.\" No details were given on what had prompted the alert.",
+    "It was the second such warning of the day in the kingdom's south, after an earlier alert covering Jazan province, Al Jazeera reported. In its guidance during Saturday's warnings, the General Directorate of Civil Defence urged citizens and residents to remain calm, move to the safest location available and follow the news through official channels for the protection of public safety.",
+    "The alerts came on another tense day along Saudi Arabia's border with Yemen and across the wider region. Explosions were heard in Sanaa on Saturday as Houthi-affiliated media said Saudi-led coalition strikes on the capital's Jadar neighbourhood had wounded a child and two women, Al Jazeera reported, while Iran's IRGC Navy said two oil tankers had caught fire after hitting naval mines in the Strait of Hormuz. Najran sits directly on the Yemeni frontier, and its residents have lived with repeated warnings as the fighting has widened.",
+    "The full Al Jazeera live report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/najran-alert-lifted.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
