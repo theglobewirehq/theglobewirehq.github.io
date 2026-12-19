@@ -1,8 +1,33 @@
 {
- "edition": "Saturday 19 December 2026, 20:58 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 20:58 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 20:58 PKT",
+ "edition": "Saturday 19 December 2026, 21:15 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 21:15 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 21:15 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Americas",
+   "time": "21:15 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/americas/costa-rica-extradites-suspected-drug-trafficking-ringleader-us-2026-12-19/",
+   "place": "Costa Rica",
+   "en": "Costa Rica extradites businessman suspected of leading international cocaine and money laundering network tied to Mexican cartels to the US",
+   "ar": "كوستاريكا تسلم إلى الولايات المتحدة رجل أعمال يشتبه في قيادته شبكة دولية لتهريب الكوكايين وغسل الأموال مرتبطة بعصابات مكسيكية",
+   "ur": "کوسٹا ریکا نے میکسیکن کارٹیلز سے جڑے بین الاقوامی کوکین اسمگلنگ اور منی لانڈرنگ نیٹ ورک کی قیادت کے شبہ میں گرفتار کاروباری شخص کو امریکہ کے حوالے کر دیا",
+   "sum": "Costa Rica has extradited to the United States Guobin Tam Zhang, a naturalized citizen and businessman suspected of leading an international cocaine trafficking and money laundering network with ties to Mexican cartels, Reuters reported, citing the Costa Rican Security Ministry.",
+   "sumAr": "سلمت كوستاريكا إلى الولايات المتحدة غوبين تام تشانغ، وهو مواطن مجنس ورجل أعمال يشتبه في قيادته شبكة دولية لتهريب الكوكايين وغسل الأموال لها صلات بعصابات مكسيكية، بحسب ما أفادت رويترز نقلا عن وزارة الأمن الكوستاريكية.",
+   "sumUr": "کوسٹا ریکا نے گوبن ٹام ژانگ کو امریکہ کے حوالے کر دیا ہے، جو ایک شہریت یافتہ کاروباری شخص ہیں اور جن پر میکسیکن کارٹیلز سے جڑے بین الاقوامی کوکین اسمگلنگ اور منی لانڈرنگ نیٹ ورک کی قیادت کا شبہ ہے، رائٹرز نے کوسٹا ریکا کی وزارت سلامتی کے حوالے سے خبر دی۔",
+   "slug": "costa-rica-extradites-drug-ringleader-us",
+   "body": [
+    "Costa Rica has handed one of the men its police consider central to the country's drug money business over to the United States. Guobin Tam Zhang, a naturalized citizen arrested in October, was extradited on Saturday on suspicion of leading an international cocaine trafficking and money laundering network with ties to Mexican cartels, Reuters reported, citing the Costa Rican Security Ministry. The ministry says he coordinated cocaine transactions destined for the American market, and that the network he is accused of running operated between Costa Rica and the United States, particularly Florida.",
+    "Authorities in San Jose have long described Tam Zhang, who also went by the name Juan Carlos Tam and the nickname \"Chino\", as one of the country's leading money launderers for drug trafficking organizations. Police previously said he took in large amounts of cash in both Costa Rican colones and US dollars, then converted it into cryptocurrency. That conversion, investigators allege, is what made him useful to far bigger players, because it let illicit transactions move for criminal networks associated with Mexico's Sinaloa and Gulf cartels, as well as for drug trafficking organizations in Colombia.",
+    "The case against him was not built in a hurry. The investigation began in January 2026 and ran with assistance from the US Drug Enforcement Administration, the ministry said, and by the time officers moved, they had seized more than $500,000 and identified transactions carried out through cryptocurrency wallets. That paper trail in digital wallets is likely to matter as much as any cocaine shipment, since it is the part of the operation that prosecutors can trace from one end of the route to the other.",
+    "Tam Zhang is also not the only man the investigation has caught. On December 3, authorities arrested Jeffry Jocksan Oviedo Cerdas after he had been on the run, and the ministry described him as a major cocaine supplier to the same organization. Together, the two arrests suggest investigators were aiming at both ends of the business at once, the supply of the drugs themselves and the machinery that washed the money they earned.",
+    "There is a political shadow over the extradition as well. Tam Zhang's arrest in October drew attention at home after reports emerged that he had taken part in events involving Costa Rica's governing political movement, and President Laura Fernández has said she does not know him. Sending him to face the American case does not close that line of questioning in Costa Rica, but it does move the criminal proceedings to the country where, on the ministry's account, the cocaine was meant to be sold.",
+    "Reuters did not say where in the United States Tam Zhang will first appear in court, or what charges he faces there, and the allegations against him have yet to be tested before a judge. What Saturday's announcement does establish is that Costa Rica was willing to extradite one of its own naturalized citizens in a case built jointly with Washington, and that more of the detail will now come out in an American courtroom rather than a ministry statement.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/costa-rica-extradites-drug-ringleader-us.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
