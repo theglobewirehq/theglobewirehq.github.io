@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-black-sea-escalation-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:45:00+05:00</news:publication_date>
+      <news:title>Russia accuses Ukraine of escalating Black Sea tensions by using grain corridor for military cargo as two more merchant vessels are struck by drones in Romanian waters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mangione-sentenced-35-years.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:44:00+05:00</news:publication_date>
+      <news:title>Luigi Mangione sentenced to more than 35 years in US federal prison for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-gaza-no-withdrawal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:43:00+05:00</news:publication_date>
+      <news:title>Israeli Prime Minister Gadi Eisenkot says troops will not withdraw from Gaza for the foreseeable future and vows to dismantle Hamas within 18 months</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/araghchi-criticises-european-biases.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
