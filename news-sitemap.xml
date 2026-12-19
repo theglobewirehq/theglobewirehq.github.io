@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/syria-nepal-un-probe-peacekeepers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T19:18:00+05:00</news:publication_date>
+      <news:title>Syria and Nepal call for independent UN-led probe into Israeli artillery fire that killed four Nepalese peacekeepers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T19:15:00+05:00</news:publication_date>
+      <news:title>India coal mine death toll rises to 50 as rescuers locate eight more bodies underwater, with eight still missing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-senate-iran-war-probe.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -670,14 +686,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T20:30:00+05:00</news:publication_date>
       <news:title>Romania searches for missing Turkish captain after tanker catches fire in Black Sea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T20:29:00+05:00</news:publication_date>
-      <news:title>Death toll from West Bengal coal mine blast rises to 42 with more than a dozen still trapped</news:title>
     </news:news>
   </url>
   <url>
