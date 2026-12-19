@@ -1,8 +1,31 @@
 {
- "edition": "Saturday 19 December 2026, 16:25 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 16:25 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 16:25 PKT",
+ "edition": "Saturday 19 December 2026, 17:18 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 17:18 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 17:18 PKT",
  "stories": [
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "17:18 PKT",
+   "src": "Arab News (AFP)",
+   "srcUrl": "https://www.arabnews.com/middle-east/israel-kills-several-members-of-gaza-family-in-strike-hospital-3017054",
+   "place": "Maghazi, Gaza",
+   "en": "Israeli strike on Maghazi refugee camp home kills a man, his wife and their 14-year-old daughter, hospital says",
+   "ar": "غارة إسرائيلية على منزل في مخيم المغازي للاجئين تقتل رجلا وزوجته وابنتهما البالغة 14 عاما، بحسب مستشفى",
+   "ur": "مغازی پناہ گزین کیمپ میں گھر پر اسرائیلی حملے میں ایک مرد، اس کی اہلیہ اور 14 سالہ بیٹی جاں بحق، اسپتال کا کہنا ہے",
+   "sum": "An Israeli strike on a home in Gaza's Maghazi refugee camp killed a man, his wife and their 14-year-old daughter and wounded four others on Saturday, Al-Aqsa Hospital said, AFP reported in a story published by Arab News.",
+   "sumAr": "قتلت غارة إسرائيلية على منزل في مخيم المغازي للاجئين في غزة رجلا وزوجته وابنتهما البالغة 14 عاما وأصابت أربعة آخرين يوم السبت، بحسب ما قال مستشفى الأقصى، وفقا لوكالة فرانس برس في تقرير نشرته عرب نيوز.",
+   "sumUr": "غزہ کے مغازی پناہ گزین کیمپ میں ایک گھر پر اسرائیلی حملے میں ہفتے کو ایک مرد، اس کی اہلیہ اور ان کی 14 سالہ بیٹی جاں بحق اور چار دیگر زخمی ہو گئے، الاقصیٰ اسپتال نے بتایا، اے ایف پی نے عرب نیوز میں شائع ہونے والی رپورٹ میں یہ خبر دی۔",
+   "slug": "maghazi-air-attack-mother-daughter",
+   "body": [
+    "An Israeli strike on a home in the Maghazi refugee camp in central Gaza killed a man, his wife and their 14-year-old daughter and wounded four other people on Saturday, according to Al-Aqsa Hospital in nearby Deir el-Balah, AFP reported in a story published by Arab News. The hospital named the man as Mohammed Adnan Abdoul Rahman, 46, and said his 43-year-old wife and their teenage daughter died alongside him, while the wounded included another of Rahman's daughters, aged 12.",
+    "Gaza's civil defence agency, which operates under Hamas authority, confirmed the same toll and said the strike had destroyed the family's home in the camp, one of the smallest and most crowded refugee camps in the territory. The fuller account from the hospital updates earlier reports of the attack, which had put the dead at a mother and her daughter with several others wounded. Asked by AFP about the strike, the Israeli military said it had \"struck a Hamas terrorist in that area.\"",
+    "The civil defence also reported that a shell fired by an Israeli tank killed another person in Beit Lahia, in the north of the territory, and the army said it was checking those reports. Israel has kept up its strikes in Gaza despite the US-brokered ceasefire reached with Hamas in 2025 and the arrival of a new government this month, and the military has launched repeated attacks in the Strip in the days since Prime Minister Gadi Eisenkot came to power, killing dozens of Palestinians, including children.",
+    "On a visit to the outskirts of the territory on Friday, Eisenkot insisted Israel would not withdraw from Gaza for a \"very long time\" because the objective of defeating Hamas and its allies remained incomplete. That came after Foreign Minister Yair Lapid had pledged to address the \"human tragedy\" in the territory, much of which Israel's offensive has turned to rubble while almost the entire population has been displaced.",
+    "Israeli forces have killed at least 1,750 Palestinians since the 2025 ceasefire came into force, according to an AFP tally based on figures from the Gaza health ministry, which operates under Hamas authority and whose numbers the UN considers reliable. Over the same period, the Israeli military says seven of its soldiers have been killed, along with one civilian contractor. The full AFP report, as published by Arab News, is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/maghazi-air-attack-mother-daughter.html"
+  },
   {
    "sec": "World",
    "reg": "Europe",
@@ -484,28 +507,6 @@
     "Reuters reported President Trump's threat to pull US troops from South Korea, with the full report linked below."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/trump-threatens-troops-south-korea.html"
-  },
-  {
-   "sec": "Middle East",
-   "reg": "Middle East",
-   "time": "07:02 PKT",
-   "src": "Al Jazeera",
-   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5258867",
-   "place": "Maghazi, Gaza",
-   "en": "Israeli air attack on house in Maghazi refugee camp kills a mother and her daughter and wounds several others",
-   "ar": "غارة إسرائيلية على منزل في مخيم المغازي تقتل أما وابنتها وتجرح آخرين",
-   "ur": "مغازی پناہ گزین کیمپ میں گھر پر اسرائیلی فضائی حملے میں ماں اور بیٹی جاں بحق، متعدد زخمی",
-   "sum": "An Israeli air attack on a house in the Maghazi refugee camp in central Gaza has killed a mother and her daughter and wounded several others, sources at Al-Aqsa Hospital said, Al Jazeera reported.",
-   "sumAr": "قتلت غارة جوية إسرائيلية على منزل في مخيم المغازي للاجئين وسط غزة أما وابنتها وأصابت آخرين، وفق مصادر في مستشفى الأقصى، بحسب ما أفادت الجزيرة.",
-   "sumUr": "وسطی غزہ کے مغازی پناہ گزین کیمپ میں ایک گھر پر اسرائیلی فضائی حملے میں ایک ماں اور اس کی بیٹی جاں بحق اور متعدد افراد زخمی ہو گئے، الاقصی اسپتال کے ذرائع نے بتایا، الجزیرہ نے رپورٹ کیا۔",
-   "slug": "maghazi-air-attack-mother-daughter",
-   "body": [
-    "An Israeli air attack on a house in the Maghazi refugee camp in central Gaza has killed a mother and her daughter and wounded several others, according to sources at Al-Aqsa Hospital.",
-    "The wounded were taken for treatment after the strike on the home in the densely populated camp, one of the smallest and most crowded refugee camps in the Gaza Strip, where families displaced in 1948 and their descendants have lived for generations.",
-    "Maghazi lies in the Deir al-Balah area of central Gaza and has come under repeated attack during the war, with homes and shelters hit in strikes that residents and medics say have killed many civilians.",
-    "The latest deaths add to the toll of the war on families sheltering in the camps of central Gaza. Al Jazeera reported the strike on the house in Maghazi, citing sources at Al-Aqsa Hospital."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/maghazi-air-attack-mother-daughter.html"
   },
   {
    "sec": "Middle East",
