@@ -1,8 +1,55 @@
 {
- "edition": "Saturday 19 December 2026, 17:52 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 17:52 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 17:52 PKT",
+ "edition": "Saturday 19 December 2026, 19:18 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 19:18 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 19:18 PKT",
  "stories": [
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "19:18 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/",
+   "place": "Damascus, Syria",
+   "en": "Syria and Nepal call for independent UN-led probe into Israeli artillery fire that killed four Nepalese peacekeepers",
+   "ar": "سوريا ونيبال تدعوان إلى تحقيق مستقل بقيادة الأمم المتحدة في القصف المدفعي الإسرائيلي الذي قتل أربعة من حفظة السلام النيباليين",
+   "ur": "شام اور نیپال نے اسرائیلی توپ خانے کی فائرنگ کی اقوام متحدہ کی قیادت میں آزادانہ تحقیقات کا مطالبہ کیا جس میں چار نیپالی امن فوجی ہلاک ہوئے",
+   "sum": "Syria and Nepal have called for an independent investigation led by the United Nations into the Israeli artillery fire that killed four Nepalese peacekeepers in the buffer zone between Syria and the Israeli-occupied Golan Heights on Wednesday, Reuters reported, saying Israel's own inquiry is not enough.",
+   "sumAr": "دعت سوريا ونيبال إلى تحقيق مستقل بقيادة الأمم المتحدة في القصف المدفعي الإسرائيلي الذي قتل أربعة من حفظة السلام النيباليين في المنطقة العازلة بين سوريا ومرتفعات الجولان التي تحتلها إسرائيل يوم الأربعاء، بحسب ما أفادت رويترز، وقالتا إن تحقيق إسرائيل نفسه لا يكفي.",
+   "sumUr": "شام اور نیپال نے بدھ کو شام اور اسرائیل کے قبضے والے گولان کی پہاڑیوں کے درمیان بفر زون میں چار نیپالی امن فوجیوں کی ہلاکت کا سبب بننے والی اسرائیلی توپ خانے کی فائرنگ کی اقوام متحدہ کی قیادت میں آزادانہ تحقیقات کا مطالبہ کیا ہے، رائٹرز نے یہ خبر دی، دونوں ممالک کا کہنا ہے کہ اسرائیل کی اپنی تحقیقات کافی نہیں ہیں۔",
+   "slug": "syria-nepal-un-probe-peacekeepers",
+   "body": [
+    "Syria and Nepal want the United Nations, not Israel alone, to get to the bottom of the artillery fire that killed four Nepalese peacekeepers in the buffer zone between Syria and the Israeli-occupied Golan Heights. The two countries made the call together on Saturday, three days after an Israeli shell hit a UN peacekeeping post in the demilitarized zone and turned a long-quiet mission into the centre of a diplomatic row, Reuters reported.",
+    "The dead were serving with the UN Disengagement Observer Force, known as UNDOF, which has watched over the ceasefire line since 1974, after the war of the year before. Wednesday's strike was the force's deadliest incident in decades, and it has brought fresh international pressure on Israel to stop its military operations in southern Syria and pull back from the UN-maintained buffer zone it moved into after the fall of Bashar al-Assad in late 2024.",
+    "Israel says the shell struck the post inadvertently on December 16, that it has opened its own investigation, and that it has halted all artillery and mortar fire in the area until that inquiry is finished. Its military has also promised accountability. Nepal, though, is not willing to leave the answers to the country whose guns fired the shell. Foreign Minister Shisir Khanal flew to Israel on Friday to visit wounded Nepalese peacekeepers who had been evacuated there for treatment, then travelled on to Damascus on Saturday to meet his Syrian counterpart, Asaad al-Shaibani. \"As much as we appreciate the commitment expressed by the government of Israel, what we really are asking for at this point is a UN-led, within the mandate of United Nations, UN-led independent investigation into the matter,\" Khanal told reporters.",
+    "Shaibani backed that demand and said a UN-led investigation should be carried out in coordination with Damascus, adding that Syria is ready to offer whatever help is needed. The UN's peacekeeping agency, for its part, says UNDOF has already begun its own probe, with its military police collecting evidence and interviewing witnesses, and that a UN board of inquiry will be convened to review the circumstances of the incident.",
+    "Behind the dispute over who investigates sits a wider argument about the buffer zone itself. In the months before Assad was ousted, Israeli forces cleared landmines and put up new barriers close to the demilitarized zone, and they later pushed through it, patrolling Syrian villages, setting up checkpoints and carrying out searches. Israel says it is holding a security zone in southern Syria to protect its own communities. Syria says those actions violate its sovereignty, threaten regional security, and breach the 1974 ceasefire agreement it has repeatedly asked Israel to respect, Reuters reported.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/syria-nepal-un-probe-peacekeepers.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Asia",
+   "time": "19:15 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/india/india-coal-mine-death-toll-rises-50-eight-still-missing-2026-12-19/",
+   "place": "West Bengal, India",
+   "en": "India coal mine death toll rises to 50 as rescuers locate eight more bodies underwater, with eight still missing",
+   "ar": "ارتفاع حصيلة منجم الفحم في الهند إلى 50 قتيلا بعد عثور فرق الإنقاذ على ثماني جثث أخرى تحت الماء، وثمانية آخرون ما زالوا مفقودين",
+   "ur": "بھارت کی کوئلہ کان میں ہلاکتوں کی تعداد 50 ہو گئی، امدادی ٹیموں کو پانی کے اندر مزید آٹھ لاشیں مل گئیں، آٹھ افراد اب بھی لاپتہ",
+   "sum": "Rescuers have located eight more bodies underwater at a coal mine in eastern India, taking the death toll from the blast in West Bengal to 50, the chairman of Eastern Coalfields told Reuters on Saturday, while eight people are still missing and the search goes on.",
+   "sumAr": "عثرت فرق الإنقاذ على ثماني جثث أخرى تحت الماء في منجم فحم بشرق الهند، لترتفع حصيلة الانفجار في غرب البنغال إلى 50 قتيلا، بحسب ما قاله رئيس شركة إيسترن كولفيلدز لرويترز يوم السبت، بينما ما زال ثمانية أشخاص مفقودين وتتواصل عمليات البحث.",
+   "sumUr": "امدادی ٹیموں کو مشرقی بھارت کی کوئلہ کان میں پانی کے اندر مزید آٹھ لاشیں مل گئی ہیں، جس سے مغربی بنگال میں دھماکے سے ہلاکتوں کی تعداد 50 ہو گئی ہے، ایسٹرن کول فیلڈز کے چیئرمین نے ہفتے کو رائٹرز کو بتایا، جبکہ آٹھ افراد اب بھی لاپتہ ہیں اور تلاش جاری ہے۔",
+   "slug": "india-mine-blast-toll-42",
+   "body": [
+    "The death toll from the coal mine blast in India's West Bengal state has climbed to 50, after rescuers located eight more bodies underwater in the flooded workings on Saturday. Satish Chandra Jha, the chairman of Eastern Coalfields, a subsidiary of state-run Coal India, confirmed the new figure to Reuters, and it means the disaster has kept getting worse with almost every day of the rescue.",
+    "Eight people are still missing, Jha said, and search operations are continuing both to recover the bodies that have been located and to find those who have not yet been accounted for. The water underground has made that work slow and dangerous, and families who have waited at the surface since the explosion are now braced for news that grows grimmer each time officials update the count.",
+    "The blast tore through the Chinakuri No. 3 Colliery earlier this week, and India mobilised its air force and specialist rescue teams as it became clear how many men were below ground when it happened. The confirmed toll stood at 33 on Thursday and 42 on Friday, and Saturday's discovery underwater pushed it to 50, making this one of the deadliest mining disasters in India in recent years.",
+    "For now the focus at the mine is still the search itself, with teams working to bring out the bodies they have found and to reach the eight people still missing. Reuters reported the toll of 50 dead on Saturday, citing Eastern Coalfields chairman Satish Chandra Jha.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html"
+  },
   {
    "sec": "Politics",
    "reg": "Americas",
@@ -1854,28 +1901,6 @@
     "Reuters reported the Romanian search for the missing captain, the latest incident to underline the risks facing merchant shipping in the Black Sea."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/romania-missing-tanker-captain.html"
-  },
-  {
-   "sec": "World",
-   "reg": "Asia",
-   "time": "20:29 PKT",
-   "src": "Reuters",
-   "srcUrl": "https://www.reuters.com/world/india/death-toll-rises-42-india-coal-mine-blast-2026-12-18/",
-   "place": "West Bengal, India",
-   "en": "Death toll from West Bengal coal mine blast rises to 42 with more than a dozen still trapped",
-   "ar": "ارتفاع حصيلة انفجار منجم فحم في غرب البنغال بالهند إلى 42 قتيلا وأكثر من 12 عاملا ما زالوا محاصرين",
-   "ur": "مغربی بنگال کوئلہ کان دھماکے میں ہلاکتوں کی تعداد 42 ہو گئی، ایک درجن سے زائد اب بھی پھنسے ہوئے",
-   "sum": "The death toll from a coal mine blast in India's West Bengal state has risen to 42, with more than a dozen miners still trapped underground as rescue work continues, Reuters reported.",
-   "sumAr": "ارتفعت حصيلة انفجار منجم فحم في ولاية غرب البنغال الهندية إلى 42 قتيلا، بينما ما زال أكثر من 12 عاملا محاصرين تحت الأرض مع تواصل أعمال الإنقاذ، وفق ما أفادت رويترز.",
-   "sumUr": "بھارت کی ریاست مغربی بنگال میں کوئلہ کان دھماکے میں ہلاکتوں کی تعداد بڑھ کر 42 ہو گئی ہے، جبکہ ایک درجن سے زائد کان کن اب بھی زیر زمین پھنسے ہوئے ہیں اور امدادی کارروائیاں جاری ہیں، رائٹرز نے رپورٹ کیا۔",
-   "slug": "india-mine-blast-toll-42",
-   "body": [
-    "The death toll from the coal mine blast in India's West Bengal state has risen to 42, officials said, as rescuers kept working to reach the miners still trapped underground.",
-    "More than a dozen miners remain trapped after the explosion tore through the mine, and rescue teams have been working in difficult and dangerous conditions to reach them while families wait at the surface for news.",
-    "The blast is among the deadliest mining disasters in India in recent years and has renewed questions about safety in the coal sector, where illegal and poorly regulated mines operate alongside large state run pits.",
-    "Reuters reported the rising toll of 42 dead, with more than a dozen miners still trapped as the rescue operation continued."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html"
   },
   {
    "sec": "World",
