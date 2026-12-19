@@ -1,8 +1,52 @@
 {
- "edition": "Saturday 19 December 2026, 07:53 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 07:53 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 07:53 PKT",
+ "edition": "Saturday 19 December 2026, 08:09 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 08:09 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 08:09 PKT",
  "stories": [
+  {
+   "sec": "Politics",
+   "reg": "Americas",
+   "time": "08:09 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/",
+   "place": "Washington, United States",
+   "en": "Trump administration moves to send nearly $7 billion in offensive weapons to Israel despite Democratic opposition",
+   "ar": "إدارة ترامب تتحرك لإرسال أسلحة هجومية بقيمة تقارب 7 مليارات دولار إلى إسرائيل رغم معارضة بعض كبار الديمقراطيين في الكونغرس",
+   "ur": "ٹرمپ انتظامیہ بعض سینئر کانگریسی ڈیموکریٹس کی مخالفت کے باوجود اسرائیل کو تقریباً 7 ارب ڈالر کے جارحانہ ہتھیار بھیجنے کی طرف بڑھ گئی",
+   "sum": "The Trump administration has moved to send nearly $7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported, Reuters reported.",
+   "sumAr": "تحركت إدارة الرئيس دونالد ترامب لإرسال أسلحة هجومية بقيمة تقارب 7 مليارات دولار إلى إسرائيل رغم معارضة بعض كبار الديمقراطيين في الكونغرس، بحسب ما أفادت صحيفة نيويورك تايمز ونقلته رويترز.",
+   "sumUr": "صدر ڈونلڈ ٹرمپ کی انتظامیہ بعض سینئر کانگریسی ڈیموکریٹس کی مخالفت کے باوجود اسرائیل کو تقریباً 7 ارب ڈالر کے جارحانہ ہتھیار بھیجنے کی طرف بڑھ گئی ہے، نیویارک ٹائمز نے رپورٹ کیا اور رائٹرز نے اس کی اطلاع دی۔",
+   "slug": "trump-7-billion-arms-israel",
+   "body": [
+    "The Trump administration has moved to send nearly $7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported, Reuters reported, in a step that underlines the scale of US military support for Israel.",
+    "The planned package, valued at nearly $7 billion, is made up of offensive weapons, and the administration has pressed ahead with it even as some senior Democrats in Congress have voiced their opposition.",
+    "The disagreement highlights the political debate in Washington over arms transfers to Israel, with the administration moving forward while critics in Congress raise objections to the sale.",
+    "Reuters reported the New York Times account of the planned weapons package for Israel and the opposition from some senior congressional Democrats, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/trump-7-billion-arms-israel.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Americas",
+   "time": "08:08 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
+   "place": "Los Angeles, United States",
+   "en": "FAA imposes ground stop at Los Angeles International Airport over partial radar outage",
+   "ar": "إدارة الطيران الفيدرالية تفرض وقفا أرضيا في مطار لوس أنجلوس الدولي بسبب عطل جزئي في الرادار",
+   "ur": "ایف اے اے نے جزوی ریڈار خرابی کے باعث لاس اینجلس انٹرنیشنل ایئرپورٹ پر گراؤنڈ اسٹاپ لگا دیا",
+   "sum": "The US Federal Aviation Administration has imposed a ground stop at Los Angeles International Airport due to a partial radar outage, Reuters reported.",
+   "sumAr": "فرضت إدارة الطيران الفيدرالية الأمريكية وقفا أرضيا في مطار لوس أنجلوس الدولي بسبب عطل جزئي في الرادار، بحسب ما أفادت رويترز.",
+   "sumUr": "امریکی فیڈرل ایوی ایشن ایڈمنسٹریشن نے جزوی ریڈار خرابی کے باعث لاس اینجلس انٹرنیشنل ایئرپورٹ پر گراؤنڈ اسٹاپ لگا دیا ہے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "faa-ground-stop-lax-radar-outage",
+   "body": [
+    "The US Federal Aviation Administration has imposed a ground stop at Los Angeles International Airport due to a partial radar outage, Reuters reported, halting departures at one of the busiest airports in the United States.",
+    "A ground stop holds aircraft on the ground rather than allowing them to take off, and the FAA put the measure in place at Los Angeles International Airport after the partial radar outage affected operations.",
+    "Radar is central to tracking aircraft and keeping flights safely separated, so even a partial outage can force controllers to pause movements while the problem is dealt with.",
+    "Reuters reported the FAA ground stop at Los Angeles International Airport and the partial radar outage behind it, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/faa-ground-stop-lax-radar-outage.html"
+  },
   {
    "sec": "Politics",
    "reg": "Asia",
