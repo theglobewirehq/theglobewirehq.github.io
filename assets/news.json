@@ -1,8 +1,31 @@
 {
- "edition": "Saturday 19 December 2026, 21:15 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 21:15 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 21:15 PKT",
+ "edition": "Saturday 19 December 2026, 21:32 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 21:32 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 21:32 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Asia",
+   "time": "21:32 PKT",
+   "src": "Associated Press (via Reuters)",
+   "srcUrl": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/",
+   "place": "Gopalganj and Madaripur, Bangladesh",
+   "en": "Five people killed and more than 60 injured in Bangladesh as security forces clash with Sheikh Hasina supporters, AP reports",
+   "ar": "مقتل خمسة أشخاص وإصابة أكثر من 60 في بنغلاديش خلال اشتباكات بين قوات الأمن وأنصار الشيخة حسينة، بحسب أسوشيتد برس",
+   "ur": "بنگلہ دیش میں سکیورٹی فورسز اور شیخ حسینہ کے حامیوں کے درمیان جھڑپوں میں پانچ افراد ہلاک اور 60 سے زائد زخمی، اے پی کی خبر",
+   "sum": "Five people were killed and more than 60 injured on Saturday after Bangladeshi security forces clashed with supporters of ousted Prime Minister Sheikh Hasina, the Associated Press reported, citing local media, in the central districts of Gopalganj and Madaripur.",
+   "sumAr": "قتل خمسة أشخاص وأصيب أكثر من 60 يوم السبت بعد اشتباك قوات الأمن البنغلاديشية مع أنصار رئيسة الوزراء المطاحة الشيخة حسينة، بحسب ما أفادت وكالة أسوشيتد برس نقلا عن وسائل إعلام محلية، في منطقتي غوبالغانج وماداريبور بوسط البلاد.",
+   "sumUr": "ہفتے کو بنگلہ دیشی سکیورٹی فورسز اور معزول وزیراعظم شیخ حسینہ کے حامیوں کے درمیان جھڑپوں میں پانچ افراد ہلاک اور 60 سے زائد زخمی ہو گئے، ایسوسی ایٹڈ پریس نے مقامی میڈیا کے حوالے سے خبر دی، یہ جھڑپیں وسطی اضلاع گوپال گنج اور مداری پور میں ہوئیں۔",
+   "slug": "bangladesh-clashes-five-killed",
+   "body": [
+    "Five people were killed and more than 60 others injured in Bangladesh on Saturday, after security forces clashed with supporters of ousted Prime Minister Sheikh Hasina, the Associated Press reported, citing local media. The violence was reported from two central districts, Gopalganj and Madaripur, and the early toll alone makes it one of the bloodiest days of unrest the country has seen around the question of Hasina and her future.",
+    "The clashes broke out where protesters had blocked highways in support of Hasina's planned return from exile in India, the report said. That detail matters, because it shows the protests were not a spontaneous outburst over a local grievance. People had come out onto the roads deliberately, to back the return of a former prime minister who was forced from power and has since been living across the border, and it was at those blockades that they met the security forces sent to clear them.",
+    "Beyond the toll and the places where the fighting happened, the first reports carried little that could be checked independently. The Associated Press was citing local media rather than its own witnesses, and Reuters, which carried the report, did not name the dead, say how the five people were killed, or give an account from the security forces involved. Figures from a day of clashes in two districts often move as hospitals report in, so the count of more than 60 injured should be read as an early one rather than a final one.",
+    "What Saturday's reports do establish is that the prospect of Hasina returning from India is now enough to bring her supporters onto the highways of central Bangladesh, and that those demonstrations ended with people dead. The Globe Wire HQ will update this story as the authorities and local outlets publish confirmed names, an official toll, and their own account of how the clashes in Gopalganj and Madaripur unfolded.",
+    "The full Associated Press report, carried by Reuters, is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html"
+  },
   {
    "sec": "World",
    "reg": "Americas",
