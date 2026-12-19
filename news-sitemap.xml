@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/maghazi-air-attack-mother-daughter.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T17:18:00+05:00</news:publication_date>
+      <news:title>Israeli strike on Maghazi refugee camp home kills a man, his wife and their 14-year-old daughter, hospital says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/lampedusa-two-more-bodies.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -174,14 +182,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T07:34:00+05:00</news:publication_date>
       <news:title>President Trump threatens to withdraw US troops from South Korea unless Seoul pays more and cuts trade surplus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/maghazi-air-attack-mother-daughter.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T07:02:00+05:00</news:publication_date>
-      <news:title>Israeli air attack on house in Maghazi refugee camp kills a mother and her daughter and wounds several others</news:title>
     </news:news>
   </url>
   <url>
