@@ -1,8 +1,32 @@
 {
- "edition": "Saturday 19 December 2026, 19:18 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 19:18 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 19:18 PKT",
+ "edition": "Saturday 19 December 2026, 19:34 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 19:34 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 19:34 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "19:34 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+   "place": "Romania",
+   "en": "Romania's president says Russian drones launched from Crimea were without a doubt behind strikes on three merchant ships in the Black Sea",
+   "ar": "الرئيس الروماني يقول إن مسيرات روسية أطلقت من القرم كانت دون شك وراء ضربات على ثلاث سفن تجارية في البحر الأسود",
+   "ur": "رومانیہ کے صدر کا کہنا ہے کہ کریمیا سے چھوڑے گئے روسی ڈرون بلاشبہ بحیرہ اسود میں تین تجارتی جہازوں پر حملوں کے پیچھے تھے",
+   "sum": "Romanian President Nicusor Dan has said Russia was without a doubt behind Friday's drone strikes on three merchant ships in or near Romanian territorial waters in the Black Sea, Reuters reported, pointing to flight paths showing the drones came from Crimea.",
+   "sumAr": "قال الرئيس الروماني نيكوشور دان إن روسيا كانت دون شك وراء ضربات المسيرات يوم الجمعة على ثلاث سفن تجارية في المياه الإقليمية الرومانية أو قربها في البحر الأسود، بحسب ما أفادت رويترز، مشيرا إلى مسارات الطيران التي تظهر أن المسيرات جاءت من القرم.",
+   "sumUr": "رومانیہ کے صدر نیکوشور دان نے کہا ہے کہ روس بلاشبہ جمعے کو بحیرہ اسود میں رومانیہ کے علاقائی پانیوں میں یا ان کے قریب تین تجارتی جہازوں پر ڈرون حملوں کے پیچھے تھا، رائٹرز نے یہ خبر دی، صدر نے پرواز کے راستوں کی طرف اشارہ کیا جن سے ظاہر ہوتا ہے کہ ڈرون کریمیا سے آئے تھے۔",
+   "slug": "romania-russia-drone-ships-black-sea",
+   "body": [
+    "Romania is no longer hedging about who hit the merchant ships off its coast. President Nicusor Dan said on Saturday that Russia was, in his words, \"without a doubt\" responsible for Friday's drone strikes on three commercial vessels in or near Romanian territorial waters in the Black Sea, the latest in a run of attacks that has been gathering pace since the summer, Reuters reported.",
+    "Two of the ships were struck inside Romanian waters. The fires on both have since been put out and their crews came through unharmed, but the third vessel tells a harder story. It was hit about one nautical mile outside national waters, its captain is missing, and one sailor was injured. Dan spoke after a security briefing on Saturday and said the flight paths leave little room for argument, adding that examinations of drone wreckage from earlier Black Sea incidents have already produced scientific proof of where those drones came from. The drones that struck the ships on Friday, he said, were launched from the Crimean Peninsula and sent towards them.",
+    "For Dan, the strikes do not stand alone. He linked them to recent sabotage attempts that Romania says were coordinated by Russia, including one at the Mihail Kogalniceanu air base on the Black Sea coast, which is used by US troops, and he described the whole pattern as part of a Europe-wide hybrid war waged by Moscow. Russia has repeatedly denied targeting NATO states, and on Friday it accused Ukraine of escalating tensions in the Black Sea instead.",
+    "Where the ships were hit matters as much as who hit them. All three were struck near Romania's Sulina Canal, the channel that connects the Black Sea to the Danube River and that has become the main export route for Ukraine, one of the world's biggest exporters of grain and food oil. Attacks there do not just endanger crews; they squeeze the corridor Ukraine depends on to get its harvests to world markets.",
+    "The numbers show how routine this has become. Eighteen ships have been hit off the coasts of Romania and Bulgaria, both NATO members, since October, as the maritime conflict between Russia and Ukraine raises security concerns along NATO's eastern flank, Reuters reported.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/romania-russia-drone-ships-black-sea.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
