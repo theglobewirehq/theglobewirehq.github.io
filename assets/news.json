@@ -1,8 +1,52 @@
 {
- "edition": "Saturday 19 December 2026, 08:09 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 08:09 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 08:09 PKT",
+ "edition": "Saturday 19 December 2026, 08:27 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 08:27 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 08:27 PKT",
  "stories": [
+  {
+   "sec": "Business",
+   "reg": "Australia",
+   "time": "08:27 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
+   "place": "Australia",
+   "en": "Kmart Australia apologises after cyberattackers access customer names and emails held by Yotpo",
+   "ar": "اعتذرت كي مارت أستراليا بعد وصول مهاجمين إلكترونيين إلى أسماء العملاء وعناوين بريدهم الإلكتروني المحفوظة لدى منصة يوتپو",
+   "ur": "کے مارٹ آسٹریلیا نے یوتپو کے پاس محفوظ صارفین کے ناموں اور ای میل پتوں تک سائبر حملہ آوروں کی رسائی پر معذرت کر لی",
+   "sum": "Kmart Australia has apologised after cyberattackers accessed customer names, email addresses, order numbers and products ordered held by marketing platform Yotpo, saying no passwords or payment details were taken, Reuters reported.",
+   "sumAr": "اعتذرت كي مارت أستراليا بعد أن وصل مهاجمون إلكترونيون إلى أسماء العملاء وعناوين بريدهم الإلكتروني وأرقام طلباتهم والمنتجات التي طلبوها، وهي بيانات محفوظة لدى منصة التسويق يوتپو، وقالت إنه لم يتم الوصول إلى كلمات المرور أو بيانات الدفع، بحسب رويترز.",
+   "sumUr": "کے مارٹ آسٹریلیا نے معذرت کی ہے کہ سائبر حملہ آوروں نے مارکیٹنگ پلیٹ فارم یوتپو کے پاس محفوظ صارفین کے ناموں، ای میل پتوں، آرڈر نمبروں اور منگوائی گئی مصنوعات تک رسائی حاصل کر لی، اور کہا کہ پاس ورڈ یا ادائیگی کی تفصیلات حاصل نہیں کی گئیں، رائٹرز نے رپورٹ کیا۔",
+   "slug": "kmart-australia-cyberattack-yotpo",
+   "body": [
+    "Kmart Australia has apologised after cyberattackers accessed customer information held by e-commerce marketing platform Yotpo, including names and email addresses, Reuters reported, in the latest breach to hit an Australian company during the busy Christmas shopping period.",
+    "The retailer, owned by Wesfarmers, said an unauthorised third party reached customer information held on Yotpo's website. The affected details were names, email addresses, order numbers and the products customers had ordered, a Kmart spokesperson said.",
+    "Kmart said Yotpo had confirmed that no customer phone numbers, addresses, passwords, payment details or Kmart account information were accessed, and that the incident was contained. It encouraged customers to stay alert to suspicious messages and said it was sorry for any concern the breach may cause.",
+    "Yotpo said it became aware on December 10 of third-party claims alleging access to its data, and that external cybersecurity experts advised by December 14 that the unauthorised access had been contained, while monitoring continued. Prime Minister Anthony Albanese said this week that the government was examining whether criminal groups were behind a recent wave of cyberattacks on major companies, Reuters reported, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/kmart-australia-cyberattack-yotpo.html"
+  },
+  {
+   "sec": "Sport",
+   "reg": "Americas",
+   "time": "08:26 PKT",
+   "src": "Associated Press (via USA TODAY)",
+   "srcUrl": "https://www.usatoday.com/story/sports/mlb/2026/12/18/major-league-baseball-bans-teams-wearing-lgbtq-pride-uniforms/93301517007/",
+   "place": "United States",
+   "en": "MLB will no longer allow clubs to wear special Pride Night uniforms or caps, Commissioner Rob Manfred tells teams in a memo",
+   "ar": "لن يسمح دوري البيسبول الرئيسي بعد الآن للأندية بارتداء زي أو قبعات خاصة بليالي الفخر، بحسب ما أبلغ المفوض روب مانفريد الفرق في مذكرة",
+   "ur": "ایم ایل بی اب کلبوں کو پرائیڈ نائٹ کی خصوصی وردیاں یا ٹوپیاں پہننے کی اجازت نہیں دے گا، کمشنر روب مینفریڈ نے ٹیموں کو بتا دیا",
+   "sum": "Major League Baseball will no longer allow clubs to wear special Pride Night uniforms or caps, Commissioner Rob Manfred has told teams in a memo, the Associated Press reported, while clubs can still host Pride Nights.",
+   "sumAr": "لن يسمح دوري البيسبول الرئيسي بعد الآن للأندية بارتداء زي أو قبعات خاصة بليالي الفخر، بحسب ما أبلغ المفوض روب مانفريد الفرق في مذكرة، كما أفادت وكالة أسوشيتد برس، بينما يمكن للأندية الاستمرار في استضافة ليالي الفخر.",
+   "sumUr": "میجر لیگ بیس بال اب کلبوں کو پرائیڈ نائٹ کی خصوصی وردیاں یا ٹوپیاں پہننے کی اجازت نہیں دے گا، کمشنر روب مینفریڈ نے ایک میمو میں ٹیموں کو بتایا ہے، ایسوسی ایٹڈ پریس نے رپورٹ کیا، جبکہ کلب پرائیڈ نائٹس منعقد کر سکتے ہیں۔",
+   "slug": "mlb-pride-night-uniforms-ban",
+   "body": [
+    "Major League Baseball will no longer allow clubs to wear special Pride Night uniforms or caps, Commissioner Rob Manfred has told teams in a memo, the Associated Press reported, ending exceptions that had applied to the Los Angeles Dodgers and the San Francisco Giants since 2023.",
+    "Manfred wrote that the exceptions had caused \"needless, counterproductive controversy\" among players and the public, overshadowing the intentions behind them, and said players should not be compelled to take part in club-specific promotions by wearing modified uniform elements. Clubs will still be able to mark special occasions through the 13 leaguewide events already in place.",
+    "The memo encouraged clubs to keep hosting Pride Nights and other celebrations welcoming different communities, using fan giveaways, group ticket discounts, scoreboard videos and first pitch ceremonies that do not require players to wear modified on-field gear. MLB declined further comment.",
+    "The decision follows several seasons of controversy over Pride uniform elements, including in 2022, when five Tampa Bay Rays pitchers removed a Pride patch and wore standard caps, and in June, when Giants pitchers wrote Bible verses over part of the rainbow logo on their caps. The Associated Press reported Manfred's memo to clubs, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/mlb-pride-night-uniforms-ban.html"
+  },
   {
    "sec": "Politics",
    "reg": "Americas",
