@@ -1,8 +1,74 @@
 {
- "edition": "Saturday 19 December 2026, 15:19 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 15:19 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 15:19 PKT",
+ "edition": "Saturday 19 December 2026, 16:25 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 16:25 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 16:25 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "16:25 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/asia-pacific/two-more-migrant-bodies-recovered-off-italys-lampedusa-island-2026-12-19/",
+   "place": "Lampedusa, Italy",
+   "en": "Two more bodies, including a child, recovered off Lampedusa as toll from migrant dinghy wreck rises to 17",
+   "ar": "انتشال جثتين أخريين، إحداهما لطفل، قبالة لامبيدوزا مع ارتفاع حصيلة تحطم قارب مهاجرين إلى 17 قتيلاً",
+   "ur": "لامپیڈوسا کے قریب بچے سمیت مزید دو لاشیں نکال لی گئیں، مہاجرین کی کشتی کے حادثے میں ہلاکتوں کی تعداد 17 ہو گئی",
+   "sum": "Rescuers have recovered two more bodies, including that of a child, off Italy's Lampedusa island a day after a rubber dinghy carrying migrants from Libya crashed onto rocks, officials said on Saturday, taking the known toll to 17, Reuters reported.",
+   "sumAr": "انتشل رجال الإنقاذ جثتين أخريين، إحداهما لطفل، قبالة جزيرة لامبيدوزا الإيطالية بعد يوم من تحطم قارب مطاطي كان يقل مهاجرين من ليبيا على الصخور، بحسب ما قاله مسؤولون يوم السبت، لترتفع الحصيلة المعروفة إلى 17 قتيلاً، وفقا لرويترز.",
+   "sumUr": "امدادی کارکنوں نے اٹلی کے جزیرے لامپیڈوسا کے قریب بچے سمیت مزید دو لاشیں نکال لی ہیں، یہ اس حادثے کے ایک دن بعد ہوا جس میں لیبیا سے مہاجرین لانے والی ربڑ کی کشتی چٹانوں سے ٹکرا گئی تھی، حکام نے ہفتے کو بتایا، جس کے بعد معلوم ہلاکتوں کی تعداد 17 ہو گئی ہے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "lampedusa-two-more-bodies",
+   "body": [
+    "Rescuers recovered two more bodies, one of them a child, from the sea off Lampedusa on Saturday, a day after a rubber dinghy that had set out from Libya smashed onto rocks off the southern Italian island, officials said, Reuters reported. The recovery takes the known death toll from Friday's wreck to 17, after authorities had initially brought ashore the bodies of 15 African migrants, seven children and eight women among them.",
+    "The 32 people who survived have told officials that others are still unaccounted for, and Italy's ANSA news agency reported that the dinghy may have been carrying more than 50 people, above an initial estimate of 49. Lampedusa's mayor and a spokesperson for UNICEF, the UN children's agency, said the two people recovered on Saturday were believed to have been aboard the boat wrecked off Cala Maluk, on the island's southeastern coast, although UNICEF said it was still waiting for official confirmation because several other migrant boats had been helped near the island in the previous hours.",
+    "The coastguard also rescued four boats that had left Libya carrying migrants mostly from Africa, along with some from Pakistan, ANSA reported, and Mayor Filippo Mannino said more than 100 people had arrived overnight. Lampedusa, Italy's southernmost island, sits between Tunisia, Malta and Sicily on one of the busiest and deadliest migration routes into Europe, and Friday's shipwreck appeared to be the worst off the island since April 1, when 19 migrants were found dead aboard a boat that had broken down at sea.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/lampedusa-two-more-bodies.html"
+  },
+  {
+   "sec": "Politics",
+   "reg": "Asia",
+   "time": "16:23 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/india/india-court-tells-police-register-case-over-sonia-gandhi-voter-registration-2026-12-19/",
+   "place": "New Delhi, India",
+   "en": "Delhi court orders police to register criminal case over Sonia Gandhi's 1980 voter registration, three years before her citizenship",
+   "ar": "محكمة في دلهي تأمر الشرطة بتسجيل قضية جنائية بشأن إدراج سونيا غاندي في سجلات الناخبين عام 1980، قبل ثلاث سنوات من حصولها على الجنسية",
+   "ur": "دہلی کی عدالت نے سونیا گاندھی کے 1980 میں ووٹر فہرست میں اندراج پر فوجداری مقدمہ درج کرنے کا حکم دے دیا، یہ ان کی شہریت سے تین سال پہلے کا واقعہ ہے",
+   "sum": "A Delhi court has ordered police to register a criminal case over allegations that opposition leader Sonia Gandhi was added to India's electoral rolls in 1980, three years before she became an Indian citizen, Reuters reported on Saturday.",
+   "sumAr": "أمرت محكمة في دلهي الشرطة بتسجيل قضية جنائية بشأن مزاعم إدراج زعيمة المعارضة سونيا غاندي في سجلات الناخبين في الهند عام 1980، قبل ثلاث سنوات من حصولها على الجنسية الهندية، بحسب ما ذكرته رويترز يوم السبت.",
+   "sumUr": "دہلی کی ایک عدالت نے پولیس کو حکم دیا ہے کہ اپوزیشن رہنما سونیا گاندھی کو 1980 میں بھارت کی ووٹر فہرستوں میں شامل کیے جانے کے الزامات پر فوجداری مقدمہ درج کیا جائے، یہ ان کے بھارتی شہری بننے سے تین سال پہلے کا واقعہ ہے، رائٹرز نے ہفتے کو رپورٹ کیا۔",
+   "slug": "sonia-gandhi-voter-case",
+   "body": [
+    "A Delhi court on Saturday directed police to register a criminal case over allegations that Sonia Gandhi, the former president of India's main opposition Congress party, had her name placed on the electoral rolls in 1980, three years before she became an Indian citizen, Reuters reported, citing the legal news website Bar and Bench. The court also told police to file a compliance report by December 22.",
+    "The complaint, brought by a lawyer, alleges that forged documents were used to add Gandhi to the rolls of the New Delhi constituency in 1980, that her name was removed in 1982 and that it was entered again in 1983. Gandhi, who was born in Italy, acquired Indian citizenship on April 30, 1983, according to the website.",
+    "Gandhi has previously dismissed the allegations as frivolous, politically motivated and an abuse of the legal process. Congress leader Jairam Ramesh accused Prime Minister Narendra Modi's government of trying to defame her by pursuing a case built on claims more than four decades old, which he said were not supported by documents or records.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/sonia-gandhi-voter-case.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "16:21 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/cigarette-smuggling-balloons-strike-parked-ryanair-jet-lithuania-2026-12-19/",
+   "place": "Kaunas, Lithuania",
+   "en": "Balloons carrying 3,000 packs of contraband Belarusian cigarettes strike parked Ryanair jet at Lithuania's Kaunas airport",
+   "ar": "بالونات تحمل 3000 علبة سجائر بيلاروسية مهربة تصطدم بطائرة رايان إير متوقفة في مطار كاوناس في ليتوانيا",
+   "ur": "اسمگل شدہ بیلاروسی سگریٹ کے 3,000 پیکٹ اٹھائے غبارے لتھوانیا کے کاؤناس ہوائی اڈے پر کھڑے رائن ایئر کے طیارے سے ٹکرا گئے",
+   "sum": "Balloons carrying 3,000 packs of contraband cigarettes struck the tail of a parked Ryanair airliner at Lithuania's Kaunas airport in the early hours of Saturday, officials said, with police seizing cigarettes made in Belarus, Reuters reported.",
+   "sumAr": "اصطدمت بالونات تحمل 3000 علبة سجائر مهربة بذيل طائرة رايان إير متوقفة في مطار كاوناس في ليتوانيا في الساعات الأولى من يوم السبت، بحسب ما قاله مسؤولون، بينما صادرت الشرطة السجائر المصنوعة في بيلاروس، وفقا لرويترز.",
+   "sumUr": "اسمگل شدہ سگریٹ کے 3,000 پیکٹ اٹھائے غبارے ہفتے کی صبح سویرے لتھوانیا کے کاؤناس ہوائی اڈے پر کھڑے رائن ایئر کے طیارے کے پچھلے حصے سے ٹکرا گئے، حکام نے بتایا، جبکہ پولیس نے بیلاروس میں بنے سگریٹ قبضے میں لے لیے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "ryanair-cigarette-balloons",
+   "body": [
+    "Two balloons hauling boxes of smuggled cigarettes hit the tail of a parked Ryanair jet at Kaunas airport in Lithuania at 2:10 a.m. on Saturday, officials said, Reuters reported. The cargo came to 3,000 packs of contraband cigarettes, which police seized, and a police spokesperson, Ramunas Matonis, said the cigarettes had been made in Belarus, although police did not say where the balloons themselves had come from.",
+    "Viktoras Grabauskas, who commands the Public Security Service, told the public broadcaster LRT that his officers watched the two boxes suspended beneath the balloons strike the aircraft, adding that there had been no advance warning of a balloon threat. He said the plane was not damaged and flights were not disrupted, while his service noted in a separate statement that Kaunas has equipment able to detect drones but not balloons. Lithuania's airport operator had no immediate comment.",
+    "Smuggling balloons drifting in from Belarus have repeatedly shut Vilnius airport, which sits close to the border and has closed dozens of times since October 2025 because of weather balloons carrying contraband cigarettes, most recently on November 10. Some of those closures also reached Kaunas, about 105 km from the Belarusian border. Belarus has previously said its officials play no part in the smuggling.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/ryanair-cigarette-balloons.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",

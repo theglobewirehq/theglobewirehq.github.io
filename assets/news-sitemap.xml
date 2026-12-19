@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lampedusa-two-more-bodies.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:25:00+05:00</news:publication_date>
+      <news:title>Two more bodies, including a child, recovered off Lampedusa as toll from migrant dinghy wreck rises to 17</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sonia-gandhi-voter-case.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:23:00+05:00</news:publication_date>
+      <news:title>Delhi court orders police to register criminal case over Sonia Gandhi&#x27;s 1980 voter registration, three years before her citizenship</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ryanair-cigarette-balloons.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T16:21:00+05:00</news:publication_date>
+      <news:title>Balloons carrying 3,000 packs of contraband Belarusian cigarettes strike parked Ryanair jet at Lithuania&#x27;s Kaunas airport</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/hormuz-two-tankers-mines.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
