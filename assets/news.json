@@ -1,8 +1,30 @@
 {
-  "edition": "Saturday 19 December 2026, 10:12 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 10:12 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 10:12 PKT",
+  "edition": "Saturday 19 December 2026, 13:57 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 13:57 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 13:57 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "13:57 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+      "place": "Rostov-on-Don, Russia",
+      "en": "Drone attacks on southern Russia injure three and set enterprise ablaze as Moscow says 180 Ukrainian drones were downed overnight",
+      "ar": "إصابة ثلاثة أشخاص واندلاع حريق في منشأة بهجمات بالطائرات المسيرة على جنوب روسيا، وموسكو تقول إنها دمرت 180 طائرة أوكرانية",
+      "ur": "جنوبی روس پر ڈرون حملوں میں تین افراد زخمی اور ایک ادارے میں آگ بھڑک اٹھی، ماسکو کا کہنا ہے کہ 180 یوکرینی ڈرون تباہ کیے گئے",
+      "sum": "Three people were injured in Russia's Rostov region and a fire broke out at an enterprise in neighbouring Krasnodar in overnight drone attacks, local authorities said on Saturday, as Moscow said its air defences had destroyed 180 Ukrainian drones, Reuters reported.",
+      "sumAr": "أصيب ثلاثة أشخاص في منطقة روستوف الروسية واندلع حريق في منشأة بمنطقة كراسنودار المجاورة في هجمات ليلية بالطائرات المسيرة، بحسب ما قالته السلطات المحلية يوم السبت، بينما قالت موسكو إن دفاعاتها الجوية دمرت 180 طائرة مسيرة أوكرانية، وفقا لرويترز.",
+      "sumUr": "روس کے علاقے روستوف میں تین افراد زخمی ہو گئے اور پڑوسی علاقے کراسنودار میں ایک ادارے میں آگ بھڑک اٹھی، مقامی حکام نے ہفتے کو بتایا، جبکہ ماسکو کا کہنا ہے کہ اس کے فضائی دفاع نے 180 یوکرینی ڈرون تباہ کیے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "southern-russia-drone-attacks",
+      "body": [
+        "Three people were injured in Russia's Rostov region in an overnight Ukrainian drone attack, while a fire broke out at an enterprise and a power line was damaged in the neighbouring Krasnodar region, local authorities said on Saturday, Reuters reported. Russia's defence ministry said its air defences had destroyed 180 Ukrainian drones overnight over the Rostov and Krasnodar regions, the Crimean peninsula and the Black and Azov seas.",
+        "Rostov governor Yuri Slyusar said on Telegram that one person was hospitalised in Rostov-on-Don and two others were hurt in the town of Donetsk, which sits in the same region near the border with Ukraine. Falling debris damaged six apartment buildings in Rostov-on-Don, and 350 residents had to leave one of them, he said. The city's mayor said a state of emergency had been declared in the streets where the falling drones caused damage.",
+        "The damage reached beyond the city. In the Myasnikovsky district, 150 houses lost electricity after a power substation was hit, Slyusar said, and across in Krasnodar's Seversky district, authorities said a fire started on the premises of an enterprise amid the drones and their debris, with a high-voltage power line damaged as well.",
+        "Reuters said it could not independently verify the reports, and Ukraine had not commented on the overnight attacks in the agency's reporting. The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/southern-russia-drone-attacks.html"
+    },
     {
       "sec": "Weather",
       "reg": "Americas",
