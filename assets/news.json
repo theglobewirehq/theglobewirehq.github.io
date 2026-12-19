@@ -1,8 +1,30 @@
 {
-  "edition": "Saturday 19 December 2026, 09:03 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 09:03 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 09:03 PKT",
+  "edition": "Saturday 19 December 2026, 09:56 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 09:56 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 09:56 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "09:56 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
+      "place": "Vina del Mar, Chile",
+      "en": "Chile court sentences seven firefighters and forestry workers to 21 to 38 years for 2024 wildfires that killed 138 people",
+      "ar": "محكمة تشيلية تحكم على سبعة من رجال الإطفاء وعمال الغابات بالسجن من 21 إلى 38 عاما بسبب حرائق 2024 التي قتلت 138 شخصا",
+      "ur": "چلی کی عدالت نے 2024 کی جنگلاتی آگ میں 138 افراد کی ہلاکت پر سات فائر فائٹرز اور جنگلات کے کارکنوں کو 21 سے 38 سال قید کی سزا سنا دی",
+      "sum": "A Chilean court has sentenced seven firefighters and forestry workers to between 21 and 38 years in prison for starting wildfires that killed 138 people near Vina del Mar in 2024, Al Jazeera reported.",
+      "sumAr": "حكمت محكمة تشيلية على سبعة من رجال الإطفاء وعمال الغابات بالسجن لفترات تتراوح بين 21 و38 عاما لإشعالهم حرائق غابات قتلت 138 شخصا قرب فينيا ديل مار في عام 2024، بحسب الجزيرة.",
+      "sumUr": "چلی کی ایک عدالت نے 2024 میں وینا ڈیل مار کے قریب 138 افراد کی ہلاکت کا باعث بننے والی جنگلاتی آگ لگانے پر سات فائر فائٹرز اور جنگلات کے کارکنوں کو 21 سے 38 سال قید کی سزا سنائی ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "chile-firefighters-sentenced-arson",
+      "body": [
+        "A Chilean court has sentenced seven firefighters and forestry workers to between 21 and 38 years in prison for starting the wildfires that killed 138 people near the coastal city of Vina del Mar in 2024, Al Jazeera reported. The group was sentenced on Friday after being convicted last month of deadly arson, starting forest fires and taking part in a criminal conspiracy, while two other defendants were cleared of the charges.",
+        "Franco Pinto received the longest sentence of 38 years, and Francisco Mondaca, described as another key figure in the scheme, was given 34 years. The court also ordered the seven to pay nearly $200,000 to the state for property damage, and it rejected requests from prosecutors for life sentences.",
+        "Investigators found that the group began meeting in October 2023 to plan fires in several locations so they could earn more overtime pay, and Pinto told investigators he set one fire out of sheer adrenalin, the AFP news agency reported. Jaime Mella, who lost his home in the fires, told Chile's Radio Biobio that the sentences were not harsh enough, saying he had wanted Pinto and Mondaca to spend the rest of their lives in prison.",
+        "Several fires broke out on February 2, 2024 around Vina del Mar, about 110 kilometres northwest of the capital Santiago, and temperatures of about 40C with strong winds fanned flames that destroyed thousands of homes. President Gabriel Boric, who was in office at the time, declared a state of emergency and two days of national mourning in what was Chile's deadliest disaster since the 2010 earthquake, Al Jazeera reported, with the full report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/chile-firefighters-sentenced-arson.html"
+    },
     {
       "sec": "Politics",
       "reg": "Europe",
