@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 19 December 2026, 05:45 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 05:45 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 05:45 PKT",
+  "edition": "Saturday 19 December 2026, 06:03 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 06:03 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 06:03 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "06:03 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
+      "place": "Washington, United States",
+      "en": "President Trump says Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent have straightened out their dispute over China chip export decisions",
+      "ar": "ترامب يقول إن وزير التجارة لوتنيك ووزير الخزانة بيسنت سويا خلافهما بشأن قرارات تصدير الرقائق إلى الصين",
+      "ur": "ٹرمپ کا کہنا ہے کہ وزیر تجارت لوٹنک اور وزیر خزانہ بیسنٹ نے چین کو چپ برآمدات کے فیصلوں پر اپنا اختلاف ختم کر لیا ہے",
+      "sum": "President Trump has said Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent have straightened out their dispute over decisions on chip exports to China, Reuters reported.",
+      "sumAr": "قال الرئيس ترامب إن وزير التجارة هوارد لوتنيك ووزير الخزانة سكوت بيسنت سويا خلافهما بشأن قرارات تصدير الرقائق إلى الصين، وفق ما أفادت رويترز.",
+      "sumUr": "صدر ٹرمپ نے کہا ہے کہ وزیر تجارت ہوورڈ لوٹنک اور وزیر خزانہ اسکاٹ بیسنٹ نے چین کو چپس کی برآمدات کے فیصلوں پر اپنا اختلاف ختم کر لیا ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "trump-lutnick-bessent-chip-dispute",
+      "body": [
+        "President Donald Trump has said that Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent have straightened out their dispute over decisions on chip exports to China, closing a rift between two of the most senior economic officials in his administration.",
+        "The disagreement centred on how the administration should handle export decisions for advanced semiconductors bound for China, an issue that sits at the heart of Washington's effort to control the flow of cutting edge technology to its biggest economic rival.",
+        "Chip export controls have become one of the most contested areas of US economic policy, drawing in technology companies, national security officials and trade negotiators, and differences between departments over how the rules should be applied have surfaced repeatedly.",
+        "Trump's comment signals that the administration wants to present a single position on the controls as it weighs commercial interests against security concerns. Reuters reported the president's remarks on the dispute between Lutnick and Bessent."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-lutnick-bessent-chip-dispute.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "06:02 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+      "place": "Tehran, Iran",
+      "en": "Iran's Foreign Ministry accuses European countries of complicity in the US-Israeli war on Iran",
+      "ar": "الخارجية الإيرانية تتهم الدول الأوروبية بالتواطؤ في الحرب الأمريكية الإسرائيلية على إيران",
+      "ur": "ایرانی وزارت خارجہ کا یورپی ممالک پر ایران کے خلاف امریکہ اسرائیلی جنگ میں ملوث ہونے کا الزام",
+      "sum": "Iran's Foreign Ministry has accused European countries of complicity in the US-Israeli war on Iran, Al Jazeera reported.",
+      "sumAr": "اتهمت وزارة الخارجية الإيرانية الدول الأوروبية بالتواطؤ في الحرب الأمريكية الإسرائيلية على إيران، وفق ما أفادت الجزيرة.",
+      "sumUr": "ایران کی وزارت خارجہ نے یورپی ممالک پر ایران کے خلاف امریکہ اور اسرائیل کی جنگ میں ملوث ہونے کا الزام لگایا ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "iran-accuses-europe-complicity",
+      "body": [
+        "Iran's Foreign Ministry has accused European countries of complicity in the US-Israeli war on Iran, widening Tehran's criticism of Western governments as the conflict continues.",
+        "The accusation places European capitals alongside the United States and Israel in the list of governments Tehran holds responsible for the war, and it follows a series of Iranian statements condemning Western support for the campaign against it.",
+        "European governments have faced repeated criticism from Tehran over their stance on the conflict, and Iranian officials have used diplomatic channels and public statements to argue that Western backing has enabled the attacks on their country.",
+        "The latest statement underlines how far the diplomatic fallout from the war has spread beyond the immediate parties to the fighting. Al Jazeera reported the Foreign Ministry's accusation."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-accuses-europe-complicity.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "06:01 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/french-social-democrat-glucksmann-wins-former-pms-support-presidential-election-2026-12-18/",
+      "place": "Paris, France",
+      "en": "France's former socialist Prime Minister Bernard Cazeneuve endorses Raphael Glucksmann for president in a sign of unity on the moderate left",
+      "ar": "رئيس الوزراء الاشتراكي الفرنسي السابق برنار كازنوف يدعم رافائيل غلوكسمان للرئاسة في مؤشر على وحدة اليسار المعتدل",
+      "ur": "فرانس کے سابق سوشلسٹ وزیر اعظم برنار کازنو نے صدارت کے لیے رافیل گلوکسمان کی حمایت کر دی، معتدل بائیں بازو کے اتحاد کا اشارہ",
+      "sum": "France's former socialist prime minister Bernard Cazeneuve has endorsed Raphael Glucksmann for president, in a sign of unity on the moderate left, Reuters reported.",
+      "sumAr": "أيد رئيس الوزراء الاشتراكي الفرنسي السابق برنار كازنوف رافائيل غلوكسمان للرئاسة، في مؤشر على وحدة اليسار المعتدل، وفق ما أفادت رويترز.",
+      "sumUr": "فرانس کے سابق سوشلسٹ وزیر اعظم برنار کازنو نے صدارت کے لیے رافیل گلوکسمان کی حمایت کی ہے، جو معتدل بائیں بازو کے اتحاد کا اشارہ ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "cazeneuve-endorses-glucksmann",
+      "body": [
+        "Bernard Cazeneuve, France's former socialist prime minister, has endorsed Raphael Glucksmann for president, in a move read as a sign of unity on the country's moderate left ahead of the presidential election.",
+        "Cazeneuve is one of the most senior figures from the Socialist Party's governing years, and his backing brings Glucksmann support from the party's traditional wing as he builds his candidacy.",
+        "The moderate left in France has spent years divided between competing parties and personalities, and endorsements from established figures are watched closely for signs that a single candidate can draw its voters together.",
+        "Glucksmann's campaign will hope the endorsement encourages other figures on the moderate left to fall in behind him as the race takes shape. Reuters reported Cazeneuve's endorsement."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/cazeneuve-endorses-glucksmann.html"
+    },
     {
       "sec": "World",
       "reg": "Europe",

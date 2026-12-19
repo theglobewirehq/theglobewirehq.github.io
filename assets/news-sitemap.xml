@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-lutnick-bessent-chip-dispute.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T06:03:00+05:00</news:publication_date>
+      <news:title>President Trump says Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent have straightened out their dispute over China chip export decisions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-accuses-europe-complicity.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T06:02:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s Foreign Ministry accuses European countries of complicity in the US-Israeli war on Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cazeneuve-endorses-glucksmann.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T06:01:00+05:00</news:publication_date>
+      <news:title>France&#x27;s former socialist Prime Minister Bernard Cazeneuve endorses Raphael Glucksmann for president in a sign of unity on the moderate left</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russia-black-sea-escalation-ukraine.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
