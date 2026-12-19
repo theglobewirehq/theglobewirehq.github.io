@@ -1,8 +1,32 @@
 {
- "edition": "Saturday 19 December 2026, 19:34 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 19:34 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 19:34 PKT",
+ "edition": "Saturday 19 December 2026, 20:58 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 20:58 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 20:58 PKT",
  "stories": [
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "20:58 PKT",
+   "src": "Dawn",
+   "srcUrl": "https://www.dawn.com/news/2052370/iran-bans-traffic-in-strait-of-hormuz-until-sunday-due-to-strong-winds-state-media",
+   "place": "Strait of Hormuz, Iran",
+   "en": "Iran bans all vessel traffic through the Strait of Hormuz until Sunday morning as strong winds and stormy seas close the waterway, state media says",
+   "ar": "إيران تحظر حركة جميع السفن عبر مضيق هرمز حتى صباح الأحد بسبب الرياح القوية والبحر الهائج، بحسب وسائل إعلام رسمية",
+   "ur": "ایران نے تیز ہواؤں اور طوفانی سمندر کے باعث اتوار کی صبح تک آبنائے ہرمز سے تمام بحری جہازوں کی آمد و رفت پر پابندی لگا دی، سرکاری میڈیا",
+   "sum": "Authorities in Iran's southern Hormozgan province have ordered the Strait of Hormuz closed to all vessel traffic until Sunday morning because of strong winds and stormy seas, Dawn reported, citing Reuters and Iran's state news agency IRNA.",
+   "sumAr": "أمرت السلطات في محافظة هرمزغان الجنوبية في إيران بإغلاق مضيق هرمز أمام حركة جميع السفن حتى صباح الأحد بسبب الرياح القوية والبحر الهائج، بحسب ما أفادت صحيفة دون نقلا عن رويترز ووكالة الأنباء الإيرانية الرسمية إرنا.",
+   "sumUr": "ایران کے جنوبی صوبے ہرمزگان کے حکام نے تیز ہواؤں اور طوفانی سمندر کے باعث اتوار کی صبح تک آبنائے ہرمز کو تمام بحری جہازوں کی آمد و رفت کے لیے بند کرنے کا حکم دیا ہے، ڈان نے رائٹرز اور ایران کی سرکاری خبر رساں ایجنسی ارنا کے حوالے سے خبر دی۔",
+   "slug": "iran-hormuz-weather-closure",
+   "body": [
+    "The Strait of Hormuz is closed tonight, and this time the reason is the weather. Authorities in Iran's southern Hormozgan province have ordered the waterway shut to all vessel traffic until Sunday morning because strong winds have whipped the sea into dangerous conditions, Dawn reported on Saturday evening, citing Reuters and Iran's state news agency IRNA. Ships that had planned to make the crossing overnight will simply have to wait where they are.",
+    "The order itself is short and blunt, and the state media report leaves the practical details open. It gives no wind speeds, no wave heights and no exact hour for reopening, only the Sunday morning deadline, which suggests officials expect the worst of the storm to pass by then but are not willing to promise more than that. Hormozgan is the province that sits on Iran's side of the strait, so the decision comes from the authorities closest to the water.",
+    "Even a closure measured in hours matters here, because there is no easy way around this stretch of sea. The strait is the narrow channel between Iran and Oman that links the Persian Gulf to the Gulf of Oman and the open ocean beyond, and the Gulf's oil and gas producers depend on it to get their cargoes to buyers in Asia and Europe. When the channel shuts, tankers queue at anchor, loading schedules slip, and every hour of delay ripples out into ports that may be thousands of miles away.",
+    "The timing makes the pause heavier than a routine weather stop. Shipping through Hormuz was already running far below normal, with the United Kingdom Maritime Trade Operations centre saying traffic is about 80% below pre-war levels, and the dangers facing crews are not theoretical. Earlier on Saturday, Iran's IRGC Navy said two oil tankers had caught fire after hitting naval mines while sailing unauthorised routes through the strait, with both vessels still burning off Oman. Captains weighing a transit tonight were already doing a hard calculation before the wind made the decision for them.",
+    "For now, everything hangs on Sunday morning. If the winds ease as officials seem to expect, traffic should start moving again and the backlog will clear in the order it formed, though a strait this narrow does not forgive a rush. If the storm lingers, Hormozgan's authorities will have to say so plainly and extend the ban, and operators from the Gulf to East Asia will be watching that announcement closely.",
+    "The full Dawn report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/iran-hormuz-weather-closure.html"
+  },
   {
    "sec": "World",
    "reg": "Europe",
