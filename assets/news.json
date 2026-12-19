@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 19 December 2026, 04:53 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 04:53 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 04:53 PKT",
+  "edition": "Saturday 19 December 2026, 05:12 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 05:12 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 05:12 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:12 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+      "place": "Washington, United States",
+      "en": "Trump says he needs Congress to pass defence bill to complete military campaign against Iran",
+      "ar": "ترامب يقول إنه يحتاج إلى إقرار الكونغرس لمشروع قانون الدفاع لاستكمال الحملة العسكرية ضد إيران",
+      "ur": "ٹرمپ کا کہنا ہے کہ ایران کے خلاف فوجی مہم مکمل کرنے کے لیے کانگریس سے دفاعی بل منظور کرانا ضروری ہے",
+      "sum": "President Donald Trump has said he needs Congress to pass a defence bill to allow his administration to complete its military campaign against Iran, Al Jazeera reported.",
+      "sumAr": "قال الرئيس دونالد ترامب إنه يحتاج إلى أن يقر الكونغرس مشروع قانون الدفاع للسماح لإدارته باستكمال حملتها العسكرية ضد إيران، وفق ما أفادت الجزيرة.",
+      "sumUr": "صدر ڈونلڈ ٹرمپ نے کہا ہے کہ ایران کے خلاف فوجی مہم مکمل کرنے کے لیے ان کی انتظامیہ کو کانگریس سے دفاعی بل منظور کرانا ضروری ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "trump-defence-bill-iran-campaign",
+      "body": [
+        "President Donald Trump has said he needs Congress to pass a defence bill so that his administration can complete its military campaign against Iran, tying the progress of the war directly to the legislation now before lawmakers in Washington.",
+        "The defence bill sets funding and authorities for the United States military, and the president's comments frame its passage as essential to sustaining operations against Iran, from air and missile strikes to the naval presence around the Strait of Hormuz.",
+        "The war has already drawn in shipping across the Gulf, with hundreds of attacks on vessels reported in and around Hormuz, and the administration has faced questions in Congress over the cost, the legal basis and the end point of the campaign.",
+        "Trump's appeal puts pressure on lawmakers to move the bill while the fighting continues. Al Jazeera reported the president's comments in its live coverage of the war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-defence-bill-iran-campaign.html"
+    },
+    {
+      "sec": "Technology",
+      "reg": "Americas",
+      "time": "05:11 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/",
+      "place": "Washington, United States",
+      "en": "Nvidia board consulted top US national security officials before Huang's return and was assured he was not a security risk",
+      "ar": "مجلس إدارة إنفيديا استشار كبار مسؤولي الأمن القومي الأمريكي قبل عودة هوانغ وتلقى تأكيدا بأنه لا يشكل خطرا أمنيا",
+      "ur": "اینویڈیا بورڈ نے ہوانگ کی واپسی سے قبل اعلیٰ امریکی قومی سلامتی حکام سے مشاورت کی اور یقین دہانی ملی کہ وہ سکیورٹی خطرہ نہیں",
+      "sum": "Nvidia's board consulted top United States national security officials before chief executive Jensen Huang's return and was assured that he was not a security risk, Reuters reported.",
+      "sumAr": "استشار مجلس إدارة إنفيديا كبار مسؤولي الأمن القومي في الولايات المتحدة قبل عودة الرئيس التنفيذي جنسن هوانغ وتلقى تأكيدا بأنه لا يشكل خطرا أمنيا، وفق ما أفادت رويترز.",
+      "sumUr": "اینویڈیا کے بورڈ نے چیف ایگزیکٹو جنسن ہوانگ کی واپسی سے قبل امریکہ کے اعلیٰ قومی سلامتی حکام سے مشاورت کی اور اسے یقین دہانی ملی کہ وہ سکیورٹی خطرہ نہیں ہیں، رائٹرز نے رپورٹ کیا۔",
+      "slug": "nvidia-board-huang-security-officials",
+      "body": [
+        "The board of Nvidia consulted top United States national security officials before the return of chief executive Jensen Huang, and was assured by them that he was not a security risk, according to the account of the discussions.",
+        "The consultations reflect the unusual scrutiny that now surrounds the leadership of the world's most valuable chipmaker, whose advanced processors sit at the centre of the race in artificial intelligence and of export controls aimed at China.",
+        "Huang, who co-founded Nvidia and has led the company since it was founded, has become one of the most prominent figures in the technology industry, and his travel and contacts draw attention in Washington as the company navigates rules on selling its most powerful chips abroad.",
+        "The assurance from national security officials cleared the way for his return without the board treating him as a risk. Reuters reported the board's consultations with the officials and the assurance it received."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nvidia-board-huang-security-officials.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:10 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+      "place": "Tehran, Iran",
+      "en": "Iran security chief Mohsen Rezaei vows accountability over alleged US war crimes in war on Iran",
+      "ar": "مسؤول الأمن الإيراني محسن رضائي يتعهد بالمحاسبة على جرائم حرب أمريكية مزعومة في الحرب على إيران",
+      "ur": "ایرانی سکیورٹی سربراہ محسن رضائی کا ایران کے خلاف جنگ میں مبینہ امریکی جنگی جرائم پر احتساب کا عزم",
+      "sum": "Iran's security chief Mohsen Rezaei has vowed accountability over alleged United States war crimes committed during the war on Iran, Al Jazeera reported.",
+      "sumAr": "تعهد مسؤول الأمن الإيراني محسن رضائي بالمحاسبة على جرائم حرب أمريكية مزعومة ارتكبت خلال الحرب على إيران، وفق ما أفادت الجزيرة.",
+      "sumUr": "ایران کے سکیورٹی سربراہ محسن رضائی نے ایران کے خلاف جنگ کے دوران مبینہ امریکی جنگی جرائم پر احتساب کا عزم ظاہر کیا ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "rezaei-vows-accountability-us-war-crimes",
+      "body": [
+        "Mohsen Rezaei, a senior Iranian security official, has vowed that those responsible will be held to account over alleged war crimes committed by the United States during its war on Iran.",
+        "Rezaei, a former commander of the Islamic Revolutionary Guard Corps who sits on Iran's top security bodies, made the comments as Tehran continues to accuse Washington of unlawful attacks on Iranian territory and on civilian targets during the conflict.",
+        "Iranian officials have repeatedly said they are documenting strikes from the war, including attacks on energy sites and on shipping in the Strait of Hormuz, and have raised the allegations in international forums.",
+        "The vow of accountability adds to the legal and diplomatic battle running alongside the fighting. Al Jazeera reported Rezaei's comments in its live coverage of the war."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/rezaei-vows-accountability-us-war-crimes.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
