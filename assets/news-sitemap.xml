@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-quake-warning-hokkaido-7-2.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T08:45:00+05:00</news:publication_date>
+      <news:title>Japan warns of higher risk of magnitude 8 or stronger quake in coming week after 7.2 tremor off Hokkaido</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-spy-chief-kang-kum-sil.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T08:44:00+05:00</news:publication_date>
+      <news:title>South Korea President Lee Jae Myung appoints Kang Kum-sil as spy chief and Hong Ihk-pyo as unification minister despite opposition boycott</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kmart-australia-cyberattack-yotpo.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
