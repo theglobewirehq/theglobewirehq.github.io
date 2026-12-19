@@ -1,8 +1,31 @@
 {
- "edition": "Sunday 20 December 2026, 03:17 PKT",
- "editionAr": "الأحد 20 ديسمبر 2026، 03:17 بتوقيت باكستان",
- "editionUr": "اتوار 20 دسمبر 2026، 03:17 PKT",
+ "edition": "Sunday 20 December 2026, 03:51 PKT",
+ "editionAr": "الأحد 20 ديسمبر 2026، 03:51 بتوقيت باكستان",
+ "editionUr": "اتوار 20 دسمبر 2026، 03:51 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "03:51 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/russian-shelling-kills-two-ukraines-zaporizhzhia-governor-says-2026-12-19/",
+   "place": "Zaporizhzhia, Ukraine",
+   "en": "Russian shelling kills two people in Ukraine's Zaporizhzhia in separate incidents, regional governor says",
+   "ar": "القصف الروسي يقتل شخصين في زابوروجيا الأوكرانية في حادثتين منفصلتين، بحسب حاكم المنطقة",
+   "ur": "یوکرین کے زاپوریژیا میں روسی گولہ باری سے الگ الگ واقعات میں دو افراد ہلاک ہو گئے، علاقائی گورنر نے کہا",
+   "sum": "Russian shelling killed two people in the southeastern Ukrainian city of Zaporizhzhia on Saturday, regional governor Mykhailo Semikin said, according to Reuters. Semikin said the two deaths happened in separate incidents in the city, which sits near the 1,200 km front line and has faced intensified Russian shelling in recent weeks.",
+   "sumAr": "قتل القصف الروسي شخصين في مدينة زابوروجيا بجنوب شرقي أوكرانيا يوم السبت، بحسب ما قال حاكم المنطقة ميخايلو سيميكين ونقلته رويترز. وقال سيميكين إن الوفاتين وقعتا في حادثتين منفصلتين في المدينة، التي تقع قرب خط الجبهة البالغ طوله 1,200 كيلومتر وتتعرض لقصف روسي مكثف في الأسابيع الأخيرة.",
+   "sumUr": "ہفتے کو یوکرین کے جنوب مشرقی شہر زاپوریژیا میں روسی گولہ باری سے دو افراد ہلاک ہو گئے، علاقائی گورنر میخائیلو سیمیکن نے کہا، رائٹرز کے مطابق۔ سیمیکن نے کہا کہ دونوں ہلاکتیں شہر میں الگ الگ واقعات میں ہوئیں، جو 1,200 کلومیٹر طویل محاذ کے قریب واقع ہے اور حالیہ ہفتوں میں شدید روسی گولہ باری کا سامنا کر رہا ہے۔",
+   "slug": "zaporizhzhia-shelling-kills-two",
+   "body": [
+    "Two people were killed by Russian shelling in Zaporizhzhia on Saturday, the latest deaths in a southeastern Ukrainian city that has come under heavier fire in recent weeks. Regional governor Mykhailo Semikin said the deaths happened in two separate incidents in the city, Reuters reported, without giving further detail about who the victims were or exactly where the shells landed. Zaporizhzhia sits near the front line of the war, which now runs for about 1,200 km, and it has been a frequent target of Moscow's attacks throughout a conflict that has lasted more than four and a half years.",
+    "Saturday's deaths continued a grim run of days for the city and the region around it. One person died in Zaporizhzhia itself on Friday, and four people were killed in the surrounding region on Thursday, according to the figures Reuters cited. Taken together, the toll shows how regular the shelling has become for people who live within range of Russian guns, where the danger does not arrive in one large strike that makes international headlines but in smaller, repeated incidents spread across a single day.",
+    "Deaths were also reported on the Russian side of the border and in territory Moscow controls. In Russia's western Bryansk region, regional governor Yegor Kovalchuk said one person died in a Ukrainian drone attack in a district near the Ukrainian border. In the Belgorod region, which also borders Ukraine, regional officials said one person was killed when a Ukrainian drone struck a car. And in Donetsk, the Russian-held Ukrainian city, the Moscow-installed mayor said a resident died when a Ukrainian drone hit his car. Both Ukraine and Russia say their forces do not target civilians, even as civilian deaths keep being reported on both sides of the line.",
+    "The pattern in Zaporizhzhia matters because it points to pressure that is building rather than easing. Semikin's account described a city subjected to intensified shelling in recent weeks, and the deaths on Thursday, Friday and Saturday give that description a human count. For residents, the distinction between a major offensive and the daily grind of artillery fire can feel academic. What reaches them is the same thing either way: shells landing in a city that still has to function, with people going to work, shopping and driving through streets that can turn dangerous without much warning.",
+    "The Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/zaporizhzhia-shelling-kills-two.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
