@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/araghchi-criticises-european-biases.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:27:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s Foreign Minister Abbas Araghchi criticises destructive biases of European parties in call with German counterpart after Berlin eight-nation meeting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-central-bank-holds-rate-14.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:26:00+05:00</news:publication_date>
+      <news:title>Russia&#x27;s central bank holds key rate at 14% and warns of possible hikes in 2027 as drone attacks drive up prices and inflation reaches 7.7%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-embassy-rejects-uk-spying-link.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T05:25:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s embassy in London rejects any link to two Iranian nationals convicted by a British court of spying for Tehran</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/trump-defence-bill-iran-campaign.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
