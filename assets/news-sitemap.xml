@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-two-tankers-mines.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T15:19:00+05:00</news:publication_date>
+      <news:title>Two oil tankers catch fire after hitting naval mines in Strait of Hormuz, Iran&#x27;s IRGC Navy says, with both vessels still burning off Oman</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-strikes-jadar.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T15:17:00+05:00</news:publication_date>
+      <news:title>Explosions heard in Sanaa as Houthi-affiliated media say Saudi-led coalition strikes on Jadar neighbourhood wound a child and two women</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-treasury-lifts-iran-sanctions.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
