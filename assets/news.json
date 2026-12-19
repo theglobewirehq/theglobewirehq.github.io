@@ -1,8 +1,31 @@
 {
- "edition": "Sunday 20 December 2026, 01:35 PKT",
- "editionAr": "الأحد 20 ديسمبر 2026، 01:35 بتوقيت باكستان",
- "editionUr": "اتوار 20 دسمبر 2026، 01:35 PKT",
+ "edition": "Sunday 20 December 2026, 01:55 PKT",
+ "editionAr": "الأحد 20 ديسمبر 2026، 01:55 بتوقيت باكستان",
+ "editionUr": "اتوار 20 دسمبر 2026، 01:55 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "01:55 PKT",
+   "src": "New York Times (via Reuters)",
+   "srcUrl": "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/",
+   "place": "Baric, Serbia",
+   "en": "US intelligence assesses Russia's GRU military intelligence was behind Serbia explosives plant blasts that killed 14 people, New York Times reports",
+   "ar": "الاستخبارات الأمريكية تخلص إلى أن الاستخبارات العسكرية الروسية تقف وراء انفجارات مصنع المتفجرات في صربيا التي قتلت 14 شخصا، بحسب نيويورك تايمز",
+   "ur": "امریکی انٹیلی جنس کے مطابق سربیا کے دھماکا خیز مواد کے پلانٹ میں 14 افراد کی ہلاکت والے دھماکوں کے پیچھے روس کی فوجی انٹیلی جنس جی آر یو تھی، نیو یارک ٹائمز کی خبر",
+   "sum": "The US intelligence community has assessed that the GRU, Russia's military intelligence directorate, was behind the December 12 explosions at a Serbian explosives plant that killed 14 people and ruined hundreds of homes, the New York Times reported, according to Reuters. The report cited unnamed American officials and an allied intelligence official familiar with the investigation, while the CIA, the Kremlin and the Serbian president's office did not immediately comment.",
+   "sumAr": "خلص مجتمع الاستخبارات الأمريكي إلى أن مديرية الاستخبارات العسكرية الروسية، المعروفة باسم جي آر يو، تقف وراء انفجارات 12 ديسمبر في مصنع للمتفجرات في صربيا قتلت 14 شخصا ودمرت مئات المنازل، بحسب ما نقلته رويترز عن نيويورك تايمز. واستند التقرير إلى مسؤولين أمريكيين لم يكشف عن أسمائهم ومسؤول استخباراتي من دولة حليفة مطلع على التحقيق، فيما لم تعلق وكالة الاستخبارات المركزية والكرملين ومكتب الرئيس الصربي على الفور.",
+   "sumUr": "امریکی انٹیلی جنس کمیونٹی اس نتیجے پر پہنچی ہے کہ 12 دسمبر کو سربیا کے دھماکا خیز مواد کے پلانٹ میں ہونے والے دھماکوں کے پیچھے روس کی فوجی انٹیلی جنس ڈائریکٹوریٹ جی آر یو تھی، جن میں 14 افراد ہلاک اور سینکڑوں گھر تباہ ہوئے، نیو یارک ٹائمز نے خبر دی، رائٹرز کے مطابق۔ رپورٹ میں نام ظاہر نہ کرنے والے امریکی حکام اور تحقیقات سے واقف ایک اتحادی انٹیلی جنس اہلکار کا حوالہ دیا گیا، جبکہ سی آئی اے، کریملن اور سربیا کے صدر کے دفتر نے فوری طور پر کوئی تبصرہ نہیں کیا۔",
+   "slug": "us-links-russia-gru-serbia-blasts",
+   "body": [
+    "American intelligence agencies have concluded that the GRU, Russia's military intelligence directorate, was responsible for the explosions that tore through a Serbian explosives plant on December 12 and killed 14 people. The New York Times reported the assessment on Saturday, and Reuters carried the account the same day. The finding turns what Serbian officials had publicly treated as a disaster under investigation into something far more serious, an alleged act of sabotage by a foreign military intelligence service on the soil of a country that is not at war.",
+    "The Times based its reporting on unnamed American officials and an intelligence official from an allied country who is familiar with the investigation, according to Reuters. None of the governments involved would confirm the assessment on the record. The CIA and the Office of the Director of National Intelligence did not immediately respond when Reuters asked for comment, Kremlin spokesman Dmitry Peskov could not be reached, and the Serbian president's office did not immediately answer an emailed request either. That silence leaves the claim resting, for now, on officials speaking without their names attached, which is worth remembering even as the assessment itself carries real weight.",
+    "The blasts hit a plant run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturer, and ruined hundreds of homes around it. The factory sits in Baric, about 20 kilometres southwest of Belgrade, where an explosion in the explosives drying facility in the early hours of December 12 set off a chain reaction of further blasts, as The Globe Wire HQ reported at the time. More than 1,700 people were injured, Belgrade hospitals went onto an emergency footing, and Serbia's acting president called a meeting of the National Security Council as the death toll climbed from 11 to 13 and now, in the latest reporting, to 14.",
+    "Why a Serbian plant might have been targeted is the question hanging over the whole story. Security agencies have warned in recent months about threats to European companies that supply arms and munitions to Ukraine, Reuters noted, and an explosives manufacturer fits that pattern of concern even though Serbia denies sending weapons directly to the Ukrainians. The reporting so far does not say what evidence led American agencies to the GRU, whether Serbian investigators have reached the same conclusion, or whether anyone has been arrested. Serbia has long tried to keep working relations with Moscow while it pursues its place in Europe, so a public accusation against Russian military intelligence would put Belgrade in an extremely difficult position, which may help explain why the first word of the assessment has come from Washington rather than from Serbia itself.",
+    "The Reuters report of the New York Times story is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/us-links-russia-gru-serbia-blasts.html"
+  },
   {
    "sec": "World",
    "reg": "Americas",
