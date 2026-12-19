@@ -1,8 +1,74 @@
 {
- "edition": "Saturday 19 December 2026, 07:36 PKT",
- "editionAr": "السبت 19 ديسمبر 2026، 07:36 بتوقيت باكستان",
- "editionUr": "ہفتہ 19 دسمبر 2026، 07:36 PKT",
+ "edition": "Saturday 19 December 2026, 07:53 PKT",
+ "editionAr": "السبت 19 ديسمبر 2026، 07:53 بتوقيت باكستان",
+ "editionUr": "ہفتہ 19 دسمبر 2026، 07:53 PKT",
  "stories": [
+  {
+   "sec": "Politics",
+   "reg": "Asia",
+   "time": "07:53 PKT",
+   "src": "Channel News Asia (Reuters)",
+   "srcUrl": "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141",
+   "place": "Tokyo, Japan",
+   "en": "Japan approves new security strategy with record defence spending of over $410 billion in five years",
+   "ar": "اليابان توافق على استراتيجية أمنية جديدة وإنفاق دفاعي قياسي يتجاوز 410 مليارات دولار خلال خمس سنوات",
+   "ur": "جاپان نے نئی سلامتی حکمت عملی اور پانچ سال میں 410 ارب ڈالر سے زائد کے ریکارڈ دفاعی اخراجات کی منظوری دے دی",
+   "sum": "Japan has approved a new security strategy with record defence spending of more than $410 billion over five years, preparing its military and industry for a prolonged conflict, Reuters reported.",
+   "sumAr": "وافقت اليابان على استراتيجية أمنية جديدة تتضمن إنفاقا دفاعيا قياسيا يتجاوز 410 مليارات دولار خلال خمس سنوات، في إطار إعداد جيشها وصناعتها لصراع طويل الأمد، بحسب ما أفادت رويترز.",
+   "sumUr": "جاپان نے نئی سلامتی حکمت عملی کی منظوری دے دی ہے جس کے تحت پانچ سال میں 410 ارب ڈالر سے زائد کے ریکارڈ دفاعی اخراجات کیے جائیں گے، تاکہ اس کی فوج اور صنعت کو طویل تنازع کے لیے تیار کیا جا سکے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "japan-security-strategy-defence-spending",
+   "body": [
+    "Japan has approved a new security strategy with record defence spending of more than $410 billion over five years, Reuters reported, in a move that underlines how far Tokyo is moving from its postwar restraint as security pressures grow around it.",
+    "The strategy commits Japan to the record spending over the coming five years and is designed to prepare both the military and the country's defence industry to sustain a prolonged conflict, rather than a short emergency alone.",
+    "The plan reflects a deeper shift in Japanese security thinking, with officials planning not only for stronger armed forces but also for the industrial capacity and civilian readiness needed to keep them supplied and functioning over time.",
+    "Reuters reported Japan's approval of the new security strategy and its record five year defence spending plan, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/japan-security-strategy-defence-spending.html"
+  },
+  {
+   "sec": "Politics",
+   "reg": "Americas",
+   "time": "07:52 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/legal/litigation/canadas-top-court-rules-random-police-stops-are-racial-profiling-violate-rights-2026-12-18/",
+   "place": "Ottawa, Canada",
+   "en": "Canada's Supreme Court rules random police traffic stops in Quebec amount to racial profiling and violate constitutional rights",
+   "ar": "المحكمة العليا في كندا تقضي بأن إيقاف الشرطة العشوائي للسيارات في كيبيك يرقى إلى التنميط العنصري وينتهك الحقوق الدستورية",
+   "ur": "کینیڈا کی سپریم کورٹ کا فیصلہ ہے کہ کیوبیک میں پولیس کی جانب سے گاڑیوں کو بلا وجہ روکنا نسلی پروفائلنگ کے مترادف اور آئینی حقوق کی خلاف ورزی ہے",
+   "sum": "Canada's Supreme Court has ruled that random police traffic stops in Quebec amount to racial profiling and violate constitutional rights, Reuters reported.",
+   "sumAr": "قضت المحكمة العليا في كندا بأن إيقاف الشرطة العشوائي للسيارات في كيبيك يرقى إلى التنميط العنصري وينتهك الحقوق الدستورية، بحسب ما أفادت رويترز.",
+   "sumUr": "کینیڈا کی سپریم کورٹ نے فیصلہ دیا ہے کہ کیوبیک میں پولیس کی جانب سے گاڑیوں کو بلا وجہ روکنا نسلی پروفائلنگ کے مترادف ہے اور آئینی حقوق کی خلاف ورزی ہے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "canada-supreme-court-random-stops",
+   "body": [
+    "Canada's Supreme Court has ruled that random police traffic stops in Quebec amount to racial profiling and violate constitutional rights, Reuters reported, in a decision that strikes at a longstanding policing practice in the province.",
+    "The ruling means officers can no longer stop drivers at random without cause in the way the Quebec law allowed, after the court accepted that such stops fall disproportionately on racialised drivers and infringe their rights.",
+    "The decision is likely to reshape how traffic enforcement is carried out in Quebec and will be watched closely elsewhere in Canada, where similar powers have faced criticism from civil liberties and anti-racism advocates.",
+    "Reuters reported the Supreme Court ruling on random police stops in Quebec, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/canada-supreme-court-random-stops.html"
+  },
+  {
+   "sec": "Technology",
+   "reg": "Asia",
+   "time": "07:51 PKT",
+   "src": "Channel News Asia (Reuters)",
+   "srcUrl": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
+   "place": "Shenzhen, China",
+   "en": "Huawei aims to ship over 2 million AI chips in 2027, doubling volume to challenge Nvidia",
+   "ar": "هواوي تهدف إلى شحن أكثر من مليوني شريحة ذكاء اصطناعي في عام 2027، مضاعفة الحجم لمنافسة إنفيديا",
+   "ur": "ہواوے کا ہدف ہے کہ 2027 میں 20 لاکھ سے زائد اے آئی چپس بھیجے، حجم دوگنا کر کے اینویڈیا کو چیلنج کرے",
+   "sum": "Huawei aims to ship more than 2 million AI chips in 2027, doubling its volume in a challenge to Nvidia, but memory shortages may prevent it reaching the target, sources said, Reuters reported.",
+   "sumAr": "تهدف هواوي إلى شحن أكثر من مليوني شريحة ذكاء اصطناعي في عام 2027، مضاعفة حجمها في تحد لإنفيديا، لكن نقص الذاكرة قد يمنعها من بلوغ الهدف، بحسب ما قالته مصادر لرويترز.",
+   "sumUr": "ہواوے کا ہدف ہے کہ 2027 میں 20 لاکھ سے زائد اے آئی چپس بھیج کر اپنا حجم دوگنا کرے اور اینویڈیا کو چیلنج کرے، لیکن ذرائع کے مطابق میموری کی کمی اس ہدف کی راہ میں رکاوٹ بن سکتی ہے، رائٹرز نے رپورٹ کیا۔",
+   "slug": "huawei-ai-chips-2027",
+   "body": [
+    "Huawei aims to ship more than 2 million AI chips in 2027, doubling its volume as it seeks to challenge Nvidia in a market the US company has long dominated, sources said, Reuters reported.",
+    "The target underlines how aggressively the Chinese technology group is pushing into artificial intelligence hardware, an area where demand has surged and where Nvidia's chips have set the standard for training and running advanced models.",
+    "Reaching the goal may not be straightforward, however, because shortages of memory components could limit how many chips Huawei can produce and deliver, the sources said.",
+    "Reuters reported Huawei's 2027 AI chip target and the memory shortage risk, with the full report linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/huawei-ai-chips-2027.html"
+  },
   {
    "sec": "Politics",
    "reg": "Americas",
