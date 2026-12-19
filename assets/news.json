@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 19 December 2026, 06:03 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 06:03 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 06:03 PKT",
+  "edition": "Saturday 19 December 2026, 06:20 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 06:20 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 06:20 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "06:20 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "place": "Washington, United States",
+      "en": "US consumer sentiment improves in December, with University of Michigan index rising to a final 56.4 from 51.5 in November",
+      "ar": "تحسن ثقة المستهلك الأمريكي في ديسمبر مع صعود مؤشر جامعة ميشيغان إلى 56.4 في القراءة النهائية من 51.5 في نوفمبر",
+      "ur": "امریکی صارفین کے اعتماد میں دسمبر میں بہتری، یونیورسٹی آف مشی گن انڈیکس نومبر کے 51.5 سے بڑھ کر حتمی 56.4 ہو گیا",
+      "sum": "US consumer sentiment improved in December, with the University of Michigan index rising to a final 56.4 from 51.5 in November, Reuters reported.",
+      "sumAr": "تحسنت ثقة المستهلك في الولايات المتحدة في ديسمبر، إذ ارتفع مؤشر جامعة ميشيغان إلى 56.4 في القراءة النهائية من 51.5 في نوفمبر، وفق ما أفادت رويترز.",
+      "sumUr": "دسمبر میں امریکی صارفین کے اعتماد میں بہتری آئی، یونیورسٹی آف مشی گن کا انڈیکس نومبر کے 51.5 سے بڑھ کر حتمی طور پر 56.4 ہو گیا، رائٹرز نے رپورٹ کیا۔",
+      "slug": "us-consumer-sentiment-december-56-4",
+      "body": [
+        "US consumer sentiment improved in December, with the University of Michigan's closely watched index rising to a final reading of 56.4, up from 51.5 in November, as households ended the year feeling somewhat better about their finances and the wider economy.",
+        "The monthly survey from the University of Michigan is one of the most closely followed gauges of how American households view current economic conditions and what they expect in the months ahead, and policymakers and markets watch it for early signals on the direction of consumer spending.",
+        "Spending by consumers accounts for the largest share of US economic activity, so shifts in sentiment can point to how willing households are to keep buying goods and services, a question that has hung over the economy through a year of uneven data and shifting expectations.",
+        "The December improvement still leaves the index below the levels that have historically signalled strong confidence, suggesting households remain cautious even as their mood brightens heading into the new year. Reuters reported the final December reading from the University of Michigan survey."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-consumer-sentiment-december-56-4.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "06:19 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/",
+      "place": "Beaverton, United States",
+      "en": "Nike plans to freeze hiring and cut back on travel to offset weak sales, Bloomberg News reports",
+      "ar": "نايكي تخطط لتجميد التوظيف وتقليص السفر لتعويض ضعف المبيعات بحسب بلومبرغ نيوز",
+      "ur": "نائیکی کمزور فروخت کی تلافی کے لیے بھرتیاں روکنے اور سفر میں کمی کا ارادہ رکھتی ہے، بلومبرگ نیوز",
+      "sum": "Nike plans to freeze hiring and cut back on travel to offset weak sales, Bloomberg News reported, citing the sportswear maker's finance chief.",
+      "sumAr": "تخطط شركة نايكي لتجميد التوظيف وتقليص السفر لتعويض ضعف المبيعات، وفق ما ذكرت بلومبرغ نيوز نقلا عن المدير المالي لشركة الملابس الرياضية.",
+      "sumUr": "بلومبرگ نیوز نے کمپنی کے فنانس چیف کے حوالے سے رپورٹ کیا ہے کہ نائیکی کمزور فروخت کی تلافی کے لیے بھرتیاں روکنے اور سفر میں کمی کا منصوبہ بنا رہی ہے۔",
+      "slug": "nike-freeze-hiring-travel",
+      "body": [
+        "Nike is planning to freeze hiring and cut back on travel as the world's largest sportswear maker looks for savings to offset a period of weak sales, Bloomberg News reported, citing comments by the company's finance chief.",
+        "The measures form part of a broader effort to bring costs under control while demand for the company's trainers and clothing remains soft in key markets, leaving management looking for efficiencies across the business rather than relying on a quick rebound in revenue.",
+        "Nike has been working through a turnaround, trying to revive growth in its core footwear and apparel lines and rebuild momentum with shoppers and retail partners after a difficult stretch for sales.",
+        "A hiring freeze and tighter travel budgets are the kind of steps large companies often take early when they want to protect margins without cutting deeper into their operations. Reuters reported the Bloomberg News account of the finance chief's comments on the planned measures."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nike-freeze-hiring-travel.html"
+    },
+    {
+      "sec": "Sport",
+      "reg": "Asia",
+      "time": "06:18 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/sports/cricket/psls-big-money-raid-ipl-stars-raises-questions-over-financial-sustainability-2026-12-18/",
+      "place": "Lahore, Pakistan",
+      "en": "Pakistan Super League's big-money raid on IPL stars raises questions over financial sustainability",
+      "ar": "سعي الدوري الباكستاني الممتاز لاستقطاب نجوم الدوري الهندي بأموال طائلة يثير تساؤلات حول الاستدامة المالية",
+      "ur": "پاکستان سپر لیگ کی آئی پی ایل ستاروں پر بڑی رقوم خرچ کرنے کی دوڑ مالی استحکام پر سوالات اٹھا رہی ہے",
+      "sum": "The Pakistan Super League's big-money push to sign stars from the Indian Premier League has raised questions over the financial sustainability of the spending, Reuters reported.",
+      "sumAr": "أثار سعي الدوري الباكستاني الممتاز للكريكت لضم نجوم من الدوري الهندي الممتاز بعروض مالية كبيرة تساؤلات حول الاستدامة المالية لهذا الإنفاق، وفق ما أفادت رويترز.",
+      "sumUr": "پاکستان سپر لیگ کی جانب سے انڈین پریمیئر لیگ کے ستاروں کو بڑی رقوم کی پیشکش مالی استحکام کے حوالے سے سوالات کھڑے کر رہی ہے، رائٹرز نے رپورٹ کیا۔",
+      "slug": "psl-raid-ipl-stars-sustainability",
+      "body": [
+        "The Pakistan Super League has been spending heavily to lure star players associated with the Indian Premier League, a big-money raid on the world's richest T20 competition that has raised questions about whether the outlay can be sustained, Reuters reported.",
+        "Franchise leagues around the world compete for a limited pool of top overseas players, and the salaries on offer have climbed sharply as new competitions have entered the market, putting pressure on the finances of smaller leagues that cannot match the broadcast income of the IPL.",
+        "The PSL has built a loyal following at home and abroad since its launch, and attracting marquee names is central to its pitch to sponsors and broadcasters, but team owners must balance the cost of star signings against ticket sales, sponsorship and media rights revenue.",
+        "Whether the spending proves a turning point for the league or a financial strain will depend on how its revenues grow in the seasons ahead. Reuters reported the debate over the sustainability of the PSL's push for IPL stars."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/psl-raid-ipl-stars-sustainability.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
