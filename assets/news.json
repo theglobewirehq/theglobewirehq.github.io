@@ -1,8 +1,74 @@
 {
-  "edition": "Saturday 19 December 2026, 05:27 PKT",
-  "editionAr": "السبت 19 ديسمبر 2026، 05:27 بتوقيت باكستان",
-  "editionUr": "ہفتہ 19 دسمبر 2026، 05:27 PKT",
+  "edition": "Saturday 19 December 2026, 05:45 PKT",
+  "editionAr": "السبت 19 ديسمبر 2026، 05:45 بتوقيت باكستان",
+  "editionUr": "ہفتہ 19 دسمبر 2026، 05:45 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "05:45 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
+      "place": "Black Sea, Romania",
+      "en": "Russia accuses Ukraine of escalating Black Sea tensions by using grain corridor for military cargo as two more merchant vessels are struck by drones in Romanian waters",
+      "ar": "روسيا تتهم أوكرانيا بتصعيد التوترات في البحر الأسود عبر استخدام ممر الحبوب لنقل شحنات عسكرية، مع إصابة سفينتين تجاريتين أخريين بطائرات مسيرة في المياه الرومانية",
+      "ur": "روس کا یوکرین پر بحیرہ اسود میں کشیدگی بڑھانے کا الزام، اناج راہداری کو فوجی سامان کے لیے استعمال کرنے کا دعویٰ، رومانیہ کی حدود میں دو مزید تجارتی جہاز ڈرون حملوں کا نشانہ بنے",
+      "sum": "Russia has accused Ukraine of escalating tensions in the Black Sea by using a grain corridor to move military cargo, as two more merchant vessels were struck by drones in Romanian waters, Reuters reported.",
+      "sumAr": "اتهمت روسيا أوكرانيا بتصعيد التوترات في البحر الأسود عبر استخدام ممر الحبوب لنقل شحنات عسكرية، فيما أصيبت سفينتان تجاريتان أخريان بطائرات مسيرة في المياه الرومانية، وفق ما أفادت رويترز.",
+      "sumUr": "روس نے یوکرین پر بحیرہ اسود میں کشیدگی بڑھانے کا الزام لگایا ہے کہ وہ اناج راہداری کو فوجی سامان کی نقل و حرکت کے لیے استعمال کر رہا ہے، جبکہ رومانیہ کی حدود میں دو مزید تجارتی جہاز ڈرون حملوں کا نشانہ بنے ہیں، روئٹرز نے رپورٹ کیا۔",
+      "slug": "russia-black-sea-escalation-ukraine",
+      "body": [
+        "Russia has accused Ukraine of escalating tensions in the Black Sea, saying Kyiv is using a grain corridor meant for food exports to move military cargo, in a charge that raises the stakes for shipping through one of the world's most important trade routes.",
+        "The accusation came as two more merchant vessels were struck by drones in Romanian waters, the latest in a series of attacks on commercial shipping that have spread the danger well beyond the immediate war zone and into the waters of a NATO member state.",
+        "The grain corridor was set up to keep Ukrainian food exports moving to world markets, and any blurring of the line between civilian cargo and military shipments risks giving Moscow a pretext to treat merchant ships as targets, shipping analysts say.",
+        "Ukraine has not publicly responded to the latest Russian charge, and the strikes on the two vessels in Romanian waters are likely to sharpen calls for stronger protection of Black Sea shipping lanes. Reuters reported the accusation and the drone strikes."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russia-black-sea-escalation-ukraine.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "05:44 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
+      "place": "New York, United States",
+      "en": "Luigi Mangione sentenced to more than 35 years in US federal prison for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson",
+      "ar": "الحكم على لويجي مانجيوني بالسجن أكثر من 35 عاما في سجن اتحادي أمريكي بتهمة مطاردة الرئيس التنفيذي لشركة يونايتد هيلث كير برايان طومسون وقتله بالرصاص",
+      "ur": "لویجی مینجیون کو یونائیٹڈ ہیلتھ کیئر کے سی ای او برائن تھامسن کا پیچھا کرنے اور گولی مار کر قتل کرنے پر امریکی وفاقی جیل میں 35 سال سے زائد قید کی سزا",
+      "sum": "Luigi Mangione has been sentenced to more than 35 years in a United States federal prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson, Al Jazeera reported.",
+      "sumAr": "حُكم على لويجي مانجيوني بالسجن أكثر من 35 عاما في سجن اتحادي أمريكي بعد إدانته بمطاردة الرئيس التنفيذي لشركة يونايتد هيلث كير برايان طومسون وإطلاق النار عليه وقتله، وفق ما أفادت الجزيرة.",
+      "sumUr": "لویجی مینجیون کو یونائیٹڈ ہیلتھ کیئر کے چیف ایگزیکٹو برائن تھامسن کا پیچھا کرنے اور انہیں گولی مار کر قتل کرنے پر امریکی وفاقی جیل میں 35 سال سے زائد قید کی سزا سنائی گئی ہے، الجزیرہ نے رپورٹ کیا۔",
+      "slug": "mangione-sentenced-35-years",
+      "body": [
+        "Luigi Mangione has been sentenced to more than 35 years in a United States federal prison for stalking and fatally shooting Brian Thompson, the chief executive of UnitedHealthcare, moving the federal case over one of the most closely watched killings in recent American history towards its close.",
+        "Thompson was shot dead in New York in an attack that prosecutors said was planned and deliberate, and the case drew intense public attention, both for the brazen nature of the killing and for the debate it opened about the American health insurance industry.",
+        "Federal prosecutors pursued Mangione on stalking and firearms charges linked to the killing, and a sentence of more than three decades means he faces spending most of his adult life behind bars on the federal conviction alone.",
+        "The sentencing closes a major chapter in a case that has followed Mangione through the courts since his arrest, though separate state proceedings have also run alongside the federal case. Al Jazeera reported the sentence."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/mangione-sentenced-35-years.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:43 PKT",
+      "src": "AFP",
+      "srcUrl": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+      "place": "Jerusalem, Israel",
+      "en": "Israeli Prime Minister Gadi Eisenkot says troops will not withdraw from Gaza for the foreseeable future and vows to dismantle Hamas within 18 months",
+      "ar": "رئيس الوزراء الإسرائيلي غادي أيزنكوت يقول إن القوات لن تنسحب من غزة في المستقبل المنظور ويتعهد بتفكيك حماس خلال 18 شهرا",
+      "ur": "اسرائیلی وزیر اعظم گادی آیزنکوٹ کا کہنا ہے کہ فوجیں مستقبل قریب میں غزہ سے نہیں نکلیں گی، 18 ماہ کے اندر حماس کو ختم کرنے کا عزم",
+      "sum": "Israeli Prime Minister Gadi Eisenkot has said Israeli troops will not withdraw from Gaza for the foreseeable future and has vowed to dismantle Hamas within 18 months, AFP reported.",
+      "sumAr": "قال رئيس الوزراء الإسرائيلي غادي أيزنكوت إن القوات الإسرائيلية لن تنسحب من غزة في المستقبل المنظور، وتعهد بتفكيك حركة حماس خلال 18 شهرا، وفق ما أفادت وكالة فرانس برس.",
+      "sumUr": "اسرائیلی وزیر اعظم گادی آیزنکوٹ نے کہا ہے کہ اسرائیلی فوجیں مستقبل قریب میں غزہ سے نہیں نکلیں گی اور انہوں نے 18 ماہ کے اندر حماس کو ختم کرنے کا عزم ظاہر کیا ہے، اے ایف پی نے رپورٹ کیا۔",
+      "slug": "eisenkot-gaza-no-withdrawal",
+      "body": [
+        "Israeli Prime Minister Gadi Eisenkot has said Israeli troops will not withdraw from Gaza for the foreseeable future, setting out a long military presence in the territory as his government presses on with the war against Hamas.",
+        "Eisenkot also vowed to dismantle Hamas within 18 months, giving the clearest timeline yet from his government for the goal that has driven the campaign in Gaza since he took office.",
+        "The remarks signal that Israel's new leadership intends to hold its positions inside Gaza while the fighting continues, a stance that keeps pressure on Hamas but also prolongs the military presence that aid groups say is deepening the humanitarian crisis in the territory.",
+        "Palestinian officials and mediators have repeatedly called for a full Israeli withdrawal as part of any lasting settlement, and Eisenkot's comments underline how far apart the sides remain. AFP reported the prime minister's remarks."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/eisenkot-gaza-no-withdrawal.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
