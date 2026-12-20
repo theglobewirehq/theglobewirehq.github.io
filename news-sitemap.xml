@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-summons-pakistan-diplomat.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:14:00+05:00</news:publication_date>
+      <news:title>India summons senior Pakistani diplomat over what it called an infiltration along the two countries&#x27; border, foreign ministry says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-blocks-defense-bill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:12:00+05:00</news:publication_date>
+      <news:title>US Senate blocks annual defense policy bill 56-42, four votes short of the 60 needed, while approving FISA renewal, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-approves-hamid-bovard-oil-minister.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:10:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s parliament approves Hamid Bovard as oil minister as he pledges over 80% of lost production capacity will be restored within 48 hours, state media reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/houthi-drone-jeddah-gas-company.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
