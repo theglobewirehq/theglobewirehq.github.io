@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-basra-tankers-targeted.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T19:52:00+05:00</news:publication_date>
+      <news:title>Two oil tankers targeted by drones at Iraq&#x27;s Basra ports, and a tanker struck by an unknown projectile south of Al Faw, UKMTO says, with no casualties reported</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-beirut-rally-qassem.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T19:50:00+05:00</news:publication_date>
+      <news:title>Hezbollah chief Naim Qassem says the group&#x27;s protest movement in Lebanon has no limits, as supporters stage its largest anti-government rally yet in Beirut, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zaporizhzhia-strikes-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T19:48:00+05:00</news:publication_date>
+      <news:title>Russian strikes killed four people and wounded 65, including two children, in Ukraine&#x27;s Zaporizhzhia in 24 hours, officials say, leaving over 40,000 families without power</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/crimean-bridge-strikes-halt-transport.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -118,14 +142,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T12:10:00+05:00</news:publication_date>
       <news:title>US Senate passes sweeping college sports overhaul 71-27 and sends it to President Trump to sign into law, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-beirut-rally-qassem.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T12:08:00+05:00</news:publication_date>
-      <news:title>Hezbollah supporters set for major show of force in central Beirut as chief Naim Qassem prepares televised address near prime minister&#x27;s headquarters, AFP reports</news:title>
     </news:news>
   </url>
   <url>
