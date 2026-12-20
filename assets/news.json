@@ -1,8 +1,54 @@
 {
-  "edition": "Sunday 20 December 2026, 14:14 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 14:14 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 14:14 PKT",
+  "edition": "Sunday 20 December 2026, 15:16 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 15:16 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 15:16 PKT",
   "stories": [
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "15:16 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/senate-confirms-trumps-cfpb-choice-johnson-other-nominees-2026-12-20/",
+      "place": "Washington, United States",
+      "en": "US Senate confirms Brian Johnson to lead the Consumer Financial Protection Bureau in a 50-47 vote, Reuters reports",
+      "ar": "مجلس الشيوخ الأمريكي يثبت برايان جونسون لقيادة مكتب الحماية المالية للمستهلك بأغلبية 50 صوتا مقابل 47، بحسب رويترز",
+      "ur": "امریکی سینیٹ نے 50 کے مقابلے میں 47 ووٹوں سے برائن جانسن کو کنزیومر فنانشل پروٹیکشن بیورو کا سربراہ مقرر کرنے کی توثیق کر دی، رائٹرز کی خبر",
+      "sum": "The US Senate voted 50-47 on Sunday to confirm Brian Johnson, President Donald Trump's choice, to lead the Consumer Financial Protection Bureau, Reuters reported. The narrow margin gives Johnson the job, but it also shows how contested the bureau that polices mortgages, credit cards and other consumer finance remains in Washington.",
+      "sumAr": "صوت مجلس الشيوخ الأمريكي يوم الأحد بأغلبية 50 صوتا مقابل 47 لتثبيت برايان جونسون، اختيار الرئيس دونالد ترامب، لقيادة مكتب الحماية المالية للمستهلك، بحسب رويترز. ويمنح الفارق الضيق جونسون المنصب، لكنه يظهر أيضا مدى الجدل في واشنطن حول المكتب الذي يراقب الرهون العقارية وبطاقات الائتمان وغيرها من خدمات التمويل الاستهلاكي.",
+      "sumUr": "امریکی سینیٹ نے اتوار کو 50 کے مقابلے میں 47 ووٹوں سے صدر ڈونلڈ ٹرمپ کے نامزد کردہ برائن جانسن کو کنزیومر فنانشل پروٹیکشن بیورو کا سربراہ مقرر کرنے کی توثیق کر دی، رائٹرز نے خبر دی۔ اس مختصر فرق سے جانسن کو یہ عہدہ تو مل گیا ہے، مگر اس سے یہ بھی ظاہر ہوتا ہے کہ رہن، کریڈٹ کارڈز اور دیگر صارف مالیات کی نگرانی کرنے والا یہ ادارہ واشنگٹن میں کتنا متنازع ہے۔",
+      "slug": "us-senate-confirms-cfpb-johnson",
+      "body": [
+        "Brian Johnson will lead the Consumer Financial Protection Bureau, though the Senate did not send him there with much room to spare. Senators voted 50-47 on Sunday to confirm Johnson, President Donald Trump's choice for the job, Reuters reported, settling the question of who runs the agency without settling much of the argument that has surrounded it for years.",
+        "A three-vote margin is worth pausing on. Confirmations for financial regulators are often contested, because the person who takes the job helps decide how hard the government leans on banks and lenders, but a vote this close tells Johnson plainly that nearly half the chamber would rather he had not got it. He has the authority that comes with the office all the same. What he does not have is a broad mandate, and the senators who voted against him will be watching his first decisions with that tally in mind.",
+        "The bureau he is taking over was created after the 2008 financial crisis to police the financial products ordinary people actually use, from mortgages and credit cards to student loans and debt collection. That remit is exactly why its leadership draws a fight. Supporters see the agency as the one part of the federal government whose job is to stand between households and the firms that lend to them, while its critics in the financial industry and in Congress have long argued that it reaches too far and answers to too few. Whoever sits in the director's chair decides, in practice, which of those views shapes enforcement and rulemaking, and on Sunday the Senate handed that decision to Johnson.",
+        "The reporting so far does not set out when Johnson formally takes over or what he intends to do first, and those early choices will say more than the confirmation debate did. Priorities for enforcement, the fate of rules already in progress, and the tone he sets with the banks and lenders the bureau supervises are the things to watch. The desk will update this report as Johnson lays out his plans and as the bureau's critics and defenders respond to them.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-senate-confirms-cfpb-johnson.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "15:14 PKT",
+      "src": "Deccan Chronicle",
+      "srcUrl": "https://www.deccanchronicle.com/world/neighbours/seven-killed-over-80-injured-in-bangladesh-amid-hasinas-planned-return-2015683",
+      "place": "Gopalganj and Madaripur, Bangladesh",
+      "en": "Seven killed and more than 80 injured in Bangladesh as toll from clashes over Sheikh Hasina's planned return rises, police say",
+      "ar": "مقتل سبعة وإصابة أكثر من 80 في بنغلاديش مع ارتفاع حصيلة الاشتباكات حول العودة المخطط لها للشيخة حسينة، بحسب الشرطة",
+      "ur": "بنگلہ دیش میں شیخ حسینہ کی متوقع واپسی پر جھڑپوں میں ہلاکتوں کی تعداد سات ہو گئی، 80 سے زائد زخمی، پولیس کا کہنا ہے",
+      "sum": "The death toll from clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in Bangladesh has risen to seven, with more than 80 people injured, police said, Deccan Chronicle reported. The new figures replace the earlier count of five dead and more than 60 injured from Saturday's violence in the central districts of Gopalganj and Madaripur.",
+      "sumAr": "قالت الشرطة إن حصيلة قتلى الاشتباكات بين قوات الأمن وأنصار رئيسة الوزراء المطاحة الشيخة حسينة في بنغلاديش ارتفعت إلى سبعة، مع إصابة أكثر من 80 شخصا، بحسب ما أفادت صحيفة ديكان كرونيكل. وتحل الأرقام الجديدة محل الحصيلة السابقة التي تحدثت عن خمسة قتلى وأكثر من 60 مصابا في أعمال عنف يوم السبت بمنطقتي غوبالغانج وماداريبور بوسط البلاد.",
+      "sumUr": "پولیس نے کہا کہ بنگلہ دیش میں سکیورٹی فورسز اور معزول وزیراعظم شیخ حسینہ کے حامیوں کے درمیان جھڑپوں میں ہلاکتوں کی تعداد سات ہو گئی ہے، جبکہ 80 سے زائد افراد زخمی ہوئے ہیں، دکن کرونیکل نے خبر دی۔ یہ نئے اعداد و شمار وسطی اضلاع گوپال گنج اور مداری پور میں ہفتے کے تشدد کی پچھلی تعداد کی جگہ لے رہے ہیں، جس میں پانچ ہلاک اور 60 سے زائد زخمی بتائے گئے تھے۔",
+      "slug": "bangladesh-clashes-five-killed",
+      "body": [
+        "The cost of Saturday's clashes in central Bangladesh is still climbing. Seven people are now known to have been killed and more than 80 injured in the fighting between security forces and supporters of ousted Prime Minister Sheikh Hasina, police said, Deccan Chronicle reported, in an update that lifts the earlier toll of five dead and more than 60 hurt.",
+        "The violence was reported from two central districts, Gopalganj and Madaripur, where protesters had blocked highways in support of Hasina's planned return from exile in India, the Associated Press reported on Saturday, citing local media. That detail still matters, because it shows the protests were not a spontaneous outburst over a local grievance. People had come out onto the roads deliberately, to back the return of a former prime minister who was forced from power and has since been living across the border, and it was at those blockades that they met the security forces sent to clear them.",
+        "Figures from a day of clashes in two districts often move in the hours that follow, and this update shows why the first count should have been read with care. What the police figures still do not answer is how each of the seven people died, who they were, or what account the security forces involved give of their own actions. Until the authorities publish confirmed names and a fuller version of events, the toll is firmer than it was on Saturday, but the story around it is not complete.",
+        "What is already clear is that the prospect of Hasina returning from India is enough to bring her supporters onto the highways of central Bangladesh, and that those demonstrations have now ended with seven people dead. The Globe Wire HQ will update this story as the authorities and local outlets publish more on the dead and injured, and on whether further protests or arrests follow in Gopalganj and Madaripur.",
+        "The full Deccan Chronicle report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
@@ -571,29 +617,6 @@
         "The full Al Jazeera report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/lebanon-strike-two-killed.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Asia",
-      "time": "21:32 PKT",
-      "src": "Associated Press (via Reuters)",
-      "srcUrl": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/",
-      "place": "Gopalganj and Madaripur, Bangladesh",
-      "en": "Five people killed and more than 60 injured in Bangladesh as security forces clash with Sheikh Hasina supporters, AP reports",
-      "ar": "مقتل خمسة أشخاص وإصابة أكثر من 60 في بنغلاديش خلال اشتباكات بين قوات الأمن وأنصار الشيخة حسينة، بحسب أسوشيتد برس",
-      "ur": "بنگلہ دیش میں سکیورٹی فورسز اور شیخ حسینہ کے حامیوں کے درمیان جھڑپوں میں پانچ افراد ہلاک اور 60 سے زائد زخمی، اے پی کی خبر",
-      "sum": "Five people were killed and more than 60 injured on Saturday after Bangladeshi security forces clashed with supporters of ousted Prime Minister Sheikh Hasina, the Associated Press reported, citing local media, in the central districts of Gopalganj and Madaripur.",
-      "sumAr": "قتل خمسة أشخاص وأصيب أكثر من 60 يوم السبت بعد اشتباك قوات الأمن البنغلاديشية مع أنصار رئيسة الوزراء المطاحة الشيخة حسينة، بحسب ما أفادت وكالة أسوشيتد برس نقلا عن وسائل إعلام محلية، في منطقتي غوبالغانج وماداريبور بوسط البلاد.",
-      "sumUr": "ہفتے کو بنگلہ دیشی سکیورٹی فورسز اور معزول وزیراعظم شیخ حسینہ کے حامیوں کے درمیان جھڑپوں میں پانچ افراد ہلاک اور 60 سے زائد زخمی ہو گئے، ایسوسی ایٹڈ پریس نے مقامی میڈیا کے حوالے سے خبر دی، یہ جھڑپیں وسطی اضلاع گوپال گنج اور مداری پور میں ہوئیں۔",
-      "slug": "bangladesh-clashes-five-killed",
-      "body": [
-        "Five people were killed and more than 60 others injured in Bangladesh on Saturday, after security forces clashed with supporters of ousted Prime Minister Sheikh Hasina, the Associated Press reported, citing local media. The violence was reported from two central districts, Gopalganj and Madaripur, and the early toll alone makes it one of the bloodiest days of unrest the country has seen around the question of Hasina and her future.",
-        "The clashes broke out where protesters had blocked highways in support of Hasina's planned return from exile in India, the report said. That detail matters, because it shows the protests were not a spontaneous outburst over a local grievance. People had come out onto the roads deliberately, to back the return of a former prime minister who was forced from power and has since been living across the border, and it was at those blockades that they met the security forces sent to clear them.",
-        "Beyond the toll and the places where the fighting happened, the first reports carried little that could be checked independently. The Associated Press was citing local media rather than its own witnesses, and Reuters, which carried the report, did not name the dead, say how the five people were killed, or give an account from the security forces involved. Figures from a day of clashes in two districts often move as hospitals report in, so the count of more than 60 injured should be read as an early one rather than a final one.",
-        "What Saturday's reports do establish is that the prospect of Hasina returning from India is now enough to bring her supporters onto the highways of central Bangladesh, and that those demonstrations ended with people dead. The Globe Wire HQ will update this story as the authorities and local outlets publish confirmed names, an official toll, and their own account of how the clashes in Gopalganj and Madaripur unfolded.",
-        "The full Associated Press report, carried by Reuters, is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html"
     },
     {
       "sec": "World",
