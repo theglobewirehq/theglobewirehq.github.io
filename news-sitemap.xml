@@ -1,19 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-beirut-rally-qassem.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T21:17:00+05:00</news:publication_date>
+      <news:title>Lebanese army arrests suspected shooter after gunfire following Hezbollah&#x27;s mass rally in Beirut killed one person and wounded three, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-election-interference-report.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T21:15:00+05:00</news:publication_date>
+      <news:title>Trump says report on election fraud and foreign election interference has been submitted on time and is temporarily classified, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pakistan-nationals-killed-iran.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T21:00:00+05:00</news:publication_date>
       <news:title>Pakistan says four of its nationals were killed and two seriously injured in an attack in Iran&#x27;s Sistan-Baluchestan province, its foreign ministry says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-beirut-rally-qassem.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T20:08:00+05:00</news:publication_date>
-      <news:title>One person killed and three wounded in gunfire following Hezbollah&#x27;s mass rally in Beirut, near a Sunni-majority neighbourhood, two security officials tell Reuters</news:title>
     </news:news>
   </url>
   <url>
