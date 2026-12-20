@@ -1,8 +1,54 @@
 {
-  "edition": "Sunday 20 December 2026, 07:59 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 07:59 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 07:59 PKT",
+  "edition": "Sunday 20 December 2026, 10:04 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 10:04 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 10:04 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Americas",
+      "time": "10:04 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us-strike-alleged-drug-boat-caribbean-kills-four-2026-12-20/",
+      "place": "Caribbean Sea",
+      "en": "US Southern Command says it killed four people in a strike on a boat in the Caribbean that it accused of trafficking drugs, Reuters reports",
+      "ar": "القيادة الجنوبية الأميركية تقول إنها قتلت أربعة أشخاص في ضربة على قارب في البحر الكاريبي اتهمته بتهريب المخدرات، بحسب رويترز",
+      "ur": "امریکی سدرن کمانڈ کا کہنا ہے کہ اس نے کیریبین میں ایک کشتی پر حملے میں چار افراد کو ہلاک کیا جس پر منشیات کی اسمگلنگ کا الزام تھا، رائٹرز کی خبر",
+      "sum": "The US Southern Command said on Saturday that it had killed four people in a strike on a boat in the Caribbean that it accused of trafficking drugs, Reuters reported. The command said confirmed intelligence had revealed the vessel's active involvement in narco-trafficking, but it did not name the four people, give a precise location or publish the intelligence behind the claim.",
+      "sumAr": "قالت القيادة الجنوبية الأميركية يوم السبت إنها قتلت أربعة أشخاص في ضربة على قارب في البحر الكاريبي اتهمته بتهريب المخدرات، بحسب ما أفادت رويترز. وقالت القيادة إن معلومات استخبارية مؤكدة أظهرت تورط السفينة النشط في تهريب المخدرات، لكنها لم تذكر أسماء الأربعة ولم تحدد موقعا دقيقا ولم تنشر المعلومات التي استندت إليها.",
+      "sumUr": "امریکی سدرن کمانڈ نے ہفتے کو کہا کہ اس نے کیریبین میں ایک کشتی پر حملے میں چار افراد کو ہلاک کیا جس پر منشیات کی اسمگلنگ کا الزام تھا، رائٹرز نے خبر دی۔ کمانڈ کا کہنا تھا کہ تصدیق شدہ انٹیلی جنس سے کشتی کے منشیات کی اسمگلنگ میں فعال ملوث ہونے کا پتا چلا تھا، لیکن اس نے نہ چاروں افراد کے نام بتائے، نہ درست مقام دیا اور نہ ہی اس دعوے کی بنیاد بننے والی انٹیلی جنس شائع کی۔",
+      "slug": "us-caribbean-drug-boat-strike-kills-four",
+      "body": [
+        "Four people are dead after a US strike on a boat in the Caribbean, and almost everything the public knows about them comes from the military command that carried out the attack. The US Southern Command said on Saturday that it had killed four people in a strike on a boat that it accused of trafficking drugs, Reuters reported, in an announcement that ran to a death toll and a single sentence of justification.",
+        "That sentence is worth reading closely. The command said that 'confirmed intelligence revealed the vessel's active involvement in narco-trafficking', and it added that 'the operation killed four narco-terrorists'. The language leaves no room for doubt, but it also offers nothing that a reader can check. The intelligence itself has not been published, the four people have not been named, and the command has not said where in the Caribbean the strike happened, where the boat had set out from, or what cargo, if any, was recovered afterwards.",
+        "That pattern is familiar by now, and it stands in sharp contrast with a strike reported only a day earlier. On Friday evening, three people survived a US military strike on a suspected drug boat off the coast of South America, and a nearby commercial vessel pulled them from the water before they were transferred to a Coast Guard cutter, the Wall Street Journal reported. Survivors can be identified, questioned and, if the evidence supports it, charged in a process that leaves a public record. Four people killed at sea on the strength of intelligence that stays classified leave no such record, and there is no one left to dispute the account the command has given.",
+        "None of that settles whether this boat was carrying drugs. It may well have been, and the command says its intelligence was confirmed. The honest point is narrower: the United States has again used lethal force against a small vessel far from its own coast, and the entire public case for doing so rests on two sentences from the command responsible. The desk will update this report if the Southern Command or any government in the region releases names, a location or evidence of what was aboard.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-caribbean-drug-boat-strike-kills-four.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "08:06 PKT",
+      "src": "Jordanian state TV (via Reuters)",
+      "srcUrl": "https://www.reuters.com/world/middle-east/jordan-executes-perpetrators-deadly-church-attack-state-tv-says-2026-12-20/",
+      "place": "Jordan",
+      "en": "Jordan executes the perpetrators of an October church attack that killed nine people in a rare assault on the country's Christian minority, state TV says",
+      "ar": "الأردن يعدم منفذي هجوم على كنيسة في أكتوبر قتل تسعة أشخاص في اعتداء نادر على الأقلية المسيحية في البلاد، بحسب التلفزيون الرسمي",
+      "ur": "اردن نے اکتوبر میں گرجا گھر پر حملے کے مجرموں کو پھانسی دے دی جس میں نو افراد ہلاک ہوئے تھے، یہ ملک کی مسیحی اقلیت پر ایک نایاب حملہ تھا، سرکاری ٹی وی کی خبر",
+      "sum": "Jordan early on Sunday executed the perpetrators of a church attack that killed nine people in October, in what was a rare assault on the country's Christian minority, Jordanian state TV reported, according to Reuters. State media had said on Saturday that three men would be executed that night, but the authorities have still not named them or described the trial that ended in death sentences.",
+      "sumAr": "أعدم الأردن فجر الأحد منفذي هجوم على كنيسة قتل تسعة أشخاص في أكتوبر، في ما كان اعتداء نادرا على الأقلية المسيحية في البلاد، بحسب ما نقلته رويترز عن التلفزيون الأردني الرسمي. وكانت وسائل إعلام رسمية قالت يوم السبت إن ثلاثة رجال سيعدمون تلك الليلة، لكن السلطات لم تذكر أسماءهم بعد ولم تصف المحاكمة التي انتهت بأحكام الإعدام.",
+      "sumUr": "اردن نے اتوار کی صبح سویرے گرجا گھر پر حملے کے مجرموں کو پھانسی دے دی جس میں اکتوبر میں نو افراد ہلاک ہوئے تھے، اور یہ ملک کی مسیحی اقلیت پر ایک نایاب حملہ تھا، اردن کے سرکاری ٹی وی نے بتایا، رائٹرز کے مطابق۔ سرکاری میڈیا نے ہفتے کو کہا تھا کہ تین مردوں کو اسی رات پھانسی دی جائے گی، لیکن حکام نے اب بھی نہ ان کے نام بتائے ہیں اور نہ اس مقدمے کی تفصیل دی ہے جس کا اختتام سزائے موت پر ہوا۔",
+      "slug": "jordan-execute-three-church-attack",
+      "body": [
+        "Jordan has carried out the executions it announced only hours earlier. Early on Sunday, the country executed the perpetrators of a church attack that killed nine people in October, Jordanian state TV reported, and Reuters carried the announcement in a dispatch almost as brief as the one that preceded it. State media had said on Saturday that three men would be executed that night, so the sentence moved from announcement to completion inside a single night, with very little said in public at either end of it.",
+        "Sunday's report does add one fact that Saturday's did not, and it is the fact that matters most to the people who lost someone in October. Nine people were killed in the attack, and Reuters described it as a rare assault on Jordan's Christian minority. That word rare carries weight in a country where Christians are a small and long-established part of national life, and it helps explain why the authorities may have wanted the punishment to be swift and to be seen to be swift. An attack on a church tests a state's promise to protect all of its citizens, and Jordan's answer, delivered before dawn, was plainly meant to leave no doubt about that promise.",
+        "What the public record still does not contain is nearly everything else. State TV, as Reuters reported it, did not name the men who were executed, say which church was attacked, or describe the trial that must have ended in death sentences. An October attack has led to executions in the second half of December, which means arrest, investigation, trial and any appeal were all fitted into a matter of weeks or set aside somewhere along the way. Families of the nine dead may welcome that pace, and many Jordanians may regard it as resolve. Others will ask what a process that fast can realistically have examined, and nothing the authorities have released so far answers them.",
+        "The desk will update this report if Jordanian authorities release the men's names, the charges they were convicted on, or further detail about the October attack itself. For now, the story rests where it began, on what Jordanian state media and state TV chose to say, and readers should know that the account has not been independently detailed beyond that.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html"
+    },
     {
       "sec": "Technology",
       "reg": "Australia",
@@ -263,29 +309,6 @@
         "The Reuters report of the Wall Street Journal story is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/us-drug-boat-survivors-rescued.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "01:32 PKT",
-      "src": "Jordanian state media (via Reuters)",
-      "srcUrl": "https://www.reuters.com/business/media-telecom/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
-      "place": "Jordan",
-      "en": "Jordan says three men who carried out October's deadly church attack will be executed tonight, state media reports",
-      "ar": "الأردن يقول إن ثلاثة رجال نفذوا هجوما داميا على كنيسة في أكتوبر سيعدمون الليلة، بحسب وسائل إعلام رسمية",
-      "ur": "اردن کا کہنا ہے کہ اکتوبر میں گرجا گھر پر مہلک حملہ کرنے والے تین مردوں کو آج رات پھانسی دی جائے گی، سرکاری میڈیا کی خبر",
-      "sum": "Jordan said on Saturday that three men who carried out October's deadly attack on a church will be executed tonight, Jordanian state media reported, according to Reuters, in a brief announcement that gave no names and few other details.",
-      "sumAr": "قال الأردن يوم السبت إن ثلاثة رجال نفذوا الهجوم الدامي على كنيسة في أكتوبر سيعدمون الليلة، بحسب ما نقلته رويترز عن وسائل إعلام أردنية رسمية، في إعلان مقتضب لم يذكر أسماء ولم يقدم تفاصيل أخرى تذكر.",
-      "sumUr": "اردن نے ہفتے کو کہا کہ اکتوبر میں گرجا گھر پر مہلک حملہ کرنے والے تین مردوں کو آج رات پھانسی دی جائے گی، اردن کے سرکاری میڈیا نے بتایا، رائٹرز کے مطابق۔ یہ اعلان مختصر تھا اور اس میں نہ نام بتائے گئے اور نہ ہی کوئی اور خاص تفصیل دی گئی۔",
-      "slug": "jordan-execute-three-church-attack",
-      "body": [
-        "Jordan said on Saturday that three men who carried out October's deadly attack on a church will be executed tonight. Jordanian state media reported the announcement, and Reuters carried it in a brief dispatch that ran to little more than that single fact. An execution announced for the same night it is due to happen leaves almost no room for the public to learn anything in between, and in this case the authorities do not appear to have offered much to learn from.",
-        "The dispatch did not name the three men, say which church was attacked in October or how many people were killed there, or describe the trial that must have ended in death sentences. Reuters reported the state's position in the state's own terms, that these men carried out the attack, without independent detail against which readers could weigh the claim. That is not a reason to doubt that a deadly church attack happened or that Jordan intends to carry out these executions, but it does mean the public record on this story is, for the moment, almost entirely what Jordanian state media chose to say on Saturday.",
-        "The speed of the timeline deserves attention on its own. An attack in October has led to executions announced in the second half of December, which is a matter of weeks from crime to punishment, with arrest, investigation, trial and any appeal all fitted inside that span or set aside somewhere along the way. Jordan may regard that pace as a sign of resolve after an attack on a place of worship, and families of the dead may welcome it. Others will ask what a process that fast can realistically have examined, and the announcement, as reported, answers none of those questions.",
-        "For now the desk is treating this as a developing story with a thin public record. If Jordanian authorities or state media release the men's names, the charges they were convicted on, or further detail about the October attack itself, this report will be updated with it, and the same goes for any confirmation that the executions have been carried out.",
-        "The full Reuters report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html"
     },
     {
       "sec": "Middle East",

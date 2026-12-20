@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-caribbean-drug-boat-strike-kills-four.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T10:04:00+05:00</news:publication_date>
+      <news:title>US Southern Command says it killed four people in a strike on a boat in the Caribbean that it accused of trafficking drugs, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T08:06:00+05:00</news:publication_date>
+      <news:title>Jordan executes the perpetrators of an October church attack that killed nine people in a rare assault on the country&#x27;s Christian minority, state TV says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/australia-home-affairs-cyberattack.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -86,14 +102,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T01:35:00+05:00</news:publication_date>
       <news:title>Three people survive US military strike on suspected drug boat off South America and are rescued by a nearby commercial vessel, Wall Street Journal reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T01:32:00+05:00</news:publication_date>
-      <news:title>Jordan says three men who carried out October&#x27;s deadly church attack will be executed tonight, state media reports</news:title>
     </news:news>
   </url>
   <url>
