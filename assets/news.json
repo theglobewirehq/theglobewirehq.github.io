@@ -1,8 +1,31 @@
 {
- "edition": "Monday 21 December 2026, 01:25 PKT",
- "editionAr": "الاثنين 21 ديسمبر 2026، 01:25 بتوقيت باكستان",
- "editionUr": "پیر 21 دسمبر 2026، 01:25 PKT",
+ "edition": "Monday 21 December 2026, 02:07 PKT",
+ "editionAr": "الاثنين 21 ديسمبر 2026، 02:07 بتوقيت باكستان",
+ "editionUr": "پیر 21 دسمبر 2026، 02:07 PKT",
  "stories": [
+  {
+   "sec": "Technology",
+   "reg": "Americas",
+   "time": "02:07 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/",
+   "place": "Texas, United States",
+   "en": "SpaceX postpones its 16th Starship test flight from Texas over a launchpad issue and cloudy weather, Reuters reports",
+   "ar": "سبيس إكس تؤجل الرحلة التجريبية السادسة عشرة لصاروخ ستارشيب من تكساس بسبب مشكلة في منصة الإطلاق وطقس غائم، بحسب رويترز",
+   "ur": "اسپیس ایکس نے ٹیکساس سے اسٹارشپ کی سولہویں تجرباتی پرواز لانچ پیڈ کی خرابی اور ابر آلود موسم کی وجہ سے ملتوی کر دی، رائٹرز کی خبر",
+   "sum": "SpaceX called off the planned launch of its 16th Starship flight test from Texas on Sunday because of a technical issue with its launchpad, with cloudy weather also weighing on the attempt, the company said, according to Reuters. The decision puts the latest test of the Starship system on hold until the company is ready to try again.",
+   "sumAr": "ألغت شركة سبيس إكس يوم الأحد الإطلاق المقرر للرحلة التجريبية السادسة عشرة لصاروخ ستارشيب من تكساس بسبب مشكلة فنية في منصة الإطلاق، فيما زاد الطقس الغائم من صعوبة المحاولة، بحسب ما قالته الشركة ونقلته رويترز. ويضع القرار أحدث اختبار لنظام ستارشيب قيد الانتظار إلى أن تصبح الشركة جاهزة للمحاولة من جديد.",
+   "sumUr": "اسپیس ایکس نے اتوار کو ٹیکساس سے اسٹارشپ کی سولہویں تجرباتی پرواز کا طے شدہ لانچ منسوخ کر دیا ہے کیونکہ اس کے لانچ پیڈ میں تکنیکی خرابی آ گئی تھی، جبکہ ابر آلود موسم نے بھی اس کوشش کو مشکل بنا دیا تھا، کمپنی نے کہا اور رائٹرز نے خبر دی۔ اس فیصلے سے اسٹارشپ نظام کا تازہ ترین تجربہ اس وقت تک رک گیا ہے جب تک کمپنی دوبارہ کوشش کے لیے تیار نہیں ہو جاتی۔",
+   "slug": "spacex-starship-test-postponed",
+   "body": [
+    "SpaceX has postponed the 16th flight test of its Starship rocket from Texas, calling off Sunday's planned launch after a technical issue with its launchpad, Reuters reports. The company pointed to the launchpad problem in explaining the decision, and cloudy weather at the site gave it a second reason not to press ahead with the attempt.",
+    "The two problems left SpaceX with little room to manoeuvre. A launchpad fault sits on the ground side of the operation rather than in the rocket itself, but the pad handles the vehicle right up to the moment of liftoff, so engineers generally want it cleared completely before a test flight. Cloud cover then narrowed the case for waiting out the window, and the company chose to stand down instead of pushing a test that depends on clean data from start to finish.",
+    "This was to be the 16th test in the Starship flight programme, a run of flights through which SpaceX has been proving out the vehicle step by step. Delays of this kind are a familiar part of that process, since each test is meant to answer specific questions about the rocket, and a launch made with a known pad issue or poor weather risks wasting the attempt or losing the measurements the flight was meant to collect.",
+    "What happens next rests with SpaceX, which will need to clear the launchpad issue and find a window with better conditions over Texas before it tries again. The desk will update this report when the company sets a new time for the test or gives more detail on what went wrong at the pad.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/spacex-starship-test-postponed.html"
+  },
   {
    "sec": "Politics",
    "reg": "Americas",
