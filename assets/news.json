@@ -1,8 +1,31 @@
 {
- "edition": "Sunday 20 December 2026, 20:08 PKT",
- "editionAr": "الأحد 20 ديسمبر 2026، 20:08 بتوقيت باكستان",
- "editionUr": "اتوار 20 دسمبر 2026، 20:08 PKT",
+ "edition": "Sunday 20 December 2026, 21:00 PKT",
+ "editionAr": "الأحد 20 ديسمبر 2026، 21:00 بتوقيت باكستان",
+ "editionUr": "اتوار 20 دسمبر 2026، 21:00 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Asia",
+   "time": "21:00 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/asia-pacific/pakistan-says-four-nationals-killed-iran-2026-12-20/",
+   "place": "Sistan-Baluchestan, Iran",
+   "en": "Pakistan says four of its nationals were killed and two seriously injured in an attack in Iran's Sistan-Baluchestan province, its foreign ministry says, Reuters reports",
+   "ar": "باكستان تقول إن أربعة من مواطنيها قتلوا وأصيب اثنان بجروح خطيرة في هجوم بمحافظة سيستان وبلوشستان الإيرانية، بحسب وزارة الخارجية الباكستانية ونقلا عن رويترز",
+   "ur": "پاکستان کا کہنا ہے کہ ایران کے صوبے سیستان و بلوچستان میں ایک حملے میں اس کے چار شہری ہلاک اور دو شدید زخمی ہوئے، وزارت خارجہ کے مطابق رائٹرز کی خبر",
+   "sum": "Pakistan said on Sunday that four of its nationals were killed and two seriously injured in an attack in Iran's Sistan-Baluchestan province, Reuters reported. The foreign ministry said Pakistani diplomats were coordinating medical care for the injured and the repatriation of the bodies of the dead, but it gave no further details of what had happened.",
+   "sumAr": "قالت باكستان يوم الأحد إن أربعة من مواطنيها قتلوا وأصيب اثنان بجروح خطيرة في هجوم بمحافظة سيستان وبلوشستان الإيرانية، بحسب ما أفادت رويترز. وقالت وزارة الخارجية إن دبلوماسيين باكستانيين ينسقون الرعاية الطبية للمصابين وإعادة جثامين القتلى إلى الوطن، لكنها لم تقدم تفاصيل إضافية عما حدث.",
+   "sumUr": "پاکستان نے اتوار کو کہا کہ ایران کے صوبے سیستان و بلوچستان میں ایک حملے میں اس کے چار شہری ہلاک اور دو شدید زخمی ہوئے، رائٹرز نے خبر دی۔ وزارت خارجہ کا کہنا تھا کہ پاکستانی سفارت کار زخمیوں کے علاج اور جاں بحق افراد کی میتوں کی واپسی کے لیے رابطہ کر رہے ہیں، تاہم اس نے واقعے کی مزید تفصیلات نہیں دیں۔",
+   "slug": "pakistan-nationals-killed-iran",
+   "body": [
+    "Four Pakistani nationals were killed and two others were seriously injured in an attack in Iran's Sistan-Baluchestan province, Pakistan said on Sunday. Reuters reported the announcement, which came in a statement from Pakistan's foreign ministry, and the statement is so far the only official account of what happened.",
+    "The ministry said Pakistani diplomats were seeking to coordinate medical care for the two injured nationals, whose condition it described as serious, and to arrange the repatriation of the bodies of the four who were killed. Beyond that, the statement gave no further details. It did not say where in the province the attack took place, who the victims were, what they were doing in Iran, or who carried the attack out, and Reuters reported no claim of responsibility and no comment from Iranian officials in its dispatch.",
+    "That silence leaves the most important questions unanswered for now, and readers should treat anything beyond the casualty figures with care until officials say more. Sistan-Baluchestan is Iran's southeastern province, bordering Pakistan, so an attack there that kills four Pakistanis is not a distant incident for Islamabad. It is the kind of event that usually brings a formal request for an investigation and, fairly quickly, pressure on both governments to explain how the victims came to be targeted and whether anyone has been detained.",
+    "For the families involved, the immediate concern is narrower and more practical. Two people are in serious condition in Iranian medical care, with Pakistani diplomats coordinating their treatment, and four bodies have to be brought home. The desk will update this report as Pakistan's foreign ministry or Iranian authorities release names, a location or an account of who was behind the attack, because those are the facts that will show whether Sunday's killing was an isolated crime or something with wider consequences for two neighbours who share a long and difficult border.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/pakistan-nationals-killed-iran.html"
+  },
   {
    "sec": "Middle East",
    "reg": "Middle East",
