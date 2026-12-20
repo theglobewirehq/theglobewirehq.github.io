@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-confirms-cfpb-johnson.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:16:00+05:00</news:publication_date>
+      <news:title>US Senate confirms Brian Johnson to lead the Consumer Financial Protection Bureau in a 50-47 vote, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:14:00+05:00</news:publication_date>
+      <news:title>Seven killed and more than 80 injured in Bangladesh as toll from clashes over Sheikh Hasina&#x27;s planned return rises, police say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/india-summons-pakistan-diplomat.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -190,14 +206,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T23:55:00+05:00</news:publication_date>
       <news:title>Two people killed in Israeli drone strike on vehicle in southern Lebanon, state media says, as UN peacekeepers prepare to withdraw</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T21:32:00+05:00</news:publication_date>
-      <news:title>Five people killed and more than 60 injured in Bangladesh as security forces clash with Sheikh Hasina supporters, AP reports</news:title>
     </news:news>
   </url>
   <url>
