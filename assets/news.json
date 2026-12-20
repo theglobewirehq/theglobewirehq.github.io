@@ -1,8 +1,77 @@
 {
-  "edition": "Sunday 20 December 2026, 13:13 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 13:13 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 13:13 PKT",
+  "edition": "Sunday 20 December 2026, 14:14 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 14:14 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 14:14 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "14:14 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
+      "place": "New Delhi, India",
+      "en": "India summons senior Pakistani diplomat over what it called an infiltration along the two countries' border, foreign ministry says, Reuters reports",
+      "ar": "الهند تستدعي دبلوماسيا باكستانيا كبيرا على خلفية ما وصفته بتسلل على طول الحدود بين البلدين، بحسب وزارة الخارجية ورويترز",
+      "ur": "بھارت نے دونوں ملکوں کی سرحد پر مبینہ دراندازی پر سینئر پاکستانی سفارتکار کو طلب کر لیا، وزارت خارجہ کا کہنا ہے، رائٹرز کی خبر",
+      "sum": "India summoned a senior Pakistani diplomat on Sunday over what it called an infiltration along the two countries' border, its foreign ministry said, Reuters reported. The move puts New Delhi's complaint formally on the record, and the desk is watching for Pakistan's response and for further detail on the incident itself.",
+      "sumAr": "قالت وزارة الخارجية الهندية إن الهند استدعت يوم الأحد دبلوماسيا باكستانيا كبيرا على خلفية ما وصفته بتسلل على طول الحدود بين البلدين، بحسب رويترز. وتضع الخطوة شكوى نيودلهي رسميا على السجل، فيما يترقب مكتب التحرير رد باكستان ومزيدا من التفاصيل عن الحادث نفسه.",
+      "sumUr": "بھارتی وزارت خارجہ نے کہا کہ بھارت نے اتوار کو دونوں ملکوں کی سرحد پر مبینہ دراندازی پر سینئر پاکستانی سفارتکار کو طلب کیا، رائٹرز نے خبر دی۔ اس اقدام سے نئی دہلی کی شکایت باضابطہ طور پر ریکارڈ پر آ گئی ہے، اور ڈیسک پاکستان کے جواب اور واقعے کی مزید تفصیلات کا انتظار کر رہا ہے۔",
+      "slug": "india-summons-pakistan-diplomat",
+      "body": [
+        "India has taken its complaint about the border with Pakistan into the diplomatic channel. New Delhi summoned a senior Pakistani diplomat on Sunday over what it called an infiltration along the two countries' border, the foreign ministry said, Reuters reported, in a step that governments usually reserve for incidents they want formally protested and placed on the record.",
+        "Summoning a diplomat is, on its own, a measured move. It does not change anything on the ground, and it is not the same as expelling an envoy or downgrading ties, but it does tell the other side, in person and through official channels, that an incident has been noticed and is being treated seriously. By announcing the summons publicly rather than handling it quietly, the foreign ministry has also made sure the complaint is heard well beyond the meeting room, which raises the pressure on Islamabad to answer it in public too.",
+        "What is not yet clear is the incident behind the protest. The reporting so far does not set out where along the long and heavily guarded border the infiltration is said to have happened, when it took place, or what followed it on the ground, and there has been no word yet from Pakistan on either the incident or the summons. Until one side or the other fills in those details, the summons itself is the story, and its weight will depend largely on what Islamabad says next.",
+        "Border incidents between the two nuclear-armed neighbours carry a charge that similar incidents elsewhere do not, because both capitals know how quickly a local episode can harden into a wider standoff. That is why the choice of a diplomatic protest, rather than anything louder, is worth reading carefully: it signals displeasure while keeping the dispute inside the channels built to contain it. The desk will update this report as soon as Pakistan responds or officials give a fuller account of what happened along the border.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/india-summons-pakistan-diplomat.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "14:12 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+      "place": "Washington, United States",
+      "en": "US Senate blocks annual defense policy bill 56-42, four votes short of the 60 needed, while approving FISA renewal, Reuters reports",
+      "ar": "مجلس الشيوخ الأمريكي يعرقل مشروع قانون سياسة الدفاع السنوي بأغلبية 56 مقابل 42، أي بأربعة أصوات أقل من الستين المطلوبة، ويقر تجديد قانون مراقبة الاستخبارات الأجنبية، بحسب رويترز",
+      "ur": "امریکی سینیٹ نے سالانہ دفاعی پالیسی بل 56 کے مقابلے میں 42 ووٹوں سے روک دیا، مطلوبہ 60 ووٹوں سے چار کم، جبکہ فیسا کی تجدید منظور کر لی، رائٹرز کی خبر",
+      "sum": "The US Senate voted 56-42 on Sunday to block the annual defense policy bill, four votes short of the 60 needed to move it forward, while approving a renewal of the Foreign Intelligence Surveillance Act, Reuters reported. The split outcome leaves the defense bill stalled even as the surveillance authority carries on.",
+      "sumAr": "صوت مجلس الشيوخ الأمريكي يوم الأحد بأغلبية 56 مقابل 42 لعرقلة مشروع قانون سياسة الدفاع السنوي، أي بأربعة أصوات أقل من الستين اللازمة للمضي به قدما، فيما أقر تجديد قانون مراقبة الاستخبارات الأجنبية، بحسب رويترز. وتترك النتيجة المنقسمة مشروع قانون الدفاع متعثرا بينما تستمر صلاحيات المراقبة.",
+      "sumUr": "امریکی سینیٹ نے اتوار کو 56 کے مقابلے میں 42 ووٹوں سے سالانہ دفاعی پالیسی بل روک دیا، جو اسے آگے بڑھانے کے لیے مطلوبہ 60 ووٹوں سے چار کم رہے، جبکہ فارن انٹیلی جنس سرویلنس ایکٹ کی تجدید منظور کر لی، رائٹرز نے خبر دی۔ اس منقسم نتیجے کے بعد دفاعی بل رکا ہوا ہے جبکہ نگرانی کا اختیار جاری رہے گا۔",
+      "slug": "us-senate-blocks-defense-bill",
+      "body": [
+        "The Senate delivered two very different answers on Sunday to two of the biggest national security questions in front of it. Senators voted 56-42 to block the annual defense policy bill, leaving its supporters four votes short of the 60 they needed, while the same chamber approved a renewal of the Foreign Intelligence Surveillance Act, Reuters reported.",
+        "The defense bill is the kind of measure that usually finds its way through Congress one way or another, because it sets policy for the Pentagon across the year ahead and touches everything from weapons programs to the pay and conditions of service members. That is what makes Sunday's vote stand out. A 56-42 tally means a clear majority of senators were ready to move the bill forward, yet under the Senate's rules a majority is not always enough, and the four missing votes were enough to keep the whole package stalled where it sits.",
+        "The FISA renewal, by contrast, got through. The law underpins much of the intelligence community's authority to conduct foreign surveillance, and its periodic renewals tend to draw a familiar argument between those who call the powers essential and those who worry about how they reach Americans' own communications. On Sunday, at least, the argument ended with the authority renewed rather than allowed to lapse, which spares the intelligence agencies the uncertainty an expiry would have brought.",
+        "What happens to the defense bill now is a question of negotiation rather than arithmetic. Four votes is a narrow gap, and narrow gaps in the Senate are usually closed by changing what is in a bill, by trading commitments on amendments, or simply by waiting until the cost of delay persuades a few holdouts. The desk will update this report when leaders say whether they intend to revise the bill, bring it back for another vote, or let it wait.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-senate-blocks-defense-bill.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Middle East",
+      "time": "14:10 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+      "place": "Tehran, Iran",
+      "en": "Iran's parliament approves Hamid Bovard as oil minister as he pledges over 80% of lost production capacity will be restored within 48 hours, state media reports",
+      "ar": "البرلمان الإيراني يقر تعيين حميد بوفارد وزيرا للنفط فيما يتعهد باستعادة أكثر من 80 بالمئة من الطاقة الإنتاجية المفقودة خلال 48 ساعة، بحسب وسائل إعلام رسمية",
+      "ur": "ایرانی پارلیمنٹ نے حمید بوورد کو وزیر تیل مقرر کرنے کی منظوری دے دی، انہوں نے 48 گھنٹوں میں ضائع شدہ پیداواری صلاحیت کا 80 فیصد سے زائد بحال کرنے کا وعدہ کیا، سرکاری میڈیا کی خبر",
+      "sum": "Iran's parliament approved Hamid Bovard as oil minister on Sunday, state media reported, as he pledged that over 80% of lost production capacity will be restored within 48 hours, Reuters reported. The promise sets a demanding first test for the new minister, and energy markets will be measuring his ministry against it within days.",
+      "sumAr": "أقر البرلمان الإيراني يوم الأحد تعيين حميد بوفارد وزيرا للنفط، بحسب وسائل إعلام رسمية، فيما تعهد باستعادة أكثر من 80 بالمئة من الطاقة الإنتاجية المفقودة خلال 48 ساعة، كما أفادت رويترز. ويضع الوعد اختبارا صعبا أول للوزير الجديد، وستقيس أسواق الطاقة وزارته على أساسه خلال أيام.",
+      "sumUr": "ایرانی پارلیمنٹ نے اتوار کو حمید بوورد کو وزیر تیل مقرر کرنے کی منظوری دے دی، سرکاری میڈیا نے خبر دی، جبکہ انہوں نے وعدہ کیا کہ ضائع شدہ پیداواری صلاحیت کا 80 فیصد سے زائد 48 گھنٹوں میں بحال کر دیا جائے گا، رائٹرز نے خبر دی۔ یہ وعدہ نئے وزیر کے لیے پہلا کڑا امتحان ہے، اور توانائی کی منڈیاں چند دنوں میں ان کی وزارت کو اسی پیمانے پر پرکھیں گی۔",
+      "slug": "iran-approves-hamid-bovard-oil-minister",
+      "body": [
+        "Iran has a new oil minister, and he has given himself almost no time to settle in. Parliament approved Hamid Bovard for the post on Sunday, state media reported, and Bovard marked the moment with a pledge that over 80% of the country's lost production capacity will be restored within 48 hours, Reuters reported.",
+        "It is a strikingly specific promise, and specific promises are risky ones in the oil business, where bringing capacity back depends on the state of wells, pipelines, power supplies and export terminals all at once. By naming both a figure and a deadline, Bovard has handed parliament, the markets and his own ministry a yardstick they can all use by Tuesday. Meeting it would give the new minister immediate authority. Missing it would invite the obvious question of whether the damage to production runs deeper than officials have said.",
+        "The oil portfolio carries weight in Tehran that few other ministries can match, because crude exports remain central to the state's revenues and to its room for manoeuvre abroad. A minister who takes over with production capacity lost is therefore not simply running an industry. He is being asked to repair a revenue stream, reassure buyers that cargoes will move, and show at home that the disruption is temporary rather than structural. Sunday's pledge speaks to all three audiences at once, which is probably why it was made so publicly and so early.",
+        "What the reporting does not yet set out is how much capacity was lost in the first place, or which facilities account for most of it, and those numbers matter for judging what an 80% restoration would actually mean in barrels. The desk will update this report as the 48 hours run down, and when the ministry or state media give figures that can be set against the minister's own deadline.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-approves-hamid-bovard-oil-minister.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
