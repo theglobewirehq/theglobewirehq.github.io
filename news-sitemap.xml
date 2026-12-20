@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-ukraine-ceasefires.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T17:20:00+05:00</news:publication_date>
+      <news:title>Pope Leo hopes Russia and Ukraine Christmas and New Year ceasefires lead to a permanent ceasefire and a just and lasting peace, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-defeats-ftc-nominee.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T17:18:00+05:00</news:publication_date>
+      <news:title>US Senate votes 51-47 to defeat President Trump&#x27;s nomination of Christopher Mufarrige as a Federal Trade Commission commissioner, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/france-credit-mutuel-cyber-heist.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
