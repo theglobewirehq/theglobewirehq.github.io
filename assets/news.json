@@ -1,8 +1,54 @@
 {
-  "edition": "Sunday 20 December 2026, 17:20 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 17:20 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 17:20 PKT",
+  "edition": "Sunday 20 December 2026, 18:22 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 18:22 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 18:22 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "18:22 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/two-killed-vehicle-explosion-near-irans-capital-2026-12-20/",
+      "place": "Safadasht, Iran",
+      "en": "Two killed in vehicle explosion west of Tehran, with Iranian agency describing the deaths as an assassination, Reuters reports",
+      "ar": "مقتل شخصين في انفجار مركبة غرب طهران، ووكالة إيرانية تصف الوفيات بأنها اغتيال، بحسب رويترز",
+      "ur": "تہران کے مغرب میں گاڑی کے دھماکے میں دو افراد جاں بحق، ایرانی ایجنسی نے ہلاکتوں کو منصوبہ بند قتل قرار دیا، رائٹرز کی خبر",
+      "sum": "Two people were killed when a pickup truck exploded and caught fire in Safadasht, west of Tehran, the semi-official Fars news agency reported on Sunday, according to Reuters. The victims were the manager of a private knowledge-based company and his driver, and the Tasnim agency, citing informed sources, described the deaths as an assassination, though there was no official confirmation of that account.",
+      "sumAr": "قتل شخصان عندما انفجرت شاحنة صغيرة واشتعلت فيها النيران في صفادشت غرب طهران، بحسب ما ذكرته وكالة فارس شبه الرسمية يوم الأحد ونقلته رويترز. وكان الضحيتان مدير شركة خاصة قائمة على المعرفة وسائقه، ووصفت وكالة تسنيم، نقلا عن مصادر مطلعة، الوفيات بأنها اغتيال، رغم أنه لم يصدر أي تأكيد رسمي لهذه الرواية.",
+      "sumUr": "تہران کے مغرب میں واقع صفادشت میں ایک پک اپ ٹرک میں دھماکا ہونے اور آگ لگنے سے دو افراد جاں بحق ہو گئے، نیم سرکاری فارس نیوز ایجنسی نے اتوار کو خبر دی جسے رائٹرز نے نقل کیا۔ جاں بحق ہونے والے ایک نجی علمی بنیاد پر قائم کمپنی کے منیجر اور ان کے ڈرائیور تھے، اور تسنیم ایجنسی نے باخبر ذرائع کے حوالے سے ان ہلاکتوں کو منصوبہ بند قتل قرار دیا، اگرچہ اس روایت کی کوئی سرکاری تصدیق نہیں ہوئی۔",
+      "slug": "iran-vehicle-explosion-tehran-two-killed",
+      "body": [
+        "A pickup truck exploded and caught fire in Safadasht, west of Tehran, on Sunday, killing the two men inside it as the blaze spread to a car parked nearby. The semi-official Fars news agency reported the blast, Reuters said, and identified the victims as the manager of what it described as a private knowledge-based company and his driver. Neither man was named in the reporting, and the company itself was not identified either, which has left the basic facts of the explosion sitting alongside a much larger question about whether it was an accident at all.",
+        "Iranian officials have moved quickly to be seen investigating. Judicial authorities ordered an inquiry into the incident and the cause of the explosion, the judiciary's Mizan news outlet reported, and technical teams were examining the scene in Safadasht. That is the careful, official version of events so far, and it stops well short of saying what set the truck alight. Readers should hold on to that distinction, because everything more dramatic that has been said about Sunday's blast has come from somewhere other than a confirmed official finding.",
+        "The dramatic version arrived through Tasnim, another semi-official news agency, which cited informed sources as saying the incident had a security dimension and described the deaths as an assassination. Tasnim also said the manager was a senior expert at the unnamed company, a detail that, if it holds up, would make him exactly the kind of target Iran has accused its enemies of hunting before. Reuters was plain about the limits of that account, though: there was no official confirmation of Tasnim's report, and no one in authority has publicly named a suspect, a motive or a method.",
+        "The reason the assassination claim travels so fast in Iran is that it has a history to attach itself to. Tehran has previously accused Israel of carrying out a series of assassinations of scientists and experts on Iranian soil, particularly people linked to its nuclear programme, including several killed in attacks between 2010 and 2020, Reuters noted. A senior expert at a knowledge-based company dying in a vehicle explosion near the capital fits that older pattern closely enough for Tasnim's sources to reach for it, but fitting a pattern is not the same as proving one, and the technical teams at the scene are the people who can say whether there was a device, a fuel fire or something else entirely. The desk will update this report when the judicial investigation names the victims, identifies the company or says anything firm about the cause, because those are the facts that will decide whether Sunday was a fatal accident or the return of a campaign Iran knows well.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-vehicle-explosion-tehran-two-killed.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "18:20 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
+      "place": "Libya",
+      "en": "Cyberattack on Libya's state telecom company disrupts access to several government websites, Reuters reports",
+      "ar": "هجوم إلكتروني على شركة الاتصالات الحكومية في ليبيا يعطل الوصول إلى عدة مواقع حكومية، بحسب رويترز",
+      "ur": "لیبیا کی سرکاری ٹیلی کام کمپنی پر سائبر حملے سے کئی سرکاری ویب سائٹس تک رسائی متاثر، رائٹرز کی خبر",
+      "sum": "A cyberattack on servers run by Libya's state-owned telecommunications company partially disrupted access to several government websites, authorities said on Sunday, Reuters reported. Saturday's attack on the Libya Telecommunications and Technology Company triggered an emergency response plan, and officials said work was underway to restore all services, though it was not known who carried out the attack or how extensive the disruption was.",
+      "sumAr": "عطل هجوم إلكتروني استهدف خوادم تديرها شركة الاتصالات المملوكة للدولة في ليبيا جزئيا الوصول إلى عدة مواقع حكومية، بحسب ما قالته السلطات يوم الأحد ونقلته رويترز. وأدى هجوم السبت على شركة ليبيا للاتصالات والتقنية إلى تفعيل خطة استجابة للطوارئ، وقال مسؤولون إن العمل جار لاستعادة جميع الخدمات، رغم أنه لم يعرف من نفذ الهجوم أو مدى اتساع التعطيل.",
+      "sumUr": "لیبیا کی سرکاری ٹیلی کمیونیکیشنز کمپنی کے سرورز پر سائبر حملے سے کئی سرکاری ویب سائٹس تک رسائی جزوی طور پر متاثر ہوئی، حکام نے اتوار کو بتایا جسے رائٹرز نے نقل کیا۔ ہفتے کو لیبیا ٹیلی کمیونیکیشنز اینڈ ٹیکنالوجی کمپنی پر ہونے والے حملے کے بعد ہنگامی ردعمل کا منصوبہ فعال کیا گیا، اور حکام نے کہا کہ تمام خدمات بحال کرنے کا کام جاری ہے، اگرچہ یہ معلوم نہیں ہو سکا کہ حملہ کس نے کیا یا خلل کتنا وسیع تھا۔",
+      "slug": "libya-state-telecom-cyberattack",
+      "body": [
+        "Several Libyan government websites became hard or impossible to reach over the weekend after attackers hit the servers of the country's state-owned telecommunications company. Authorities said on Sunday that the cyberattack had partially disrupted access to the sites, Reuters reported, in a short official account that confirmed the damage to public-facing services without putting a name, a motive or even a full measure of the outage to it.",
+        "The attack itself happened on Saturday, and it was aimed at the Libya Telecommunications and Technology Company, known as LTT, rather than at any single ministry. That choice of target is what turned one intrusion into a problem for several government websites at once, because when the company that runs the servers is hit, everything hosted on those servers feels it together. Libya's National Information Security and Safety Authority, NISSA, said the attack triggered an emergency response plan to contain the impact and protect the affected systems, and that efforts were underway to restore all services.",
+        "What officials have not said is, for now, the larger half of the story. It was not known who perpetrated the cyberattack or how extensive the disruption was, the NISSA statement said, and the reporting does not say whether any data was taken, whether the attackers are still inside the network, or how long full restoration is expected to take. Those are not small gaps. A defaced or unreachable website is an embarrassment that ends when the site comes back, while a quiet presence inside a state telecom's servers is a different kind of problem, and Sunday's statement does not yet let anyone tell which of the two Libya is dealing with.",
+        "The coming days should narrow that down, starting with the simplest test of all: whether the government sites come back and stay back. If NISSA follows its first statement with an attribution, a timeline or any word about data, that will say a great deal about how serious Saturday's attack really was, and silence on those points would say something too. The desk will update this report as Libyan officials restore services and explain what the attackers reached.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/libya-state-telecom-cyberattack.html"
+    },
     {
       "sec": "World",
       "reg": "Europe",
