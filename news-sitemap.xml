@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/turkiye-van-earthquake-5-7.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T11:06:00+05:00</news:publication_date>
+      <news:title>Magnitude 5.7 earthquake hits Van province in eastern Turkiye, injuring five people as 74 aftershocks follow and no deaths are reported, officials say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-ukraine-3-5-billion-aid.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T11:04:00+05:00</news:publication_date>
+      <news:title>Japan will give Ukraine an additional $3.5 billion for state budget programs through World Bank mechanisms, President Zelenskyy says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-caribbean-drug-boat-strike-kills-four.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
