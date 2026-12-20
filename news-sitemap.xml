@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-college-sports-bill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T12:10:00+05:00</news:publication_date>
+      <news:title>US Senate passes sweeping college sports overhaul 71-27 and sends it to President Trump to sign into law, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-beirut-rally-qassem.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T12:08:00+05:00</news:publication_date>
+      <news:title>Hezbollah supporters set for major show of force in central Beirut as chief Naim Qassem prepares televised address near prime minister&#x27;s headquarters, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T12:06:00+05:00</news:publication_date>
+      <news:title>Jordan hangs nine people convicted of terrorism offences at dawn in its biggest single execution since 2017, government says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/turkiye-van-earthquake-5-7.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +46,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T10:04:00+05:00</news:publication_date>
       <news:title>US Southern Command says it killed four people in a strike on a boat in the Caribbean that it accused of trafficking drugs, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/jordan-execute-three-church-attack.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T08:06:00+05:00</news:publication_date>
-      <news:title>Jordan executes the perpetrators of an October church attack that killed nine people in a rare assault on the country&#x27;s Christian minority, state TV says</news:title>
     </news:news>
   </url>
   <url>
