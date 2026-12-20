@@ -1,8 +1,32 @@
 {
-  "edition": "Sunday 20 December 2026, 12:10 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 12:10 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 12:10 PKT",
+  "edition": "Sunday 20 December 2026, 13:13 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 13:13 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 13:13 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "13:13 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+      "place": "Jeddah, Saudi Arabia",
+      "en": "Houthi drone strikes Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah as coalition vows firm response, Reuters reports",
+      "ar": "طائرة حوثية مسيرة تضرب شركة خزين للغاز في مدينة جدة السعودية على البحر الأحمر والتحالف يتوعد برد حازم، بحسب رويترز",
+      "ur": "یمن کے حوثیوں کے ڈرون نے سعودی عرب کے بحیرہ احمر کے شہر جدہ میں خزین گیس کمپنی کو نشانہ بنایا، اتحاد نے بھرپور جواب کا عزم ظاہر کیا، رائٹرز کی خبر",
+      "sum": "A drone launched by Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah on Sunday, the Saudi-led coalition said, Reuters reported, as hostilities between the kingdom and the Iran-aligned group escalate. The coalition said authorities were responding at the site and vowed a firm response to what it called systematic Houthi attacks on civilians and civilian sites.",
+      "sumAr": "قال التحالف بقيادة السعودية إن طائرة مسيرة أطلقها الحوثيون في اليمن ضربت يوم الأحد شركة خزين للغاز في مدينة جدة السعودية على البحر الأحمر، بحسب رويترز، مع تصاعد الأعمال العدائية بين المملكة والجماعة المتحالفة مع إيران. وأضاف التحالف أن السلطات تتعامل مع الموقع، وتوعد برد حازم على ما وصفه بهجمات حوثية منهجية على المدنيين والمواقع المدنية.",
+      "sumUr": "سعودی قیادت والے اتحاد نے کہا کہ یمن کے حوثیوں کے چھوڑے گئے ڈرون نے اتوار کو سعودی عرب کے بحیرہ احمر کے شہر جدہ میں خزین گیس کمپنی کو نشانہ بنایا، رائٹرز نے خبر دی، جبکہ مملکت اور ایران کے حلیف گروہ کے درمیان دشمنی بڑھتی جا رہی ہے۔ اتحاد نے کہا کہ حکام موقع پر کارروائی کر رہے ہیں اور شہریوں اور شہری مقامات پر حوثیوں کے منظم حملوں کا بھرپور جواب دیا جائے گا۔",
+      "slug": "houthi-drone-jeddah-gas-company",
+      "body": [
+        "The threat Yemen's Houthis made against Saudi Arabia's Red Sea coast in the early hours of Sunday has been followed, within the same day, by a strike on the kingdom's biggest port city. A drone launched by the Houthis struck Khazeen Gas Co in Jeddah on Sunday, the Saudi-led coalition said, Reuters reported, in the latest exchange of an escalation that has been building between the kingdom and the Iran-aligned group all weekend.",
+        "The coalition said authorities were responding at the site, and it left little doubt about what it intends to do next, vowing to respond firmly to what it described as systematic Houthi attacks on civilians and civilian sites. That choice of words matters, because it frames the Jeddah strike not as a single drone that got through but as part of a pattern, and patterns are what coalitions usually answer with something larger than a statement. The Reuters report carried no word on casualties or on how much damage the gas company took, and the desk will add those details as soon as officials confirm them.",
+        "None of this arrived without warning. The Houthis had threatened earlier on Sunday to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted three vessels accused of smuggling vital resources to the Houthi-controlled port of Ras Isa, Reuters reported, with the group's military spokesman telling port workers and shipping companies to evacuate immediately. Jeddah sits on that same Red Sea coast, and a gas company inside the city is exactly the kind of civilian energy site the warning pointed at, which is why the coalition's promise of a firm response will be read in Sanaa as a commitment rather than a protest.",
+        "The weekend had already shown how quickly the front is widening. On Saturday, explosions were heard in Sanaa as Houthi-affiliated media said coalition strikes on the Jadar neighbourhood had wounded a child and two women, Al Jazeera reported, while Saudi Arabia's Civil Defence briefly issued and then lifted a danger alert for the southern Najran province near Yemen, the second such warning of the day after an earlier one covering Jazan province. Border provinces under alert, vessels hit at Ras Isa, strikes on the Yemeni capital and now a drone on a gas company in Jeddah: each step has answered the one before it, and none of them has slowed the cycle down.",
+        "What happens next depends on the size of the response the coalition has promised and on whether the Houthis treat Jeddah as the message or as the opening move. Energy sites and ports on the Red Sea carry trade well beyond Saudi Arabia, so shipping companies that were told to evacuate on Sunday morning will be watching the coalition's answer as closely as anyone in Jeddah. The desk will update this report when the coalition says what its response was, and when officials confirm what the drone did at Khazeen Gas Co.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/houthi-drone-jeddah-gas-company.html"
+    },
     {
       "sec": "Sport",
       "reg": "Americas",
