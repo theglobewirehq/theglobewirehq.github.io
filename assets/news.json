@@ -1,8 +1,32 @@
 {
- "edition": "Monday 21 December 2026, 02:07 PKT",
- "editionAr": "الاثنين 21 ديسمبر 2026، 02:07 بتوقيت باكستان",
- "editionUr": "پیر 21 دسمبر 2026، 02:07 PKT",
+ "edition": "Monday 21 December 2026, 04:31 PKT",
+ "editionAr": "الاثنين 21 ديسمبر 2026، 04:31 بتوقيت باكستان",
+ "editionUr": "پیر 21 دسمبر 2026، 04:31 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "04:31 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/media-telecom/french-police-detain-teens-over-plot-against-melenchons-far-left-party-le-monde-2026-12-20/",
+   "place": "Paris, France",
+   "en": "Two teenagers in France are under formal investigation over an alleged terror plot that included sending ricin letters to the France Unbowed party headquarters, Le Monde reported, according to Reuters",
+   "ar": "مراهقان في فرنسا قيد التحقيق الرسمي بشأن مؤامرة إرهابية مزعومة تضمنت إرسال رسائل تحتوي على سم الريسين إلى مقر حزب فرنسا الأبية، بحسب ما ذكرته صحيفة لوموند ونقلته رويترز",
+   "ur": "فرانس میں دو نوجوان مبینہ دہشت گرد سازش پر باقاعدہ تحقیقات کی زد میں ہیں، جس میں فرانس ان باؤڈ پارٹی کے صدر دفتر کو رائسن والے خطوط بھیجنا بھی شامل تھا، لی موند نے خبر دی اور رائٹرز نے رپورٹ کیا",
+   "sum": "Two teenagers have been detained in France over an alleged plot that included plans to send letters containing ricin, a deadly poison, to the Paris headquarters of Jean-Luc Melenchon's far-left France Unbowed party, Le Monde reported on Sunday, according to Reuters. Anti-terrorism prosecutors confirmed the case but did not specify the intended targets, and both teenagers deny the allegations.",
+   "sumAr": "اعتُقل مراهقان في فرنسا بشأن مؤامرة مزعومة تضمنت خططا لإرسال رسائل تحتوي على سم الريسين القاتل إلى مقر حزب فرنسا الأبية اليساري المتطرف بزعامة جان لوك ميلانشون في باريس، بحسب ما ذكرته صحيفة لوموند يوم الأحد ونقلته رويترز. وأكدت نيابة مكافحة الإرهاب القضية لكنها لم تحدد الأهداف المقصودة، وينفي المراهقان الاتهامات.",
+   "sumUr": "فرانس میں دو نوجوانوں کو ایک مبینہ سازش پر حراست میں لیا گیا ہے جس میں ژاں لوک میلانشوں کی بائیں بازو کی فرانس ان باؤڈ پارٹی کے پیرس صدر دفتر کو مہلک زہر رائسن والے خطوط بھیجنے کا منصوبہ بھی شامل تھا، لی موند نے اتوار کو خبر دی اور رائٹرز نے رپورٹ کیا۔ انسداد دہشت گردی کے پراسیکیوٹرز نے کیس کی تصدیق کر دی ہے مگر مطلوبہ اہداف کی وضاحت نہیں کی، اور دونوں نوجوان الزامات سے انکار کر رہے ہیں۔",
+   "slug": "france-teens-ricin-letters-plot",
+   "body": [
+    "Two teenagers in France are under formal investigation over an alleged terror plot that, according to Le Monde, included sending letters containing ricin to the Paris headquarters of Jean-Luc Melenchon's far-left France Unbowed party, Reuters reports. The newspaper reported the case on Sunday, and anti-terrorism prosecutors have since confirmed that the investigation exists, although they have not specified who or what the intended targets were.",
+    "A judicial official told Reuters that the two, aged 17 and 18, were detained on November 18 and placed under formal investigation by the national anti-terrorism prosecution office on November 21. The official was careful about how much is actually established at this stage, saying the contours of the alleged plan, notably as to the targets envisaged, still have to be worked out by investigators. Prosecutors said both teenagers deny the allegations, so the ricin letters described by Le Monde remain an alleged plan reported by a newspaper rather than a finding by the courts.",
+    "Ricin is a deadly poison, and the choice of target described in the report gives the case an obvious political charge. France Unbowed is one of the main forces on the French left, and polls currently project that Melenchon could reach a presidential runoff against the far-right frontrunner Marine Le Pen. Melenchon responded on X by calling the alleged plot \"yet another murder attempt against the Unbowed\", a reaction that shows how quickly the case has moved from a judicial file into the campaign itself.",
+    "The report also lands at a moment when tensions in France are already running high ahead of the election. Only on Saturday, an estimated 73,000 people turned out across the country for cost-of-living protests, the latest round of civil unrest in a campaign season that keeps spilling onto the streets. Against that backdrop, an alleged plan to mail poison to a party headquarters is bound to sharpen arguments about security and political violence, whatever investigators eventually establish about the two teenagers.",
+    "What happens next rests with the anti-terrorism investigators, who still have to pin down the shape of the alleged plan and the targets it envisaged. The desk will update this report when prosecutors say more about the evidence or when the investigation reaches a new stage.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/france-teens-ricin-letters-plot.html"
+  },
   {
    "sec": "Technology",
    "reg": "Americas",
