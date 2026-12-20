@@ -1,8 +1,54 @@
 {
-  "edition": "Sunday 20 December 2026, 15:16 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 15:16 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 15:16 PKT",
+  "edition": "Sunday 20 December 2026, 16:17 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 16:17 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 16:17 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Europe",
+      "time": "16:17 PKT",
+      "src": "Les Echos via Reuters",
+      "srcUrl": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+      "place": "Paris, France",
+      "en": "French prosecutors put funds stolen in Credit Mutuel Arkea cyberattack at 220 million euros, about double early estimates, Les Echos reports",
+      "ar": "الادعاء الفرنسي يقدر الأموال المسروقة في هجوم إلكتروني على بنك كريدي موتويل أركيا بنحو 220 مليون يورو، أي نحو ضعف التقديرات الأولية، بحسب صحيفة ليزيكو",
+      "ur": "فرانسیسی استغاثہ نے کریڈی میوچوئل آرکیا بینک پر سائبر حملے میں چوری ہونے والی رقم 220 ملین یورو بتائی ہے، جو ابتدائی اندازوں سے تقریباً دگنی ہے، لے ایکو کی خبر",
+      "sum": "French prosecutors have valued the funds stolen in a cyberattack on Credit Mutuel Arkea bank at 220 million euros, about $235 million and roughly double early estimates, the business daily Les Echos reported at the weekend, citing the Paris prosecutor's office. Nine people were placed under formal investigation in Paris on Friday, and five of them are in pre-trial detention.",
+      "sumAr": "قدر الادعاء الفرنسي الأموال المسروقة في هجوم إلكتروني على بنك كريدي موتويل أركيا بنحو 220 مليون يورو، أي نحو 235 مليون دولار ونحو ضعف التقديرات الأولية، بحسب ما ذكرته صحيفة ليزيكو الاقتصادية في عطلة نهاية الأسبوع نقلا عن مكتب المدعي العام في باريس. ووضع تسعة أشخاص قيد التحقيق الرسمي في باريس يوم الجمعة، خمسة منهم رهن الحبس الاحتياطي.",
+      "sumUr": "فرانسیسی استغاثہ نے کریڈی میوچوئل آرکیا بینک پر سائبر حملے میں چوری ہونے والی رقم 220 ملین یورو، یعنی تقریباً 235 ملین ڈالر، بتائی ہے جو ابتدائی اندازوں سے تقریباً دگنی ہے، کاروباری اخبار لے ایکو نے ہفتے کے آخر میں پیرس کے استغاثہ کے دفتر کے حوالے سے خبر دی۔ جمعے کو پیرس میں نو افراد کو باقاعدہ تحقیقات کے دائرے میں لایا گیا، جن میں سے پانچ مقدمے سے پہلے کی حراست میں ہیں۔",
+      "slug": "france-credit-mutuel-cyber-heist",
+      "body": [
+        "The cyber heist at Credit Mutuel Arkea turns out to have been far bigger than the bank first let on. French prosecutors have valued the funds stolen in the attack at 220 million euros, about $235 million, the business daily Les Echos reported at the weekend, citing the Paris prosecutor's office, in reporting carried by Reuters. That figure is roughly double the early estimates. When Credit Mutuel Arkea acknowledged the theft last month, it put the loss at around 100 million euros, so the prosecutors' number more than doubles what customers and regulators were originally told.",
+        "The way the money left matters as much as the amount. Hackers exploited a flaw at an IT services provider to get into Arkea's systems, Les Echos reported, which means the weakest point was not the bank's own front door but a contractor connected to it. Funds diverted from the bank between November 1 and November 3 then passed through accounts at other European banks before being converted into cryptocurrency, the paper said. A three-day window, several banks in between, and a final step into crypto is the shape of an operation planned well before anyone pressed a key, and it is also what will make recovering the money so hard.",
+        "Investigators, for their part, have begun to put names to the scheme. Nine people were placed under formal investigation in Paris on Friday for criminal conspiracy and money laundering, Les Echos said, and five of them were put in pre-trial detention. Under French procedure that step means a judge sees serious and consistent evidence against them, though it is not a finding of guilt. The charges described so far point at the network that moved and washed the money at least as much as at whoever broke in, which fits a theft that needed accounts across Europe ready and waiting.",
+        "Some caution belongs with the headline number all the same. Reuters said it could not immediately verify the new figure, and spokespeople for the bank and for the Paris public prosecutor's office did not immediately reply to requests for comment, while the bank declined to comment on the Les Echos report itself. What happens next will turn on whether prosecutors confirm the 220 million euros on the record, how much of it Arkea expects to recover, and whether the flaw at its IT provider touched any other banks. The desk will update this report as those answers come in.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/france-credit-mutuel-cyber-heist.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Asia",
+      "time": "16:15 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/",
+      "place": "Beijing, China",
+      "en": "China sends first gallium shipment to the United States since 2023, exporting 505 kg of the strategic metal in November, customs data shows",
+      "ar": "الصين ترسل أول شحنة غاليوم إلى الولايات المتحدة منذ عام 2023، إذ صدرت 505 كيلوغرامات من المعدن الاستراتيجي في نوفمبر، بحسب بيانات الجمارك",
+      "ur": "چین نے 2023 کے بعد امریکا کو گیلیم کی پہلی کھیپ بھیج دی، نومبر میں اس تزویراتی دھات کے 505 کلوگرام برآمد کیے گئے، کسٹمز کے اعداد و شمار",
+      "sum": "China sent its first shipment of gallium to the United States since 2023 in November, exporting 505 kilograms of the strategic metal, customs data showed on Sunday, Reuters reported. The shipment is the first since Beijing introduced export controls on gallium that year and later moved to an effective ban on sales to the US.",
+      "sumAr": "أرسلت الصين في نوفمبر أول شحنة غاليوم إلى الولايات المتحدة منذ عام 2023، إذ صدرت 505 كيلوغرامات من المعدن الاستراتيجي، بحسب بيانات الجمارك التي صدرت يوم الأحد ونقلتها رويترز. وهذه أول شحنة منذ أن فرضت بكين قيودا على صادرات الغاليوم في ذلك العام ثم انتقلت لاحقا إلى حظر فعلي على المبيعات إلى الولايات المتحدة.",
+      "sumUr": "چین نے نومبر میں 2023 کے بعد امریکا کو گیلیم کی پہلی کھیپ بھیجی اور اس تزویراتی دھات کے 505 کلوگرام برآمد کیے، اتوار کو جاری ہونے والے کسٹمز کے اعداد و شمار کے حوالے سے رائٹرز نے خبر دی۔ یہ اس سال بیجنگ کی طرف سے گیلیم کی برآمد پر پابندیاں لگانے اور بعد میں امریکا کو فروخت پر عملی پابندی کے بعد پہلی کھیپ ہے۔",
+      "slug": "china-gallium-shipment-us",
+      "body": [
+        "A door that had been shut for more than two years has opened a crack. China exported 505 kilograms of unwrought and wrought gallium to the United States in November, its first shipment of the strategic metal to the US since June 2023, according to data from the General Administration of Customs released on Sunday, Reuters reported. Half a ton is not much metal, but the fact that any of it moved at all is the story here, because gallium sits near the centre of the technology fight between the world's two largest economies.",
+        "Beijing introduced export controls on some types of gallium in August 2023, and in December 2024 it announced an effective ban on shipments of the metal to the United States, a response to Washington's own export controls on advanced chips bound for China. Each side, in other words, reached for what the other needed most. The November shipment does not undo that standoff, though it does show the controls being used the way such tools usually are, tightened to make a point and loosened, carefully, when the politics allow.",
+        "The timing fits that reading. Reuters was the first to report this month that Chinese authorities had approved the first gallium shipment to the US around the time President Donald Trump met Chinese leader Xi Jinping last month in the Chinese city of Shenzhen. Approvals that land alongside a leaders' meeting rarely do so by accident, and buyers in the United States will be reading the customs data less for the 505 kilograms themselves than for what the gesture says about the state of the wider trade truce.",
+        "China is the world's dominant supplier of gallium, which goes into semiconductors, telecommunications equipment and defence systems, so even small changes in its export policy travel quickly through supply chains. November was a big month overall as well. Total Chinese gallium exports surged 783 percent from the month before to 7.509 metric tons, the highest amount for a single month since December 2025, the customs data showed. Whether December brings a second American shipment, and a larger one, will tell us if November was a signal or the start of something steadier, and the desk will update this report when those numbers land.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-gallium-shipment-us.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
