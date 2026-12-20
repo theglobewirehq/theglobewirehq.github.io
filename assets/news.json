@@ -1,8 +1,54 @@
 {
-  "edition": "Sunday 20 December 2026, 16:17 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 16:17 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 16:17 PKT",
+  "edition": "Sunday 20 December 2026, 17:20 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 17:20 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 17:20 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "17:20 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
+      "place": "Vatican City",
+      "en": "Pope Leo hopes Russia and Ukraine Christmas and New Year ceasefires lead to a permanent ceasefire and a just and lasting peace, Reuters reports",
+      "ar": "البابا ليو يأمل أن يؤدي وقف إطلاق النار بين روسيا وأوكرانيا في عيد الميلاد ورأس السنة إلى وقف دائم وإلى سلام عادل ودائم، بحسب رويترز",
+      "ur": "پوپ لیو کو امید ہے کہ روس اور یوکرین کے کرسمس اور نئے سال کے جنگ بندی معاہدے مستقل جنگ بندی اور منصفانہ اور پائیدار امن کی راہ ہموار کریں گے، رائٹرز کی خبر",
+      "sum": "Pope Leo said on Sunday he hopes the ceasefires agreed by Russia and Ukraine for the Christmas and New Year holidays will lead to a permanent end to the nearly five-year war, Reuters reported. Speaking to pilgrims in St Peter's Square, he prayed that the truce would pave the way for a permanent ceasefire and dialogue leading to a just and lasting peace.",
+      "sumAr": "قال البابا ليو يوم الأحد إنه يأمل أن يؤدي وقف إطلاق النار الذي اتفقت عليه روسيا وأوكرانيا خلال عطلتي عيد الميلاد ورأس السنة إلى إنهاء دائم للحرب المستمرة منذ نحو خمس سنوات، بحسب رويترز. وفي كلمته إلى الحجاج في ساحة القديس بطرس، صلى أن تمهد الهدنة الطريق لوقف دائم لإطلاق النار ولحوار يقود إلى سلام عادل ودائم.",
+      "sumUr": "پوپ لیو نے اتوار کو کہا کہ انہیں امید ہے کہ کرسمس اور نئے سال کی تعطیلات کے لیے روس اور یوکرین کے درمیان طے پانے والی جنگ بندیاں تقریباً پانچ سال سے جاری جنگ کے مستقل خاتمے کی راہ ہموار کریں گی، رائٹرز نے خبر دی۔ سینٹ پیٹرز اسکوائر میں زائرین سے خطاب کرتے ہوئے انہوں نے دعا کی کہ یہ جنگ بندی مستقل جنگ بندی اور اس مکالمے کی راہ ہموار کرے جو منصفانہ اور پائیدار امن تک لے جائے۔",
+      "slug": "pope-leo-ukraine-ceasefires",
+      "body": [
+        "Pope Leo used his Sunday Angelus message to put the weight of the Vatican behind a fragile hope. He said he hopes the ceasefires agreed by Russia and Ukraine for the Christmas and New Year holidays may lead to a permanent end to the nearly five-year war between the two countries, Reuters reported, telling pilgrims gathered in St Peter's Square that he prays the truce will pave the way for a permanent ceasefire and dialogue leading to a just and lasting peace.",
+        "The US-born pope did not treat the agreement as a done deal, and the caution in his words matters as much as the hope. He said he hopes the commitments made will be honoured and that the guns will truly fall silent, so that people exhausted by the war can regain some peace of mind and the faithful can take part in liturgical celebrations without fear. That framing speaks to what a short truce can actually give civilians even before any politics move: a few days in which a church service, a family gathering or a night of sleep does not carry the usual risk.",
+        "What Moscow and Kyiv have agreed is, on paper, three separate 48-hour ceasefires, brokered by US President Donald Trump and set to be observed between December 24 and January 8, marking Western Christmas, New Year and Orthodox Christmas, Reuters reported. Ukrainian President Volodymyr Zelenskiy has already described the holiday ceasefires as a possible stepping stone to lasting peace, while Russia has said they will extend to the Black Sea if Kyiv does not strike, so the pope is adding his voice to a conversation both sides are shaping in public even as the guns have yet to fall silent. Short holiday truces have a mixed record in this war, which is why the test will be simple and visible: whether the firing actually stops, and whether it stays stopped past the agreed hours.",
+        "Leo widened the address beyond Ukraine, welcoming the pre-Christmas release of more than 700 prisoners in Cuba and expressing sorrow for the deaths at sea of at least 19 migrants, including several children, off the Italian island of Lampedusa. The desk will follow the first ceasefire window from December 24 closely, because how those 48 hours go will say more about the chances of the permanent ceasefire the pope prayed for than any statement made before them.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/pope-leo-ukraine-ceasefires.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "17:18 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/government/us-senate-defeats-mufarrige-serve-federal-trade-commission-2026-12-20/",
+      "place": "Washington, United States",
+      "en": "US Senate votes 51-47 to defeat President Trump's nomination of Christopher Mufarrige as a Federal Trade Commission commissioner, Reuters reports",
+      "ar": "مجلس الشيوخ الأمريكي يرفض بأغلبية 51 صوتا مقابل 47 ترشيح الرئيس ترامب لكريستوفر موفاريج مفوضا في لجنة التجارة الفيدرالية، بحسب رويترز",
+      "ur": "امریکی سینیٹ نے 51 کے مقابلے میں 47 ووٹوں سے صدر ٹرمپ کے کرسٹوفر موفاریج کو فیڈرل ٹریڈ کمیشن کا کمشنر نامزد کرنے کی تجویز مسترد کر دی، رائٹرز کی خبر",
+      "sum": "The US Senate voted 51-47 on Sunday to defeat President Donald Trump's nomination of Christopher Mufarrige as a commissioner at the Federal Trade Commission, Reuters reported. Mufarrige previously served as an adviser at the Consumer Financial Protection Bureau, whose new leader the Senate confirmed in a separate close vote the same day.",
+      "sumAr": "صوت مجلس الشيوخ الأمريكي يوم الأحد بأغلبية 51 صوتا مقابل 47 لرفض ترشيح الرئيس دونالد ترامب لكريستوفر موفاريج مفوضا في لجنة التجارة الفيدرالية، بحسب رويترز. وكان موفاريج قد عمل سابقا مستشارا في مكتب الحماية المالية للمستهلك، الذي ثبت مجلس الشيوخ رئيسه الجديد في تصويت متقارب منفصل في اليوم نفسه.",
+      "sumUr": "امریکی سینیٹ نے اتوار کو 51 کے مقابلے میں 47 ووٹوں سے صدر ڈونلڈ ٹرمپ کے کرسٹوفر موفاریج کو فیڈرل ٹریڈ کمیشن کا کمشنر نامزد کرنے کی تجویز مسترد کر دی، رائٹرز نے خبر دی۔ موفاریج اس سے پہلے کنزیومر فنانشل پروٹیکشن بیورو میں مشیر رہ چکے ہیں، جس کے نئے سربراہ کی توثیق سینیٹ نے اسی دن ایک الگ قریبی ووٹ میں کی۔",
+      "slug": "us-senate-defeats-ftc-nominee",
+      "body": [
+        "The Senate has handed President Donald Trump a rare outright defeat on a nomination. Senators voted 51-47 on Sunday to defeat Trump's nomination of Christopher Mufarrige to be a commissioner at the Federal Trade Commission, Reuters reported, a four-vote margin that closes the door on this pick rather than merely delaying it.",
+        "Outright rejections like this one stand out because presidents usually get their regulators, even when the votes run close. Sunday made the contrast plain within a few hours: the same chamber confirmed Brian Johnson to lead the Consumer Financial Protection Bureau by 50 votes to 47, giving Trump his choice at the agency that polices mortgages and credit cards, and then refused him Mufarrige for the commission that guards competition and consumer protection more broadly. Mufarrige previously served as an adviser at the Consumer Financial Protection Bureau, Reuters noted, so his record was not an unknown quantity to the senators weighing it.",
+        "The seat matters because of what the Federal Trade Commission does with it. The commission polices unfair and deceptive business practices and reviews mergers, and its commissioners vote on the enforcement cases and rules that shape how far the government pushes back against large companies, from technology platforms to advertisers. A vacancy, or a commissioner the Senate would not accept, changes that arithmetic on close calls, which is why a failed nomination is more than a personnel embarrassment for the White House.",
+        "The reporting so far does not say how the vote broke down by party, why enough senators turned against Mufarrige, or whom Trump intends to nominate instead. Those answers will decide whether Sunday was a verdict on one man or a signal about how much room the president has left on regulatory picks. The desk will update this report as the White House and senators explain the vote and as a new name emerges.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-senate-defeats-ftc-nominee.html"
+    },
     {
       "sec": "Business",
       "reg": "Europe",
