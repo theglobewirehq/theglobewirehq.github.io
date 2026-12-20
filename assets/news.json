@@ -1,8 +1,32 @@
 {
-  "edition": "Sunday 20 December 2026, 06:40 PKT",
-  "editionAr": "الأحد 20 ديسمبر 2026، 06:40 بتوقيت باكستان",
-  "editionUr": "اتوار 20 دسمبر 2026، 06:40 PKT",
+  "edition": "Sunday 20 December 2026, 07:59 PKT",
+  "editionAr": "الأحد 20 ديسمبر 2026، 07:59 بتوقيت باكستان",
+  "editionUr": "اتوار 20 دسمبر 2026، 07:59 PKT",
   "stories": [
+    {
+      "sec": "Technology",
+      "reg": "Australia",
+      "time": "07:59 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/",
+      "place": "Australia",
+      "en": "Australia's Department of Home Affairs says a cyberattack hit some non-core online services, taking some forms and portals offline as a precaution, Reuters reports",
+      "ar": "وزارة الشؤون الداخلية الأسترالية تقول إن هجوما إلكترونيا أصاب بعض خدماتها الإلكترونية غير الأساسية، فأوقفت بعض النماذج والبوابات احترازيا، بحسب رويترز",
+      "ur": "آسٹریلیا کے محکمہ داخلہ کا کہنا ہے کہ سائبر حملے نے اس کی کچھ غیر بنیادی آن لائن خدمات کو نشانہ بنایا، احتیاط کے طور پر کچھ فارم اور پورٹل آف لائن کر دیے گئے، رائٹرز کی خبر",
+      "sum": "Australia's Department of Home Affairs said on Sunday that it is responding to a cyberattack on some of its non-core online services, and it has taken some forms and portals offline as a precaution while investigations continue, Reuters reported. The department, which is responsible for national security, is the latest Australian organisation caught up in a wave of cyber incidents that Prime Minister Anthony Albanese said last week is being investigated for links to criminal groups.",
+      "sumAr": "قالت وزارة الشؤون الداخلية الأسترالية يوم الأحد إنها تتعامل مع هجوم إلكتروني أصاب بعض خدماتها الإلكترونية غير الأساسية، وإنها أوقفت بعض النماذج والبوابات احترازيا بينما تستمر التحقيقات، بحسب ما أفادت رويترز. والوزارة، المسؤولة عن الأمن القومي، هي أحدث جهة أسترالية تطالها موجة من الحوادث الإلكترونية قال رئيس الوزراء أنتوني ألبانيز الأسبوع الماضي إنه يجري التحقيق في صلاتها بجماعات إجرامية.",
+      "sumUr": "آسٹریلیا کے محکمہ داخلہ نے اتوار کو کہا کہ وہ اپنی کچھ غیر بنیادی آن لائن خدمات پر سائبر حملے سے نمٹ رہا ہے، اور تحقیقات جاری رہنے کے دوران اس نے احتیاط کے طور پر کچھ فارم اور پورٹل آف لائن کر دیے ہیں، رائٹرز نے خبر دی۔ قومی سلامتی کا ذمہ دار یہ محکمہ سائبر واقعات کی اس لہر کا تازہ ترین شکار ہے جس کے بارے میں وزیر اعظم انتھونی البانیز نے گزشتہ ہفتے کہا تھا کہ مجرمانہ گروہوں سے اس کے روابط کی تحقیقات ہو رہی ہیں۔",
+      "slug": "australia-home-affairs-cyberattack",
+      "body": [
+        "Australia's wave of cyber incidents has now reached the government department responsible for national security. The Department of Home Affairs said on Sunday that it is responding to a cyberattack that hit some of its online services, Reuters reported, and it has pulled some of those services offline while it works out how far the intrusion went.",
+        "In an alert on its website, the department said it was 'responding to a cyber incident affecting a limited number of non-core online services'. As a precaution, it said, it had taken 'some online forms and portals offline while investigations continue'. The wording matters here: the department is describing the affected systems as non-core and limited in number, but it has not said who was behind the attack, when it happened, or whether any personal data was taken.",
+        "For people trying to use those services, the department says it has put alternative arrangements in place where it can, so that people can keep accessing what they need while the portals stay down. How long the forms and portals will remain offline is not clear yet, and the department has not given a timeline for bringing them back.",
+        "Sunday's announcement lands in the middle of a run of incidents that has been building for days. On Saturday, the retailers Kmart and Aldi reported separate cybersecurity attacks, and earlier reporting put the number of Australian companies and public institutions hit in this wave at at least 16, with Woolworths still offline and the data of millions of Australians exposed. Prime Minister Anthony Albanese said last week that the string of incidents is being investigated for links to criminal groups, which is why an attack on a national security department, even one the department calls non-core, will draw close attention.",
+        "That investigation now has a more sensitive case to work through. A retailer losing customer emails is a commercial problem; a home affairs department taking its own portals offline as a precaution raises harder questions about how well government systems are defended while this wave runs on. The answers will depend on what the department's investigation finds, and on how much of it the government chooses to share.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/australia-home-affairs-cyberattack.html"
+    },
     {
       "sec": "Politics",
       "reg": "Americas",
