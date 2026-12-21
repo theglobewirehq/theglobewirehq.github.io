@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nscale-anthropic-data-centre-collapse.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:46:00+05:00</news:publication_date>
+      <news:title>A data centre Nscale is building for Anthropic in West Virginia suffered a partial structural collapse in early December, days before work was halted, the Financial Times reports, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:45:00+05:00</news:publication_date>
+      <news:title>Bangladesh expands army officers&#x27; policing powers and tightens border security ahead of Sheikh Hasina&#x27;s possible return, after clashes killed at least nine people, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/thailand-rescues-240-migrants-krabi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:44:00+05:00</news:publication_date>
+      <news:title>Thailand rescues 240 people from island camps in Krabi and probes a human trafficking network after two Bangladeshi men swam ashore saying they were held captive for weeks, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/centcom-iran-blockade-vessels.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -254,14 +278,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T15:16:00+05:00</news:publication_date>
       <news:title>US Senate confirms Brian Johnson to lead the Consumer Financial Protection Bureau in a 50-47 vote, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T15:14:00+05:00</news:publication_date>
-      <news:title>Seven killed and more than 80 injured in Bangladesh as toll from clashes over Sheikh Hasina&#x27;s planned return rises, police say</news:title>
     </news:news>
   </url>
   <url>
