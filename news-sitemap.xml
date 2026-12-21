@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-defence-ministry-reshuffle.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T21:08:00+05:00</news:publication_date>
+      <news:title>Iraq reshuffles senior defence ministry posts, including ground forces commander and military intelligence director, state news agency says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saddam-haftar-eastern-libya-army-chief.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T21:07:00+05:00</news:publication_date>
+      <news:title>Saddam Haftar replaces his father Khalifa Haftar as leader of eastern Libya&#x27;s Libyan National Army, lawmakers and local media say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T21:06:00+05:00</news:publication_date>
+      <news:title>Netanyahu says Eisenkot scrapped a major Iran strike he ordered, but Eisenkot&#x27;s party calls the claim a lie and says no strike was cancelled, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
