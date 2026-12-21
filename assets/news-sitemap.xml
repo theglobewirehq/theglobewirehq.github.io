@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ecuador-floods-11-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:23:00+05:00</news:publication_date>
+      <news:title>Ecuador flood death toll rises to 19 in San Vicente as El Nino rains leave one missing and at least 250 families in shelters, authorities say, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:22:00+05:00</news:publication_date>
+      <news:title>Bangladesh expands army officers&#x27; policing powers and tightens border security ahead of Sheikh Hasina&#x27;s possible return, after clashes killed at least nine people, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/greenland-pm-feared-us-capture.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:21:00+05:00</news:publication_date>
+      <news:title>Greenland PM Jens-Frederik Nielsen says his government prepared for a possible US capture of him after the Maduro raid, fearing Trump could move to take the island, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/delhi-bus-crash-eight-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:20:00+05:00</news:publication_date>
+      <news:title>Eight people killed and 35 injured after a speeding DTC electric bus ploughs into vehicles and pedestrians in south Delhi&#x27;s Sangam Vihar, police say, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-three-mers-cases-urumqi.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -270,14 +302,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T11:46:00+05:00</news:publication_date>
       <news:title>A data centre Nscale is building for Anthropic in West Virginia suffered a partial structural collapse in early December, days before work was halted, the Financial Times reports, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-clashes-five-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:45:00+05:00</news:publication_date>
-      <news:title>Bangladesh expands army officers&#x27; policing powers and tightens border security ahead of Sheikh Hasina&#x27;s possible return, after clashes killed at least nine people, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -606,14 +630,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T06:40:00+05:00</news:publication_date>
       <news:title>Melania Trump accuses Republican Rep. Thomas Massie of &#x27;baseless lies&#x27; after he suggested, without evidence, that the Epstein files hold embarrassing revelations about her, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ecuador-floods-11-dead.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T05:33:00+05:00</news:publication_date>
-      <news:title>At least 11 people dead and 12 missing after intense El Nino flooding hits San Vicente and Manta in western Ecuador, emergency services say</news:title>
     </news:news>
   </url>
   <url>
