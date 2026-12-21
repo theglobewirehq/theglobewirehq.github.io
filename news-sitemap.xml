@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dutch-shinyhunters-murder-order-allegation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T04:34:00+05:00</news:publication_date>
+      <news:title>Dutch prosecutors say ShinyHunters hacking probe suspect allegedly ordered murders of gang member and Google cybersecurity researcher, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-japan-sound-political-foundation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T04:33:00+05:00</news:publication_date>
+      <news:title>China&#x27;s Vice Premier He Lifeng tells Japanese business delegation China-Japan economic ties need a sound political foundation, Xinhua reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/italy-google-microsoft-competition-probes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T04:32:00+05:00</news:publication_date>
+      <news:title>Italy&#x27;s competition authority opens investigations into Google and Microsoft over unilateral changes to subscription digital services, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/citi-sells-frozen-russian-shares.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
