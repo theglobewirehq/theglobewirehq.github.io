@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-three-mers-cases-urumqi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T02:22:00+05:00</news:publication_date>
+      <news:title>China confirms three MERS cases in Urumqi, including one death, its first since 2015, with the source of infection still unknown, the WHO says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/barrick-reko-diq-force-majeure.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T02:21:00+05:00</news:publication_date>
+      <news:title>Pakistan says its probe into the Reko Diq mine attack that killed eight hostages found concrete evidence of direct Indian involvement orchestrated from Afghanistan, officials say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-strikes-power-cuts-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T02:20:00+05:00</news:publication_date>
+      <news:title>Russian strikes on Ukraine&#x27;s energy infrastructure caused widespread power cuts in several regions on Monday, prompting President Zelenskiy to call for more electricity imports, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/eurostar-data-incident-supplier-app.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -38,14 +62,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T00:15:00+05:00</news:publication_date>
       <news:title>EU prosecutors are arriving in Serbia to help investigate a blast at an explosives factory that killed 16 people, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/barrick-reko-diq-force-majeure.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T00:14:00+05:00</news:publication_date>
-      <news:title>Barrick has invoked force majeure at its Reko Diq copper-gold mine in Pakistan after a militant attack, with all operations suspended, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
