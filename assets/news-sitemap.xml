@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:11:00+05:00</news:publication_date>
+      <news:title>Lebanon judge issues arrest warrants for ex-president Michel Aoun, ex-PM Hassan Diab and former senior officials including ex-army chief Jean Kahwaji over the 2020 Beirut blast, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-struck-off-sohar-oman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:10:00+05:00</news:publication_date>
+      <news:title>A tanker was struck by an unknown projectile eight nautical miles north of Sohar, Oman, with all crew reported safe, UKMTO says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/board-of-peace-gaza-demilitarisation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T22:09:00+05:00</news:publication_date>
+      <news:title>Trump&#x27;s Board of Peace says diplomatic efforts to demilitarise Gaza have a genuine chance to succeed after meeting Israeli PM Gadi Eisenkot, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iraq-defence-ministry-reshuffle.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +46,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T21:06:00+05:00</news:publication_date>
       <news:title>Netanyahu says Eisenkot scrapped a major Iran strike he ordered, but Eisenkot&#x27;s party calls the claim a lie and says no strike was cancelled, AFP reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T20:05:00+05:00</news:publication_date>
-      <news:title>Lebanon&#x27;s judge investigating the 2020 Beirut port explosion issues an arrest warrant for ex-PM Hassan Diab, Al Jazeera Arabic reports</news:title>
     </news:news>
   </url>
   <url>
