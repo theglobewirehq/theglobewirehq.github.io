@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-city-pier.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T14:51:00+05:00</news:publication_date>
+      <news:title>One worker killed and two wounded when a hostile projectile struck a pier at Saudi Arabia&#x27;s Jazan port, state media reports, as coalition blames Yemen&#x27;s Houthis, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-regains-100-sq-km-east.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T14:50:00+05:00</news:publication_date>
+      <news:title>Ukraine has regained another 100 sq km in the east in the final stage of its Vivaldi operation, bringing the counteroffensive to about 400 sq km, a senior commander says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/frankie-valli-dies-92.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -102,14 +118,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T07:34:00+05:00</news:publication_date>
       <news:title>Malaysia&#x27;s Barisan Nasional withdraws support for Prime Minister Anwar Ibrahim and says all its ministers and deputy ministers will resign, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-city-pier.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T06:34:00+05:00</news:publication_date>
-      <news:title>Saudi-led coalition says Yemen&#x27;s Houthis attacked a pier at the Jazan City industrial port in southern Saudi Arabia and vows a response, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
