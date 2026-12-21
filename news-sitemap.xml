@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T23:14:00+05:00</news:publication_date>
+      <news:title>Israeli forces have killed 11 people across Gaza today, including two children and a woman, hospital sources tell Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nato-anti-drone-romania-black-sea.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T23:13:00+05:00</news:publication_date>
+      <news:title>NATO allies have deployed anti-drone equipment to Romania after deadly drone strikes on merchant vessels in the Black Sea, a government source says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-charred-bodies-probe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T23:12:00+05:00</news:publication_date>
+      <news:title>Iraq has opened a probe after four charred bodies were found in a burned vehicle travelling from Karbala to Basra, amid reports of a US strike in Iraq, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -118,14 +142,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T16:57:00+05:00</news:publication_date>
       <news:title>Gunmen killed eight people and wounded seven in Quinchia, western Colombia, most victims aged 18 to 23, local authorities say, AFP reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T16:56:00+05:00</news:publication_date>
-      <news:title>Israeli shells hit a UN aid warehouse sheltering displaced people in Gaza, killing three including a child, Gaza civil defence says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
