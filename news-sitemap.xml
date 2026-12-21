@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eurostar-data-incident-supplier-app.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T01:18:00+05:00</news:publication_date>
+      <news:title>Eurostar tells passengers to watch for scam messages after a supplier app incident that may have exposed names, emails and booking details, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-oil-output-23-year-low.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T01:17:00+05:00</news:publication_date>
+      <news:title>Russia&#x27;s crude output fell to 8.48 million barrels a day in November, its lowest since 2003, as Ukrainian refinery attacks left barrels it cannot process or store, Bloomberg reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-munitions-delivery-3700-tonnes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T01:16:00+05:00</news:publication_date>
+      <news:title>Israel has unloaded more than 3,700 tonnes of munitions and military equipment from two cargo ships at Ashdod and Haifa, including a Seahawk helicopter, its defence ministry says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/macron-visit-french-un-troops-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -326,14 +350,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T05:32:00+05:00</news:publication_date>
       <news:title>Avengers: Doomsday and Dune: Part Three drive a record $465 million North American box office weekend, with Doomsday opening at $365 million, Rentrak estimates show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/eurostar-data-incident-supplier-app.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T05:31:00+05:00</news:publication_date>
-      <news:title>Eurostar says a December 17 data incident in a supplier app may have exposed passenger contact and booking details, but no payment, passport or password data, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
