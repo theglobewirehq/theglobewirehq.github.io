@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:41:00+05:00</news:publication_date>
+      <news:title>Flooding hampers the ninth-day search for missing miners after the Chinakuri coal mine blast in India, where 50 bodies have been located and 36 recovered, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/chile-los-bronces-copper-spill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:40:00+05:00</news:publication_date>
+      <news:title>Anglo American&#x27;s Los Bronces copper mine in Chile is still spilling contaminated water into a Mapocho River tributary despite a 10-day suspension, the mining minister says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/openai-halts-ai-experiment-agents.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -446,14 +462,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T19:18:00+05:00</news:publication_date>
       <news:title>Syria and Nepal call for independent UN-led probe into Israeli artillery fire that killed four Nepalese peacekeepers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T19:15:00+05:00</news:publication_date>
-      <news:title>India coal mine death toll rises to 50 as rescuers locate eight more bodies underwater, with eight still missing</news:title>
     </news:news>
   </url>
   <url>
