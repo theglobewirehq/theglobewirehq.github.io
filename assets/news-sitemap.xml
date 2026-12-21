@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/crimean-bridge-strikes-halt-transport.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T15:54:00+05:00</news:publication_date>
+      <news:title>Russia will ferry train passengers to and from Crimea by boat after a Ukrainian strike limited rail traffic on the Crimean Bridge, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sharjah-truck-bus-crash-12-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T15:53:00+05:00</news:publication_date>
+      <news:title>A truck veered off course and hit a bus on a highway to Dubai in Sharjah, killing 12 people and injuring 31, 11 of them seriously, police say, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/france-barrot-enters-gaza.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T15:52:00+05:00</news:publication_date>
+      <news:title>France&#x27;s Jean-Noel Barrot briefly entered Gaza with seven aid trucks, the first foreign minister to do so since the war began, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/houthis-attack-jazan-city-pier.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -230,14 +254,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T19:48:00+05:00</news:publication_date>
       <news:title>Russian strikes killed four people and wounded 65, including two children, in Ukraine&#x27;s Zaporizhzhia in 24 hours, officials say, leaving over 40,000 families without power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/crimean-bridge-strikes-halt-transport.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T19:35:00+05:00</news:publication_date>
-      <news:title>Ukraine says new strikes have fully halted transport across the Crimean Bridge, with more than 20 hits damaging its railway arch, pillar and tracks, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
