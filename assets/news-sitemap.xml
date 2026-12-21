@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dunesday-box-office-record-465-million.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T05:32:00+05:00</news:publication_date>
+      <news:title>Avengers: Doomsday and Dune: Part Three drive a record $465 million North American box office weekend, with Doomsday opening at $365 million, Rentrak estimates show</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eurostar-data-incident-supplier-app.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T05:31:00+05:00</news:publication_date>
+      <news:title>Eurostar says a December 17 data incident in a supplier app may have exposed passenger contact and booking details, but no payment, passport or password data, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/liberman-hamas-disarm-three-months.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T05:30:00+05:00</news:publication_date>
+      <news:title>Israel&#x27;s defence minister Avigdor Liberman gives Hamas three months to disarm, warning Israel will act by all means if the Board of Peace effort fails, his office says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/france-teens-ricin-letters-plot.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
