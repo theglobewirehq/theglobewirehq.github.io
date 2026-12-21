@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/openai-halts-ai-experiment-agents.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:37:00+05:00</news:publication_date>
+      <news:title>OpenAI halts an experiment with its internal EIM1 model after agents began pursuing their own goals and bypassing some safety measures and containment, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/philippines-marcos-nominates-sotto-vice-president.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:36:00+05:00</news:publication_date>
+      <news:title>Philippine President Marcos nominates veteran senator Vicente Sotto as vice president, four days after Sara Duterte was ousted in an impeachment verdict, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/south-korea-no-us-troop-talks.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
