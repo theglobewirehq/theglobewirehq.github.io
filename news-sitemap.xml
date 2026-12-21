@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-winter-storm-power-outages.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:58:00+05:00</news:publication_date>
+      <news:title>Nearly 400,000 customers in Washington, 56,000 in Oregon and 26,000 in California lose power as winter storm threatens Christmas travel across the US, BBC reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T03:57:00+05:00</news:publication_date>
+      <news:title>UN Security Council recommends Catherine Pollard as caretaker UN leader until end of February after deadlock over new secretary-general, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -1174,14 +1190,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T04:16:00+05:00</news:publication_date>
       <news:title>Shipping traffic in the Strait of Hormuz is about 80% below pre-war levels, with 174 crossings in seven days, UKMTO says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T03:59:00+05:00</news:publication_date>
-      <news:title>UN Security Council members fail to agree on a new secretary-general and will pick a caretaker chief, with Catherine Pollard put forward, diplomat says</news:title>
     </news:news>
   </url>
   <url>
