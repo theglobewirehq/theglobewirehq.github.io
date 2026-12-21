@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/macron-visit-french-un-troops-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T00:16:00+05:00</news:publication_date>
+      <news:title>France&#x27;s President Macron will visit French UN troops in south Lebanon on Monday as the UNIFIL mandate nears expiry, Lebanese officials tell Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-investigators-serbia-munitions-blast.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T00:15:00+05:00</news:publication_date>
+      <news:title>EU prosecutors are arriving in Serbia to help investigate a blast at an explosives factory that killed 16 people, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/barrick-reko-diq-force-majeure.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T00:14:00+05:00</news:publication_date>
+      <news:title>Barrick has invoked force majeure at its Reko Diq copper-gold mine in Pakistan after a militant attack, with all operations suspended, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
