@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/chile-los-bronces-copper-spill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T00:52:00+05:00</news:publication_date>
+      <news:title>Chile has filed a criminal complaint against Anglo American executives over environmental damage from discharges at its Los Bronces copper mine into rivers supplying Santiago, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/belgrade-mayor-sapic-arrested-assets.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T00:51:00+05:00</news:publication_date>
+      <news:title>Belgrade mayor Aleksandar Sapic has been arrested on suspicion of concealing a luxury property in Italy, cash and bank funds at home and abroad, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/maersk-ship-hit-debris-off-uae.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -822,14 +838,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T09:41:00+05:00</news:publication_date>
       <news:title>Flooding hampers the ninth-day search for missing miners after the Chinakuri coal mine blast in India, where 50 bodies have been located and 36 recovered, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/chile-los-bronces-copper-spill.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:40:00+05:00</news:publication_date>
-      <news:title>Anglo American&#x27;s Los Bronces copper mine in Chile is still spilling contaminated water into a Mapocho River tributary despite a 10-day suspension, the mining minister says, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
