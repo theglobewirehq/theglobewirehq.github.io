@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-europe-full-scale-conflict-claim.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:14:00+05:00</news:publication_date>
+      <news:title>Russia says it has obtained large volumes of information on European preparations for a full-scale conflict with Russia, foreign intelligence chief Sergei Naryshkin says, Xinhua reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-export-controls-china-chips.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:13:00+05:00</news:publication_date>
+      <news:title>Asian shares weakened after the US House approved broad chip export-control legislation, with South Korea&#x27;s Kospi down 2 percent and SK Hynix down over 3 percent, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-red-cross-hq-sale-library-foundation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:12:00+05:00</news:publication_date>
+      <news:title>The Trump administration has agreed to sell the Red Cross headquarters block near the White House to Trump&#x27;s library foundation for $25 million, the Washington Post reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/hormuz-bulk-carrier-struck-projectile.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -566,14 +590,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T04:31:00+05:00</news:publication_date>
       <news:title>Two teenagers in France are under formal investigation over an alleged terror plot that included sending ricin letters to the France Unbowed party headquarters, Le Monde reported, according to Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-export-controls-china-chips.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T01:25:00+05:00</news:publication_date>
-      <news:title>US Senate passes export-control legislation giving Congress power over advanced chip exports to China as Nvidia scandal deepens, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
