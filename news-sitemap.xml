@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-export-controls-china-chips.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T10:19:00+05:00</news:publication_date>
+      <news:title>US House approves chip export-control legislation to crack down on Chinese access to sensitive American technology, sending it to Trump, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/thailand-rescues-240-migrants-krabi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T10:18:00+05:00</news:publication_date>
+      <news:title>Thai police arrest woman suspected in trafficking network that held at least 240 Bangladeshi and Rohingya migrants on remote islands, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-anthracite-coal-tariff-100.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T10:17:00+05:00</news:publication_date>
+      <news:title>Trump imposes 100 percent tariff on anthracite coal imports to the US, effective January 11, 2027, White House says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nigeria-closes-niger-border-crossings.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -30,14 +54,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T08:14:00+05:00</news:publication_date>
       <news:title>Russia says it has obtained large volumes of information on European preparations for a full-scale conflict with Russia, foreign intelligence chief Sergei Naryshkin says, Xinhua reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/us-senate-export-controls-china-chips.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T08:13:00+05:00</news:publication_date>
-      <news:title>Asian shares weakened after the US House approved broad chip export-control legislation, with South Korea&#x27;s Kospi down 2 percent and SK Hynix down over 3 percent, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -518,14 +534,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T11:46:00+05:00</news:publication_date>
       <news:title>A data centre Nscale is building for Anthropic in West Virginia suffered a partial structural collapse in early December, days before work was halted, the Financial Times reports, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/thailand-rescues-240-migrants-krabi.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:44:00+05:00</news:publication_date>
-      <news:title>Thailand rescues 240 people from island camps in Krabi and probes a human trafficking network after two Bangladeshi men swam ashore saying they were held captive for weeks, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
