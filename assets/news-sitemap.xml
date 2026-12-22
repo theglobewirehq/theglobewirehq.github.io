@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-catastrophic-fire-danger-south-australia.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T14:29:00+05:00</news:publication_date>
+      <news:title>Catastrophic fire danger hits parts of South Australia amid a third summer heatwave, with total fire bans and power cut to almost 11,000 properties as a precaution, Beyond2C reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-pm-probe-king-charles-briefing-lords.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T14:28:00+05:00</news:publication_date>
+      <news:title>UK Prime Minister Andy Burnham orders an investigation into an anonymous government briefing against King Charles III over plans to abolish the House of Lords, Malay Mail reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-us-nuclear-submarine-talks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T14:27:00+05:00</news:publication_date>
+      <news:title>South Korea and the US will resume working level talks on nuclear powered submarines, uranium enrichment and reprocessing after their leaders met, Seoul says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-warns-us-latin-america-visas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T14:26:00+05:00</news:publication_date>
+      <news:title>China warns the US to stop disrupting its ties with Latin America after Washington revoked the visas of nine people over alleged Communist Party links, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/thailand-rescues-240-migrants-krabi.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
