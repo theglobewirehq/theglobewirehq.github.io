@@ -1,8 +1,80 @@
 {
- "edition": "Tuesday 22 December 2026, 11:23 PKT",
- "editionAr": "الثلاثاء 22 ديسمبر 2026، 11:23 بتوقيت باكستان",
- "editionUr": "منگل 22 دسمبر 2026، 11:23 PKT",
+ "edition": "Tuesday 22 December 2026, 12:25 PKT",
+ "editionAr": "الثلاثاء 22 ديسمبر 2026، 12:25 بتوقيت باكستان",
+ "editionUr": "منگل 22 دسمبر 2026، 12:25 PKT",
  "stories": [
+  {
+   "sec": "Politics",
+   "reg": "Americas",
+   "time": "12:25 PKT",
+   "src": "CNN",
+   "srcUrl": "https://www.cnn.com/2026/12/21/politics/lauren-boebert-resigns-early?cid=external-feeds_iluminar_meta",
+   "place": "Washington",
+   "slug": "lauren-boebert-resigns-congress",
+   "en": "US Rep. Lauren Boebert resigns from Congress immediately, 13 days before her term ends after losing re-election, saying she wants to save taxpayers money, CNN reports",
+   "ar": "النائبة الأمريكية لورين بوبرت تستقيل من الكونغرس فورا قبل 13 يوما من انتهاء ولايتها بعد خسارتها إعادة الانتخاب، قائلة إنها تريد توفير أموال دافعي الضرائب، بحسب سي إن إن",
+   "ur": "امریکی رکن کانگریس لارن بوبرٹ نے دوبارہ انتخاب ہارنے کے بعد اپنی مدت ختم ہونے سے 13 دن پہلے فوری استعفیٰ دے دیا، کہتی ہیں کہ وہ ٹیکس دہندگان کا پیسہ بچانا چاہتی ہیں، سی این این کی خبر",
+   "sum": "Republican Rep. Lauren Boebert of Colorado announced on Monday, moments after the final House vote of the year, that she was resigning from Congress with immediate effect, CNN reports. Boebert, who lost her re-election bid in November, said she wanted to save taxpayers money rather than collect a paycheck for the final days of her term.",
+   "sumAr": "أعلنت النائبة الجمهورية لورين بوبرت من كولورادو يوم الاثنين، بعد لحظات من آخر تصويت في مجلس النواب هذا العام، أنها تستقيل من الكونغرس بأثر فوري، بحسب سي إن إن. وقالت بوبرت، التي خسرت محاولة إعادة انتخابها في نوفمبر، إنها تريد توفير أموال دافعي الضرائب بدلا من تقاضي راتب عن الأيام الأخيرة من ولايتها.",
+   "sumUr": "کولوراڈو کی ریپبلکن رکن لارن بوبرٹ نے پیر کو سال کے آخری ایوان ووٹ کے چند لمحے بعد اعلان کیا کہ وہ کانگریس سے فوری طور پر مستعفی ہو رہی ہیں، سی این این کی خبر۔ بوبرٹ، جو نومبر میں دوبارہ انتخاب ہار گئی تھیں، نے کہا کہ وہ اپنی مدت کے آخری دنوں کی تنخواہ لینے کے بجائے ٹیکس دہندگان کا پیسہ بچانا چاہتی ہیں۔",
+   "body": [
+    "Republican Rep. Lauren Boebert of Colorado announced on Monday, moments after the final House vote of the year, that she was resigning from Congress with immediate effect, CNN reports. The move ends her term roughly two weeks early instead of running to the start of the 120th Congress on January 3, and it follows her defeat in November, when she was among dozens of Republicans who lost their re-election bids.",
+    "Asked about her reason, Boebert said she wanted to save taxpayers money, and she will now not receive a paycheck for the final weeks. She told reporters she was not in Washington to take money from taxpayers and would rather return a little of it than sit at home collecting a check, a line that framed the early exit as a small act of thrift rather than a retreat.",
+    "Boebert said the decision had nothing to do with a recently closed ethics investigation. The House Ethics Committee said on December 10 that it had received allegations involving an inappropriate personal relationship with a staff member, misuse of official resources and payments meant to discourage truthful information reaching the committee, but it formally closed the inquiry after a preliminary probe found no evidence. Only sitting members can be investigated by the committee, so a resignation automatically closes any open case.",
+    "The announcement drew a dry response from across the aisle, with Democratic Rep. Sarah McBride comparing it online to quitting a job after being fired. Boebert has long been one of the most recognisable and polarising figures in the Republican Party's MAGA wing, heckling then President Joe Biden during his 2022 State of the Union address and at times frustrating Republican speakers Kevin McCarthy and Mike Johnson.",
+    "Asked when her next job would start, Boebert joked that it could begin the same night if she started posting on Cameo, where her profile was charging 138 dollars per video. The desk will update this story as reaction comes in from Colorado and from House leadership.",
+    "The full CNN report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/lauren-boebert-resigns-congress.html"
+  },
+  {
+   "sec": "Health",
+   "reg": "Africa",
+   "time": "12:24 PKT",
+   "src": "AP (via The Straits Times)",
+   "srcUrl": "https://www.straitstimes.com/world/who-chief-says-violence-could-prolong-record-ebola-outbreak-until-vaccines-treatments-are-ready",
+   "place": "Abuja, Nigeria",
+   "slug": "congo-ebola-violence-who",
+   "en": "Violence in eastern Congo could keep its record Ebola outbreak raging until vaccines and treatments are ready, WHO chief Tedros tells AP, with over 13,500 infected and half dead",
+   "ar": "العنف في شرق الكونغو قد يبقي تفشي إيبولا القياسي مشتعلا حتى تصبح اللقاحات والعلاجات جاهزة، بحسب ما قاله رئيس منظمة الصحة العالمية تيدروس لوكالة أسوشيتد برس، مع إصابة أكثر من 13500 شخص ووفاة نصفهم",
+   "ur": "مشرقی کانگو میں تشدد ریکارڈ ایبولا وبا کو اس وقت تک جاری رکھ سکتا ہے جب تک ویکسین اور علاج تیار نہیں ہو جاتے، ڈبلیو ایچ او کے سربراہ ٹیڈروس نے اے پی کو بتایا، 13,500 سے زائد متاثر اور نصف ہلاک ہو چکے ہیں",
+   "sum": "Violence in eastern Democratic Republic of Congo has fuelled the fastest-growing Ebola outbreak on record and could keep it raging until vaccines and treatments are ready, World Health Organization chief Tedros Adhanom Ghebreyesus told the Associated Press. More than 13,500 people have been infected since the outbreak was declared in May, and half of them have died, according to Congolese government data.",
+   "sumAr": "أجج العنف في شرق جمهورية الكونغو الديمقراطية أسرع تفش لفيروس إيبولا نموا على الإطلاق وقد يبقيه مشتعلا حتى تصبح اللقاحات والعلاجات جاهزة، بحسب ما قاله رئيس منظمة الصحة العالمية تيدروس أدهانوم غيبرييسوس لوكالة أسوشيتد برس. وقد أصيب أكثر من 13500 شخص منذ إعلان التفشي في مايو، وتوفي نصفهم، بحسب بيانات الحكومة الكونغولية.",
+   "sumUr": "مشرقی جمہوریہ کانگو میں تشدد نے ریکارڈ پر سب سے تیزی سے بڑھنے والی ایبولا وبا کو ہوا دی ہے اور یہ اسے اس وقت تک جاری رکھ سکتا ہے جب تک ویکسین اور علاج تیار نہیں ہو جاتے، عالمی ادارہ صحت کے سربراہ ٹیڈروس ادھانوم گیبریئسس نے ایسوسی ایٹڈ پریس کو بتایا۔ مئی میں وبا کے اعلان کے بعد سے 13,500 سے زائد افراد متاثر ہوئے ہیں اور ان میں سے نصف ہلاک ہو چکے ہیں، کانگو کی حکومت کے اعداد و شمار کے مطابق۔",
+   "body": [
+    "Violence in eastern Democratic Republic of Congo has fuelled the fastest-growing Ebola outbreak on record and could keep it raging until vaccines and treatments are ready, World Health Organization chief Tedros Adhanom Ghebreyesus told the Associated Press, as he pressed for a series of truces in the conflict zones. Tedros, who visited Ebola hot spots in Congo over the weekend, said transmission had been halted in four provinces free of armed conflict but continued in the remaining four where violence is active.",
+    "The scale of the outbreak explains his warning. More than 13,500 people have been infected since it was declared in May, and half of them have died, according to Congolese government data. It is Congo's 17th Ebola outbreak but the deadliest of them all, driven by rebel conflict, mass displacement, cross-border movement, community mistrust and attacks on health workers in a mineral-rich region where dozens of armed groups operate.",
+    "Scientists are racing to produce an approved vaccine and treatment for the rare Bundibugyo virus behind the outbreak. In a written interview with AP on December 20, Tedros said preliminary vaccine efficacy results are expected in early 2027 and initial treatment trial findings within months if work stays on track, but he cautioned that intense transmission in conflict zones means no one should assume the outbreak will burn out before those tools arrive.",
+    "The fighting keeps undoing the response. Tedros said there have been 138 attacks on health workers since the outbreak began, more than 90 percent of new infections are concentrated in Ituri and North Kivu, and fighting in North Kivu in November alone displaced nearly 34,000 people, including confirmed patients and more than 1,000 contacts whom teams could no longer trace. Every raid forces staff to evacuate and clinics to close, he said, and every attack gives the virus an advantage.",
+    "Even so, three major vaccine and treatment trials are under way, including the Tumaini trial site Tedros opened in Rwampara in Ituri province, and he said he believes the outbreak could end in 2027. What is missing, in his words, is peace in the outbreak zones, which is why he repeated his call for truces. The desk will update this story as the WHO and Congolese authorities report new figures.",
+    "The full AP report, carried by The Straits Times, is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/congo-ebola-violence-who.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "12:23 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/aerospace-defense/poland-works-secure-natos-border-with-russian-exclave-2026-12-21/",
+   "place": "Rutka, Poland",
+   "slug": "poland-east-shield-defences-russia-belarus",
+   "en": "Poland builds layered East Shield defences along its roughly 700km border with Russia and Belarus, aiming to secure about 470km by end-2026, Reuters reports",
+   "ar": "بولندا تبني دفاعات الدرع الشرقي متعددة الطبقات على طول حدودها البالغة نحو 700 كيلومتر مع روسيا وبيلاروس، وتستهدف تأمين نحو 470 كيلومترا بحلول نهاية 2026، بحسب رويترز",
+   "ur": "پولینڈ روس اور بیلاروس کے ساتھ اپنی تقریبا 700 کلومیٹر سرحد پر تہہ دار ایسٹ شیلڈ دفاع بنا رہا ہے، 2026 کے آخر تک تقریبا 470 کلومیٹر محفوظ کرنے کا ہدف ہے، رائٹرز کی خبر",
+   "sum": "Poland is building layered East Shield defences along its roughly 700km border with Russia and Belarus, with an anti-tank ditch, rows of concrete hedgehogs and ground reserved for a minefield that could be laid within hours, Reuters reports. By the end of 2026, about 470km of the border is meant to be secured through built barriers and natural terrain.",
+   "sumAr": "تبني بولندا دفاعات الدرع الشرقي متعددة الطبقات على طول حدودها البالغة نحو 700 كيلومتر مع روسيا وبيلاروس، مع خندق مضاد للدبابات وصفوف من الحواجز الخرسانية وأرض مخصصة لحقل ألغام يمكن زرعه خلال ساعات، بحسب رويترز. وبحلول نهاية 2026، من المقرر تأمين نحو 470 كيلومترا من الحدود عبر حواجز مبنية وتضاريس طبيعية.",
+   "sumUr": "پولینڈ روس اور بیلاروس کے ساتھ اپنی تقریبا 700 کلومیٹر سرحد پر تہہ دار ایسٹ شیلڈ دفاع بنا رہا ہے، جس میں ٹینک شکن خندق، کنکریٹ رکاوٹوں کی قطاریں اور بارودی سرنگوں کے میدان کے لیے مخصوص زمین شامل ہے جو چند گھنٹوں میں بچھایا جا سکتا ہے، رائٹرز کی خبر۔ 2026 کے آخر تک تقریبا 470 کلومیٹر سرحد تعمیر شدہ رکاوٹوں اور قدرتی زمین کے ذریعے محفوظ کی جانی ہے۔",
+   "body": [
+    "Poland is building layered East Shield defences along its roughly 700km border with Russia and Belarus, a programme developed in response to the war in Ukraine, Reuters reports. If a Russian armoured vehicle crossed from the Kaliningrad exclave, it would first meet an anti-tank ditch, then three rows of concrete hedgehogs built to stop armoured vehicles, and then open ground reserved for a minefield that does not yet exist but could be laid within hours, the Polish military says.",
+    "The idea is delay, not a wall that can never be crossed. Major Karol Frankowski of the 16th Mechanised Division told Reuters near Rutka, on the Polish-Russian border, that the defences are meant to slow an enemy down and buy time to organise a counterattack, adding that with war under way in Ukraine it is better to be prepared than surprised. Obstacles are being stockpiled in a growing network of depots near the border so they can be trucked in and the line completed quickly if fighting starts.",
+    "East Shield is broader than the visible barrier. It also includes air and anti-drone defences and early-warning systems along about 270km of border where rivers, forests and swamps serve as natural obstacles, and by the end of 2026 around 470km of the frontier is meant to be secured through a mix of built barriers and natural terrain, according to Marek Pietrzak, spokesperson for the General Staff of the Polish Armed Forces.",
+    "Russia has repeatedly denied that it intends to attack a NATO member, dismissing Western warnings as scaremongering and attempts to escalate tensions, while President Vladimir Putin said earlier in December that he had ordered defences in Kaliningrad to be strengthened. In Barciany, a village about 15km from the border, residents told Reuters the mood was calm, even as some noticed more military traffic over the summer.",
+    "The desk will update this story as Poland reports further progress on East Shield and as Russia and Belarus respond.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/poland-east-shield-defences-russia-belarus.html"
+  },
   {
    "sec": "World",
    "reg": "Americas",
