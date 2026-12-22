@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/spacex-starship-test-postponed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T05:10:00+05:00</news:publication_date>
+      <news:title>SpaceX has caught the Super Heavy booster on Starship Flight 16, its first catch of a V3 booster, with the ship due back Tuesday for a double catch attempt, Spaceflight Now reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/baghdad-drone-strike-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T05:09:00+05:00</news:publication_date>
+      <news:title>A drone strike near Baghdad has killed four people, including three Iranian nationals, Iraq says, as it condemns the attack, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-army-drone-missile-threats.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T05:08:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s IRGC says it attacked Kuwait, targeting a Patriot missile defence system at Ali Al Salem Air Base, and vows to soon break the US naval blockade, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-sick-pig-meat-arrests.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -102,14 +126,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T03:40:00+05:00</news:publication_date>
       <news:title>Fight inside the Trump administration over a Venezuela gold mine sought by an Emirati firm with Trump family ties prompted Secretary of State Marco Rubio to intervene, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-army-drone-missile-threats.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T03:39:00+05:00</news:publication_date>
-      <news:title>Kuwait&#x27;s army says it is responding to hostile drone and missile threats, with sirens sounded across the country, state news agency says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -510,14 +526,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T04:31:00+05:00</news:publication_date>
       <news:title>Two teenagers in France are under formal investigation over an alleged terror plot that included sending ricin letters to the France Unbowed party headquarters, Le Monde reported, according to Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/spacex-starship-test-postponed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T02:07:00+05:00</news:publication_date>
-      <news:title>SpaceX postpones its 16th Starship test flight from Texas over a launchpad issue and cloudy weather, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
