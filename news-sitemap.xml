@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-guantanamo-drills-cuba-tension.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:23:00+05:00</news:publication_date>
+      <news:title>US military holds maritime and amphibious drills in the Caribbean, including near Guantanamo Bay in Cuba, as tension with Havana rises, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:22:00+05:00</news:publication_date>
+      <news:title>Trump to host Israel&#x27;s Prime Minister Gadi Eisenkot at Mar-a-Lago today for their first face-to-face meeting, with Iran and Gaza on the agenda, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-hits-zaporizhzhia-bridge-chornomorsk-ships.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:21:00+05:00</news:publication_date>
+      <news:title>Russia says it hit a bridge in Ukraine&#x27;s Zaporizhzhia and cargo ships at and heading to the Black Sea port of Chornomorsk, defence ministry says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-senate-export-controls-china-chips.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -398,14 +422,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T21:07:00+05:00</news:publication_date>
       <news:title>Saddam Haftar replaces his father Khalifa Haftar as leader of eastern Libya&#x27;s Libyan National Army, lawmakers and local media say, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T21:06:00+05:00</news:publication_date>
-      <news:title>Netanyahu says Eisenkot scrapped a major Iran strike he ordered, but Eisenkot&#x27;s party calls the claim a lie and says no strike was cancelled, AFP reports</news:title>
     </news:news>
   </url>
   <url>
