@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lng-tanker-attacked-gulf-of-oman-khor-fakkan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T18:38:00+05:00</news:publication_date>
+      <news:title>An LNG tanker has been attacked in the Gulf of Oman southeast of the UAE town of Khor Fakkan, Britain&#x27;s maritime security agency says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T18:37:00+05:00</news:publication_date>
+      <news:title>Nine Palestinians have been killed and 32 injured in Gaza in the last 24 hours, the Health Ministry says, taking the toll since the October 2025 ceasefire to 1,817, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lampedusa-another-child-body-shipwreck.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T18:36:00+05:00</news:publication_date>
+      <news:title>Rescuers have found another body, a child, off Italy&#x27;s Lampedusa after last week&#x27;s migrant shipwreck that claimed 19 lives, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/spacex-trump-accounts-shares-children.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -486,14 +510,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T00:16:00+05:00</news:publication_date>
       <news:title>France&#x27;s President Macron will visit French UN troops in south Lebanon on Monday as the UNIFIL mandate nears expiry, Lebanese officials tell Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T23:14:00+05:00</news:publication_date>
-      <news:title>Israeli forces have killed 11 people across Gaza today, including two children and a woman, hospital sources tell Al Jazeera</news:title>
     </news:news>
   </url>
   <url>
