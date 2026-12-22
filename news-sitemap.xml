@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/brazil-police-raids-flavio-bolsonaro-probe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T16:34:00+05:00</news:publication_date>
+      <news:title>Brazil&#x27;s federal police have raided targets linked to Senator Flavio Bolsonaro in a money laundering and illegal currency transfer probe, sources tell Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-investigators-serbia-munitions-blast.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T16:33:00+05:00</news:publication_date>
+      <news:title>The death toll from blasts at a Serbian explosives factory has risen to 20, Serbia&#x27;s acting interior minister says, as Russia denies US claims its GRU was behind the disaster, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-transfers-10-billion-euros-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T16:32:00+05:00</news:publication_date>
+      <news:title>The EU is transferring nearly 10 billion euros to Ukraine to support its fight against Russia, including 8.37 billion euros for defence, Ursula von der Leyen says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/yemen-13000-killed-this-year-acled.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -438,14 +462,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T00:16:00+05:00</news:publication_date>
       <news:title>France&#x27;s President Macron will visit French UN troops in south Lebanon on Monday as the UNIFIL mandate nears expiry, Lebanese officials tell Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/eu-investigators-serbia-munitions-blast.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T00:15:00+05:00</news:publication_date>
-      <news:title>EU prosecutors are arriving in Serbia to help investigate a blast at an explosives factory that killed 16 people, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
