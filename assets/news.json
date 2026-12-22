@@ -1,8 +1,58 @@
 {
-  "edition": "Tuesday 22 December 2026, 22:47 PKT",
-  "editionAr": "الثلاثاء 22 ديسمبر 2026، 22:47 بتوقيت باكستان",
-  "editionUr": "منگل 22 دسمبر 2026، 22:47 PKT",
+  "edition": "Tuesday 22 December 2026, 23:49 PKT",
+  "editionAr": "الثلاثاء 22 ديسمبر 2026، 23:49 بتوقيت باكستان",
+  "editionUr": "منگل 22 دسمبر 2026، 23:49 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:49 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/maersk-says-container-ship-hit-by-debris-off-uae-2026-12-22/",
+      "place": "Khor Fakkan, UAE",
+      "slug": "maersk-ship-hit-debris-off-uae",
+      "en": "Maersk says its container ship Charlotte Maersk was hit by debris of unknown origin off Khor Fakkan in the UAE, causing superficial damage, with the crew unharmed, Reuters reports",
+      "ar": "تقول شركة ميرسك إن سفينة الحاويات التابعة لها شارلوت ميرسك أصيبت بحطام مجهول المصدر قبالة خورفكان في الإمارات، ما تسبب في أضرار سطحية، بينما لم يصب الطاقم بأذى، بحسب رويترز",
+      "ur": "میرسک کا کہنا ہے کہ اس کے کنٹینر جہاز شارلٹ میرسک کو متحدہ عرب امارات کے خور فکان کے قریب نامعلوم اصل کے ملبے نے نشانہ بنایا، جس سے سطحی نقصان ہوا جبکہ عملہ محفوظ رہا، رائٹرز کی خبر",
+      "sum": "Denmark's Maersk says its container vessel Charlotte Maersk was hit by what was believed to be debris of unknown origin off the port city of Khor Fakkan in the United Arab Emirates on Tuesday, receiving superficial damage, Reuters reports. The crew was unharmed and the ship remained manoeuvrable, a company spokesperson said.",
+      "sumAr": "تقول شركة ميرسك الدنماركية إن سفينة الحاويات التابعة لها شارلوت ميرسك أصيبت يوم الثلاثاء بما يعتقد أنه حطام مجهول المصدر قبالة مدينة خورفكان الساحلية في الإمارات، ما تسبب في أضرار سطحية، بحسب رويترز. وقال متحدث باسم الشركة إن الطاقم لم يصب بأذى وإن السفينة ظلت قادرة على المناورة.",
+      "sumUr": "ڈنمارک کی میرسک کا کہنا ہے کہ اس کے کنٹینر جہاز شارلٹ میرسک کو منگل کو متحدہ عرب امارات کے بندرگاہی شہر خور فکان کے قریب نامعلوم اصل کے سمجھے جانے والے ملبے نے نشانہ بنایا، جس سے سطحی نقصان ہوا، رائٹرز کی خبر۔ کمپنی کے ترجمان نے کہا کہ عملہ محفوظ رہا اور جہاز حرکت کے قابل رہا۔",
+      "body": [
+        "Denmark's Maersk said on Tuesday that its container vessel Charlotte Maersk was hit by what was believed to be debris earlier in the day off the port city of Khor Fakkan in the United Arab Emirates, receiving superficial damage, Reuters reports. The company gave no account of where the debris came from, and the origin of whatever struck the ship remained unknown in its statement.",
+        "The vessel appeared to have been hit by debris of unknown origin while at anchor waiting to enter the port, a spokesperson at the Danish shipping group said. That detail matters for the picture the company is presenting, because the Charlotte Maersk was not under way in open water when it was struck, but holding position off Khor Fakkan as it waited its turn to come in.",
+        "The crew was unharmed in the incident and the ship remained manoeuvrable, the spokesperson said. Maersk described the damage as superficial, which points to harm limited to the surface of the vessel rather than anything that threatened its ability to move or to keep the people on board safe.",
+        "MarineTraffic data showed the ship moved south from Khor Fakkan after the incident and was at 1718 GMT located in the Gulf of Oman, Reuters reports. That movement fits with what Maersk said about the vessel staying manoeuvrable, and it shows the Charlotte Maersk did not remain at its anchorage off the port after being hit.",
+        "What is still missing is any explanation of the debris itself. Maersk has not said what the material was, where it came from or whether anyone else was involved, and Reuters reported no claim of responsibility and no official account from the UAE authorities. Until more is known, the incident sits as a confirmed strike on a commercial container ship with the cause left open.",
+        "The desk will update this story as Maersk, the UAE authorities or maritime security agencies give more detail on what hit the Charlotte Maersk and on whether the vessel will return to Khor Fakkan or continue on its way.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/maersk-ship-hit-debris-off-uae.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "23:48 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/",
+      "place": "Kyiv, Ukraine",
+      "slug": "russian-drones-strike-kyiv-apartments",
+      "en": "Russian drones struck residential buildings in Kyiv on Tuesday, triggering fires, damaging apartments and injuring at least two people, Mayor Vitali Klitschko says, Reuters reports",
+      "ar": "ضربت طائرات مسيرة روسية مباني سكنية في كييف يوم الثلاثاء، ما أشعل حرائق وألحق أضرارا بشقق وأصاب شخصين على الأقل، بحسب رئيس البلدية فيتالي كليتشكو، كما ذكرت رويترز",
+      "ur": "روسی ڈرونز نے منگل کو کیف میں رہائشی عمارتوں کو نشانہ بنایا، جس سے آگ بھڑک اٹھی، اپارٹمنٹس کو نقصان پہنچا اور کم از کم دو افراد زخمی ہوئے، میئر وٹالی کلیچکو کا کہنا ہے، رائٹرز کی خبر",
+      "sum": "Russian drones struck residential buildings in the Ukrainian capital Kyiv on Tuesday, triggering fires, damaging apartments and injuring at least two people, Mayor Vitali Klitschko says, Reuters reports. Emergency crews rescued six people, including two children, from the top floor of an apartment building in Dniprovskyi district, while falling debris set fire to a building in Holosiivskyi district.",
+      "sumAr": "ضربت طائرات مسيرة روسية مباني سكنية في العاصمة الأوكرانية كييف يوم الثلاثاء، ما أشعل حرائق وألحق أضرارا بشقق وأصاب شخصين على الأقل، بحسب رئيس البلدية فيتالي كليتشكو، كما ذكرت رويترز. وأنقذت فرق الطوارئ ستة أشخاص، بينهم طفلان، من الطابق العلوي لمبنى سكني في حي دنيبروفسكي، بينما أشعل حطام متساقط النار في مبنى في حي هولوسييفسكي.",
+      "sumUr": "روسی ڈرونز نے منگل کو یوکرین کے دارالحکومت کیف میں رہائشی عمارتوں کو نشانہ بنایا، جس سے آگ بھڑک اٹھی، اپارٹمنٹس کو نقصان پہنچا اور کم از کم دو افراد زخمی ہوئے، میئر وٹالی کلیچکو کا کہنا ہے، رائٹرز کی خبر۔ ہنگامی عملے نے دنیپرووسکی ضلع میں ایک اپارٹمنٹ عمارت کی سب سے اوپر والی منزل سے دو بچوں سمیت چھ افراد کو بچایا، جبکہ گرتے ہوئے ملبے سے ہولوسئیوسکی ضلع میں ایک عمارت میں آگ لگ گئی۔",
+      "body": [
+        "Russian drones struck residential buildings in the Ukrainian capital Kyiv on Tuesday, triggering fires, damaging apartments and injuring at least two people, Mayor Vitali Klitschko said, Reuters reports. The strikes brought the war back into the city's housing blocks, with the damage and the injuries concentrated in apartment buildings rather than on any military site named in the mayor's account.",
+        "Klitschko, writing on Telegram, said the attacks hit districts on either side of the Dnipro River bisecting the capital. That spread across both banks underlines that this was not a single impact in one neighbourhood, but a set of strikes touching different parts of Kyiv in the same wave.",
+        "Emergency crews rescued six people, including two children, from the top floor of an apartment building and put out a fire in Dniprovskyi district, Reuters reports. The rescue from the top floor gives a sense of how the fire cut through the building, leaving residents above the flames dependent on the crews who reached them.",
+        "Falling debris triggered a fire and damaged an apartment building in Holosiivskyi district just outside the city centre, and emergency crews brought that fire under control. Between the two districts, the pattern was the same, with homes damaged, fires started and residents forced into the hands of rescue teams while the wider attack was still being assessed.",
+        "Both Ukraine and Russia deny targeting civilians in their military actions in the nearly five-year-old war, Reuters notes. That denial sits alongside the mayor's account of burning apartment buildings and injured residents, and it is the familiar gap between what each side says it aims at and what people in the capital experience when drones come over the city.",
+        "The desk will update this story as Kyiv officials give a fuller toll of the injured, as the damage to the buildings in Dniprovskyi and Holosiivskyi districts is assessed, and as Ukraine or Russia comment further on the strikes.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russian-drones-strike-kyiv-apartments.html"
+    },
     {
       "sec": "Technology",
       "reg": "Americas",
