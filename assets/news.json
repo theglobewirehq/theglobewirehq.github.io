@@ -1,8 +1,57 @@
 {
- "edition": "Wednesday 23 December 2026, 00:52 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 00:52 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 00:52 PKT",
+ "edition": "Wednesday 23 December 2026, 01:53 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 01:53 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 01:53 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "01:53 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/aerospace-defense/ukraine-expecting-new-delivery-air-defence-munitions-after-zelenskiy-trump-call-2026-12-22/",
+   "place": "Kyiv, Ukraine",
+   "slug": "ukraine-expects-air-defence-interceptors",
+   "en": "Ukraine expects a fresh delivery of air defence interceptors very soon after President Zelenskiy spoke with US President Trump, Reuters reports",
+   "ar": "تتوقع أوكرانيا تسلم دفعة جديدة من صواريخ الدفاع الجوي الاعتراضية قريبا جدا بعد محادثة الرئيس زيلينسكي مع الرئيس الأمريكي ترامب، بحسب رويترز",
+   "ur": "یوکرین کو صدر زیلنسکی کی امریکی صدر ٹرمپ سے گفتگو کے بعد فضائی دفاعی انٹرسیپٹرز کی نئی کھیپ بہت جلد ملنے کی توقع ہے، رائٹرز کی خبر",
+   "sum": "Ukraine expects a fresh delivery of critical air defence munitions in the near future after President Volodymyr Zelenskiy spoke with US President Donald Trump, Reuters reports. Zelenskiy said on Telegram that he had thanked Trump for the decision on air defence and called it another step in the supply of interceptors, which should arrive very soon, and he added that he expected the release of a further 700 Ukrainian prisoners of war in an upcoming swap with Russia.",
+   "sumAr": "تتوقع أوكرانيا تسلم دفعة جديدة من ذخائر الدفاع الجوي الحيوية في المستقبل القريب بعد محادثة الرئيس فولوديمير زيلينسكي مع الرئيس الأمريكي دونالد ترامب، بحسب رويترز. وقال زيلينسكي على تيليغرام إنه شكر ترامب على قرار الدفاع الجوي ووصفه بأنه خطوة أخرى في إمدادات الصواريخ الاعتراضية التي ينبغي أن تصل قريبا جدا، وأضاف أنه يتوقع إطلاق سراح 700 أسير حرب أوكراني آخرين في عملية تبادل مقبلة مع روسيا.",
+   "sumUr": "یوکرین کو صدر وولودیمیر زیلنسکی کی امریکی صدر ڈونلڈ ٹرمپ سے گفتگو کے بعد مستقبل قریب میں اہم فضائی دفاعی گولہ بارود کی نئی کھیپ ملنے کی توقع ہے، رائٹرز کی خبر۔ زیلنسکی نے ٹیلی گرام پر کہا کہ انہوں نے فضائی دفاع کے فیصلے پر ٹرمپ کا شکریہ ادا کیا اور اسے انٹرسیپٹرز کی فراہمی میں ایک اور قدم قرار دیا جو بہت جلد پہنچنے چاہئیں، اور مزید کہا کہ انہیں روس کے ساتھ آئندہ تبادلے میں مزید 700 یوکرینی جنگی قیدیوں کی رہائی کی توقع ہے۔",
+   "body": [
+    "Ukraine expects a fresh delivery of critical air defence munitions in the near future after President Volodymyr Zelenskiy spoke with US President Donald Trump, Reuters reports. The announcement came from Zelenskiy himself, who presented the coming shipment as the latest step in keeping Ukraine supplied with the interceptors it uses to defend its skies.",
+    "Zelenskiy wrote on Telegram that he had thanked Trump for the decision on air defence, describing it in his own words as another step in the supply of interceptors, which should arrive very soon. He gave no date for the delivery and did not say how many interceptors were coming or what type they would be, so the timing rests for now on his expectation that the wait will be a short one.",
+    "Air defence munitions sit near the top of what Kyiv asks its partners for, because every delivery goes straight into the effort to protect Ukrainian cities, energy sites and military positions from incoming attacks. A fresh supply arriving soon would replenish stocks that are used up as the war goes on, which is why Zelenskiy chose to announce the decision publicly straight after his call with Trump.",
+    "The call also touched on prisoners. Zelenskiy added that he expected the release of a further 700 Ukrainian prisoners of war in an upcoming swap with Russia, Reuters reports. That would follow the biggest such exchange of the war, which took place last week with encouragement from the US, and it suggests the prisoner track is still moving even as the fighting continues.",
+    "Taken together, the two points from the call show Kyiv working both sides of its relationship with Washington at once, securing more interceptors for the air war while pressing ahead with exchanges that bring Ukrainian prisoners home. The desk will update this story as Ukraine or the United States confirm the delivery, and as any date for the prisoner swap is announced.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/ukraine-expects-air-defence-interceptors.html"
+  },
+  {
+   "sec": "Business",
+   "reg": "Europe",
+   "time": "01:52 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/",
+   "place": "Ukraine",
+   "slug": "imf-approves-1-6-billion-ukraine",
+   "en": "The IMF has approved about $1.6 billion in fresh funding for Ukraine, bringing total disbursements under its programme to about $3.9 billion, Reuters reports",
+   "ar": "وافق صندوق النقد الدولي على تمويل جديد لأوكرانيا بنحو 1.6 مليار دولار، ليرتفع إجمالي المدفوعات في إطار برنامجه إلى نحو 3.9 مليار دولار، بحسب رويترز",
+   "ur": "آئی ایم ایف نے یوکرین کے لیے تقریبا 1.6 ارب ڈالر کی نئی فنڈنگ منظور کر لی ہے، جس سے اس کے پروگرام کے تحت مجموعی ادائیگیاں تقریبا 3.9 ارب ڈالر ہو گئی ہیں، رائٹرز کی خبر",
+   "sum": "The International Monetary Fund has approved about $1.6 billion in fresh funding for Ukraine as intensifying Russian attacks on infrastructure put further strain on the country's economy, Reuters reports. The IMF executive board completed the second and third reviews of Ukraine's four-year lending programme, bringing total disbursements to about $3.9 billion, and the fund forecast that the economy would contract by 0.8 percent in 2026 and 1 percent in 2027.",
+   "sumAr": "وافق صندوق النقد الدولي على تمويل جديد لأوكرانيا بنحو 1.6 مليار دولار مع تزايد الضغط على اقتصاد البلاد جراء تصاعد الهجمات الروسية على البنية التحتية، بحسب رويترز. وأكمل المجلس التنفيذي للصندوق المراجعتين الثانية والثالثة لبرنامج الإقراض الأوكراني الممتد لأربع سنوات، ليرتفع إجمالي المدفوعات إلى نحو 3.9 مليار دولار، وتوقع الصندوق أن ينكمش الاقتصاد بنسبة 0.8 بالمئة في عام 2026 وبنسبة 1 بالمئة في عام 2027.",
+   "sumUr": "بین الاقوامی مالیاتی فنڈ نے یوکرین کے لیے تقریبا 1.6 ارب ڈالر کی نئی فنڈنگ منظور کر لی ہے کیونکہ بنیادی ڈھانچے پر روسی حملوں میں شدت سے ملک کی معیشت پر مزید دباؤ پڑ رہا ہے، رائٹرز کی خبر۔ آئی ایم ایف کے ایگزیکٹو بورڈ نے یوکرین کے چار سالہ قرض پروگرام کے دوسرے اور تیسرے جائزے مکمل کیے، جس سے مجموعی ادائیگیاں تقریبا 3.9 ارب ڈالر ہو گئیں، اور فنڈ نے پیش گوئی کی کہ معیشت 2026 میں 0.8 فیصد اور 2027 میں 1 فیصد سکڑے گی۔",
+   "body": [
+    "The International Monetary Fund has approved about $1.6 billion in fresh funding for Ukraine, Reuters reports, at a moment when intensifying Russian attacks on infrastructure are putting further strain on the country's economy. The decision keeps money flowing to Kyiv under a programme that has become one of the anchors of Ukraine's wartime finances.",
+    "The IMF's executive board completed the second and third reviews of Ukraine's four-year lending programme, bringing total disbursements to about $3.9 billion, the global lender said in a statement. Completing two reviews at once clears the way for the new funding and signals that, in the fund's judgement, Ukraine is still meeting the conditions attached to the programme.",
+    "IMF First Deputy Managing Director Daniel Katz said that in the face of Russia's devastating war, sound policies and improved reform momentum, together with strong international support, had helped preserve macroeconomic and financial stability despite exceptionally difficult circumstances. That stability, though, is being defended against a worsening outlook rather than a recovering one.",
+    "The IMF forecast that Ukraine's economy would contract by 0.8 percent in 2026 and 1 percent in 2027, with inflation expected to reach 12 percent by the end of this year before easing to 8.5 percent in 2027. Russian attacks on Ukraine's energy, transport and logistics infrastructure have disrupted economic activity and exports, while increasing inflationary pressures and the country's financing needs, the IMF said, which is precisely the gap the fresh funding is meant to help fill.",
+    "Ukraine is not relying on the IMF alone. The fund said Ukraine's international partners had assembled a $165.5 billion financing package for the 2026 to 2029 period, with continued external support and reforms critical to maintaining economic stability. The size of that package shows how much of Ukraine's budget and recovery planning now depends on money committed from abroad over several years.",
+    "On the reform side, Ukraine met all of its end-September quantitative performance criteria and completed four of six structural benchmarks under the reviews, although delays in implementing reforms remained, the IMF said. The desk will update this story as Ukraine confirms receipt of the funding and as the remaining benchmarks are worked through.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/imf-approves-1-6-billion-ukraine.html"
+  },
   {
    "sec": "World",
    "reg": "Americas",
