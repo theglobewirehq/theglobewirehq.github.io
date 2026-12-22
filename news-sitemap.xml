@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-whatsapp-antitrust-rival-ai-agents.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T02:55:00+05:00</news:publication_date>
+      <news:title>India&#x27;s antitrust watchdog will examine claims Meta is abusing its dominance by blocking rival AI agents on WhatsApp, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-raises-gaza-appeal-4-6-billion.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T02:54:00+05:00</news:publication_date>
+      <news:title>The UN has raised its appeal for the occupied Palestinian territories, including Gaza, by over 10 percent to $4.6 billion for next year, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-transfers-10-billion-euros-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T02:53:00+05:00</news:publication_date>
+      <news:title>The EU is transferring nearly 10 billion euros to Ukraine to support its fight against Russia, including 8.37 billion euros for defence, Ursula von der Leyen says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-expects-air-defence-interceptors.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -206,14 +230,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T16:33:00+05:00</news:publication_date>
       <news:title>The death toll from blasts at a Serbian explosives factory has risen to 20, Serbia&#x27;s acting interior minister says, as Russia denies US claims its GRU was behind the disaster, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/eu-transfers-10-billion-euros-ukraine.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T16:32:00+05:00</news:publication_date>
-      <news:title>The EU is transferring nearly 10 billion euros to Ukraine to support its fight against Russia, including 8.37 billion euros for defence, Ursula von der Leyen says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
