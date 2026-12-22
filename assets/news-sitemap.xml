@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/icc-protect-court-us-sanctions.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T03:59:00+05:00</news:publication_date>
+      <news:title>The ICC says member states must act right now to protect the court from US sanctions, warning its banking services are under threat, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gendron-convicted-federal-hate-crimes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T03:58:00+05:00</news:publication_date>
+      <news:title>Buffalo supermarket shooter Payton Gendron has been convicted of federal hate crimes over the 2022 killing of 10 Black people and could now face the death penalty, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-sign-farm-bill-wednesday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T03:57:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump will sign the Farm Bill on Wednesday at Mar-a-Lago, enacting the first five-year farm bill since 2018, a nearly $1.4 trillion package, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/india-whatsapp-antitrust-rival-ai-agents.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
