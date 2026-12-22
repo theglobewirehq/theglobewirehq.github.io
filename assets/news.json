@@ -1,8 +1,83 @@
 {
-  "edition": "Tuesday 22 December 2026, 18:38 PKT",
-  "editionAr": "الثلاثاء 22 ديسمبر 2026، 18:38 بتوقيت باكستان",
-  "editionUr": "منگل 22 دسمبر 2026، 18:38 PKT",
+  "edition": "Tuesday 22 December 2026, 19:40 PKT",
+  "editionAr": "الثلاثاء 22 ديسمبر 2026، 19:40 بتوقيت باكستان",
+  "editionUr": "منگل 22 دسمبر 2026، 19:40 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "19:40 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/sixth-man-jailed-over-uks-pelicot-type-rape-case-2026-12-22/",
+      "place": "Winchester, England",
+      "slug": "philip-young-life-sentence-ex-wife",
+      "en": "A sixth man has been jailed for eight years over the UK Pelicot-type rape case, in which Joanne Young was drugged by her then husband Philip and advertised for sex online, Reuters reports",
+      "ar": "سجن رجل سادس ثماني سنوات في قضية الاغتصاب البريطانية الشبيهة بقضية بيليكو، حيث خدر فيليب زوجته آنذاك جوان وأعلن عنها للجنس عبر الإنترنت، بحسب رويترز",
+      "ur": "برطانیہ کے پیلیکو جیسے زیادتی کیس میں چھٹے شخص کو آٹھ سال قید، جس میں جوان ینگ کو اس کے اس وقت کے شوہر فلپ نے نشہ دیا اور آن لائن جنس کے لیے اشتہار دیا، رائٹرز کی خبر",
+      "sum": "Mohammed Hassan has been sentenced to eight years in prison at Winchester Crown Court after being found guilty of sexual assault, Reuters reports. He is the sixth man jailed over the abuse of Joanne Young, whose then husband Philip Young drugged her and advertised her for sex online. Philip Young was sentenced on Monday to at least 24 years, while four other men received between nine and 14 years.",
+      "sumAr": "حكم على محمد حسن بالسجن ثماني سنوات في محكمة وينشستر الملكية بعد إدانته بالاعتداء الجنسي، بحسب رويترز. وهو الرجل السادس الذي يسجن في قضية الاعتداء على جوان يونغ، التي خدرها زوجها آنذاك فيليب يونغ وأعلن عنها للجنس عبر الإنترنت. وحكم على فيليب يونغ يوم الاثنين بالسجن 24 عاما على الأقل، بينما حصل أربعة رجال آخرين على أحكام بين تسعة و14 عاما.",
+      "sumUr": "رائٹرز کے مطابق محمد حسن کو ونچسٹر کراؤن کورٹ میں جنسی حملے کا مجرم پائے جانے پر آٹھ سال قید کی سزا سنائی گئی ہے۔ وہ جوان ینگ کے ساتھ ظلم کے کیس میں قید ہونے والے چھٹے شخص ہیں، جن کے اس وقت کے شوہر فلپ ینگ نے انہیں نشہ دیا اور آن لائن جنس کے لیے ان کا اشتہار دیا۔ فلپ ینگ کو پیر کو کم از کم 24 سال کی سزا سنائی گئی، جبکہ چار دیگر مردوں کو نو سے 14 سال کے درمیان سزائیں ملیں۔",
+      "body": [
+        "A sixth man involved in the sexual abuse of Joanne Young, who was repeatedly drugged by her then husband Philip and advertised for sex online, has been sentenced to eight years in jail, Reuters reports. Mohammed Hassan was sentenced at Winchester Crown Court in southern England on Tuesday after being found guilty of sexual assault, bringing the sentencing in the case to a close a day after the heaviest terms were handed down.",
+        "Joanne Young, a mother of three who had thought she was living a normal and contented life, was advertised online by her then husband as available for unprotected sex, Reuters reports, and would be tied to her bed and blindfolded. She waived her right to anonymity to draw attention to the case, which echoes that of Gisele Pelicot in France, and the judge described her as a hero of our times.",
+        "Philip Young, 50, was sentenced on Monday to a minimum of 24 years in jail, while four other men were sentenced to between nine and 14 years each for rape or sexual abuse. This story first reported that Philip Young, a former Conservative councillor, admitted drugging and raping his wife over a period running from 2010 to 2024 and pleaded guilty to 56 charges, including 11 counts of raping his now ex-wife, and that Joanne Young had called outside the court for stronger consent laws in the hope that her case would encourage other victims to come forward.",
+        "That call has now been taken up at the top of government. Joanne Young has said it can never be reasonable to believe a woman consented because of her husband's words and actions, and that a man who wants to have sex with a woman needs to ask her, adding that she was never asked. Prime Minister Andy Burnham has said he is determined to drive forward a national effort to tackle predatory behaviour at its roots, Reuters reports.",
+        "The case has also exposed a wider pattern. British police said earlier this month that they had identified hundreds of online networks dedicated to drugging and sexually assaulting women, involving thousands of men, and Europol has set up an international operation to tackle the issue, led by investigators from Britain and Germany and including authorities from the United States, France and Canada. The head of Rape Crisis, a British support charity, told the BBC it had been inundated with calls since the Young case came to prominence.",
+        "The desk will update this story as the government sets out any change to consent law and as police and Europol say more about the online networks they have identified.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Europe",
+      "time": "19:39 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/spains-far-right-vox-back-feijoo-pm-yet-decide-coalition-2026-12-22/",
+      "place": "Madrid, Spain",
+      "slug": "spain-vox-backs-feijoo-prime-minister",
+      "en": "Spain's far-right Vox will vote to make conservative leader Alberto Nunez Feijoo prime minister, but has not decided whether to join a coalition government, Reuters reports",
+      "ar": "حزب فوكس اليميني المتطرف في إسبانيا سيصوت لاختيار الزعيم المحافظ ألبرتو نونييز فييخو رئيسا للوزراء، لكنه لم يقرر بعد ما إذا كان سينضم إلى حكومة ائتلافية، بحسب رويترز",
+      "ur": "اسپین کی انتہائی دائیں بازو کی جماعت ووکس قدامت پسند رہنما البرٹو نونیز فیخو کو وزیراعظم بنانے کے حق میں ووٹ دے گی، لیکن اس نے ابھی فیصلہ نہیں کیا کہ وہ اتحادی حکومت میں شامل ہوگی یا نہیں، رائٹرز کی خبر",
+      "sum": "Spain's far-right Vox party confirmed on Tuesday it would vote to make the leader of the conservative People's Party, Alberto Nunez Feijoo, Spain's next prime minister, Reuters reports. Vox has not yet decided whether to join a coalition government or support it from outside. The People's Party won 134 seats in last month's election and Vox won 52, giving them a combined absolute majority in the 350-seat house.",
+      "sumAr": "أكد حزب فوكس اليميني المتطرف في إسبانيا يوم الثلاثاء أنه سيصوت لاختيار زعيم حزب الشعب المحافظ ألبرتو نونييز فييخو رئيسا مقبلا للوزراء، بحسب رويترز. ولم يقرر فوكس بعد ما إذا كان سينضم إلى حكومة ائتلافية أو سيدعمها من الخارج. وفاز حزب الشعب بـ134 مقعدا في انتخابات الشهر الماضي وفاز فوكس بـ52 مقعدا، ما يمنحهما معا أغلبية مطلقة في المجلس المؤلف من 350 مقعدا.",
+      "sumUr": "رائٹرز کے مطابق اسپین کی انتہائی دائیں بازو کی جماعت ووکس نے منگل کو تصدیق کی کہ وہ قدامت پسند پیپلز پارٹی کے رہنما البرٹو نونیز فیخو کو اسپین کا اگلا وزیراعظم بنانے کے حق میں ووٹ دے گی۔ ووکس نے ابھی فیصلہ نہیں کیا کہ وہ اتحادی حکومت میں شامل ہوگی یا باہر سے اس کی حمایت کرے گی۔ پیپلز پارٹی نے گزشتہ ماہ کے انتخاب میں 134 نشستیں جیتیں اور ووکس نے 52 نشستیں حاصل کیں، جس سے انہیں 350 نشستوں والے ایوان میں مشترکہ واضح اکثریت حاصل ہے۔",
+      "body": [
+        "Spain's far-right Vox party confirmed on Tuesday it would vote to make the leader of the conservative People's Party, Alberto Nunez Feijoo, Spain's next prime minister, Reuters reports, although it has not yet decided whether to join a coalition government. The confirmation settles the question of who will lead the next government, but leaves open the shape that government will take.",
+        "Feijoo's investiture is a done deal, Vox leader Santiago Abascal told reporters in the lower house, where the new legislature will meet for the first time on Wednesday. His party's role in the future government, he added, would depend on the type of agreement it eventually reached with the People's Party, either a formal coalition or external support on a confidence-and-supply basis.",
+        "The arithmetic behind that confidence is clear. The People's Party came first in last month's election with 134 seats while Vox won 52 seats, giving them a combined absolute majority in the 350-seat house. That majority means Feijoo does not need votes from beyond the two parties, and it gives Vox real leverage over the terms on which it lends its support.",
+        "Asked whether he expected a deal to be finalised before a round of consultations with King Felipe, who then nominates a candidate for prime minister, Abascal would not make predictions. The parties are working on it and are eager to get it done, he said, but above all they want it done right and for the agreement to be solid. An investiture vote is expected next month.",
+        "The two parties have already shown they can reach agreements where it suits them. After Monday's deal to have People's Party lawmakers preside over both houses of parliament, the party named Cayetana Alvarez de Toledo as its candidate to lead the lower house, while Pedro Rollan will stay on as Senate president. Alvarez de Toledo, 52, a marchioness of Argentine and French descent with a doctorate in history who had been tipped as a possible foreign minister, will become the fifth woman to serve as speaker of the lower house.",
+        "The desk will update this story as Vox and the People's Party settle whether their arrangement will be a coalition or confidence-and-supply support, and as the consultations with King Felipe and the investiture vote approach.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/spain-vox-backs-feijoo-prime-minister.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "19:38 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/aerospace-defense/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-2026-12-22/",
+      "place": "Kyiv, Ukraine",
+      "slug": "ukraine-fp7-ballistic-missile-strike",
+      "en": "Ukraine says it has carried out its first successful strike on a Russian military target with its new domestically produced FP-7 ballistic missile, President Zelenskiy says, Reuters reports",
+      "ar": "أوكرانيا تقول إنها نفذت أول ضربة ناجحة على هدف عسكري روسي بصاروخها الباليستي الجديد FP-7 المنتج محليا، بحسب الرئيس زيلينسكي ورويترز",
+      "ur": "یوکرین کا کہنا ہے کہ اس نے اپنے نئے مقامی طور پر تیار کردہ FP-7 بیلسٹک میزائل سے روسی فوجی ہدف پر پہلا کامیاب حملہ کیا ہے، صدر زیلنسکی کا کہنا ہے، رائٹرز کی خبر",
+      "sum": "Ukraine has carried out its first successful strike on a Russian military target with the country's new domestically produced FP-7 ballistic missile, President Volodymyr Zelenskiy said, Reuters reports. Zelenskiy published footage of what appeared to be the missile striking a target, but did not say what had been struck or where it was located. The FP-7 is made by Fire Point and has a range of 250 kilometres.",
+      "sumAr": "نفذت أوكرانيا أول ضربة ناجحة على هدف عسكري روسي بصاروخها الباليستي الجديد FP-7 المنتج محليا، بحسب ما قاله الرئيس فولوديمير زيلينسكي ورويترز. ونشر زيلينسكي لقطات لما بدا أنه الصاروخ يصيب هدفا، لكنه لم يقل ما الذي أصيب أو أين كان موقعه. ويصنع صاروخ FP-7 شركة فاير بوينت ويبلغ مداه 250 كيلومترا.",
+      "sumUr": "رائٹرز کے مطابق صدر وولودیمیر زیلنسکی نے کہا کہ یوکرین نے ملک کے نئے مقامی طور پر تیار کردہ FP-7 بیلسٹک میزائل سے روسی فوجی ہدف پر پہلا کامیاب حملہ کیا ہے۔ زیلنسکی نے فوٹیج شائع کی جس میں بظاہر میزائل ہدف کو نشانہ بناتا دکھائی دیا، لیکن انہوں نے یہ نہیں بتایا کہ کیا نشانہ بنایا گیا یا وہ کہاں واقع تھا۔ FP-7 فائر پوائنٹ بناتی ہے اور اس کی رینج 250 کلومیٹر ہے۔",
+      "body": [
+        "Ukraine has carried out its first successful strike on a Russian military target with the country's new domestically produced FP-7 ballistic missile, President Volodymyr Zelenskiy said, Reuters reports. It is the first time Kyiv has claimed a confirmed hit with the weapon, and it marks another step in Ukraine's effort to build the long-range strike capacity it has long lacked.",
+        "Zelenskiy published black-and-white footage on X on Tuesday of what appeared to be the missile striking a target. He did not say what had been struck, or where the target was located, so the claim rests for now on the footage and the president's word rather than on a named place or a confirmed result on the ground.",
+        "The announcement also fills in a gap left earlier in the autumn. In October, Zelenskiy had previously announced the FP-7's first use in combat, but did not specify then where it was or whether it had been successful. Tuesday's statement is the first time he has described a strike with the missile as successful.",
+        "The FP-7 is made by Fire Point, a private company founded after Russia's 2022 full-scale invasion of Ukraine, which has grown into the country's biggest producer of long-range drones and is now also making cruise and ballistic missiles. Fire Point says the FP-7 has a range of 250 kilometres and that it is working on a larger, longer-range missile called the FP-9, which will be capable of reaching Moscow.",
+        "Ukraine has built up a substantial arsenal of domestically produced long-range weaponry as it seeks to hit back at Russia, having been frustrated at its inability to match Moscow's vast ballistic missile capabilities, which allow targets within several hundred kilometres to be hit in minutes by a missile that flies in from above at several times the speed of sound. In November, Ukraine destroyed a span of Europe's longest bridge, linking the occupied Crimean peninsula to Russia across the Kerch Strait, with an array of drones and missiles of mostly domestic manufacture, although not including the FP-7.",
+        "The desk will update this story as Kyiv, Fire Point or Moscow say more about what the FP-7 struck and how widely the missile is now being used.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-fp7-ballistic-missile-strike.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -1220,30 +1295,6 @@
         "The full Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Europe",
-      "time": "03:41 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
-      "place": "Winchester, England",
-      "en": "Philip Young jailed for life in the UK, to serve at least 24 years, for drugging and raping his ex-wife Joanne and inviting strangers to abuse her, Al Jazeera reports",
-      "ar": "فيليب يونغ يسجن مدى الحياة في بريطانيا، على أن يقضي 24 عاما على الأقل، لتخدير زوجته السابقة جوان واغتصابها ودعوة غرباء للاعتداء عليها، بحسب الجزيرة",
-      "ur": "فلپ ینگ کو برطانیہ میں عمر قید، کم از کم 24 سال گزارنے ہوں گے، سابق اہلیہ جوان کو نشہ دے کر زیادتی کرنے اور اجنبیوں کو بلانے پر، الجزیرہ کی خبر",
-      "sum": "A British court has sentenced Philip Young to life in prison, to serve at least 24 years, for drugging and raping his then wife Joanne and inviting other men online to abuse her without her knowledge, Al Jazeera reports. The 50-year-old former Conservative councillor admitted the abuse, which ran from 2010 to 2024, and pleaded guilty to 56 charges, including 11 counts of raping his now ex-wife. Joanne Young waived her anonymity and called outside Winchester Crown Court for stronger consent laws, saying she hoped her case would encourage other victims to come forward.",
-      "sumAr": "حكمت محكمة بريطانية على فيليب يونغ بالسجن مدى الحياة، على أن يقضي 24 عاما على الأقل، لتخدير زوجته آنذاك جوان واغتصابها ودعوة رجال آخرين عبر الإنترنت للاعتداء عليها دون علمها، بحسب الجزيرة. وأقر الرجل البالغ من العمر 50 عاما، وهو مستشار سابق في حزب المحافظين، بالاعتداء الذي استمر من عام 2010 إلى عام 2024، واعترف بالذنب في 56 تهمة، بينها 11 تهمة باغتصاب زوجته السابقة الآن. وتنازلت جوان يونغ عن حقها في عدم الكشف عن هويتها ودعت خارج محكمة وينشستر الملكية إلى تشديد قوانين الموافقة، قائلة إنها تأمل أن تشجع قضيتها ضحايا آخرين على التقدم.",
-      "sumUr": "برطانوی عدالت نے فلپ ینگ کو عمر قید کی سزا سنائی ہے، جس میں کم از کم 24 سال گزارنے ہوں گے، اپنی اس وقت کی اہلیہ جوان کو نشہ دے کر زیادتی کرنے اور اس کے علم کے بغیر دیگر مردوں کو آن لائن بلانے پر، الجزیرہ کی خبر۔ 50 سالہ سابق کنزرویٹو کونسلر نے 2010 سے 2024 تک جاری رہنے والے ظلم کا اعتراف کیا اور 56 الزامات میں قصوروار ہونے کا اقرار کیا، جن میں اپنی اب سابق اہلیہ سے زیادتی کے 11 الزامات شامل ہیں۔ جوان ینگ نے اپنی شناخت ظاہر کرنے کا فیصلہ کیا اور ونچسٹر کراؤن کورٹ کے باہر رضامندی کے قوانین سخت کرنے کا مطالبہ کرتے ہوئے کہا کہ انہیں امید ہے کہ ان کا مقدمہ دیگر متاثرین کو سامنے آنے کی ترغیب دے گا۔",
-      "slug": "philip-young-life-sentence-ex-wife",
-      "body": [
-        "Philip Young has been jailed for life in the UK and will serve at least 24 years for drugging and raping his then wife Joanne and inviting strangers to abuse her, Al Jazeera reports. Judge Pushpinder Saini sentenced the 50-year-old at Winchester Crown Court on Monday, describing a double life and a campaign of rape of the most wicked and deceptive type imaginable.",
-        "Young, a former Conservative councillor, admitted drugging and raping his wife over a period running from 2010 to 2024. He pleaded guilty to 56 charges, including 11 counts of raping his now ex-wife. The judge told him that by day he had presented himself as a successful businessman, local councillor, school governor and loving husband and father, while by night, and in his hidden online life, he was a serial sex offender.",
-        "During more than a decade of abuse, Young invited other men online to have sex with his then wife without her knowledge after drugging her. Four other men were also sentenced to between nine and 14 years for raping or sexually assaulting Joanne Young, and a sixth defendant is due to be sentenced on Tuesday.",
-        "Joanne Young chose to waive her anonymity, saying she hoped her case would make it more likely for other victims of abuse to come forward. Speaking outside the court in southern England after the sentencing, she called on the government to strengthen the laws on consent. Men in this case argued they believed she had consented because of what her ex-husband said, she noted, adding that a man who wants to have sex with a woman needs to ask her, and that she was never asked.",
-        "The case has drawn comparisons with that of Gisele Pelicot in France, whom the BBC arranged for Joanne Young to meet in Paris earlier this month. In December 2024, Pelicot's ex-husband Dominique was convicted along with 50 other men of sexually assaulting her between 2011 and 2020 while she was drugged, and Pelicot, like Young, also waived her anonymity. Young said she did not know if she would have been able to go public without having someone who came before her.",
-        "The full Al Jazeera report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html"
     },
     {
       "sec": "Business",

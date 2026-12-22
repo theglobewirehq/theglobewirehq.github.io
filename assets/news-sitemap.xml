@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T19:40:00+05:00</news:publication_date>
+      <news:title>A sixth man has been jailed for eight years over the UK Pelicot-type rape case, in which Joanne Young was drugged by her then husband Philip and advertised for sex online, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/spain-vox-backs-feijoo-prime-minister.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T19:39:00+05:00</news:publication_date>
+      <news:title>Spain&#x27;s far-right Vox will vote to make conservative leader Alberto Nunez Feijoo prime minister, but has not decided whether to join a coalition government, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-fp7-ballistic-missile-strike.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T19:38:00+05:00</news:publication_date>
+      <news:title>Ukraine says it has carried out its first successful strike on a Russian military target with its new domestically produced FP-7 ballistic missile, President Zelenskiy says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/lng-tanker-attacked-gulf-of-oman-khor-fakkan.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -406,14 +430,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T03:57:00+05:00</news:publication_date>
       <news:title>UN Security Council recommends Catherine Pollard as caretaker UN leader until end of February after deadlock over new secretary-general, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T03:41:00+05:00</news:publication_date>
-      <news:title>Philip Young jailed for life in the UK, to serve at least 24 years, for drugging and raping his ex-wife Joanne and inviting strangers to abuse her, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
