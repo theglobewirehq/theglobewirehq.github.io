@@ -1,8 +1,80 @@
 {
- "edition": "Tuesday 22 December 2026, 10:19 PKT",
- "editionAr": "الثلاثاء 22 ديسمبر 2026، 10:19 بتوقيت باكستان",
- "editionUr": "منگل 22 دسمبر 2026، 10:19 PKT",
+ "edition": "Tuesday 22 December 2026, 11:23 PKT",
+ "editionAr": "الثلاثاء 22 ديسمبر 2026، 11:23 بتوقيت باكستان",
+ "editionUr": "منگل 22 دسمبر 2026، 11:23 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Americas",
+   "time": "11:23 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/americas/us-military-holds-drills-near-guantanamo-bay-cuba-tension-rises-2026-12-22/",
+   "place": "Guantanamo Bay, Cuba",
+   "slug": "us-guantanamo-drills-cuba-tension",
+   "en": "US military holds maritime and amphibious drills in the Caribbean, including near Guantanamo Bay in Cuba, as tension with Havana rises, Reuters reports",
+   "ar": "الجيش الأمريكي يجري تدريبات بحرية وبرمائية في البحر الكاريبي، منها قرب خليج غوانتانامو في كوبا، مع تصاعد التوتر مع هافانا، بحسب رويترز",
+   "ur": "امریکی فوج نے کیریبین میں بحری اور آبی و زمینی مشقیں کیں جن میں کیوبا کے گوانتانامو بے کے قریب مشقیں بھی شامل تھیں، ہوانا کے ساتھ کشیدگی بڑھ رہی ہے، رائٹرز کی خبر",
+   "sum": "The US military conducted a series of maritime and amphibious training exercises in the Caribbean, including near the US naval base at Guantanamo Bay in Cuba, a spokesperson for its Southern Command said on Monday, Reuters reports. The drills come amid heightened tension between the two countries, with Cuba saying last week it had updated defence plans and stepped up military preparations for possible US airstrikes or other attacks.",
+   "sumAr": "أجرى الجيش الأمريكي سلسلة من التدريبات البحرية والبرمائية في البحر الكاريبي، منها قرب القاعدة البحرية الأمريكية في خليج غوانتانامو في كوبا، بحسب ما قاله متحدث باسم قيادته الجنوبية يوم الاثنين ونقلته رويترز. وتأتي التدريبات وسط توتر متصاعد بين البلدين، إذ قالت كوبا الأسبوع الماضي إنها حدثت خططها الدفاعية وكثفت استعداداتها العسكرية تحسبا لضربات جوية أمريكية محتملة أو هجمات أخرى.",
+   "sumUr": "امریکی فوج نے کیریبین میں بحری اور آبی و زمینی تربیتی مشقوں کا سلسلہ منعقد کیا جن میں کیوبا کے گوانتانامو بے میں واقع امریکی بحری اڈے کے قریب مشقیں بھی شامل تھیں، اس کی سدرن کمانڈ کے ترجمان نے پیر کو کہا، رائٹرز کی خبر۔ یہ مشقیں دونوں ملکوں کے درمیان بڑھتی کشیدگی کے دوران ہوئی ہیں، کیوبا نے گزشتہ ہفتے کہا تھا کہ اس نے دفاعی منصوبے تازہ کیے ہیں اور ممکنہ امریکی فضائی حملوں یا دیگر حملوں کے لیے فوجی تیاریاں تیز کر دی ہیں۔",
+   "body": [
+    "The US military conducted a series of maritime and amphibious training exercises in the Caribbean, including near the US naval base at Guantanamo Bay in Cuba, a spokesperson for its Southern Command said on Monday, Reuters reports. The drills come amid heightened tension between the two countries, and their location, close to the Cuban coast, is part of what makes them hard for Havana to ignore.",
+    "The training included activities meant to strengthen the ability of US forces to operate across a range of maritime and amphibious operations, the spokesperson said. Among them were maritime interdiction, personnel recovery and casualty evacuation, all intended, in the command's framing, to combat hemispheric threats including narco-terrorists.",
+    "Cuba has been preparing for something more serious than exercises. Havana said last week it had updated its defence plans and stepped up military preparations for possible US airstrikes or other attacks, and General Roberto Legra told the National Assembly that US military reconnaissance flights around the island increased from February to mid-December, in what Cuba sees as a wider escalation of pressure.",
+    "That pressure has been building for months. Washington has cut off the island's fuel supply this year and tightened sanctions against state businesses and officials, while Cuba grapples with a severe economic and energy crisis marked by chronic fuel shortages and prolonged blackouts. Drills near Guantanamo Bay land differently on an island already short of fuel and power, which is why the exercises drew attention well beyond the base itself.",
+    "The desk will update this story as Havana responds to the drills and as Washington says more about the exercises and the pressure campaign around them.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/us-guantanamo-drills-cuba-tension.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Americas",
+   "time": "11:22 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+   "place": "Mar-a-Lago, United States",
+   "slug": "netanyahu-eisenkot-iran-strike-denial",
+   "en": "Trump to host Israel's Prime Minister Gadi Eisenkot at Mar-a-Lago today for their first face-to-face meeting, with Iran and Gaza on the agenda, Reuters reports",
+   "ar": "ترامب يستضيف رئيس الوزراء الإسرائيلي غادي أيزنكوت في مارالاغو اليوم في أول لقاء وجها لوجه بينهما، وإيران وغزة على جدول الأعمال، بحسب رويترز",
+   "ur": "ٹرمپ آج مارا لاگو میں اسرائیلی وزیر اعظم گادی آئزن کوٹ کی میزبانی کریں گے، یہ ان کی پہلی بالمشافہ ملاقات ہوگی جس میں ایران اور غزہ ایجنڈے میں شامل ہیں، رائٹرز کی خبر",
+   "sum": "US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon, Reuters reports. The meeting is scheduled for 5 p.m. local time, and Eisenkot said on Monday that Iran would top the agenda.",
+   "sumAr": "يستضيف الرئيس الأمريكي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي أيزنكوت في منتجعه مارالاغو يوم الثلاثاء في أول لقاء وجها لوجه بينهما، وهو اجتماع قد يحدد كيفية تعامل الحليفين مع النزاعات المتعلقة بإيران وغزة وسوريا ولبنان، بحسب رويترز. ومن المقرر أن يعقد الاجتماع في الساعة الخامسة مساء بالتوقيت المحلي، وقال أيزنكوت يوم الاثنين إن إيران ستتصدر جدول الأعمال.",
+   "sumUr": "امریکی صدر ڈونلڈ ٹرمپ منگل کو اپنے مارا لاگو اسٹیٹ میں اسرائیل کے نئے وزیر اعظم گادی آئزن کوٹ کی میزبانی کریں گے، یہ ان کی پہلی بالمشافہ ملاقات ہوگی جو اس بات کا تعین کر سکتی ہے کہ دونوں اتحادی ایران، غزہ، شام اور لبنان سے جڑے تنازعات سے کیسے نمٹیں گے، رائٹرز کی خبر۔ ملاقات مقامی وقت کے مطابق شام 5 بجے طے ہے اور آئزن کوٹ نے پیر کو کہا تھا کہ ایران ایجنڈے میں سب سے اوپر ہوگا۔",
+   "body": [
+    "US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, Reuters reports, in a meeting scheduled for 5 p.m. local time that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon. Eisenkot, who took office this month after ousting Benjamin Netanyahu following an October election, is the first Israeli prime minister Trump has worked with other than Netanyahu, and a priority for him will be establishing trust and conveying that he is true to his word, according to a person briefed on the visit.",
+    "Money is part of that conversation. Eisenkot is expected to press Trump to maintain 3.8 billion dollars in annual US military aid to Israel until 2028, the person said, after Trump announced in November that he and Netanyahu had agreed to end the funding this year. Trump has praised the new prime minister as greatly respected, but praise and a funding commitment are different things, and Eisenkot will be looking for the second.",
+    "Iran sits at the top of the agenda, as Eisenkot himself said on Monday. He has struck a more cautious tone than Netanyahu while sharing the widely held view in Israel that a nuclear-armed Tehran poses an existential threat, and in a November 30 call he told Trump he does not support Israel acting alone against Iran and did not consider regime change there a feasible war goal, according to three people briefed on the exchange. There have been impressive military achievements by the Israeli and US militaries and there were sanctions, Eisenkot said on Monday, but the capability is still there, in the basic ability to enrich uranium, to develop missile capabilities and to operate through proxies.",
+    "Gaza will test how far the new relationship can go. Eisenkot has committed his government to Trump's 20-point peace plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt, and Trump's Board of Peace said on Monday that diplomatic efforts to disarm Hamas would be given a limited period to succeed, with withdrawals and reconstruction depending on verified demilitarisation. Eisenkot reaffirmed his commitment to agreements reached under Netanyahu but warned Israel would act to disarm Hamas if the group failed to comply, and he has said Hamas rule in the enclave must end, a line that reflects how hard major concessions remain to sell to Israelis after the October 7, 2023 attack that killed around 1,200 people.",
+    "Syria and Lebanon round out an agenda that is really about the whole region. The change in Israeli leadership could offer Trump an opening to revive stalled talks between Israel and Syria, which US envoy Thomas Barrack has said Washington wants to resume under Eisenkot, even as Israeli forces remain in areas of southern Lebanon that Israel calls security zones, where they have razed villages they say Hezbollah militants used to stage attacks, and occupy territory in the Syrian-controlled part of the Golan Heights beyond areas held since 1967. Several rounds of US-brokered Israel-Lebanon talks have ended with no breakthrough, initial Israel-Syria talks have made little headway, and Israeli artillery fire killed four Nepalese peacekeepers in Syria last week, in a strike Israel said was not intended to hit the UN facility.",
+    "For Eisenkot, the meeting is also a chance to reset Israel's standing in the United States, which opinion surveys show has fallen to record lows across the political spectrum. Netanyahu was extremely unpopular with the American public, including the American Jewish public, while Eisenkot is an unknown quantity who will start in a better place but still has to work hard to improve that standing, said Jonathan Rynhold, a political scientist at Bar-Ilan University. The desk will update this story after the two leaders meet and say what, if anything, they agreed on Iran, Gaza and the aid question.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "11:21 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/",
+   "place": "Zaporizhzhia, Ukraine",
+   "slug": "russia-hits-zaporizhzhia-bridge-chornomorsk-ships",
+   "en": "Russia says it hit a bridge in Ukraine's Zaporizhzhia and cargo ships at and heading to the Black Sea port of Chornomorsk, defence ministry says, Reuters reports",
+   "ar": "روسيا تقول إنها ضربت جسرا في زابوريجيا الأوكرانية وسفن شحن في ميناء تشورنومورسك على البحر الأسود ومتجهة إليه، بحسب وزارة الدفاع ورويترز",
+   "ur": "روس کا کہنا ہے کہ اس نے یوکرین کے زاپوریژیا میں ایک پل اور بحیرہ اسود کی بندرگاہ چورنومورسک میں موجود اور اس کی طرف جانے والے کارگو جہازوں کو نشانہ بنایا، وزارت دفاع نے کہا، رائٹرز کی خبر",
+   "sum": "Russia's military hit a bridge in Ukraine's southern city of Zaporizhzhia, a cargo ship in the Black Sea port of Chornomorsk and another vessel on its way there, among other targets, the defence ministry said on Telegram on Tuesday, Reuters reports. Two people were injured in Zaporizhzhia, Governor Mykhailo Semikin said, and Reuters could not immediately independently confirm the reports.",
+   "sumAr": "ضرب الجيش الروسي جسرا في مدينة زابوريجيا بجنوب أوكرانيا وسفينة شحن في ميناء تشورنومورسك على البحر الأسود وسفينة أخرى في طريقها إلى هناك، ضمن أهداف أخرى، بحسب ما قالته وزارة الدفاع على تيليغرام يوم الثلاثاء ونقلته رويترز. وقال الحاكم ميخائيلو سيميكين إن شخصين أصيبا في زابوريجيا، ولم تتمكن رويترز على الفور من تأكيد التقارير بشكل مستقل.",
+   "sumUr": "روس کی فوج نے یوکرین کے جنوبی شہر زاپوریژیا میں ایک پل، بحیرہ اسود کی بندرگاہ چورنومورسک میں ایک کارگو جہاز اور وہاں جانے والے ایک اور جہاز سمیت دیگر اہداف کو نشانہ بنایا، وزارت دفاع نے منگل کو ٹیلی گرام پر کہا، رائٹرز کی خبر۔ گورنر میخائیلو سیمیکن نے کہا کہ زاپوریژیا میں دو افراد زخمی ہوئے، اور رائٹرز فوری طور پر ان اطلاعات کی آزادانہ تصدیق نہیں کر سکا۔",
+   "body": [
+    "Russia's military hit a bridge in Ukraine's southern city of Zaporizhzhia, a cargo ship in the Black Sea port of Chornomorsk and another vessel on its way there, among other targets, the defence ministry said on Telegram on Tuesday, Reuters reports. The claim puts two of the war's recurring targets in a single announcement, the infrastructure of a frontline region and the shipping that keeps Ukraine's Black Sea trade moving.",
+    "Zaporizhzhia has been taking heavier fire for weeks. Russia has stepped up strikes on the region, which it only partially controls, targeting bridges, power and other infrastructure there and killing and wounding residents, and Tuesday's reported bridge strike fits that pattern of pressure on the crossings and services the city depends on.",
+    "Two people were injured in Zaporizhzhia, Governor Mykhailo Semikin said on Telegram on Tuesday, adding that mobile phone and internet services were partially restored after the recent attacks. That detail says something about the rhythm of life under the strikes, where communications come back in pieces between one round of damage and the next.",
+    "Reuters could not immediately independently confirm the reports, and Moscow denies deliberately targeting civilians. The desk will update this story as Ukraine responds on the bridge and the two vessels, and as any independent confirmation of the strikes emerges.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/russia-hits-zaporizhzhia-bridge-chornomorsk-ships.html"
+  },
   {
    "sec": "Business",
    "reg": "Americas",
@@ -1208,30 +1280,6 @@
     "The Reuters report is linked below."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/saddam-haftar-eastern-libya-army-chief.html"
-  },
-  {
-   "sec": "Middle East",
-   "reg": "Middle East",
-   "time": "21:06 PKT",
-   "src": "Arab News (AFP)",
-   "srcUrl": "https://www.arabnews.com/middle-east/netanyahu-says-attack-on-iran-scrapped-successors-party-calls-him-liar-3017299",
-   "place": "Jerusalem, Israel",
-   "en": "Netanyahu says Eisenkot scrapped a major Iran strike he ordered, but Eisenkot's party calls the claim a lie and says no strike was cancelled, AFP reports",
-   "ar": "نتنياهو يقول إن أيزنكوت ألغى ضربة كبرى على إيران كان قد أمر بها، لكن حزب أيزنكوت يصف الادعاء بالكذب ويقول إنه لم تلغ أي ضربة، بحسب وكالة الصحافة الفرنسية",
-   "ur": "نیتن یاہو کا کہنا ہے کہ آئزن کوٹ نے ایران پر وہ بڑا حملہ منسوخ کر دیا جس کا انہوں نے حکم دیا تھا، مگر آئزن کوٹ کی جماعت نے اس دعوے کو جھوٹ قرار دیتے ہوئے کہا کہ کوئی حملہ منسوخ نہیں ہوا، اے ایف پی کی خبر",
-   "sum": "Former Israeli prime minister Benjamin Netanyahu said on Monday that he had ordered a major attack on Iran which his successor, Gadi Eisenkot, then scrapped, AFP reported. Eisenkot's Yashar party flatly denied the account, calling Netanyahu a liar and saying no preparations for a strike were cancelled and no strike was called off. The row erupted on the eve of Eisenkot's trip to the United States for his first meeting with President Donald Trump.",
-   "sumAr": "قال رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو يوم الاثنين إنه كان قد أمر بهجوم كبير على إيران ألغاه خلفه غادي أيزنكوت بعد ذلك، بحسب وكالة الصحافة الفرنسية. ونفى حزب ياشار الذي يقوده أيزنكوت هذه الرواية بشكل قاطع، واصفا نتنياهو بالكاذب وقائلا إنه لم تلغ أي استعدادات لضربة ولم تلغ أي ضربة أصلا. واندلع الخلاف عشية سفر أيزنكوت إلى الولايات المتحدة للقاء الرئيس دونالد ترامب لأول مرة.",
-   "sumUr": "سابق اسرائیلی وزیر اعظم بنجمن نیتن یاہو نے پیر کو کہا کہ انہوں نے ایران پر ایک بڑے حملے کا حکم دیا تھا جسے ان کے جانشین گادی آئزن کوٹ نے منسوخ کر دیا، اے ایف پی نے خبر دی۔ آئزن کوٹ کی جماعت یاشار نے اس بیان کی دو ٹوک تردید کی، نیتن یاہو کو جھوٹا قرار دیا اور کہا کہ نہ کسی حملے کی تیاریاں منسوخ ہوئیں اور نہ ہی کوئی حملہ روکا گیا۔ یہ تنازع آئزن کوٹ کے دورہ امریکا سے ایک دن پہلے سامنے آیا ہے جہاں ان کی صدر ڈونلڈ ٹرمپ سے پہلی ملاقات ہونی ہے۔",
-   "slug": "netanyahu-eisenkot-iran-strike-denial",
-   "body": [
-    "Benjamin Netanyahu told reporters in parliament on Monday that Israel should by now have been living with the aftermath of a large-scale strike on Iran, and that the only reason it was not is that his successor called the operation off. The former prime minister said he had ordered a major attack a dozen days ago, to be carried out as soon as possible, but that the government changed between his decision and the date set for the strike. AFP reported that he accused Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman, a longtime Netanyahu nemesis, of acting in haste.",
-    "Eisenkot's party did not leave the claim standing for long. Yashar said the leader of the opposition spreads lies and untruths as naturally as he breathes, and it insisted that every head of the security establishment could testify that no preparations for a strike were cancelled and that Eisenkot called off no strike at all. The party went further, accusing Netanyahu of exploiting the state's security for personal ends, a habit it described as his method of governance for two decades. Liberman, for his part, said he had also checked with American officials, and that no attack plan was underway.",
-    "The argument matters because of who is having it, and when. Netanyahu is Israel's longest-serving prime minister, in and out of power for three decades, and he lost office to Eisenkot on December 10 in a parliamentary vote after elections. For months he has spoken of launching a new attack on Iran, following the major bombing campaigns earlier this year and in 2025, and he has vowed to topple a government that has been a sworn foe of Israel and the United States since the 1979 Islamic revolution. Eisenkot, a retired general, has suggested that goal is unrealistic and has argued instead for concentrating on setting back Iran's contested nuclear programme.",
-    "Monday's exchange also landed on the eve of Eisenkot's trip to the United States for his first meeting with President Donald Trump. Trump delighted Netanyahu by entering the war alongside Israel and endorsed him in the October 27 election, AFP noted, but he appeared not to have signed off on Netanyahu's hopes for another joint attack around the time of that vote. He has since said he believes Eisenkot will be excellent as prime minister, which is hardly the backdrop Netanyahu would have chosen for this fight.",
-    "For now the two accounts cannot both be true, and neither side has put evidence in public that would settle it. What readers can hold on to is the shape of the dispute itself: an ousted leader saying a war he ordered was stopped, and the government that replaced him saying there was no such war to stop. The desk will update this story if the security establishment speaks for itself, or if the Iran question surfaces in Eisenkot's meeting with Trump.",
-    "The AFP report, carried by Arab News, is linked below."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html"
   },
   {
    "sec": "Middle East",
