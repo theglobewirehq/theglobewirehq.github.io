@@ -1,8 +1,80 @@
 {
- "edition": "Wednesday 23 December 2026, 01:53 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 01:53 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 01:53 PKT",
+ "edition": "Wednesday 23 December 2026, 02:55 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 02:55 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 02:55 PKT",
  "stories": [
+  {
+   "sec": "Technology",
+   "reg": "Asia",
+   "time": "02:55 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+   "place": "India",
+   "slug": "india-whatsapp-antitrust-rival-ai-agents",
+   "en": "India's antitrust watchdog will examine claims Meta is abusing its dominance by blocking rival AI agents on WhatsApp, Reuters reports",
+   "ar": "هيئة مكافحة الاحتكار في الهند ستنظر في مزاعم بأن ميتا تسيء استخدام هيمنتها بحظر وكلاء الذكاء الاصطناعي المنافسين على واتساب، بحسب رويترز",
+   "ur": "بھارت کا مسابقتی نگران ادارہ ان دعووں کا جائزہ لے گا کہ میٹا واٹس ایپ پر حریف اے آئی ایجنٹس کو روک کر اپنی بالادستی کا ناجائز فائدہ اٹھا رہی ہے، رائٹرز کی خبر",
+   "sum": "India's antitrust watchdog will examine allegations that Meta is abusing its dominant position in the country by blocking rival AI agents on WhatsApp, Reuters reports, in the latest challenge for the company in its biggest market. The scrutiny by the Competition Commission of India follows a confidential filing on 19 December by the non-profit group Together We Fight Society, which is seeking an interim order to lift the ban while the review is underway, after Meta blocked general-purpose AI assistants last week and launched its own personal AI agent, Muse, in India, where WhatsApp has more than 500 million users.",
+   "sumAr": "ستنظر هيئة مكافحة الاحتكار في الهند في مزاعم بأن ميتا تسيء استخدام موقعها المهيمن في البلاد بحظر وكلاء الذكاء الاصطناعي المنافسين على واتساب، بحسب رويترز، في أحدث تحد يواجه الشركة في أكبر أسواقها. ويأتي نظر لجنة المنافسة الهندية بعد تقديم سري في 19 ديسمبر من مجموعة غير ربحية تدعى Together We Fight Society، تسعى إلى أمر مؤقت برفع الحظر أثناء المراجعة، بعدما حظرت ميتا مساعدي الذكاء الاصطناعي للأغراض العامة الأسبوع الماضي وأطلقت وكيلها الشخصي للذكاء الاصطناعي Muse في الهند، حيث لدى واتساب أكثر من 500 مليون مستخدم.",
+   "sumUr": "رائٹرز کے مطابق بھارت کا مسابقتی نگران ادارہ ان الزامات کا جائزہ لے گا کہ میٹا ملک میں اپنی غالب پوزیشن کا ناجائز فائدہ اٹھاتے ہوئے واٹس ایپ پر حریف اے آئی ایجنٹس کو روک رہی ہے، جو اس کی سب سے بڑی مارکیٹ میں کمپنی کے لیے تازہ ترین چیلنج ہے۔ بھارتی مسابقتی کمیشن کا یہ جائزہ غیر منافع بخش گروپ Together We Fight Society کی 19 دسمبر کی خفیہ درخواست کے بعد سامنے آیا ہے، جو جائزے کے دوران پابندی اٹھانے کے عبوری حکم کی خواہاں ہے، جبکہ میٹا نے گزشتہ ہفتے عمومی مقصد کے اے آئی اسسٹنٹس کو روکا اور بھارت میں اپنا ذاتی اے آئی ایجنٹ Muse متعارف کرایا، جہاں واٹس ایپ کے 500 ملین سے زائد صارفین ہیں۔",
+   "body": [
+    "India's antitrust watchdog will examine allegations that Meta is abusing its dominant position in the country by blocking rival AI agents on WhatsApp, Reuters reports. The case is the latest challenge for the company in its biggest market, and it puts the messaging app at the centre of a fight over who gets to offer personal AI assistants to hundreds of millions of users.",
+    "Personal AI agents such as Instinct, which act on a user's behalf rather than simply answering questions, have become a new battleground for the tech industry, and Anthropic and OpenAI have rolled out similar offerings. Such agents have grown hugely popular around the world for helping people shop, book travel and send emails, all from within messaging apps like WhatsApp, which is why access to the platform matters so much to the companies building them.",
+    "Last week Meta blocked such general-purpose AI assistants in most countries as it started enforcing its policies, and around the same time it launched its own personal AI agent, Muse, in India, where WhatsApp has more than 500 million users. The Competition Commission of India scrutiny follows a confidential filing on 19 December by the non-profit group Together We Fight Society, which accuses Meta of abusing its dominant position and is seeking an interim order that would lift the ban while the review is underway. The group argues that Meta's policy gives it unreviewable discretion over which competitors' products are permitted on WhatsApp, and that reserving that position for Muse turns a network built by users for messaging into an advantage in a different market. It also points to the impact on smaller businesses, saying that for an Indian startup without a marketing budget, a chat thread on an app already installed on more than 500 million phones is the lowest-cost route to users. Rival agents were blocked from WhatsApp on 14 December, the filing notes, and Muse entered India two days later.",
+    "Meta's policy has also drawn antitrust scrutiny in the European Union, Brazil and Britain, where the competition regulator last week ordered Meta to allow rival agents while its investigation is ongoing. Meta has contested antitrust challenges on the same subject in other markets, arguing that many AI options are available and people can use them through operating systems, devices, websites and industry partnerships. Meta did not respond to Reuters queries, and the Competition Commission of India, Instinct and Together We Fight Society also did not respond to requests for comment. Instinct has publicly apologised to its users for the disruption caused by the WhatsApp ban, saying they can continue using the agent on other channels such as Telegram, Signal or its own apps, and Indian media reported last week that government officials will summon Meta executives to discuss the policy.",
+    "The case lands while Meta is under pressure on several other fronts in India. It faces a government deadline to make WhatsApp work for new users only when a phone's SIM card is in place, a rule it and digital advocacy groups have resisted on the grounds that it encroaches on privacy and will do little to combat cyber fraud, and it is also battling allegations from Indian opposition parties that it favours the ruling government in content moderation, which it denies. The desk will update this story as the Competition Commission of India, Meta or the group behind the filing respond, and as any interim order is decided.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/india-whatsapp-antitrust-rival-ai-agents.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "02:54 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/middle-east/un-raises-gaza-appeal-citing-immense-needs-costly-restrictions-2026-12-22/",
+   "place": "Gaza",
+   "slug": "un-raises-gaza-appeal-4-6-billion",
+   "en": "The UN has raised its appeal for the occupied Palestinian territories, including Gaza, by over 10 percent to $4.6 billion for next year, Reuters reports",
+   "ar": "الأمم المتحدة رفعت نداءها للأراضي الفلسطينية المحتلة، بما فيها غزة، بأكثر من 10 بالمئة إلى 4.6 مليار دولار للعام المقبل، بحسب رويترز",
+   "ur": "اقوام متحدہ نے مقبوضہ فلسطینی علاقوں، بشمول غزہ، کے لیے اپنی اپیل میں 10 فیصد سے زائد اضافہ کر کے اگلے سال کے لیے 4.6 ارب ڈالر کر دی ہے، رائٹرز کی خبر",
+   "sum": "The United Nations has raised its appeal for the occupied Palestinian territories, including Gaza, by over 10 percent to $4.6 billion for next year, Reuters reports, saying Gazans are struggling to survive amid catastrophic conditions. The appeal compares with $4.06 billion for 2026, and the UN said Israeli restrictions continue to drive up the cost of the humanitarian response more than a year after a ceasefire that was also supposed to dramatically improve aid flows, while the 2026 appeal is so far only 37 percent funded.",
+   "sumAr": "رفعت الأمم المتحدة نداءها للأراضي الفلسطينية المحتلة، بما فيها غزة، بأكثر من 10 بالمئة إلى 4.6 مليار دولار للعام المقبل، بحسب رويترز، وقالت إن سكان غزة يكافحون من أجل البقاء وسط ظروف كارثية. ويقارن النداء بمبلغ 4.06 مليار دولار لعام 2026، وقالت الأمم المتحدة إن القيود الإسرائيلية تواصل رفع كلفة الاستجابة الإنسانية بعد أكثر من عام على وقف إطلاق نار كان يفترض أيضا أن يحسن تدفق المساعدات بشكل كبير، بينما لم يمول نداء عام 2026 حتى الآن إلا بنسبة 37 بالمئة.",
+   "sumUr": "رائٹرز کے مطابق اقوام متحدہ نے مقبوضہ فلسطینی علاقوں، بشمول غزہ، کے لیے اپنی اپیل میں 10 فیصد سے زائد اضافہ کر کے اگلے سال کے لیے 4.6 ارب ڈالر کر دی ہے اور کہا ہے کہ غزہ کے لوگ تباہ کن حالات میں زندہ رہنے کی جدوجہد کر رہے ہیں۔ یہ اپیل 2026 کے 4.06 ارب ڈالر کے مقابلے میں ہے، اور اقوام متحدہ نے کہا کہ اسرائیلی پابندیاں جنگ بندی کے ایک سال سے زائد عرصے بعد بھی انسانی امداد کی لاگت بڑھا رہی ہیں، حالانکہ جنگ بندی سے امداد کے بہاؤ میں بھی نمایاں بہتری متوقع تھی، جبکہ 2026 کی اپیل اب تک صرف 37 فیصد فنڈ ہو سکی ہے۔",
+   "body": [
+    "The United Nations on Tuesday raised its appeal for the occupied Palestinian territories, including Gaza, by over 10 percent to $4.6 billion for next year, Reuters reports, and said Gazans were struggling to survive amid catastrophic conditions. The appeal compares with $4.06 billion for 2026, according to UN documents, and the increase comes more than a year after a ceasefire to end the Israel-Hamas conflict that was also supposed to dramatically improve aid flows.",
+    "The UN said Israeli restrictions continue to drive up the cost of the humanitarian response. Its appeal said Israeli-imposed access barriers continue to severely constrain the humanitarian assistance on which the entire population relies, perpetuating immense needs, and that the humanitarian and protection crisis across the occupied Palestinian territory remains dire, with millions of Palestinians struggling to secure the essentials of daily life. Ramiz Alakbarov, the United Nations resident and humanitarian coordinator for the occupied Palestinian territories, said requests to Israel's new government to ease access have so far not resulted in policy changes, echoing earlier comments from aid groups.",
+    "COGAT, the Israeli military agency that coordinates aid, has previously said it facilitated large-scale entry of humanitarian aid into the Gaza Strip, which it said had led to major improvements in food security, the medical response, and water and sanitation infrastructure. That account sits alongside the UN warning that access barriers are still constraining the assistance the population depends on and making the response more expensive to deliver.",
+    "While the intensity of hostilities has fallen significantly in Gaza since the ceasefire, needs remain immense, the UN appeal said, as over 1.4 million people, more than two-thirds of the population, still live in tents where they are vulnerable to attacks and disease. Ongoing Israeli military encroachments in Gaza have confined Palestinians there to about a third of the prewar enclave, resulting in extreme overcrowding, the UN said, and about half of them live within 500 metres of known sites of unexploded bombs from the two-year Israel-Hamas conflict. The Israeli military said its forces are deployed in Gaza to protect Israel after the deadly Hamas attacks on 7 October 2023 that triggered the war.",
+    "The money already pledged falls well short of what was asked for this year. The 2026 appeal is so far just 37 percent funded, a UN website showed, and Alakbarov told an online press briefing that it is critical this downtrend is reversed in 2027. The desk will update this story as donors respond to the larger appeal and as the UN, Israel or aid groups report any change in access to Gaza.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/un-raises-gaza-appeal-4-6-billion.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "02:53 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
+   "place": "Brussels, Belgium",
+   "slug": "eu-transfers-10-billion-euros-ukraine",
+   "en": "The EU is transferring nearly 10 billion euros to Ukraine to support its fight against Russia, including 8.37 billion euros for defence, Ursula von der Leyen says, Reuters reports",
+   "ar": "الاتحاد الأوروبي يحول نحو 10 مليارات يورو إلى أوكرانيا لدعم قتالها ضد روسيا، منها 8.37 مليار يورو للدفاع، بحسب أورسولا فون دير لاين ورويترز",
+   "ur": "یورپی یونین روس کے خلاف لڑائی میں مدد کے لیے یوکرین کو تقریبا 10 ارب یورو منتقل کر رہی ہے، جس میں دفاع کے لیے 8.37 ارب یورو شامل ہیں، ارسلا فون ڈیر لیئن کا کہنا ہے، رائٹرز کی خبر",
+   "sum": "The European Union said on Tuesday it was transferring nearly 10 billion euros to Ukraine to support its fight against Russia, Reuters reports. European Commission President Ursula von der Leyen said more would come to support Ukraine's defence and ensure it can continue to defend itself, and the Commission said the funds included 8.37 billion euros for defence and 1.45 billion euros for macro-financial assistance.",
+   "sumAr": "قال الاتحاد الأوروبي يوم الثلاثاء إنه يحول نحو 10 مليارات يورو إلى أوكرانيا لدعم قتالها ضد روسيا، بحسب رويترز. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين إن المزيد سيأتي لدعم دفاع أوكرانيا وضمان قدرتها على مواصلة الدفاع عن نفسها، وقالت المفوضية إن الأموال تشمل 8.37 مليار يورو للدفاع و1.45 مليار يورو للمساعدة المالية الكلية.",
+   "sumUr": "رائٹرز کے مطابق یورپی یونین نے منگل کو کہا کہ وہ روس کے خلاف لڑائی میں مدد کے لیے یوکرین کو تقریبا 10 ارب یورو منتقل کر رہی ہے۔ یورپی کمیشن کی صدر ارسلا فون ڈیر لیئن نے کہا کہ یوکرین کے دفاع کی مدد اور اس کی خود دفاع کی صلاحیت برقرار رکھنے کے لیے مزید رقم آئے گی، اور کمیشن نے کہا کہ اس رقم میں دفاع کے لیے 8.37 ارب یورو اور میکرو مالی امداد کے لیے 1.45 ارب یورو شامل ہیں۔",
+   "body": [
+    "The European Union said on Tuesday it was transferring nearly 10 billion euros to Ukraine to support its fight against Russia, Reuters reports, in a fresh show of financial backing for Kyiv as the war grinds on. The transfer is one of the clearest signs yet that Brussels intends to keep Ukraine funded on both the battlefield and the home front at the same time.",
+    "European Commission President Ursula von der Leyen announced the move in a post on X, saying the bloc was transferring almost 10 billion euros to Ukraine and that more would come. The money is meant to support Ukraine's defence against the aggressor and ensure Ukraine can continue to defend itself, she wrote, framing the payment as both military support and a statement of intent.",
+    "The European Commission said in a statement that the funds included 8.37 billion euros for defence and 1.45 billion euros for macro-financial assistance. Together, the two parts are meant to help Ukraine meet its military and financing needs while maintaining the continued functioning of the state and public services, the twin pressures that have defined Kyiv's war economy from the start.",
+    "The two parts add up to 9.82 billion euros, with the defence share making up most of the transfer and the macro-financial assistance aimed at keeping the state and public services running. Von der Leyen said more would come, so the announcement is best read as the latest instalment of European support for Ukraine rather than the last of it.",
+    "The desk will update this story as the Commission, Kyiv or Moscow respond to the transfer and as further European support for Ukraine is announced.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/eu-transfers-10-billion-euros-ukraine.html"
+  },
   {
    "sec": "World",
    "reg": "Europe",
@@ -636,29 +708,6 @@
     "The full Reuters report is linked below."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/eu-investigators-serbia-munitions-blast.html"
-  },
-  {
-   "sec": "World",
-   "reg": "Europe",
-   "time": "16:32 PKT",
-   "src": "Reuters",
-   "srcUrl": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
-   "place": "Brussels, Belgium",
-   "slug": "eu-transfers-10-billion-euros-ukraine",
-   "en": "The EU is transferring nearly 10 billion euros to Ukraine to support its fight against Russia, including 8.37 billion euros for defence, Ursula von der Leyen says, Reuters reports",
-   "ar": "الاتحاد الأوروبي يحول نحو 10 مليارات يورو إلى أوكرانيا لدعم قتالها ضد روسيا، منها 8.37 مليار يورو للدفاع، بحسب أورسولا فون دير لاين ورويترز",
-   "ur": "یورپی یونین روس کے خلاف لڑائی میں مدد کے لیے یوکرین کو تقریبا 10 ارب یورو منتقل کر رہی ہے، جس میں دفاع کے لیے 8.37 ارب یورو شامل ہیں، ارسلا فون ڈیر لیئن کا کہنا ہے، رائٹرز کی خبر",
-   "sum": "The European Union said on Tuesday it was transferring nearly 10 billion euros to Ukraine to support its fight against Russia, Reuters reports. European Commission President Ursula von der Leyen said more would come to support Ukraine's defence and ensure it can continue to defend itself, and the Commission said the funds included 8.37 billion euros for defence and 1.45 billion euros for macro-financial assistance.",
-   "sumAr": "قال الاتحاد الأوروبي يوم الثلاثاء إنه يحول نحو 10 مليارات يورو إلى أوكرانيا لدعم قتالها ضد روسيا، بحسب رويترز. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين إن المزيد سيأتي لدعم دفاع أوكرانيا وضمان قدرتها على مواصلة الدفاع عن نفسها، وقالت المفوضية إن الأموال تشمل 8.37 مليار يورو للدفاع و1.45 مليار يورو للمساعدة المالية الكلية.",
-   "sumUr": "رائٹرز کے مطابق یورپی یونین نے منگل کو کہا کہ وہ روس کے خلاف لڑائی میں مدد کے لیے یوکرین کو تقریبا 10 ارب یورو منتقل کر رہی ہے۔ یورپی کمیشن کی صدر ارسلا فون ڈیر لیئن نے کہا کہ یوکرین کے دفاع کی مدد اور اس کی خود دفاع کی صلاحیت برقرار رکھنے کے لیے مزید رقم آئے گی، اور کمیشن نے کہا کہ اس رقم میں دفاع کے لیے 8.37 ارب یورو اور میکرو مالی امداد کے لیے 1.45 ارب یورو شامل ہیں۔",
-   "body": [
-    "The European Union said on Tuesday it was transferring nearly 10 billion euros to Ukraine to support its fight against Russia, Reuters reports, in a fresh show of financial backing for Kyiv as the war grinds on. The transfer is one of the clearest signs yet that Brussels intends to keep Ukraine funded on both the battlefield and the home front at the same time.",
-    "European Commission President Ursula von der Leyen announced the move in a post on X, saying the bloc was transferring almost 10 billion euros to Ukraine and that more would come. The money is meant to support Ukraine's defence against the aggressor and ensure Ukraine can continue to defend itself, she wrote, framing the payment as both military support and a statement of intent.",
-    "The European Commission said in a statement that the funds included 8.37 billion euros for defence and 1.45 billion euros for macro-financial assistance. Together, the two parts are meant to help Ukraine meet its military and financing needs while maintaining the continued functioning of the state and public services, the twin pressures that have defined Kyiv's war economy from the start.",
-    "The desk will update this story as the Commission, Kyiv or Moscow respond to the transfer and as further European support for Ukraine is announced.",
-    "The full Reuters report is linked below."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/eu-transfers-10-billion-euros-ukraine.html"
   },
   {
    "sec": "Middle East",
