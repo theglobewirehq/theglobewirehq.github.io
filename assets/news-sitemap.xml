@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-13000-killed-this-year-acled.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T15:32:00+05:00</news:publication_date>
+      <news:title>More than 13,000 people have been reported killed in Yemen this year, up from 3,000 last year, conflict monitor ACLED says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/guinea-doumbouya-allies-sweep-senate.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T15:31:00+05:00</news:publication_date>
+      <news:title>Allies of Guinea President Mamady Doumbouya have won more than two-thirds of elected Senate seats, tightening his grip on power, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/baghdad-drone-strike-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T15:30:00+05:00</news:publication_date>
+      <news:title>Iran has strongly condemned what it called a US attack on a vehicle in Iraq that killed three Iranian nationals, vowing to defend its citizens, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/australia-catastrophic-fire-danger-south-australia.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -214,14 +238,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T05:10:00+05:00</news:publication_date>
       <news:title>SpaceX has caught the Super Heavy booster on Starship Flight 16, its first catch of a V3 booster, with the ship due back Tuesday for a double catch attempt, Spaceflight Now reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/baghdad-drone-strike-four-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T05:09:00+05:00</news:publication_date>
-      <news:title>A drone strike near Baghdad has killed four people, including three Iranian nationals, Iraq says, as it condemns the attack, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
