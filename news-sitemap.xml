@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-bulk-carrier-struck-projectile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T07:12:00+05:00</news:publication_date>
+      <news:title>A tanker in the Strait of Hormuz was struck on the bow by an unknown projectile, starting a fire that was extinguished, with no casualties, UKMTO says, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-albanese-supply-chains-cyberattacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T07:11:00+05:00</news:publication_date>
+      <news:title>Australia&#x27;s Prime Minister Anthony Albanese vows to protect supply chains through Christmas after a wave of cyberattacks hit businesses including Woolworths, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/imf-senegal-2-billion-loan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T07:10:00+05:00</news:publication_date>
+      <news:title>The IMF board has approved a 36-month, $2 billion lending arrangement for Senegal, with about $365.6 million available immediately, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-approves-black-hawk-sale-canada.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -518,14 +542,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
       <news:title>South Korea says it has held no talks with the US on withdrawing or cutting American troops, days after President Trump raised the prospect in Florida, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-bulk-carrier-struck-projectile.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T06:33:00+05:00</news:publication_date>
-      <news:title>A bulk carrier in the Strait of Hormuz was struck by an unknown projectile that started a fire on board, UKMTO says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
