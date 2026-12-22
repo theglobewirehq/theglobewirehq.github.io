@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-sudan-famine-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T20:42:00+05:00</news:publication_date>
+      <news:title>Famine is expected to hit three counties in South Sudan&#x27;s Jonglei State by the end of March, a UN-backed panel warns, with 7.3 million people facing severe hunger, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/turkey-konya-building-collapse-two-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T20:41:00+05:00</news:publication_date>
+      <news:title>Two people have died and 11 were rescued after a six-storey building partially collapsed in Turkey&#x27;s Konya province, with six suspects detained in the investigation, Hurriyet Daily News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-camp-attack-17-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T20:40:00+05:00</news:publication_date>
+      <news:title>At least 17 people have been killed and 30 wounded in an attack on a camp for impoverished families near Sanaa, as Houthis and Yemen&#x27;s Saudi-backed government trade blame, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/philip-young-life-sentence-ex-wife.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -798,14 +822,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T01:24:00+05:00</news:publication_date>
       <news:title>Ukraine will secure about $3.15 billion from Canada for its 2027 budget, President Volodymyr Zelenskiy says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/south-sudan-famine-warning.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T00:23:00+05:00</news:publication_date>
-      <news:title>Parts of South Sudan could face famine as early as this month, UN-backed food security experts warn, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
