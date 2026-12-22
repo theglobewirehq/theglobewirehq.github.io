@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nigeria-closes-niger-border-crossings.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:17:00+05:00</news:publication_date>
+      <news:title>Nigeria closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads flee into Yobe state, officials say, Arab News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sudan-drone-strikes-market-43-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:16:00+05:00</news:publication_date>
+      <news:title>Drone strikes on a market and football pitch in Nyala, Sudan, killed at least 43 people including 10 children and wounded more than 150, MSF says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-nuclear-measures-kim.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:15:00+05:00</news:publication_date>
+      <news:title>North Korea leader Kim Jong Un says Pyongyang has taken additional decisive measures to intensify its nuclear posture and will keep expanding its nuclear forces, KCNA reports via CNA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russia-europe-full-scale-conflict-claim.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -398,14 +422,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T19:03:00+05:00</news:publication_date>
       <news:title>Rwanda-backed rebels renew their push towards Uvira in eastern Congo after taking Sange, sources tell Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/sudan-drone-strikes-market-43-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T19:02:00+05:00</news:publication_date>
-      <news:title>Drone strikes on a Nyala market and football pitch kill at least 43 people, including 10 children, MSF says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
