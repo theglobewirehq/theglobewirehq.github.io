@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-pledges-greater-security-ties-belarus.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T16:26:00+05:00</news:publication_date>
+      <news:title>China has pledged greater security coordination with Belarus, hailing a new height in cooperation at a first bilateral security meeting, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/qatar-nakilat-lng-tanker-hit-gulf.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T16:25:00+05:00</news:publication_date>
+      <news:title>Qatar&#x27;s Nakilat says its LNG carrier Al Shamal was hit and damaged by an unidentified object in Gulf waters, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mahmood-habibi-death-confirmed-dna.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T16:24:00+05:00</news:publication_date>
+      <news:title>DNA tests confirm Afghan-born American Mahmood Habibi, who disappeared in Kabul in 2022, is dead, his family says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
