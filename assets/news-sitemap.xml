@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T13:22:00+05:00</news:publication_date>
+      <news:title>Russian attacks have killed at least 10 people in Ukraine hours before a Christmas truce was set to take effect, Ukrainian authorities say, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-mps-duress-alarms-home-security.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T13:21:00+05:00</news:publication_date>
+      <news:title>Australia will give every federal lawmaker a mobile duress alarm and home security after the alleged attack on MP Helen Haines, the government says, Ghana News Agency reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-yemen-430000-displaced-since-august.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T13:20:00+05:00</news:publication_date>
+      <news:title>Nearly 430,000 people have been displaced across Yemen since August as fighting grows weekly, the UN humanitarian office says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nepal-peacekeepers-bodies-returned-kathmandu.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T13:19:00+05:00</news:publication_date>
+      <news:title>The bodies of four Nepali UN peacekeepers killed in an Israeli strike in Syria have arrived in Kathmandu, with PM Balendra Shah paying respects, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/asian-stocks-trump-chip-curbs-doubt.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -110,14 +142,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T08:07:00+05:00</news:publication_date>
       <news:title>American actor and director Clint Eastwood has died aged 96, the New York Times reports via Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T07:08:00+05:00</news:publication_date>
-      <news:title>Russian ballistic missile strikes on Kyiv and Zaporizhzhia have killed at least seven people ahead of the Christmas ceasefire, officials say, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
