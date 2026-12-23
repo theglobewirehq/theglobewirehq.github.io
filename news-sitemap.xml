@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T05:01:00+05:00</news:publication_date>
+      <news:title>A wave of Israeli attacks in Gaza has killed six Palestinians, with a seventh man dying from injuries sustained a week ago, Wafa reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/centcom-disables-vessel-gulf-of-oman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T05:00:00+05:00</news:publication_date>
+      <news:title>US Central Command says it disabled a commercial vessel in the Gulf of Oman after its crew repeatedly tried to violate the naval blockade against Iran, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T04:59:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s navy says an oil tanker hit a naval mine and caught fire east of the Strait of Hormuz, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/icc-protect-court-us-sanctions.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -198,14 +222,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T18:38:00+05:00</news:publication_date>
       <news:title>An LNG tanker has been attacked in the Gulf of Oman southeast of the UAE town of Khor Fakkan, Britain&#x27;s maritime security agency says, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:37:00+05:00</news:publication_date>
-      <news:title>Nine Palestinians have been killed and 32 injured in Gaza in the last 24 hours, the Health Ministry says, taking the toll since the October 2025 ceasefire to 1,817, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
