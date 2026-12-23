@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/peru-puno-landslide-kills-23.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:30:00+05:00</news:publication_date>
+      <news:title>A landslide in southern Peru&#x27;s Puno region has killed at least 23 people and injured 47, with more feared trapped under debris, authorities say, Reuters reports via Business Recorder</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/myanmar-military-halts-offensives-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:29:00+05:00</news:publication_date>
+      <news:title>Myanmar&#x27;s military will stop all offensive operations for two days from December 24 for Christmas, military-backed leader Min Aung Hlaing says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:28:00+05:00</news:publication_date>
+      <news:title>Israeli strikes have killed five people in Gaza on Wednesday, Gaza&#x27;s Health Ministry says, bringing deaths since Prime Minister Gadi Eisenkot took power to at least 49, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-pledges-greater-security-ties-belarus.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -230,14 +254,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T06:02:00+05:00</news:publication_date>
       <news:title>SpaceX has caught Starship’s upper stage a day after its booster, recovering both stages of an orbital rocket in one mission for the first time in history, Spaceflight Now reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T05:01:00+05:00</news:publication_date>
-      <news:title>A wave of Israeli attacks in Gaza has killed six Palestinians, with a seventh man dying from injuries sustained a week ago, Wafa reports via Al Jazeera</news:title>
     </news:news>
   </url>
   <url>
