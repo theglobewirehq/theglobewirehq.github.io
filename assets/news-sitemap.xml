@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T06:03:00+05:00</news:publication_date>
+      <news:title>A Lebanese judge has indicted more than 50 former officials, including ex-PM Hassan Diab, for murder over the 2020 Beirut port blast that killed over 220 people, Reuters reports via Arab News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/spacex-starship-test-postponed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T06:02:00+05:00</news:publication_date>
+      <news:title>SpaceX has caught Starship’s upper stage a day after its booster, recovering both stages of an orbital rocket in one mission for the first time in history, Spaceflight Now reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T06:01:00+05:00</news:publication_date>
+      <news:title>Israel’s PM Gadi Eisenkot has met US President Donald Trump for the first time at Mar-a-Lago, with Iran high on the agenda, Reuters reports via The Straits Times</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -385,14 +409,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-eisenkot-iran-strike-denial.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:22:00+05:00</news:publication_date>
-      <news:title>Trump to host Israel&#x27;s Prime Minister Gadi Eisenkot at Mar-a-Lago today for their first face-to-face meeting, with Iran and Gaza on the agenda, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russia-hits-zaporizhzhia-bridge-chornomorsk-ships.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -502,14 +518,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T06:08:00+05:00</news:publication_date>
       <news:title>The US has approved a possible $12 billion sale to Saudi Arabia of a ballistic missile warning and satellite communications system, the State Department says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/spacex-starship-test-postponed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T05:10:00+05:00</news:publication_date>
-      <news:title>SpaceX has caught the Super Heavy booster on Starship Flight 16, its first catch of a V3 booster, with the ship due back Tuesday for a double catch attempt, Spaceflight Now reports</news:title>
     </news:news>
   </url>
   <url>
@@ -718,14 +726,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T23:12:00+05:00</news:publication_date>
       <news:title>Iraq has opened a probe after four charred bodies were found in a burned vehicle travelling from Karbala to Basra, amid reports of a US strike in Iraq, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/beirut-port-warrant-ex-pm-diab.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T22:11:00+05:00</news:publication_date>
-      <news:title>Lebanon judge issues arrest warrants for ex-president Michel Aoun, ex-PM Hassan Diab and former senior officials including ex-army chief Jean Kahwaji over the 2020 Beirut blast, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
