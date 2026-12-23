@@ -1,8 +1,80 @@
 {
- "edition": "Wednesday 23 December 2026, 14:25 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 14:25 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 14:25 PKT",
+ "edition": "Wednesday 23 December 2026, 15:25 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 15:25 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 15:25 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "South America",
+   "time": "15:25 PKT",
+   "src": "Xinhua",
+   "srcUrl": "https://english.news.cn/20261223/3fa1109147904f2bb93f07e018bd5189/c.html",
+   "place": "Mapiri, Bolivia",
+   "slug": "bolivia-floods-kill-six-trap-35-miners",
+   "en": "Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports",
+   "ar": "قتلت فيضانات مفاجئة في شمال بوليفيا ستة أشخاص وحاصرت 35 عامل منجم في منجم ذهب قرب مابيري، بحسب السلطات، كما أفادت وكالة شينخوا",
+   "ur": "شمالی بولیویا میں اچانک سیلاب سے چھ افراد ہلاک ہو گئے اور ماپیری کے قریب سونے کی کان میں 35 کان کن پھنس گئے، حکام کا کہنا ہے، شنہوا کی رپورٹ",
+   "sum": "Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports. Intense rainfall, river overflows and mudslides have affected more than 450 families across Tipuani, Mapiri and Sorata in La Paz department. The trapped miners are believed to be alive in elevated parts of the mine, while rescuers say specialised machinery and suitable conditions are needed to reach them.",
+   "sumAr": "قتلت فيضانات مفاجئة في شمال بوليفيا ستة أشخاص وحاصرت 35 عامل منجم في منجم ذهب قرب مابيري، بحسب السلطات، كما أفادت وكالة شينخوا. وأثرت الأمطار الغزيرة وفيضان الأنهار والانهيارات الطينية على أكثر من 450 عائلة في تيبواني ومابيري وسوراتا في إدارة لاباز. ويعتقد أن عمال المنجم المحاصرين على قيد الحياة في أجزاء مرتفعة من المنجم، بينما يقول رجال الإنقاذ إنهم يحتاجون إلى معدات متخصصة وظروف مناسبة للوصول إليهم.",
+   "sumUr": "شمالی بولیویا میں اچانک سیلاب سے چھ افراد ہلاک ہو گئے اور ماپیری کے قریب سونے کی کان میں 35 کان کن پھنس گئے، حکام کا کہنا ہے، شنہوا کی رپورٹ۔ شدید بارش، دریاؤں کے بہاؤ اور لینڈ سلائیڈنگ سے لا پاز ڈیپارٹمنٹ کے ٹیپوانی، ماپیری اور سوراتا میں 450 سے زائد خاندان متاثر ہوئے ہیں۔ پھنسے ہوئے کان کنوں کے بارے میں خیال ہے کہ وہ کان کے بلند حصوں میں زندہ ہیں، جبکہ ریسکیو اہلکاروں کا کہنا ہے کہ ان تک پہنچنے کے لیے خصوصی مشینری اور مناسب حالات درکار ہیں۔",
+   "body": [
+    "Flash floods and mudslides in northern Bolivia have killed six people, affected more than 450 families and left 35 miners trapped in a mine near Mapiri, authorities said on Tuesday, Xinhua reports. The disaster followed intense rainfall and river overflows across the municipalities of Tipuani, Mapiri and Sorata in La Paz department, where flooding and mudslides damaged communities, infrastructure and roads.",
+    "Deputy Minister of Civil Defense Roberto Rivero said the six deaths had been reported in different areas, including Sorata and Tipuani. He said an overflowing river had blocked the exit of the mine in Mapiri, about 300 kilometres from the capital, La Paz, with water and accumulated debris, trapping the 35 miners inside.",
+    "Angel Lopez, commander of the military emergency and ecology unit, said the trapped miners are believed to be alive and have taken refuge in elevated parts of the mine. Rescue will require specialised machinery and suitable conditions, he said, given the difficult geography of the area, and authorities have also received a preliminary report of about 60 missing people, a figure that has yet to be confirmed.",
+    "Specialised personnel from the Air Force, Navy and Army have been deployed for search, rescue and humanitarian assistance. Planned measures include deploying a helicopter, setting up a supply camp and distributing tents, blankets, food and other basic supplies, though geography, altitude and technical conditions restrict air operations, especially at night.",
+    "The flooding comes as El Nino, the naturally recurring weather pattern that warms the waters of the tropical Pacific, causes havoc across Latin America, intensifying droughts in some places and bringing deadly flooding to others. For the families in Tipuani, Mapiri and Sorata, and for the miners waiting in the higher parts of the flooded mine, the coming hours will depend on whether rescuers can clear a way through the water and debris. The desk will update this story as officials confirm the fate of the trapped miners and the missing.",
+    "The full Xinhua report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html"
+  },
+  {
+   "sec": "Politics",
+   "reg": "North America",
+   "time": "15:24 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs",
+   "place": "Florida, United States",
+   "slug": "florida-blacklists-ireland-netherlands-belgium-settlements",
+   "en": "Florida has blacklisted Ireland, the Netherlands and Belgium over curbs on trade with Israeli settlements in the occupied West Bank, Al Jazeera reports",
+   "ar": "أدرجت فلوريدا أيرلندا وهولندا وبلجيكا على القائمة السوداء بسبب قيود على التجارة مع المستوطنات الإسرائيلية في الضفة الغربية المحتلة، كما أفادت الجزيرة",
+   "ur": "فلوریڈا نے مقبوضہ مغربی کنارے میں اسرائیلی بستیوں کے ساتھ تجارت پر پابندیوں پر آئرلینڈ، نیدرلینڈز اور بیلجیئم کو بلیک لسٹ کر دیا ہے، الجزیرہ کی رپورٹ",
+   "sum": "Florida has blacklisted Ireland, the Netherlands and Belgium over curbs on trade with Israeli settlements in the occupied West Bank, Al Jazeera reports. The state added the three countries to its list of scrutinised entities in a quarterly report published on December 15, citing their bans on imports of goods from Israeli settlements. The move bars Florida pension funds from acquiring or holding government bonds issued by the three countries.",
+   "sumAr": "أدرجت فلوريدا أيرلندا وهولندا وبلجيكا على القائمة السوداء بسبب قيود على التجارة مع المستوطنات الإسرائيلية في الضفة الغربية المحتلة، كما أفادت الجزيرة. وأضافت الولاية الدول الثلاث إلى قائمة الكيانات الخاضعة للتدقيق في تقرير ربع سنوي نشر في 15 ديسمبر، مستشهدة بحظرها واردات السلع من المستوطنات الإسرائيلية. ويمنع هذا الإجراء صناديق تقاعد فلوريدا من شراء أو حيازة سندات حكومية تصدرها الدول الثلاث.",
+   "sumUr": "فلوریڈا نے مقبوضہ مغربی کنارے میں اسرائیلی بستیوں کے ساتھ تجارت پر پابندیوں پر آئرلینڈ، نیدرلینڈز اور بیلجیئم کو بلیک لسٹ کر دیا ہے، الجزیرہ کی رپورٹ۔ ریاست نے 15 دسمبر کو شائع ہونے والی سہ ماہی رپورٹ میں تینوں ممالک کو جانچ پڑتال والی فہرست میں شامل کیا، اور اسرائیلی بستیوں سے اشیا کی درآمد پر ان کی پابندیوں کا حوالہ دیا۔ اس اقدام سے فلوریڈا کے پنشن فنڈز تینوں ممالک کے جاری کردہ حکومتی بانڈز خریدنے یا رکھنے سے روک دیے گئے ہیں۔",
+   "body": [
+    "Florida has blacklisted Ireland, the Netherlands and Belgium over their restrictions on trade with Israeli settlements in the occupied West Bank, in a move legal experts say penalises countries for abiding by international law, Al Jazeera reports. In a quarterly report published on December 15, Florida's State Board of Administration added the three European countries to its list of scrutinised entities, explicitly citing their decisions to introduce bans on imports of goods from Israeli settlements.",
+    "The move comes amid a push by the Israeli government and its lobby to pressure US states into introducing or expanding anti-boycott legislation, even as a growing campaign seeks economic pressure on Israel to end the occupation of Palestinian territory. Florida first introduced anti-boycott legislation in 2016, restricting investments in companies deemed to be participating in the Boycott, Divestment, Sanctions movement, and expanded the law in June 2025, when then Governor Ron DeSantis approved extending its scope to foreign governments, universities, nonprofit organisations and local authorities.",
+    "Under the expanded powers, Florida's state pension fund, which holds about $229 billion in assets, along with state university endowment and retirement funds, is banned from acquiring or holding government bonds issued by the three countries. Ireland, Belgium and the Netherlands now join Spain and the devolved government of Scotland on the list, alongside numerous universities and local authorities, while the governments of Britain, Canada, France and Norway remain under review for possible inclusion.",
+    "Paul Murphy, a member of the Irish parliament for the People Before Profit party, told Al Jazeera that the Irish government must refuse to be intimidated by threats and measures like this, calling it outrageous that Florida would dictate complicity in what he described as genocide and the stealing of Palestinian land. Neve Gordon, a professor of human rights law at Queen Mary University of London, said Florida had decided to punish countries that follow the edicts of the highest court, pointing to the International Court of Justice advisory opinion of July 2024, which said countries had an obligation to take steps to prevent trade or investment relations that assist in maintaining the illegal situation created by Israel in the occupied Palestinian territory.",
+    "According to the American Jewish Committee, 38 US states have adopted anti-boycott measures, but Florida appears to be the first to explicitly target foreign governments. Experts told Al Jazeera the immediate financial repercussions for the blacklisted countries are likely to be limited, and that the greater risk is that other US states follow Florida's lead or use existing legislation to target European companies complying with settlement trade restrictions. Gordon warned that if other states join the move, it could lead countries to back down, while Murphy said the pressure demonstrated the effectiveness of efforts to economically isolate Israel over its treatment of Palestinians.",
+    "The full Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/florida-blacklists-ireland-netherlands-belgium-settlements.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "15:23 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm",
+   "place": "Baden-Wuerttemberg, Germany",
+   "slug": "germany-arrests-latvians-drone-parts-arson-plot",
+   "en": "Germany has arrested two Latvian men suspected of planning an arson attack on a firm making parts for drones assembled in Ukraine, Al Jazeera reports",
+   "ar": "اعتقلت ألمانيا رجلين من لاتفيا يشتبه في تخطيطهما لهجوم حرق متعمد على شركة تصنع قطعا لطائرات مسيرة تجمع في أوكرانيا، كما أفادت الجزيرة",
+   "ur": "جرمنی نے دو لیٹوین مردوں کو گرفتار کیا ہے جن پر یوکرین میں تیار ہونے والے ڈرونز کے پرزے بنانے والی کمپنی پر آتش زنی کے حملے کی منصوبہ بندی کا شبہ ہے، الجزیرہ کی رپورٹ",
+   "sum": "Germany has arrested two Latvian men suspected of planning an arson attack on a firm making parts for drones assembled in Ukraine, Al Jazeera reports. The men, aged 26 and 34, were arrested on Sunday near the company in the Breisgau-Hochschwarzwald district of southern Baden-Wuerttemberg and ordered held in pre-trial detention. Police say they had hidden materials for Molotov cocktails, including pyrotechnics and flammable liquid, near the premises.",
+   "sumAr": "اعتقلت ألمانيا رجلين من لاتفيا يشتبه في تخطيطهما لهجوم حرق متعمد على شركة تصنع قطعا لطائرات مسيرة تجمع في أوكرانيا، كما أفادت الجزيرة. واعتقل الرجلان، البالغان 26 و34 عاما، يوم الأحد قرب الشركة في منطقة برايسغاو هوخشوارزفالد جنوب بادن فورتمبيرغ، وأمر باحتجازهما قبل المحاكمة. وتقول الشرطة إنهما أخفيا مواد لصنع قنابل مولوتوف، بينها مواد نارية وسائل قابل للاشتعال، قرب مقر الشركة.",
+   "sumUr": "جرمنی نے دو لیٹوین مردوں کو گرفتار کیا ہے جن پر یوکرین میں تیار ہونے والے ڈرونز کے پرزے بنانے والی کمپنی پر آتش زنی کے حملے کی منصوبہ بندی کا شبہ ہے، الجزیرہ کی رپورٹ۔ 26 اور 34 سال کے دونوں مردوں کو اتوار کو جنوبی باڈن وورٹمبرگ کے برائسگاؤ ہوخشوارزوالڈ ضلع میں کمپنی کے قریب گرفتار کیا گیا اور انہیں مقدمے سے پہلے حراست میں رکھنے کا حکم دیا گیا۔ پولیس کا کہنا ہے کہ انہوں نے احاطے کے قریب مولوتوف کاک ٹیل بنانے کا سامان چھپایا تھا، جس میں آتش بازی کا سامان اور آتش گیر مائع شامل تھا۔",
+   "body": [
+    "Police in Germany have arrested two Latvian men on suspicion of planning an arson attack on a company that produces parts for drones assembled in Ukraine, Al Jazeera reports. The men, aged 26 and 34, were arrested on Sunday near the company in the Breisgau-Hochschwarzwald district of southern Baden-Wuerttemberg, the state's criminal police office and Stuttgart prosecutors said on Tuesday.",
+    "A judge ordered both men held in pre-trial detention on Monday on suspicion of jointly preparing a terrorist offence. Authorities have not named the company, but Manuel Hagel, interior minister of the southwestern state of Baden-Wuerttemberg, said the targeted firm manufactures parts for drones that are assembled in Ukraine. Investigators are now working to determine who gave the orders, Hagel added, keeping a close eye on foreign powers.",
+    "Police said the suspects had hidden materials for making Molotov cocktails, including pyrotechnics and flammable liquid, near the company's premises, where authorities found the men on Sunday afternoon. The men are believed to have entered Germany shortly before the incident, a detail that has sharpened questions about who sent them and why the drone parts firm was chosen.",
+    "The arrests come as Western intelligence agencies warn that Russia is stepping up covert attacks in Europe, including against firms supplying Ukraine, an accusation Moscow has denied. A November report by the International Institute for Strategic Studies found that suspected Russian sabotage incidents in Europe rose 16 percent in the year to September, with the use of arson and explosives roughly doubling and military-industrial and transport infrastructure accounting for more than half of recorded cases.",
+    "Poland's intelligence service has also arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia, officials said on Monday, underlining how widely European security services are now watching for such plots. The desk will update this story as German investigators say who they believe ordered the alleged attack.",
+    "The full Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/germany-arrests-latvians-drone-parts-arson-plot.html"
+  },
   {
    "sec": "World",
    "reg": "Asia",
