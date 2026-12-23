@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uk-iran-detention-foremans-arbitrary.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T19:32:00+05:00</news:publication_date>
+      <news:title>The UK has formally concluded that Iran&#x27;s detention of British nationals Craig and Lindsay Foreman is arbitrary and totally unjustifiable, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/portugal-cyber-crisis-office-alert-ai-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T19:31:00+05:00</news:publication_date>
+      <news:title>Portugal has put its Cyber Crisis Office on alert after a sharp rise in AI-driven attacks, following a December 20 cyberattack on a state-owned firm, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-basra-tankers-targeted.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T19:30:00+05:00</news:publication_date>
+      <news:title>Two oil tankers were hit in drone attacks in Iraqi waters south of Basra port, with minor damage to one and no casualties, Iraq says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/south-africa-nine-bodies-mass-shooting.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -1206,14 +1230,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T21:00:00+05:00</news:publication_date>
       <news:title>Pakistan says four of its nationals were killed and two seriously injured in an attack in Iran&#x27;s Sistan-Baluchestan province, its foreign ministry says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/iraq-basra-tankers-targeted.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T19:52:00+05:00</news:publication_date>
-      <news:title>Two oil tankers targeted by drones at Iraq&#x27;s Basra ports, and a tanker struck by an unknown projectile south of Al Faw, UKMTO says, with no casualties reported</news:title>
     </news:news>
   </url>
   <url>
