@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-africa-nine-bodies-mass-shooting.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:31:00+05:00</news:publication_date>
+      <news:title>South African police have found at least nine bodies, believed to be illegal miners, after a suspected mass shooting west of Johannesburg, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:30:00+05:00</news:publication_date>
+      <news:title>President Trump says he will back Israeli military action against Hamas in Gaza if the group refuses to disarm, after meeting Prime Minister Gadi Eisenkot, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:29:00+05:00</news:publication_date>
+      <news:title>Russia will observe the 48-hour Christmas ceasefire with Ukraine if Kyiv also abides by it, the Kremlin says, hours before it takes effect at 2100 GMT, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/peru-puno-landslide-kills-23.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -14,14 +38,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T17:29:00+05:00</news:publication_date>
       <news:title>Myanmar&#x27;s military will stop all offensive operations for two days from December 24 for Christmas, military-backed leader Min Aung Hlaing says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:28:00+05:00</news:publication_date>
-      <news:title>Israeli strikes have killed five people in Gaza on Wednesday, Gaza&#x27;s Health Ministry says, bringing deaths since Prime Minister Gadi Eisenkot took power to at least 49, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -86,14 +102,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T14:24:00+05:00</news:publication_date>
       <news:title>China is weighing broader rare earth export curbs, including a possible outright ban, in retaliation for sweeping US chip controls, sources tell Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T14:23:00+05:00</news:publication_date>
-      <news:title>Russia launched missiles and drones at Kyiv and other Ukrainian cities hours before a Christmas ceasefire, after overnight attacks killed at least 14 people, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
