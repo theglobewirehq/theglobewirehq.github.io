@@ -1,8 +1,77 @@
 {
- "edition": "Wednesday 23 December 2026, 03:59 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 03:59 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 03:59 PKT",
+ "edition": "Wednesday 23 December 2026, 05:01 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 05:01 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 05:01 PKT",
  "stories": [
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "05:01 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?update=5269739",
+   "place": "Gaza",
+   "slug": "gaza-un-warehouse-shells-three-killed",
+   "en": "A wave of Israeli attacks in Gaza has killed six Palestinians, with a seventh man dying from injuries sustained a week ago, Wafa reports via Al Jazeera",
+   "ar": "قتلت موجة من الهجمات الإسرائيلية في غزة ستة فلسطينيين، بينما توفي رجل سابع متأثرا بجروح أصيب بها قبل أسبوع، بحسب وكالة وفا عبر الجزيرة",
+   "ur": "غزہ میں اسرائیلی حملوں کی لہر میں چھ فلسطینی ہلاک ہو گئے ہیں، جبکہ ساتواں شخص ایک ہفتہ قبل لگنے والے زخموں سے چل بسا، وفا کی خبر الجزیرہ کے ذریعے",
+   "sum": "A wave of Israeli attacks in Gaza has killed six Palestinians, and a seventh man has died from injuries sustained a week ago, the Palestinian news agency Wafa says, Al Jazeera reports. A drone strike on a vehicle in Gaza City killed at least three people, while another attack on an apartment killed a man and injured a mother and her child.",
+   "sumAr": "قتلت موجة من الهجمات الإسرائيلية في غزة ستة فلسطينيين، وتوفي رجل سابع متأثرا بجروح أصيب بها قبل أسبوع، بحسب وكالة الأنباء الفلسطينية وفا، وفق ما ذكرت الجزيرة. وقتلت ضربة بطائرة مسيرة على مركبة في مدينة غزة ثلاثة أشخاص على الأقل، بينما قتل هجوم آخر على شقة رجلا وأصاب أما وطفلها.",
+   "sumUr": "غزہ میں اسرائیلی حملوں کی لہر میں چھ فلسطینی ہلاک ہو گئے ہیں اور ساتواں شخص ایک ہفتہ قبل لگنے والے زخموں سے چل بسا ہے، فلسطینی خبر رساں ادارے وفا کا کہنا ہے، الجزیرہ کی خبر۔ غزہ شہر میں ایک گاڑی پر ڈرون حملے میں کم از کم تین افراد ہلاک ہوئے، جبکہ ایک اپارٹمنٹ پر دوسرے حملے میں ایک شخص ہلاک اور ایک ماں اور اس کا بچہ زخمی ہوئے۔",
+   "body": [
+    "A wave of Israeli attacks in Gaza has killed six Palestinians, with a seventh man dying from injuries sustained a week ago, the Palestinian news agency Wafa says, Al Jazeera reports. In one attack, an Israeli drone targeted a vehicle in Gaza City, killing at least three Palestinians and injuring many others, while another strike hit an apartment in a residential building, killing a man and injuring a mother and her child, who were taken to al-Shifa Hospital in Gaza City.",
+    "Wafa said the number of Palestinians killed in Israeli attacks in Gaza on Tuesday had risen to six. Separately, Mohammad Hassan Abu Odeh, a young man displaced from Beit Hanoun, died from wounds he sustained about a week earlier when he was targeted near Palestine Stadium in Gaza City, taking the day's reported deaths to seven when his case is included.",
+    "The latest attacks follow the toll carried earlier in this story, when Gaza's Health Ministry said nine Palestinians had been killed and 32 injured in 24 hours, taking the number killed since the October 2025 ceasefire to 1,817. This story first reported the shelling of a disused UNRWA warehouse being used as a shelter in Gaza City, where Gaza's civil defence said three people were killed and its crews recovered the bodies of a man, a woman and a child, and it was later updated when hospital sources told Al Jazeera that 11 people, including two children and a woman, had been killed across Gaza that day.",
+    "The desk will update this story as Wafa and Gaza's Health Ministry revise their figures, as Al Jazeera reports more detail on where the latest attacks took place, and if officials respond to the continuing deaths since the October 2025 ceasefire.",
+    "The Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "05:00 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?update=5269739",
+   "place": "Gulf of Oman",
+   "slug": "centcom-disables-vessel-gulf-of-oman",
+   "en": "US Central Command says it disabled a commercial vessel in the Gulf of Oman after its crew repeatedly tried to violate the naval blockade against Iran, Al Jazeera reports",
+   "ar": "القيادة المركزية الأمريكية تقول إنها عطلت سفينة تجارية في خليج عمان بعدما حاول طاقمها مرارا انتهاك الحصار البحري على إيران، بحسب الجزيرة",
+   "ur": "امریکی سینٹرل کمانڈ کا کہنا ہے کہ اس نے خلیج عمان میں ایک تجارتی جہاز کو ناکارہ بنا دیا جب اس کے عملے نے ایران کے خلاف بحری ناکہ بندی کی بار بار خلاف ورزی کی کوشش کی، الجزیرہ کی خبر",
+   "sum": "US Central Command says it disabled a commercial vessel in the Gulf of Oman after its crew repeatedly tried to violate the naval blockade against Iran, Al Jazeera reports. A US military aircraft disabled the Panama-flagged M/V Ken G with precision munitions, fully disabling its propulsion without harming the crew, CENTCOM said.",
+   "sumAr": "القيادة المركزية الأمريكية تقول إنها عطلت سفينة تجارية في خليج عمان بعدما حاول طاقمها مرارا انتهاك الحصار البحري على إيران، بحسب الجزيرة. وقالت القيادة إن طائرة عسكرية أمريكية عطلت السفينة كين جي التي ترفع علم بنما بذخائر دقيقة، فتوقف دفعها بالكامل دون إصابة الطاقم.",
+   "sumUr": "امریکی سینٹرل کمانڈ کا کہنا ہے کہ اس نے خلیج عمان میں ایک تجارتی جہاز کو ناکارہ بنا دیا جب اس کے عملے نے ایران کے خلاف بحری ناکہ بندی کی بار بار خلاف ورزی کی کوشش کی، الجزیرہ کی خبر۔ سینٹ کام کا کہنا ہے کہ ایک امریکی فوجی طیارے نے پاناما کے پرچم والے جہاز کین جی کو درست نشانے والے گولہ بارود سے ناکارہ بنایا، جس سے اس کی حرکت مکمل طور پر رک گئی اور عملے کو کوئی نقصان نہیں پہنچا۔",
+   "body": [
+    "US Central Command says it disabled a commercial vessel in the Gulf of Oman after its crew repeatedly tried to violate the naval blockade against Iran, Al Jazeera reports. CENTCOM said a US military aircraft disabled the Panama-flagged M/V Ken G with precision munitions, fully disabling the ship's propulsion without harming the crew.",
+    "The vessel had previously departed Bandar Abbas in Iran and tried to evade US forces multiple times, CENTCOM said. It had also been caught earlier trying to violate the blockade and escorted to the Gulf of Oman by CENTCOM before attempting again to flee regional waters, which is when US forces disabled it on Tuesday.",
+    "The strike adds to a blockade enforcement campaign that CENTCOM said a day earlier had redirected 174 commercial vessels and disabled seven vessels attempting to violate the US-imposed blockade as of 20 December. The Ken G now joins that list of disabled ships, and its crew were reported unharmed even as the vessel was left without propulsion in the Gulf of Oman.",
+    "The desk will update this story as CENTCOM gives more detail on the Ken G and its crew, as Iran responds to the disabling of another vessel, and if the blockade enforcement figures are revised.",
+    "The Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/centcom-disables-vessel-gulf-of-oman.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "04:59 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?update=5269739",
+   "place": "Strait of Hormuz",
+   "slug": "hormuz-tanker-hits-naval-mine-fire",
+   "en": "Iran's navy says an oil tanker hit a naval mine and caught fire east of the Strait of Hormuz, Al Jazeera reports",
+   "ar": "البحرية الإيرانية تقول إن ناقلة نفط اصطدمت بلغم بحري واشتعلت فيها النيران شرق مضيق هرمز، بحسب الجزيرة",
+   "ur": "ایران کی بحریہ کا کہنا ہے کہ ایک آئل ٹینکر بحری بارودی سرنگ سے ٹکرا کر آبنائے ہرمز کے مشرق میں آگ کی لپیٹ میں آ گیا، الجزیرہ کی خبر",
+   "sum": "Iran's navy says an oil tanker hit a naval mine and caught fire east of the Strait of Hormuz, Al Jazeera reports. The navy said the tanker had turned off its navigation system and was moving through what Iran considers a restricted zone near the strait, in a statement carried by Iran's Fars news agency.",
+   "sumAr": "البحرية الإيرانية تقول إن ناقلة نفط اصطدمت بلغم بحري واشتعلت فيها النيران شرق مضيق هرمز، بحسب الجزيرة. وقالت البحرية إن الناقلة أطفأت نظام الملاحة وكانت تتحرك في ما تعتبره إيران منطقة محظورة قرب المضيق، في بيان نقلته وكالة فارس الإيرانية.",
+   "sumUr": "ایران کی بحریہ کا کہنا ہے کہ ایک آئل ٹینکر بحری بارودی سرنگ سے ٹکرا کر آبنائے ہرمز کے مشرق میں آگ کی لپیٹ میں آ گیا، الجزیرہ کی خبر۔ بحریہ کا کہنا ہے کہ ٹینکر نے اپنا نیویگیشن سسٹم بند کر رکھا تھا اور آبنائے کے قریب اس علاقے سے گزر رہا تھا جسے ایران ممنوعہ قرار دیتا ہے، یہ بات ایرانی خبر رساں ادارے فارس کے ذریعے جاری بیان میں کہی گئی۔",
+   "body": [
+    "Iran's navy says an oil tanker hit a naval mine and caught fire east of the Strait of Hormuz, Al Jazeera reports. In a statement carried by Iran's Fars news agency, the navy said the tanker had turned off its navigation system and was moving through what Iran considers a restricted zone near the strait when it struck the mine.",
+    "The fire east of Hormuz came on a day of repeated trouble for shipping in and around the strait. Earlier, the navy of the Islamic Revolutionary Guard Corps, a separate naval force from Iran's regular navy, said four commercial vessels had also caught fire in the strait, underlining how dangerous the waterway has become for tankers moving through it.",
+    "Iran's navy gave no name for the tanker in the statement reported by Fars, and Al Jazeera's update did not report casualties from the fire. What is clear from the statement is the sequence Iran describes: a tanker with its navigation system switched off, a restricted zone near the strait, a naval mine, and then a fire east of Hormuz.",
+    "The desk will update this story as Iran's navy or the IRGC give more detail on the tanker and its crew, as shipping authorities report on the fire, and if more vessels are reported hit in the strait.",
+    "The Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html"
+  },
   {
    "sec": "World",
    "reg": "Europe",
@@ -618,29 +687,6 @@
     "The Al Jazeera report is linked below."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/lng-tanker-attacked-gulf-of-oman-khor-fakkan.html"
-  },
-  {
-   "sec": "Middle East",
-   "reg": "Middle East",
-   "time": "18:37 PKT",
-   "src": "Al Jazeera",
-   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?update=5267716",
-   "place": "Gaza",
-   "en": "Nine Palestinians have been killed and 32 injured in Gaza in the last 24 hours, the Health Ministry says, taking the toll since the October 2025 ceasefire to 1,817, Al Jazeera reports",
-   "ar": "قتل تسعة فلسطينيين وأصيب 32 آخرون في غزة خلال الساعات الأربع والعشرين الماضية، بحسب وزارة الصحة، لترتفع الحصيلة منذ وقف إطلاق النار في أكتوبر 2025 إلى 1817، وفق ما ذكرت الجزيرة",
-   "ur": "غزہ میں گزشتہ 24 گھنٹوں کے دوران نو فلسطینی ہلاک اور 32 زخمی ہوئے، وزارت صحت کا کہنا ہے، اکتوبر 2025 کی جنگ بندی کے بعد سے ہلاکتوں کی تعداد 1817 ہو گئی، الجزیرہ کی خبر",
-   "sum": "Nine Palestinians have been killed and 32 injured in Gaza in the last 24 hours, the Health Ministry says, Al Jazeera reports. The deaths take the toll since the October 2025 ceasefire to 1,817.",
-   "sumAr": "قتل تسعة فلسطينيين وأصيب 32 آخرون في غزة خلال الساعات الأربع والعشرين الماضية، بحسب وزارة الصحة، وفق ما ذكرت الجزيرة. وترفع هذه الوفيات الحصيلة منذ وقف إطلاق النار في أكتوبر 2025 إلى 1817.",
-   "sumUr": "غزہ میں گزشتہ 24 گھنٹوں کے دوران نو فلسطینی ہلاک اور 32 زخمی ہوئے، وزارت صحت کا کہنا ہے، الجزیرہ کی خبر۔ ان ہلاکتوں کے بعد اکتوبر 2025 کی جنگ بندی سے اب تک ہلاکتوں کی تعداد 1817 ہو گئی ہے۔",
-   "slug": "gaza-un-warehouse-shells-three-killed",
-   "body": [
-    "Nine Palestinians have been killed and 32 injured in Gaza in the last 24 hours, the Health Ministry says, taking the toll since the October 2025 ceasefire to 1,817, Al Jazeera reports. The figures are the ministry's count for a single day, and they sit inside a much longer toll that has continued to rise since the ceasefire began.",
-    "That longer count is the weight of this update. A ceasefire is meant to stop the daily addition of names, yet the Health Ministry's total since October 2025 now stands at 1,817, with nine more people killed and 32 injured in the latest 24 hours alone. The Al Jazeera update gives the ministry's figures without yet breaking down where each of the nine was killed.",
-    "This story first reported the shelling of a disused UNRWA warehouse being used as a shelter in Gaza City, where Gaza's civil defence said three people were killed and its crews recovered the bodies of a man, a woman and a child. It was later updated when hospital sources told Al Jazeera that 11 people, including two children and a woman, had been killed across Gaza that day. The new Health Ministry figures now carry the story forward again, from individual strikes to the cumulative toll since the ceasefire.",
-    "The desk will update this story as the Health Ministry revises its figures, as Al Jazeera reports where the latest deaths and injuries occurred, and if officials respond to the rising toll since the October 2025 ceasefire.",
-    "The Al Jazeera report is linked below."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/gaza-un-warehouse-shells-three-killed.html"
   },
   {
    "sec": "World",
