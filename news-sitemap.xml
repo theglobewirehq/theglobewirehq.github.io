@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-warns-japan-archipelago-target.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T14:25:00+05:00</news:publication_date>
+      <news:title>North Korea has slammed Japan's military buildup as reckless and warned the whole Japanese archipelago could become a target, KCNA reports via Inquirer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-weighs-broader-rare-earth-curbs.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T14:24:00+05:00</news:publication_date>
+      <news:title>China is weighing broader rare earth export curbs, including a possible outright ban, in retaliation for sweeping US chip controls, sources tell Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T13:22:00+05:00</news:publication_date>
-      <news:title>Russian attacks have killed at least 10 people in Ukraine hours before a Christmas truce was set to take effect, Ukrainian authorities say, The Hindu reports</news:title>
+      <news:publication_date>2026-12-23T14:23:00+05:00</news:publication_date>
+      <news:title>Russia launched missiles and drones at Kyiv and other Ukrainian cities hours before a Christmas ceasefire, after overnight attacks killed at least 14 people, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
