@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T10:15:00+05:00</news:publication_date>
+      <news:title>Recovery at India&#x27;s flooded Chinakuri coal mine has stalled as divers retreated from unpredictable underwater conditions, with 58 missing and 36 bodies recovered, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-students-march-impeachment-judge.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T10:14:00+05:00</news:publication_date>
+      <news:title>Thousands of South Korean students are set to march on parliament in Seoul on Wednesday to protest the impeachment of Chief Justice Jo Hee-de, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-caribbean-vessel-strike-kills-two.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T10:13:00+05:00</news:publication_date>
+      <news:title>The US military says it struck a vessel in the Caribbean on Tuesday, killing two people in the latest attack Washington says targets narcotics trafficking, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/tesla-sued-fatal-2025-crash.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -929,14 +953,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-students-march-impeachment-judge.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T12:48:00+05:00</news:publication_date>
-      <news:title>South Korean university students plan a 5,000-strong march in Seoul on Wednesday against parliament&#x27;s impeachment of Supreme Court Chief Justice Jo Hee-de, organisers say, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nscale-anthropic-data-centre-collapse.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -958,14 +974,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T10:42:00+05:00</news:publication_date>
       <news:title>Oil prices rise in early Monday trade as Middle East attacks on tankers and energy facilities stoke supply worries, with Brent at $90.50 a barrel, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:41:00+05:00</news:publication_date>
-      <news:title>Flooding hampers the ninth-day search for missing miners after the Chinakuri coal mine blast in India, where 50 bodies have been located and 36 recovered, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
