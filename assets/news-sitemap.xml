@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T01:46:00+05:00</news:publication_date>
+      <news:title>Ukraine is ready to extend its ceasefire with Russia beyond January 8, President Zelenskiy told Axios, adding Trump promised to expedite Patriot interceptor deliveries, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T01:45:00+05:00</news:publication_date>
+      <news:title>The UN General Assembly has appointed Catherine Pollard as caretaker UN leader until the end of February after deadlock over a new secretary-general, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-judge-blocks-somali-refugee-deportations.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +38,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T21:38:00+05:00</news:publication_date>
       <news:title>Serbia&#x27;s Student List movement has named former central bank governor Dejan Soskic as its designate for prime minister, N1 reports via Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T21:37:00+05:00</news:publication_date>
-      <news:title>The death toll from Russian missile and drone attacks across Ukraine has risen to at least 19, hours before a 48-hour Christmas ceasefire is due to take effect, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -910,14 +918,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T03:58:00+05:00</news:publication_date>
       <news:title>Nearly 400,000 customers in Washington, 56,000 in Oregon and 26,000 in California lose power as winter storm threatens Christmas travel across the US, BBC reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/un-caretaker-chief-pollard.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T03:57:00+05:00</news:publication_date>
-      <news:title>UN Security Council recommends Catherine Pollard as caretaker UN leader until end of February after deadlock over new secretary-general, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
