@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tesla-sued-fatal-2025-crash.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T09:12:00+05:00</news:publication_date>
+      <news:title>Tesla has been sued over a fatal 2025 crash, with the family alleging its driver-assistance software failed to warn or brake, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ice-fires-officer-maine-shooting.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T09:11:00+05:00</news:publication_date>
+      <news:title>ICE has fired the officer who fatally shot a Colombian motorist during a traffic stop in Maine, a US official tells Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pakistan-airstrike-afghanistan-kills-12.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T09:10:00+05:00</news:publication_date>
+      <news:title>Pakistan bombed three civilian homes in Afghanistan, killing at least 12 people, mostly women and children, and injuring 20, the Taliban government says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/brazil-us-ambassador-visa-deal.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
