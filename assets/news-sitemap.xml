@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/brazil-us-ambassador-visa-deal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:09:00+05:00</news:publication_date>
+      <news:title>Brazil will approve US ambassador Daniel Perez and the US will restore the visa of Brazil&#x27;s ambassador Maria Luiza Viotti after a call between Marco Rubio and Mauro Vieira, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jimmy-lai-hospitalised-ft.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:08:00+05:00</news:publication_date>
+      <news:title>Hong Kong media tycoon and pro-democracy activist Jimmy Lai, serving a 20-year prison sentence, has been hospitalised, the Financial Times reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/clint-eastwood-dies-96.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:07:00+05:00</news:publication_date>
+      <news:title>American actor and director Clint Eastwood has died aged 96, the New York Times reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-kyiv-zaporizhzhia-seven-killed.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
