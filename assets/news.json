@@ -1,8 +1,80 @@
 {
- "edition": "Wednesday 23 December 2026, 15:25 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 15:25 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 15:25 PKT",
+ "edition": "Wednesday 23 December 2026, 16:26 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 16:26 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 16:26 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Asia",
+   "time": "16:26 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/china/china-pledges-greater-security-ties-with-belarus-2026-12-23/",
+   "place": "Southern China",
+   "slug": "china-pledges-greater-security-ties-belarus",
+   "en": "China has pledged greater security coordination with Belarus, hailing a new height in cooperation at a first bilateral security meeting, Reuters reports",
+   "ar": "تعهدت الصين بتعزيز التنسيق الأمني مع بيلاروس، مشيدة بارتفاع جديد في التعاون خلال أول اجتماع أمني ثنائي، بحسب رويترز",
+   "ur": "چین نے بیلاروس کے ساتھ سیکیورٹی رابطہ کاری بڑھانے کا عہد کیا ہے اور پہلے دوطرفہ سیکیورٹی اجلاس میں تعاون کی نئی بلندی کو سراہا ہے، روئٹرز کی رپورٹ",
+   "sum": "China has pledged greater security coordination with Belarus and hailed a new height in cooperation at the first meeting of a bilateral security consultation mechanism in southern China, Reuters reports. Senior official Chen Wenqing told Belarus Security Council state secretary Alexander Volfovich that the two sides should consolidate political mutual trust in the security field and deepen practical cooperation in key areas, according to Xinhua. Chen also stressed security protection for projects under China's Belt and Road Initiative.",
+   "sumAr": "تعهدت الصين بتعزيز التنسيق الأمني مع بيلاروس وأشادت بارتفاع جديد في التعاون خلال الاجتماع الأول لآلية تشاور أمني ثنائية في جنوب الصين، بحسب رويترز. وقال المسؤول الكبير تشن ونتشينغ لأمين مجلس الأمن البيلاروسي ألكسندر فولفوفيتش إن الجانبين يجب أن يرسخا الثقة السياسية المتبادلة في المجال الأمني ويعمقا التعاون العملي في المجالات الرئيسية، بحسب وكالة شينخوا. وشدد تشن أيضا على الحماية الأمنية لمشاريع مبادرة الحزام والطريق الصينية.",
+   "sumUr": "چین نے بیلاروس کے ساتھ سیکیورٹی رابطہ کاری بڑھانے کا عہد کیا ہے اور جنوبی چین میں دوطرفہ سیکیورٹی مشاورتی نظام کے پہلے اجلاس میں تعاون کی نئی بلندی کو سراہا ہے، روئٹرز کی رپورٹ۔ سینئر اہلکار چن وین چنگ نے بیلاروس سیکیورٹی کونسل کے اسٹیٹ سیکریٹری الیگزینڈر وولفووچ سے کہا کہ دونوں فریقوں کو سیکیورٹی کے شعبے میں سیاسی باہمی اعتماد مضبوط کرنا چاہیے اور اہم شعبوں میں عملی تعاون گہرا کرنا چاہیے، شنہوا کے مطابق۔ چن نے چین کے بیلٹ اینڈ روڈ اقدام کے منصوبوں کی سیکیورٹی حفاظت پر بھی زور دیا۔",
+   "body": [
+    "China has pledged greater security coordination with Belarus, hailing a new height in cooperation during the first meeting of a bilateral security consultation mechanism held in southern China this week, Reuters reports. The meeting formally brought the two governments together under a new security channel, and Beijing used it to promise closer work with Minsk in the security field.",
+    "Chen Wenqing, the senior Chinese official in charge of political and legal affairs, told Alexander Volfovich, state secretary of Belarus' Security Council, that China and Belarus should continuously consolidate political mutual trust in the security field and deepen practical cooperation in key areas, the state-run Xinhua news agency reported. The remarks set out the tone Beijing wants for the new mechanism, with trust and practical work placed at its centre.",
+    "Chen said the formal establishment of the China-Belarus security consultation mechanism marks the elevation of bilateral security cooperation to a new height. He also stressed security protection for projects under China's Belt and Road Initiative, linking the security talks to the safety of Chinese-backed projects and trade routes.",
+    "That link matters because the Malaszewicze rail transport hub, a key entry point into Europe for Chinese goods, sits near Poland's border with Belarus and has seen disruption over Russia-led military exercises. Poland's prime minister said he discussed the rail hub with Chinese officials during a visit earlier this month, underlining how closely the route is watched in Europe.",
+    "For now, neither side has set out in public which key areas the deeper cooperation will cover first, or how often the new mechanism will meet. The desk will update this story as China or Belarus gives more detail on the practical steps agreed at the meeting.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/china-pledges-greater-security-ties-belarus.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "16:25 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/middle-east/qatars-nakilat-assesses-damage-after-an-lng-tanker-was-hit-gulf-2026-12-23/",
+   "place": "Gulf waters",
+   "slug": "qatar-nakilat-lng-tanker-hit-gulf",
+   "en": "Qatar's Nakilat says its LNG carrier Al Shamal was hit and damaged by an unidentified object in Gulf waters, Reuters reports",
+   "ar": "قالت شركة ناقلات القطرية إن ناقلتها للغاز الطبيعي المسال الشمال تعرضت لضربة وتضررت بجسم مجهول في مياه الخليج، بحسب رويترز",
+   "ur": "قطر کی ناقلات کا کہنا ہے کہ اس کے ایل این جی کیریئر الشمال کو خلیج کے پانیوں میں ایک نامعلوم چیز نے نشانہ بنایا اور نقصان پہنچایا، روئٹرز کی رپورٹ",
+   "sum": "Qatar's Nakilat says its liquefied natural gas carrier Al Shamal was hit and damaged by an unidentified object in Gulf waters, Reuters reports. The company said late on Tuesday that the vessel had been hit earlier in the day, that none of its crew members was injured, and that it was assessing the extent of the damage and any potential pollution or environmental impact. Nakilat said it was in direct contact with the ship manager and closely monitoring the situation.",
+   "sumAr": "قالت شركة ناقلات القطرية إن ناقلتها للغاز الطبيعي المسال الشمال تعرضت لضربة وتضررت بجسم مجهول في مياه الخليج، بحسب رويترز. وقالت الشركة في وقت متأخر من يوم الثلاثاء إن السفينة تعرضت للضربة في وقت سابق من اليوم، وإن أيا من أفراد طاقمها لم يصب، وإنها تقيم حجم الأضرار وأي تلوث أو أثر بيئي محتمل. وقالت ناقلات إنها على اتصال مباشر بمدير السفينة وتراقب الوضع عن كثب.",
+   "sumUr": "قطر کی ناقلات کا کہنا ہے کہ اس کے مائع قدرتی گیس کیریئر الشمال کو خلیج کے پانیوں میں ایک نامعلوم چیز نے نشانہ بنایا اور نقصان پہنچایا، روئٹرز کی رپورٹ۔ کمپنی نے منگل کی رات کہا کہ جہاز کو دن میں پہلے نشانہ بنایا گیا تھا، عملے کا کوئی فرد زخمی نہیں ہوا، اور وہ نقصان کی حد اور کسی ممکنہ آلودگی یا ماحولیاتی اثر کا جائزہ لے رہی ہے۔ ناقلات نے کہا کہ وہ جہاز کے مینیجر سے براہ راست رابطے میں ہے اور صورتحال پر قریبی نظر رکھے ہوئے ہے۔",
+   "body": [
+    "An unidentified object hit and damaged a liquefied natural gas carrier in Gulf waters, the vessel's co-owner, Qatari shipping company Nakilat, said, Reuters reports. Qatar Gas Transport Company, known as Nakilat, said late on Tuesday that its LNG carrier Al Shamal had been hit earlier in the day.",
+    "Nakilat said none of its crew members was injured. The company said it was assessing the extent of the damage and any potential pollution or environmental impact, and that it was in direct contact with Al Shamal's ship manager to ensure the safety of the crew while closely monitoring the situation.",
+    "Al Shamal is 40 percent owned by shipping firm Seapeak, according to Seapeak's website, and it is managed by Seapeak Maritime Glasgow Ltd, according to LSEG data. Nakilat has not said what the object was, where exactly in Gulf waters the carrier was hit, or how serious the damage is.",
+    "The incident came as the number of attacks on commercial vessels has increased while the United States has sought to increase pressure on Iran to reach a deal to end the war that began with US-Israeli attacks at the end of February. Also on Tuesday, an unidentified projectile struck the LNG carrier GasLog Greece near Fujairah Anchorage in the United Arab Emirates, its manager said, and a fire broke out on board but was quickly extinguished, with no reported injuries or pollution.",
+    "With two LNG carriers hit on the same day and no word yet on what struck Al Shamal, shipping in the Gulf faces fresh uncertainty. The desk will update this story as Nakilat confirms the extent of the damage and officials say more about what hit the vessel.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/qatar-nakilat-lng-tanker-hit-gulf.html"
+  },
+  {
+   "sec": "World",
+   "reg": "Asia",
+   "time": "16:24 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/world/asia-pacific/us-confirms-death-missing-afghan-born-american-by-dna-testing-family-says-2026-12-23/",
+   "place": "Kabul, Afghanistan",
+   "slug": "mahmood-habibi-death-confirmed-dna",
+   "en": "DNA tests confirm Afghan-born American Mahmood Habibi, who disappeared in Kabul in 2022, is dead, his family says, Reuters reports",
+   "ar": "أكدت اختبارات الحمض النووي وفاة الأمريكي من أصل أفغاني محمود حبيبي، الذي اختفى في كابل عام 2022، بحسب عائلته، كما أفادت رويترز",
+   "ur": "ڈی این اے ٹیسٹوں نے تصدیق کی ہے کہ افغان نژاد امریکی محمود حبیبی، جو 2022 میں کابل سے لاپتہ ہوئے تھے، وفات پا چکے ہیں، ان کے خاندان کا کہنا ہے، روئٹرز کی رپورٹ",
+   "sum": "DNA tests have confirmed that Mahmood Habibi, an Afghan-born naturalised US citizen who disappeared in Kabul in 2022, is dead, his family says, Reuters reports. A family spokesman said tests done for the US government were performed on samples provided by the Taliban, and the State Department said Washington had verified his death earlier in the week. The family says it will not rest until the Taliban turn over his remains for an Islamic burial.",
+   "sumAr": "أكدت اختبارات الحمض النووي وفاة محمود حبيبي، المواطن الأمريكي المتجنس من أصل أفغاني الذي اختفى في كابل عام 2022، بحسب عائلته، كما أفادت رويترز. وقال متحدث باسم العائلة إن الاختبارات التي أجريت للحكومة الأمريكية تمت على عينات قدمتها طالبان، وقالت وزارة الخارجية إن واشنطن تحققت من وفاته في وقت سابق من الأسبوع. وتقول العائلة إنها لن ترتاح حتى تسلم طالبان رفاته لدفنه وفق الشريعة الإسلامية.",
+   "sumUr": "ڈی این اے ٹیسٹوں نے تصدیق کی ہے کہ افغان نژاد امریکی شہری محمود حبیبی، جو 2022 میں کابل سے لاپتہ ہوئے تھے، وفات پا چکے ہیں، ان کے خاندان کا کہنا ہے، روئٹرز کی رپورٹ۔ خاندان کے ترجمان نے کہا کہ امریکی حکومت کے لیے کیے گئے ٹیسٹ طالبان کے فراہم کردہ نمونوں پر کیے گئے، اور محکمہ خارجہ نے کہا کہ واشنگٹن نے ہفتے کے آغاز میں ان کی وفات کی تصدیق کر لی تھی۔ خاندان کا کہنا ہے کہ وہ اس وقت تک چین نہیں لے گا جب تک طالبان ان کی باقیات اسلامی تدفین کے لیے حوالے نہیں کر دیتے۔",
+   "body": [
+    "DNA tests have confirmed that Mahmood Habibi, a naturalised US citizen who disappeared in Kabul in 2022, is dead, and his family will not rest until the Taliban turn over his remains for an Islamic burial, a family spokesman said on Wednesday, Reuters reports. The confirmation ends more than four years of uncertainty for his wife, young daughter, parents and siblings, but it leaves the family still waiting for his body.",
+    "Eric Lebson, chief strategy officer of Global Reach, a detainee advocacy group that represents Habibi's family, said DNA tests done for the US government confirming his death were performed on samples provided by the Taliban. State Department spokesman Tommy Pigott said the United States had verified Habibi's death earlier in the week and gave no further details, adding that Washington is working to bring his remains home. The Taliban and the White House did not immediately respond to requests for comment.",
+    "The family's statement did not disclose when or where Habibi's remains were recovered or how he died. Lebson said the US government notified family members about the test results on Tuesday, and that the family does not accept that the Taliban has fully addressed the issue until they provide Mahmood's body so he can be buried in accordance with Islamic tradition. The family, he said, knows President Donald Trump will press for the immediate transfer of the remains to US custody and accountability for his death.",
+    "Reuters reported in 2025 that witnesses last saw Habibi, 37, on August 10, 2022, as Taliban secret police drove his Toyota Land Cruiser away from his Kabul apartment with Habibi and his driver blindfolded in the back seat. The Taliban government denied detaining him or knowing his whereabouts. Habibi had worked as civil aviation chief under Afghanistan's former Western-backed government, later divided his time between the United States and Afghanistan working for a private US telecommunications company, and became an American citizen after the Taliban seized power in August 2021.",
+    "A US official told Reuters that Habibi likely was unwittingly entangled in the CIA assassination of al Qaeda leader Ayman al-Zawahiri in Kabul on July 31, 2022, ten days before he disappeared, because the agency had penetrated his employer's telecommunications company and used a security camera to confirm Zawahiri's presence. His brother Ahmad Habibi said Mahmood, who was in Dubai at the time, would not have flown on to Kabul had he been warned it was too dangerous. The United States offered a reward of up to $5 million in June 2025 for information leading to his return, and his detention had been described by the State Department as a major impediment to exploring increased engagement with Afghanistan. The desk will update this story as the family and officials confirm when his remains will be handed over.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/mahmood-habibi-death-confirmed-dna.html"
+  },
   {
    "sec": "World",
    "reg": "South America",
