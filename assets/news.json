@@ -1,8 +1,79 @@
 {
- "edition": "Wednesday 23 December 2026, 18:31 PKT",
- "editionAr": "الأربعاء 23 ديسمبر 2026، 18:31 بتوقيت باكستان",
- "editionUr": "بدھ 23 دسمبر 2026، 18:31 PKT",
+ "edition": "Wednesday 23 December 2026, 19:32 PKT",
+ "editionAr": "الأربعاء 23 ديسمبر 2026، 19:32 بتوقيت باكستان",
+ "editionUr": "بدھ 23 دسمبر 2026، 19:32 PKT",
  "stories": [
+  {
+   "sec": "World",
+   "reg": "Europe",
+   "time": "19:32 PKT",
+   "src": "Al Jazeera",
+   "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?update=5271053",
+   "place": "London, United Kingdom",
+   "slug": "uk-iran-detention-foremans-arbitrary",
+   "en": "The UK has formally concluded that Iran's detention of British nationals Craig and Lindsay Foreman is arbitrary and totally unjustifiable, Al Jazeera reports",
+   "ar": "خلصت المملكة المتحدة رسميا إلى أن احتجاز إيران للمواطنين البريطانيين كريغ وليندسي فورمان تعسفي وغير مبرر تماما، كما أفادت الجزيرة",
+   "ur": "برطانیہ نے باضابطہ طور پر نتیجہ اخذ کیا ہے کہ ایران کی جانب سے برطانوی شہریوں کریگ اور لنڈسے فورمین کی حراست من مانی اور بالکل ناجائز ہے، الجزیرہ کی رپورٹ",
+   "sum": "The UK has formally concluded that Iran's detention of British nationals Craig and Lindsay Foreman is arbitrary and totally unjustifiable, Al Jazeera reports. The Foreign Secretary, in consultation with the Envoy for Complex Consular Detentions, said the statement reflected concerns about the basis and circumstances of the couple's detention. The Foremans were arrested in 2025 while travelling through Iran by motorcycle and are serving a 10-year prison sentence on espionage charges that they deny.",
+   "sumAr": "خلصت المملكة المتحدة رسميا إلى أن احتجاز إيران للمواطنين البريطانيين كريغ وليندسي فورمان تعسفي وغير مبرر تماما، كما أفادت الجزيرة. وقال وزير الخارجية، بالتشاور مع مبعوث الاحتجازات القنصلية المعقدة، إن البيان يعكس مخاوف بشأن أساس احتجاز الزوجين وظروفه. واعتقل الزوجان فورمان في عام 2025 أثناء سفرهما عبر إيران على دراجة نارية، وهما يقضيان عقوبة بالسجن لمدة 10 سنوات بتهم تجسس ينفيانها.",
+   "sumUr": "برطانیہ نے باضابطہ طور پر نتیجہ اخذ کیا ہے کہ ایران کی جانب سے برطانوی شہریوں کریگ اور لنڈسے فورمین کی حراست من مانی اور بالکل ناجائز ہے، الجزیرہ کی رپورٹ۔ وزیر خارجہ نے پیچیدہ قونصلر حراستوں کے ایلچی سے مشاورت کے بعد کہا کہ یہ بیان جوڑے کی حراست کی بنیاد اور حالات کے بارے میں خدشات کی عکاسی کرتا ہے۔ فورمین جوڑے کو 2025 میں موٹر سائیکل پر ایران سے گزرتے ہوئے گرفتار کیا گیا تھا اور وہ جاسوسی کے الزامات میں 10 سال قید کی سزا کاٹ رہے ہیں جن سے وہ انکار کرتے ہیں۔",
+   "body": [
+    "The United Kingdom has formally concluded that Iran's detention of British nationals Craig and Lindsay Foreman is arbitrary, Al Jazeera reports, in a public statement on Wednesday that put London's position on the couple's case in its strongest terms yet. The government said it had long been clear that the Foremans' sentence was totally unjustifiable.",
+    "Having carefully considered the circumstances, the Foreign Secretary, in consultation with the Envoy for Complex Consular Detentions, is stating publicly that their detention in Iran is arbitrary, the Foreign Office said. This reflects our concerns about the basis and circumstances of their detention, the statement added. There was no immediate response from the Iranian embassy in London.",
+    "Craig and Lindsay Foreman were arrested in 2025 while travelling through Iran by motorcycle as part of a round-the-world journey. They are currently serving a 10-year prison sentence in Iran on espionage charges that they deny, and in July their family said a judge had extended Craig Foreman's sentence by two years for speaking to the media.",
+    "Calling a detention arbitrary is a formal step, not a passing criticism. It means Britain is saying the couple are being imprisoned without a proper legal basis and without due process, and it sharpens the pressure on Tehran to resolve a case that has already strained relations between the two countries. The Foreign Secretary has told his Iranian counterpart that a resolution must be found, and the government says it will keep working until Craig and Lindsay Foreman are safely returned to the UK and reunited with their family.",
+    "The desk will update this story as Iran responds and as the family and the Foreign Office say more about what the declaration means in practice for the couple. The full Al Jazeera report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/uk-iran-detention-foremans-arbitrary.html"
+  },
+  {
+   "sec": "Technology",
+   "reg": "Europe",
+   "time": "19:31 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+   "place": "Portugal",
+   "slug": "portugal-cyber-crisis-office-alert-ai-attacks",
+   "en": "Portugal has put its Cyber Crisis Office on alert after a sharp rise in AI-driven attacks, following a December 20 cyberattack on a state-owned firm, Reuters reports",
+   "ar": "وضعت البرتغال مكتب أزمات الإنترنت التابع لها في حالة تأهب بعد ارتفاع حاد في الهجمات المدعومة بالذكاء الاصطناعي، عقب هجوم إلكتروني في 20 ديسمبر على شركة مملوكة للدولة، كما أفادت رويترز",
+   "ur": "پرتگال نے مصنوعی ذہانت سے چلنے والے حملوں میں تیزی سے اضافے کے بعد اپنے سائبر کرائسس آفس کو الرٹ پر رکھ دیا ہے، جو 20 دسمبر کو سرکاری کمپنی پر سائبر حملے کے بعد ہوا، روئٹرز کی رپورٹ",
+   "sum": "Portugal has put its Cyber Crisis Office on alert after a sharp rise in AI-driven attacks, following a December 20 cyberattack on a state-owned firm, Reuters reports. The government said the decision was taken at a meeting of the Higher Council for Cyberspace Security chaired by cabinet minister Antonio Leitao Amaro. Alert Mode is the second of three operational modes under Portugal's national cyber response plan, ranking just below Crisis Mode.",
+   "sumAr": "وضعت البرتغال مكتب أزمات الإنترنت التابع لها في حالة تأهب بعد ارتفاع حاد في الهجمات المدعومة بالذكاء الاصطناعي، عقب هجوم إلكتروني في 20 ديسمبر على شركة مملوكة للدولة، كما أفادت رويترز. وقالت الحكومة إن القرار اتخذ في اجتماع للمجلس الأعلى لأمن الفضاء الإلكتروني برئاسة وزير مجلس الوزراء أنطونيو ليتاو أمارو. ووضع التأهب هو الثاني من ثلاثة أوضاع تشغيلية بموجب خطة الاستجابة الوطنية البرتغالية للهجمات الإلكترونية، ويأتي مباشرة دون وضع الأزمة.",
+   "sumUr": "پرتگال نے مصنوعی ذہانت سے چلنے والے حملوں میں تیزی سے اضافے کے بعد اپنے سائبر کرائسس آفس کو الرٹ پر رکھ دیا ہے، جو 20 دسمبر کو سرکاری کمپنی پر سائبر حملے کے بعد ہوا، روئٹرز کی رپورٹ۔ حکومت نے کہا کہ یہ فیصلہ کابینہ کے وزیر انتونیو لیتاو امارو کی صدارت میں سائبر اسپیس سیکیورٹی کی اعلیٰ کونسل کے اجلاس میں کیا گیا۔ الرٹ موڈ پرتگال کے قومی سائبر رسپانس پلان کے تحت تین آپریشنل طریقوں میں سے دوسرا ہے، جو کرائسس موڈ سے بالکل نیچے ہے۔",
+   "body": [
+    "Portugal has put on alert its Cyber Crisis Office, the body responsible for coordinating the national response to large-scale cyber incidents, the government said, citing a sharp rise in AI-driven attacks, Reuters reports. The announcement came in a statement late on Tuesday, after a meeting of the Higher Council for Cyberspace Security chaired by cabinet minister Antonio Leitao Amaro and bringing together the national bodies responsible for cyberspace security.",
+    "The decision follows a December 20 cyberattack on state-owned Caixa Geral de Depositos, Portugal's largest bank, which forced it to temporarily suspend access to its website and app. That attack landed at a moment when officials say the wider threat was already getting worse, particularly in recent weeks.",
+    "Alert Mode is the second of three operational modes under Portugal's national cyber response plan, ranking just below Crisis Mode. It entails heightened monitoring by national security and cybersecurity authorities, closer intelligence sharing on threats and potential attacks, preventive measures and steps to ensure critical organisations are prepared to respond to incidents and further escalation.",
+    "The government said the cyber threat landscape had significantly deteriorated, with a very sharp increase in the number of incidents and the speed of offensive exploitation of vulnerabilities. The attacks were affecting public and private organisations across multiple sectors, it said, with AI tools markedly accelerating the detection and exploitation of vulnerabilities, faster than defensive response capabilities. The desk will update this story as Portuguese authorities say more about the attacks and whether the alert level changes.",
+    "The full Reuters report is linked below."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/portugal-cyber-crisis-office-alert-ai-attacks.html"
+  },
+  {
+   "sec": "Middle East",
+   "reg": "Middle East",
+   "time": "19:30 PKT",
+   "src": "Reuters",
+   "srcUrl": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/",
+   "place": "Basra, Iraq",
+   "slug": "iraq-basra-tankers-targeted",
+   "en": "Two oil tankers were hit in drone attacks in Iraqi waters south of Basra port, with minor damage to one and no casualties, Iraq says, Reuters reports",
+   "ar": "أصيبت ناقلتا نفط في هجمات بطائرات مسيرة في المياه العراقية جنوب ميناء البصرة، مع أضرار طفيفة لإحداهما ودون وقوع إصابات، بحسب ما قال العراق ونقلته رويترز",
+   "ur": "عراق کا کہنا ہے کہ بصرہ بندرگاہ کے جنوب میں عراقی پانیوں میں ڈرون حملوں میں دو آئل ٹینکرز کو نشانہ بنایا گیا، ایک کو معمولی نقصان پہنچا اور کوئی جانی نقصان نہیں ہوا، روئٹرز کی رپورٹ",
+   "sum": "Two oil tankers were hit in drone attacks in Iraqi territorial waters south of Basra port, with minor damage to one and no casualties, Iraq's state security information service said, Reuters reports. The attacks are an escalation of shipping strikes in Iraqi waters since the US-Israeli war on Iran broke out at the beginning of the year. At least four oil tankers were hit on Tuesday in separate attacks off Iraq and the United Arab Emirates.",
+   "sumAr": "أصيبت ناقلتا نفط في هجمات بطائرات مسيرة في المياه الإقليمية العراقية جنوب ميناء البصرة، مع أضرار طفيفة لإحداهما ودون وقوع إصابات، بحسب ما قالته دائرة معلومات الأمن الوطني العراقية ونقلته رويترز. وتشكل الهجمات تصعيدا للضربات على السفن في المياه العراقية منذ اندلاع الحرب الأمريكية الإسرائيلية على إيران في بداية العام. وأصيبت أربع ناقلات نفط على الأقل يوم الثلاثاء في هجمات منفصلة قبالة العراق والإمارات العربية المتحدة.",
+   "sumUr": "عراق کی ریاستی سیکیورٹی انفارمیشن سروس نے کہا کہ بصرہ بندرگاہ کے جنوب میں عراقی علاقائی پانیوں میں ڈرون حملوں میں دو آئل ٹینکرز کو نشانہ بنایا گیا، ایک کو معمولی نقصان پہنچا اور کوئی جانی نقصان نہیں ہوا، روئٹرز کی رپورٹ۔ یہ حملے سال کے آغاز میں ایران کے خلاف امریکی اسرائیلی جنگ شروع ہونے کے بعد سے عراقی پانیوں میں جہازوں پر حملوں میں اضافہ ہیں۔ منگل کو عراق اور متحدہ عرب امارات کے ساحل پر الگ الگ حملوں میں کم از کم چار آئل ٹینکرز کو نشانہ بنایا گیا۔",
+   "body": [
+    "Two oil tankers were hit in drone attacks in Iraqi territorial waters south of Basra port, the Iraqi state security information service said on Wednesday, Reuters reports. No casualties were reported, but one of the tankers incurred some minor damage, the service added. The attacks are an escalation of shipping strikes in Iraqi waters since the US-Israeli war on Iran broke out at the beginning of the year.",
+    "The rise in attacks over the past week comes as US-backed Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralised state control and curb the influence of powerful Iran-backed militias, Reuters reported. The intensified shipping attacks in the past two days also follow Monday's killing in Iraq of members of Iran's Revolutionary Guards, which Tehran blamed on the US and Zaidi condemned as a violation of international law.",
+    "At least four oil tankers were hit on Tuesday in separate attacks off Iraq and the United Arab Emirates, as the Iran war continues to rattle energy markets by restricting the transport of vital commodities through strategic waterways. Iraq has been a battleground for influence between Washington and Tehran since the fall of former Iraqi President Saddam Hussein in 2003, and Tehran has steadily entrenched itself in Iraq through several militia partners such as Kataib Hezbollah and influential Shi'ite politicians allied with the armed groups.",
+    "Earlier, on Sunday, two oil tankers were targeted by drones in the ship-to-ship loading area at Iraq's Basra ports, security and port sources said. Arab News reported the attacks in a short dispatch that confirmed where the vessels were and what was used against them, but the sources provided no further details. That left the most basic questions open, including the names of the tankers, whether either was hit, whether any cargo was burning or leaking, and who launched the drones.",
+    "A second report from the same stretch of water that Sunday was more specific. The United Kingdom Maritime Trade Operations, known as UKMTO, said a tanker was struck by an unknown projectile about 22.5 nautical miles south of Al Faw, in Iraq, and that the vessel was damaged. A third party reported receiving a distress call from the tanker, UKMTO said. No casualties had been reported, authorities were investigating the incident, and vessels in the area were advised to transit with caution.",
+    "Readers should be careful not to stitch those earlier reports together more tightly than the reporting allows. Arab News described the UKMTO incident separately from the two tankers targeted at the Basra ports, and neither account said whether the damaged tanker south of Al Faw was one of those two vessels or a third ship altogether. Even with those gaps, the location alone explains why shipping takes these reports seriously, since ship-to-ship loading puts tankers close together and largely stationary while oil moves between them, which is about as exposed as a large vessel can be.",
+    "The desk will update this report as Iraqi authorities, the port or UKMTO say more about Wednesday's attacks and the earlier incidents. The full Reuters report is linked below, along with the earlier Arab News report."
+   ],
+   "url": "https://theglobewirehq.github.io/assets/articles/iraq-basra-tankers-targeted.html"
+  },
   {
    "sec": "World",
    "reg": "Africa",
@@ -3678,30 +3749,6 @@
     "The full Reuters report is linked below."
    ],
    "url": "https://theglobewirehq.github.io/assets/articles/pakistan-nationals-killed-iran.html"
-  },
-  {
-   "sec": "Middle East",
-   "reg": "Middle East",
-   "time": "19:52 PKT",
-   "src": "Arab News",
-   "srcUrl": "https://www.arabnews.com/middle-east/drones-target-2-tankers-at-iraqs-basra-ports-ukmto-reports-vessel-struck-south-of-al-faw-3017176",
-   "place": "Basra, Iraq",
-   "en": "Two oil tankers targeted by drones at Iraq's Basra ports, and a tanker struck by an unknown projectile south of Al Faw, UKMTO says, with no casualties reported",
-   "ar": "استهداف ناقلتي نفط بطائرات مسيرة في موانئ البصرة العراقية، وناقلة أصيبت بمقذوف مجهول جنوب الفاو، بحسب هيئة عمليات التجارة البحرية البريطانية، دون الإبلاغ عن إصابات",
-   "ur": "عراق کی بصرہ بندرگاہوں پر دو آئل ٹینکرز کو ڈرونز نے نشانہ بنایا، اور الفاو کے جنوب میں ایک ٹینکر نامعلوم پروجیکٹائل سے متاثر ہوا، یو کے ایم ٹی او کا کہنا ہے، کوئی جانی نقصان رپورٹ نہیں ہوا",
-   "sum": "Two oil tankers were targeted by drones in the ship-to-ship loading area at Iraq's Basra ports on Sunday, security and port sources said, Arab News reported. Separately, the United Kingdom Maritime Trade Operations said a tanker was struck by an unknown projectile about 22.5 nautical miles south of Al Faw and damaged, with a distress call reported but no casualties.",
-   "sumAr": "استهدفت طائرات مسيرة ناقلتي نفط في منطقة التحميل من سفينة إلى أخرى في موانئ البصرة العراقية يوم الأحد، بحسب ما قالته مصادر أمنية وفي الميناء ونقلته عرب نيوز. وبشكل منفصل، قالت هيئة عمليات التجارة البحرية البريطانية إن ناقلة أصيبت بمقذوف مجهول على بعد نحو 22.5 ميلا بحريا جنوب الفاو وتضررت، مع الإبلاغ عن نداء استغاثة دون وقوع إصابات.",
-   "sumUr": "اتوار کو عراق کی بصرہ بندرگاہوں کے شپ ٹو شپ لوڈنگ ایریا میں ڈرونز نے دو آئل ٹینکرز کو نشانہ بنایا، سکیورٹی اور بندرگاہ کے ذرائع نے بتایا جسے عرب نیوز نے نقل کیا۔ الگ سے، یونائیٹڈ کنگڈم میری ٹائم ٹریڈ آپریشنز نے کہا کہ الفاو سے تقریباً 22.5 ناٹیکل میل جنوب میں ایک ٹینکر نامعلوم پروجیکٹائل سے متاثر ہو کر نقصان اٹھا گیا، مدد کی کال موصول ہوئی لیکن کوئی جانی نقصان رپورٹ نہیں ہوا۔",
-   "slug": "iraq-basra-tankers-targeted",
-   "body": [
-    "Two oil tankers were targeted by drones on Sunday in the ship-to-ship loading area at Iraq's Basra ports, security and port sources said. Arab News reported the attacks in a short dispatch that confirmed where the vessels were and what was used against them, but the sources provided no further details. That leaves the most basic questions open for now, including the names of the tankers, whether either was hit, whether any cargo was burning or leaking, and who launched the drones.",
-    "A second report from the same stretch of water is more specific, and it is also more alarming for the crew involved. The United Kingdom Maritime Trade Operations, known as UKMTO, said on Sunday that a tanker was struck by an unknown projectile about 22.5 nautical miles south of Al Faw, in Iraq, and that the vessel was damaged. A third party reported receiving a distress call from the tanker, UKMTO said. No casualties had been reported, authorities were investigating the incident, and vessels in the area were advised to transit with caution.",
-    "Readers should be careful not to stitch those two reports together more tightly than the reporting allows. Arab News described the UKMTO incident separately from the two tankers targeted at the Basra ports, and neither account says whether the damaged tanker south of Al Faw was one of those two vessels or a third ship altogether. The language is different, too. The port and security sources spoke of drones, while UKMTO said only that the projectile was unknown, which is the careful wording the agency uses when a crew knows it has been hit but nobody has yet established with what, or by whom.",
-    "Even with those gaps, the location alone explains why shipping will take Sunday's reports seriously. Ship-to-ship loading puts tankers close together and largely stationary while oil moves between them, which is about as exposed as a large vessel can be, and a distress call from a damaged tanker nearby will reach every master, owner and insurer with a ship heading for Basra. A caution advisory does not close a port, and nothing in Sunday's reporting says loading at Basra has stopped. It does tend to slow decisions down, though, because captains waiting for clearer information are rarely in a hurry to anchor beside another tanker.",
-    "The desk will update this report as Iraqi authorities, the port or UKMTO say more. The details that matter most are whether the incidents involved two ships or three, how badly the tanker south of Al Faw was damaged, and whether anyone claims or is blamed for the attacks, since those are the facts that will show whether Sunday was a warning shot at Iraq's oil trade or the start of something wider.",
-    "The full Arab News report is linked below."
-   ],
-   "url": "https://theglobewirehq.github.io/assets/articles/iraq-basra-tankers-targeted.html"
   },
   {
    "sec": "World",
