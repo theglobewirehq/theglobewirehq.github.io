@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T15:25:00+05:00</news:publication_date>
+      <news:title>Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/florida-blacklists-ireland-netherlands-belgium-settlements.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T15:24:00+05:00</news:publication_date>
+      <news:title>Florida has blacklisted Ireland, the Netherlands and Belgium over curbs on trade with Israeli settlements in the occupied West Bank, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/germany-arrests-latvians-drone-parts-arson-plot.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T15:23:00+05:00</news:publication_date>
+      <news:title>Germany has arrested two Latvian men suspected of planning an arson attack on a firm making parts for drones assembled in Ukraine, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/north-korea-warns-japan-archipelago-target.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
