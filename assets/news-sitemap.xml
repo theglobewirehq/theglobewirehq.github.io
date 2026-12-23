@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/oil-falls-trump-no-iran-attack-plan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T11:17:00+05:00</news:publication_date>
+      <news:title>Oil prices fell after President Trump said there were no plans to attack Iran, a day after Middle East violence pushed prices near three-week highs, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kenya-declares-end-ebola-outbreak.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T11:16:00+05:00</news:publication_date>
+      <news:title>Kenya has declared the end of its Ebola outbreak after 42 days without a new confirmed case, its health ministry says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-open-syria-dialogue-eisenkot-trump.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T11:15:00+05:00</news:publication_date>
+      <news:title>Israel has agreed to a dialogue on Syria after Prime Minister Gadi Eisenkot met President Trump in Florida, Eisenkot says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/india-mine-blast-toll-42.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
