@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/asian-stocks-trump-chip-curbs-doubt.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T12:20:00+05:00</news:publication_date>
+      <news:title>Asian stocks edged higher as President Trump cast doubt on sweeping new AI chip export curbs, easing market jitters, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-steps-up-protests-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T12:19:00+05:00</news:publication_date>
+      <news:title>Hezbollah has stepped up protests against Lebanon&#x27;s government, blocking roads across Beirut and beyond in its widest mobilisation in over three weeks, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/oil-falls-trump-no-iran-attack-plan.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
