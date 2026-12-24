@@ -1,8 +1,96 @@
 {
-  "edition": "Thursday 24 December 2026, 21:42 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 21:42 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 21:42 PKT",
+  "edition": "Thursday 24 December 2026, 22:45 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 22:45 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 22:45 PKT",
   "stories": [
+    {
+      "sec": "Health",
+      "reg": "Asia",
+      "time": "22:45 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-2026-12-24/",
+      "place": "Urumqi, China",
+      "slug": "who-china-mers-no-epidemiological-links",
+      "en": "Chinese authorities report no epidemiological links between three confirmed MERS cases, with the infection source still under investigation, the WHO says, Reuters reports",
+      "ar": "تقول منظمة الصحة العالمية إن السلطات الصينية أفادت بعدم وجود روابط وبائية بين ثلاث حالات مؤكدة من متلازمة الشرق الأوسط التنفسية (ميرس)، مع استمرار التحقيق في مصدر العدوى، كما أفادت رويترز",
+      "ur": "عالمی ادارہ صحت کا کہنا ہے کہ چینی حکام نے تین تصدیق شدہ مرس کیسز کے درمیان کوئی وبائی تعلق نہ ہونے کی اطلاع دی ہے، جبکہ انفیکشن کے ذریعے کی تحقیقات جاری ہیں، رائٹرز نے رپورٹ کیا",
+      "sum": "Chinese authorities report no epidemiological links between three confirmed MERS cases, with the infection source still under investigation, the WHO says, Reuters reports. The WHO relayed the Chinese authorities' finding, while work to trace where the infections came from continues, according to Reuters.",
+      "sumAr": "تقول منظمة الصحة العالمية إن السلطات الصينية أفادت بعدم وجود روابط وبائية بين ثلاث حالات مؤكدة من متلازمة الشرق الأوسط التنفسية (ميرس)، مع استمرار التحقيق في مصدر العدوى، كما أفادت رويترز. ونقلت المنظمة ما توصلت إليه السلطات الصينية، بينما يستمر العمل لتتبع مصدر الإصابات، بحسب رويترز.",
+      "sumUr": "عالمی ادارہ صحت کا کہنا ہے کہ چینی حکام نے تین تصدیق شدہ مرس کیسز کے درمیان کوئی وبائی تعلق نہ ہونے کی اطلاع دی ہے، جبکہ انفیکشن کے ذریعے کی تحقیقات جاری ہیں، رائٹرز نے رپورٹ کیا۔ عالمی ادارہ صحت نے چینی حکام کی اس اطلاع کو آگے بڑھایا، جبکہ انفیکشن کے ذریعے کا پتہ لگانے کا کام جاری ہے، رائٹرز کے مطابق۔",
+      "body": [
+        "Chinese authorities have reported no epidemiological links between three confirmed cases of MERS, the World Health Organization says, Reuters reports. The finding, relayed by the WHO, means investigators have not connected the three infections to one another, even as the source of infection remains under investigation.",
+        "That absence of a link is central to the update. If the cases were tied together, it would point to a shared chain of transmission, but Chinese authorities say no such epidemiological connection has been found between them, according to the WHO.",
+        "The open question is where the infections came from. With the source still under investigation, health officials are continuing their work to trace it, and the desk will update this story as the WHO and Reuters report more.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/who-china-mers-no-epidemiological-links.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Europe",
+      "time": "22:44 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
+      "place": "Frankfurt, Germany",
+      "slug": "ecb-likely-pause-rate-hikes-stournaras",
+      "en": "The European Central Bank is very likely to pause rate hikes at its next meeting after three increases this year, policymaker Yannis Stournaras tells Reuters",
+      "ar": "قال صانع السياسات يانيس ستورناراس لرويترز إن من المرجح جدا أن يوقف البنك المركزي الأوروبي رفع أسعار الفائدة في اجتماعه المقبل بعد ثلاث زيادات هذا العام",
+      "ur": "پالیسی ساز یانس اسٹورناراس نے رائٹرز کو بتایا کہ یورپی مرکزی بینک کے اس سال تین اضافوں کے بعد اپنے اگلے اجلاس میں شرح سود میں اضافہ روکنے کے امکانات بہت زیادہ ہیں",
+      "sum": "The European Central Bank is very likely to pause rate hikes at its next meeting after three increases this year, policymaker Yannis Stournaras tells Reuters. Stournaras pointed to a pause after three increases this year, according to Reuters.",
+      "sumAr": "قال صانع السياسات يانيس ستورناراس لرويترز إن من المرجح جدا أن يوقف البنك المركزي الأوروبي رفع أسعار الفائدة في اجتماعه المقبل بعد ثلاث زيادات هذا العام. وأشار ستورناراس إلى توقف بعد ثلاث زيادات هذا العام، بحسب رويترز.",
+      "sumUr": "پالیسی ساز یانس اسٹورناراس نے رائٹرز کو بتایا کہ یورپی مرکزی بینک کے اس سال تین اضافوں کے بعد اپنے اگلے اجلاس میں شرح سود میں اضافہ روکنے کے امکانات بہت زیادہ ہیں۔ اسٹورناراس نے اس سال تین اضافوں کے بعد توقف کی طرف اشارہ کیا، رائٹرز کے مطابق۔",
+      "body": [
+        "The European Central Bank is very likely to pause its rate hikes at its next meeting, policymaker Yannis Stournaras has told Reuters. The pause would come after three increases this year, marking a change of pace in the bank's tightening cycle.",
+        "Stournaras set out the expectation in comments to Reuters, saying a pause at the next meeting is very likely. His remarks follow the three rate increases the ECB has already delivered this year.",
+        "A pause would give policymakers time to assess the effect of those increases before deciding on any further move. The desk will update this story as Reuters reports more on the bank's thinking ahead of the meeting.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ecb-likely-pause-rate-hikes-stournaras.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "22:43 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/environment/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead-2026-12-24/",
+      "place": "Kathmandu, Nepal",
+      "slug": "nepal-flood-death-toll-4568",
+      "en": "Nepal has declared hundreds missing since August floods dead, raising the toll to 4,568 in its worst disaster since the 2015 earthquake, Reuters reports",
+      "ar": "أفادت رويترز بأن نيبال أعلنت وفاة مئات الأشخاص المفقودين منذ فيضانات أغسطس، مما رفع حصيلة القتلى إلى 4,568 في أسوأ كارثة تشهدها البلاد منذ زلزال عام 2015",
+      "ur": "رائٹرز نے رپورٹ کیا کہ نیپال نے اگست کے سیلابوں سے لاپتہ سینکڑوں افراد کو مردہ قرار دے دیا ہے، جس سے ہلاکتوں کی تعداد 4,568 ہو گئی ہے، جو 2015 کے زلزلے کے بعد ملک کی بدترین آفت ہے",
+      "sum": "Nepal has declared hundreds missing since August floods dead, raising the toll to 4,568 in its worst disaster since the 2015 earthquake, Reuters reports. The declaration brought the toll to 4,568, making the floods Nepal's worst disaster since the 2015 earthquake, according to Reuters.",
+      "sumAr": "أفادت رويترز بأن نيبال أعلنت وفاة مئات الأشخاص المفقودين منذ فيضانات أغسطس، مما رفع حصيلة القتلى إلى 4,568 في أسوأ كارثة تشهدها البلاد منذ زلزال عام 2015. ورفع الإعلان الحصيلة إلى 4,568، مما جعل الفيضانات أسوأ كارثة في نيبال منذ زلزال عام 2015، بحسب رويترز.",
+      "sumUr": "رائٹرز نے رپورٹ کیا کہ نیپال نے اگست کے سیلابوں سے لاپتہ سینکڑوں افراد کو مردہ قرار دے دیا ہے، جس سے ہلاکتوں کی تعداد 4,568 ہو گئی ہے، جو 2015 کے زلزلے کے بعد ملک کی بدترین آفت ہے۔ اس اعلان سے ہلاکتوں کی تعداد 4,568 ہو گئی، جس سے سیلاب 2015 کے زلزلے کے بعد نیپال کی بدترین آفت بن گئے، رائٹرز کے مطابق۔",
+      "body": [
+        "Nepal has declared hundreds of people missing since the August floods dead, raising the death toll to 4,568, Reuters reports. The revised toll makes the disaster the country's worst since the earthquake of 2015.",
+        "The decision formally accounts for hundreds who had remained missing since the floods in August. With those people now declared dead, the official toll has climbed to 4,568.",
+        "The scale of the loss underlines how devastating the August floods were for Nepal, surpassing every disaster the country has faced since 2015. The desk will update this story as Reuters reports more.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/nepal-flood-death-toll-4568.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "22:42 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+      "place": "Kinshasa, DR Congo",
+      "slug": "congo-kinshasa-floods-kill-115",
+      "en": "Flooding in Congo's capital Kinshasa has killed 115 people this week, including 81 on Wednesday and Thursday, a health ministry report seen by Reuters shows, with 12 missing",
+      "ar": "أظهر تقرير لوزارة الصحة اطلعت عليه رويترز أن الفيضانات في كينشاسا، عاصمة الكونغو، قتلت 115 شخصا هذا الأسبوع، بينهم 81 يومي الأربعاء والخميس، مع فقدان 12 شخصا",
+      "ur": "رائٹرز کے دیکھے گئے وزارت صحت کی ایک رپورٹ سے ظاہر ہوتا ہے کہ کانگو کے دارالحکومت کنشاسا میں سیلاب سے اس ہفتے 115 افراد ہلاک ہو گئے ہیں، جن میں بدھ اور جمعرات کو 81 شامل ہیں، جبکہ 12 لاپتہ ہیں",
+      "sum": "Flooding in Congo's capital Kinshasa has killed 115 people this week, including 81 on Wednesday and Thursday, a health ministry report seen by Reuters shows, with 12 missing. The health ministry report put the week's toll at 115 dead and 12 missing, according to Reuters.",
+      "sumAr": "أظهر تقرير لوزارة الصحة اطلعت عليه رويترز أن الفيضانات في كينشاسا، عاصمة الكونغو، قتلت 115 شخصا هذا الأسبوع، بينهم 81 يومي الأربعاء والخميس، مع فقدان 12 شخصا. ووضعت وزارة الصحة حصيلة الأسبوع عند 115 قتيلا و12 مفقودا، بحسب رويترز.",
+      "sumUr": "رائٹرز کے دیکھے گئے وزارت صحت کی ایک رپورٹ سے ظاہر ہوتا ہے کہ کانگو کے دارالحکومت کنشاسا میں سیلاب سے اس ہفتے 115 افراد ہلاک ہو گئے ہیں، جن میں بدھ اور جمعرات کو 81 شامل ہیں، جبکہ 12 لاپتہ ہیں۔ وزارت صحت کی رپورٹ میں ہفتے کی ہلاکتیں 115 اور لاپتہ افراد 12 بتائے گئے، رائٹرز کے مطابق۔",
+      "body": [
+        "Flooding in Kinshasa, the capital of Congo, has killed 115 people this week, a health ministry report seen by Reuters shows. Among the dead, 81 people were killed on Wednesday and Thursday alone, and 12 people remain missing.",
+        "The figures come from the health ministry report reviewed by Reuters. They show the toll rising sharply over Wednesday and Thursday, when most of the week's deaths were recorded, while the search for the 12 missing continues.",
+        "The flooding has turned into a deadly week for the capital, with the ministry's count now standing at 115. The desk will update this story as Reuters reports more on the missing and on the response in Kinshasa.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/congo-kinshasa-floods-kill-115.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",

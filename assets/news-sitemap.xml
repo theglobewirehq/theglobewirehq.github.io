@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/who-china-mers-no-epidemiological-links.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T22:45:00+05:00</news:publication_date>
+      <news:title>Chinese authorities report no epidemiological links between three confirmed MERS cases, with the infection source still under investigation, the WHO says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ecb-likely-pause-rate-hikes-stournaras.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T22:44:00+05:00</news:publication_date>
+      <news:title>The European Central Bank is very likely to pause rate hikes at its next meeting after three increases this year, policymaker Yannis Stournaras tells Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nepal-flood-death-toll-4568.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T22:43:00+05:00</news:publication_date>
+      <news:title>Nepal has declared hundreds missing since August floods dead, raising the toll to 4,568 in its worst disaster since the 2015 earthquake, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-kinshasa-floods-kill-115.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T22:42:00+05:00</news:publication_date>
+      <news:title>Flooding in Congo&#x27;s capital Kinshasa has killed 115 people this week, including 81 on Wednesday and Thursday, a health ministry report seen by Reuters shows, with 12 missing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pezeshkian-macron-foreign-interference-insecurity.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
