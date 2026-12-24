@@ -1,8 +1,52 @@
 {
-  "edition": "Thursday 24 December 2026, 04:54 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 04:54 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 04:54 PKT",
+  "edition": "Thursday 24 December 2026, 05:56 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 05:56 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 05:56 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:56 PKT",
+      "src": "Gulf News",
+      "srcUrl": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+      "place": "Tehran, Iran",
+      "slug": "iran-police-chief-warns-against-renewed-protests",
+      "en": "Iran's police chief has warned security forces will not tolerate renewed anti-government protests ahead of the January uprising anniversary, Gulf News reports",
+      "ar": "حذر قائد الشرطة الإيرانية من أن قوات الأمن لن تتسامح مع تجدد الاحتجاجات المناهضة للحكومة قبل ذكرى انتفاضة يناير، بحسب غلف نيوز",
+      "ur": "ایران کے پولیس چیف نے خبردار کیا ہے کہ جنوری کی بغاوت کی برسی سے پہلے حکومت مخالف احتجاج دوبارہ شروع ہوا تو سکیورٹی فورسز برداشت نہیں کریں گی، گلف نیوز کی رپورٹ",
+      "sum": "Iran's police chief Ahmadreza Radan has warned that security forces will not tolerate renewed anti-government demonstrations, threatening a forceful response as the country approaches the first anniversary of nationwide protests that were met with a deadly crackdown in January, Gulf News reports. Radan made the warning in a televised interview aired by state broadcaster IRIB on Wednesday.",
+      "sumAr": "حذر قائد الشرطة الإيرانية أحمد رضا رادان من أن قوات الأمن لن تتسامح مع تجدد المظاهرات المناهضة للحكومة، مهددا برد قوي مع اقتراب الذكرى الأولى للاحتجاجات التي عمت البلاد وقوبلت بحملة قمع دامية في يناير، بحسب غلف نيوز. وأطلق رادان تحذيره في مقابلة تلفزيونية بثها التلفزيون الرسمي الإيراني يوم الأربعاء.",
+      "sumUr": "ایران کے پولیس چیف احمد رضا رادان نے خبردار کیا ہے کہ سکیورٹی فورسز حکومت مخالف مظاہروں کا دوبارہ آغاز برداشت نہیں کریں گی اور ملک گیر احتجاج کی پہلی برسی قریب آنے پر سخت کارروائی کی دھمکی دی ہے، گلف نیوز کی رپورٹ۔ رادان نے یہ انتباہ بدھ کو سرکاری نشریاتی ادارے آئی آر آئی بی پر نشر ہونے والے ٹیلی ویژن انٹرویو میں دیا۔",
+      "body": [
+        "Iran's police chief has warned that security forces will not tolerate renewed anti-government demonstrations, threatening a forceful response as the country approaches the first anniversary of nationwide protests that were met with a deadly crackdown in January, Gulf News reports.",
+        "Police chief Ahmadreza Radan made the warning in a televised interview aired by Iran's state broadcaster IRIB on Wednesday, December 23. He said the authorities would not allow anyone to even entertain the thought of sedition, adding that they knew how to deal with what he described as the enemy's soldiers and spies and would not hesitate to act.",
+        "His remarks come ahead of the anniversary of demonstrations that erupted in late December 2025, initially over economic grievances, before developing into nationwide protests against Iran's Islamic Republic. The warning signals that the authorities are preparing for any attempt to mark the anniversary with fresh unrest, and that the response, by Radan's own account, would be uncompromising.",
+        "The full Gulf News report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iran-police-chief-warns-against-renewed-protests.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:55 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?update=5272238",
+      "place": "Occupied West Bank",
+      "slug": "west-bank-settler-attacks-record-high-2026",
+      "en": "Israeli settler attacks on Palestinians in the occupied West Bank hit a record high in 2026, with more than 2,650 attacks causing casualties or damage, the UN says, Al Jazeera reports",
+      "ar": "بلغت هجمات المستوطنين الإسرائيليين على الفلسطينيين في الضفة الغربية المحتلة مستوى قياسيا في عام 2026، مع أكثر من 2650 هجوما تسبب في إصابات أو أضرار، بحسب الأمم المتحدة والجزيرة",
+      "ur": "مقبوضہ مغربی کنارے میں فلسطینیوں پر اسرائیلی آبادکاروں کے حملے 2026 میں ریکارڈ سطح پر پہنچ گئے، 2,650 سے زائد حملوں میں جانی نقصان یا تباہی ہوئی، اقوام متحدہ کا کہنا ہے، الجزیرہ کی رپورٹ",
+      "sum": "Israeli settler attacks on Palestinians in the occupied West Bank hit a record high in 2026, with more than 2,650 attacks causing casualties or property damage recorded by last week, the UN says, Al Jazeera reports. The figure is the highest since the UN began documenting such incidents about two decades ago, and nearly 3,000 Palestinians have been displaced by settler violence and related access restrictions this year.",
+      "sumAr": "بلغت هجمات المستوطنين الإسرائيليين على الفلسطينيين في الضفة الغربية المحتلة مستوى قياسيا في عام 2026، إذ سجل حتى الأسبوع الماضي أكثر من 2650 هجوما تسبب في إصابات أو أضرار بالممتلكات، بحسب الأمم المتحدة والجزيرة. وهذا الرقم هو الأعلى منذ بدأت الأمم المتحدة توثيق هذه الحوادث قبل نحو عقدين، وقد نزح نحو 3000 فلسطيني هذا العام بسبب عنف المستوطنين وقيود الوصول المرتبطة به.",
+      "sumUr": "مقبوضہ مغربی کنارے میں فلسطینیوں پر اسرائیلی آبادکاروں کے حملے 2026 میں ریکارڈ سطح پر پہنچ گئے اور گزشتہ ہفتے تک جانی نقصان یا املاک کی تباہی کا سبب بننے والے 2,650 سے زائد حملے درج کیے گئے، اقوام متحدہ کا کہنا ہے، الجزیرہ کی رپورٹ۔ یہ تعداد اقوام متحدہ کی جانب سے تقریبا دو دہائی قبل ایسے واقعات کی دستاویز بندی شروع کرنے کے بعد سب سے زیادہ ہے، اور اس سال آبادکاروں کے تشدد اور اس سے جڑی نقل و حرکت کی پابندیوں کے باعث قریبا 3,000 فلسطینی بے گھر ہوئے ہیں۔",
+      "body": [
+        "Israeli settler attacks on Palestinians in the occupied West Bank hit a record high in 2026, with more than 2,650 attacks causing casualties or property damage recorded by last week, the UN says, Al Jazeera reports. The UN Office for the Coordination of Humanitarian Affairs, known as OCHA, said there were more such attacks this year than in any year since the UN began documenting them about two decades ago.",
+        "The violence has also driven Palestinians from their homes on a scale the UN has not recorded before. Nearly 3,000 Palestinians have been displaced by settler violence and related access restrictions this year, a 79 per cent increase on last year, and 15 communities have been completely displaced.",
+        "Alongside the attacks, Israeli authorities have demolished more than 1,600 structures, citing a lack of building permits that are nearly impossible for Palestinians to obtain, displacing another 2,200 people. Both the number of demolitions and the resulting displacement are the highest in UN records, which go back to 2009.",
+        "The full Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/west-bank-settler-attacks-record-high-2026.html"
+    },
     {
       "sec": "World",
       "reg": "Europe",
