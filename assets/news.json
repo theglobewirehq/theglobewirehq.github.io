@@ -1,8 +1,54 @@
 {
-  "edition": "Thursday 24 December 2026, 05:56 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 05:56 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 05:56 PKT",
+  "edition": "Thursday 24 December 2026, 06:57 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 06:57 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 06:57 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "06:57 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/",
+      "place": "Hong Kong",
+      "slug": "jimmy-lai-hospitalised-ft",
+      "en": "The US has urged authorities to grant jailed Hong Kong activist Jimmy Lai humanitarian parole after reports he was hospitalised, Reuters reports",
+      "ar": "حثت الولايات المتحدة السلطات على منح الناشط المسجون في هونغ كونغ جيمي لاي إفراجا مشروطا لأسباب إنسانية بعد تقارير عن نقله إلى المستشفى، بحسب رويترز",
+      "ur": "امریکا نے حکام سے مطالبہ کیا ہے کہ ہانگ کانگ کے قید کارکن جمی لائی کو اسپتال منتقل کیے جانے کی رپورٹوں کے بعد انسانی بنیادوں پر پیرول دیا جائے، رائٹرز کی خبر",
+      "sum": "The US State Department has called for jailed Hong Kong pro-democracy activist Jimmy Lai to be released on humanitarian grounds after the Financial Times and domestic media said he was hospitalised, Reuters reports. A State Department spokesman said Lai and his family had suffered enough and urged the authorities to grant him humanitarian parole.",
+      "sumAr": "دعت وزارة الخارجية الأميركية إلى الإفراج عن الناشط المؤيد للديمقراطية المسجون في هونغ كونغ جيمي لاي لأسباب إنسانية بعد أن قالت فايننشال تايمز ووسائل إعلام محلية إنه نقل إلى المستشفى، بحسب رويترز. وقال متحدث باسم الوزارة إن لاي وعائلته عانوا بما يكفي وحث السلطات على منحه إفراجا مشروطا لأسباب إنسانية.",
+      "sumUr": "امریکی محکمہ خارجہ نے مطالبہ کیا ہے کہ ہانگ کانگ کے قید جمہوریت نواز کارکن جمی لائی کو انسانی بنیادوں پر رہا کیا جائے، فنانشل ٹائمز اور مقامی میڈیا کی اسپتال منتقلی کی رپورٹوں کے بعد، رائٹرز کی خبر۔ محکمہ خارجہ کے ترجمان نے کہا کہ لائی اور ان کے اہل خانہ کافی تکلیف اٹھا چکے ہیں اور حکام سے مطالبہ کیا کہ انہیں انسانی بنیادوں پر پیرول دیا جائے۔",
+      "body": [
+        "The US State Department called on Wednesday for jailed Hong Kong pro-democracy activist Jimmy Lai to be released on humanitarian grounds after the Financial Times and domestic media said he was hospitalised, Reuters reports. The appeal puts fresh international pressure on the authorities over the treatment of one of Hong Kong's most prominent jailed figures.",
+        "A State Department spokesman said Mr Lai and his family had suffered enough, and that the United States urges the authorities to grant him humanitarian parole. The department also said his sentence showed Beijing will go to extraordinary lengths to silence those who advocate for fundamental freedoms in Hong Kong, a case that has sparked global concerns over the national security clampdown in the city.",
+        "Lai was admitted to Queen Mary Hospital on Hong Kong Island, domestic media said, though there was no confirmation of his condition or the time of his admission. Hong Kong's Hospital Authority referred Reuters questions to the Correctional Services Department, which said through a government spokesperson that the law did not allow it to disclose private information about individuals in custody, while adding that its institutions had hospitals or sick bays and that appropriate and timely medical support was ensured under the law.",
+        "Lai, 79, is a former media tycoon and one of Beijing's most vocal critics in Hong Kong, whose now-shuttered Apple Daily newspaper advocated for civil liberties and criticised the authorities while he used his fortune to help bankroll the city's pro-democracy movement. He was arrested the year after Hong Kong's 2019 pro-democracy protests and was sentenced to 20 years in prison in February, and President Donald Trump said in September that he had brought up Lai's case with Chinese President Xi Jinping.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/jimmy-lai-hospitalised-ft.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "06:56 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/bahrain-says-threat-has-passed-after-issuing-security-alert-2026-12-24/",
+      "place": "Bahrain",
+      "slug": "bahrain-threat-passed-security-alert",
+      "en": "Bahrain's Interior Ministry says a threat has passed after it earlier urged citizens and residents to take precautions in a security alert, Reuters reports",
+      "ar": "قالت وزارة الداخلية البحرينية إن تهديدا قد زال بعد أن حثت في وقت سابق المواطنين والمقيمين على اتخاذ الاحتياطات في تنبيه أمني، بحسب رويترز",
+      "ur": "بحرین کی وزارت داخلہ کا کہنا ہے کہ خطرہ ٹل گیا ہے، اس سے قبل اس نے سکیورٹی الرٹ میں شہریوں اور رہائشیوں کو احتیاطی تدابیر اختیار کرنے کی ہدایت کی تھی، رائٹرز کی خبر",
+      "sum": "Bahrain's Interior Ministry said early on Thursday that a threat had passed, after earlier urging citizens and residents to remain calm and move to the nearest safe location, Reuters reports. The ministry had issued an alert over a potential threat without specifying its nature and urged the public to follow updates through official channels.",
+      "sumAr": "قالت وزارة الداخلية البحرينية في وقت مبكر من يوم الخميس إن تهديدا قد زال، بعد أن حثت في وقت سابق المواطنين والمقيمين على الحفاظ على الهدوء والتوجه إلى أقرب موقع آمن، بحسب رويترز. وكانت الوزارة قد أصدرت تنبيها بشأن تهديد محتمل دون تحديد طبيعته وحثت الجمهور على متابعة التحديثات عبر القنوات الرسمية.",
+      "sumUr": "بحرین کی وزارت داخلہ نے جمعرات کی صبح کہا کہ خطرہ ٹل گیا ہے، اس سے قبل اس نے شہریوں اور رہائشیوں کو پرسکون رہنے اور قریب ترین محفوظ مقام پر جانے کی ہدایت کی تھی، رائٹرز کی خبر۔ وزارت نے ممکنہ خطرے کے بارے میں الرٹ جاری کیا تھا جس کی نوعیت نہیں بتائی گئی اور عوام سے کہا تھا کہ سرکاری ذرائع سے تازہ صورتحال دیکھتے رہیں۔",
+      "body": [
+        "Bahrain's Interior Ministry said early on Thursday that a threat had passed, after earlier urging citizens and residents to remain calm and move to the nearest safe location, Reuters reports. The all-clear brought a tense few hours to an end for people who had been told to take precautions while the alert was in force.",
+        "The ministry had issued the alert over a potential threat without specifying its nature, and it urged the public to follow updates through official channels. It gave no further detail in the reporting so far about what had prompted the warning or what had changed by the time it said the threat had passed.",
+        "Bahrain was among several Gulf Arab states targeted by Iranian attacks during the US-Israeli war on Iran that began in February, with strikes hitting military positions and civilian infrastructure across the region. That history is why even an unspecified alert is treated seriously in the kingdom, which is also home to the US Navy's Fifth Fleet.",
+        "The latest reported incident in Bahrain was on November 21, when the kingdom said an Iranian attack struck a civilian industrial facility, causing a fire and injuring two people, while its air defences intercepted several Iranian aerial attacks that day. Iran's Revolutionary Guards said at the time that they had launched a combined missile and drone attack targeting US military positions at the Al-Riffa and Awali bases in Bahrain.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bahrain-threat-passed-security-alert.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -1196,30 +1242,6 @@
         "The full Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/brazil-us-ambassador-visa-deal.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Asia",
-      "time": "08:08 PKT",
-      "src": "Financial Times via Reuters",
-      "srcUrl": "https://www.reuters.com/business/media-telecom/hong-kong-media-tycoon-democracy-activst-jimmy-lai-hospitalised-ft-says-2026-12-23/",
-      "place": "Hong Kong",
-      "slug": "jimmy-lai-hospitalised-ft",
-      "en": "Hong Kong media tycoon and pro-democracy activist Jimmy Lai, serving a 20-year prison sentence, has been hospitalised, the Financial Times reports via Reuters",
-      "ar": "قطب الإعلام والناشط المؤيد للديمقراطية في هونغ كونغ جيمي لاي، الذي يقضي عقوبة بالسجن لمدة 20 عاما، نقل إلى المستشفى، كما أفادت فايننشال تايمز عبر رويترز",
-      "ur": "ہانگ کانگ کے میڈیا ٹائیکون اور جمہوریت نواز کارکن جمی لائی، جو 20 سال قید کی سزا کاٹ رہے ہیں، کو اسپتال منتقل کر دیا گیا ہے، فنانشل ٹائمز کی رپورٹ بذریعہ رائٹرز",
-      "sum": "Hong Kong's Jimmy Lai, a former media tycoon and pro-democracy activist who is serving a 20-year prison sentence, has been hospitalised, the Financial Times said, citing British government insiders, Reuters reports. Lai, 79, was admitted to Queen Mary Hospital on Hong Kong Island, local media reported, and there was no information about his condition. Reuters could not independently verify the reports.",
-      "sumAr": "نقل جيمي لاي، قطب الإعلام السابق والناشط المؤيد للديمقراطية في هونغ كونغ الذي يقضي عقوبة بالسجن لمدة 20 عاما، إلى المستشفى، كما قالت فايننشال تايمز نقلا عن مصادر داخل الحكومة البريطانية، وأفادت رويترز. وأدخل لاي، البالغ من العمر 79 عاما، إلى مستشفى الملكة ماري في جزيرة هونغ كونغ، كما أفادت وسائل إعلام محلية، ولم تكن هناك معلومات عن حالته. ولم تتمكن رويترز من التحقق من التقارير بشكل مستقل.",
-      "sumUr": "ہانگ کانگ کے سابق میڈیا ٹائیکون اور جمہوریت نواز کارکن جمی لائی، جو 20 سال قید کی سزا کاٹ رہے ہیں، کو اسپتال منتقل کر دیا گیا ہے، فنانشل ٹائمز نے برطانوی حکومت کے اندرونی ذرائع کے حوالے سے کہا، رائٹرز کی رپورٹ۔ 79 سالہ لائی کو ہانگ کانگ جزیرے کے کوئین میری اسپتال میں داخل کیا گیا، مقامی میڈیا نے رپورٹ کیا، اور ان کی حالت کے بارے میں کوئی معلومات نہیں تھیں۔ رائٹرز ان رپورٹوں کی آزادانہ تصدیق نہیں کر سکا۔",
-      "body": [
-        "Hong Kong's Jimmy Lai, a former media tycoon and pro-democracy activist who is serving a 20-year prison sentence, has been hospitalised, the Financial Times said, citing British government insiders, Reuters reports. The report puts the health of one of Hong Kong's most prominent jailed figures back in the spotlight, though the details available so far remain limited.",
-        "Lai, 79, was admitted to Queen Mary Hospital on Hong Kong Island, local media reported. There was no information about his condition, and neither the reason for his admission nor how long he is expected to stay in hospital has been made clear in the reporting so far.",
-        "The UK has always called for Mr Lai to have access to all necessary treatment and independent medical professionals, the FT quoted one of the UK government insiders as saying. The remark underlines the attention his case continues to draw in London, where his treatment in custody has been a recurring point of concern.",
-        "Reuters could not independently verify the reports. The Hong Kong government, the Hospital Authority and the Hong Kong Correctional Services Department did not immediately respond to Reuters requests for comment, leaving the official position unstated for now.",
-        "The desk will update this story as the Hong Kong authorities or Lai's representatives confirm his condition and the circumstances of his hospital admission.",
-        "The full Reuters report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/jimmy-lai-hospitalised-ft.html"
     },
     {
       "sec": "Entertainment",
