@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pezeshkian-macron-foreign-interference-insecurity.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T21:42:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s President Pezeshkian told France&#x27;s Macron that foreign aggression and interference are the source of regional insecurity, state broadcaster IRIB says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/damascus-taxi-explosion-mezzeh-injures-five.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T21:41:00+05:00</news:publication_date>
+      <news:title>An explosion in a taxi has injured at least five people in the Mezzeh district of Damascus, Syria&#x27;s Health Ministry says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemeni-forces-546-houthi-neutralised.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T21:40:00+05:00</news:publication_date>
+      <news:title>Yemeni government forces say they neutralised 546 Houthi fighters and damaged 107 items of military equipment in 1,112 operations across battle fronts, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-ebola-cases-exceed-official-figures.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T21:39:00+05:00</news:publication_date>
+      <news:title>Health authorities in rebel-held eastern DR Congo have recorded 44 Ebola cases and 24 deaths, four times the national figures for those areas, documents reviewed by Reuters show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iss-urgent-christmas-eve-spacewalk.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
