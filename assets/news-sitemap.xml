@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/singapore-nhg-health-suspected-ai-hack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:21:00+05:00</news:publication_date>
+      <news:title>A suspected AI cyberattack on Singapore healthcare group NHG Health may have exposed data of 1.1 million people, with no evidence of exfiltration, officials say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-shoots-down-us-mq9-south-jask.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:20:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s IRGC says it shot down a US MQ-9 Reaper drone south of Jask, bringing the total it claims to have destroyed to 60, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-casualties-sohar-oman-projectile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:19:00+05:00</news:publication_date>
+      <news:title>Several casualties were reported after a tanker at anchor north of Sohar, Oman, was struck by an unknown projectile, UK Maritime Trade Operations says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/turkey-iraq-development-road-deal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:18:00+05:00</news:publication_date>
+      <news:title>Turkey and Iraq have signed a deal on the Development Road transport project, with Iraqi oil revenues funding infrastructure and work aimed to start in January or February 2027, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/peru-puno-landslide-kills-23.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
