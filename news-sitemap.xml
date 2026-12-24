@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-attorneys-general-oppose-dave-bank-charter.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T01:53:00+05:00</news:publication_date>
+      <news:title>A coalition of 16 US state attorneys general has urged regulators to reject fintech firm Dave&#x27;s national bank charter bid, warning it could circumvent state lending laws, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/un-confirms-unifil-mandate-ends-this-year.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T01:52:00+05:00</news:publication_date>
+      <news:title>The United Nations has confirmed UNIFIL&#x27;s peacekeeping mandate in Lebanon will end this year, with a gradual withdrawal planned over the following year, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-al-jurf-air-strike-two-vehicles.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T01:51:00+05:00</news:publication_date>
+      <news:title>An air strike has targeted two vehicles in Iraq&#x27;s al-Jurf district, north of Babil, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-city-zeitoun-strike-industrial-residential.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T01:50:00+05:00</news:publication_date>
+      <news:title>An Israeli strike has targeted an industrial facility and a residential building in the Zeitoun neighbourhood of Gaza City, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/macron-rasonque-accelerated-access-france.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
