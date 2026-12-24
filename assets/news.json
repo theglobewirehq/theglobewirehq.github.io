@@ -1,8 +1,54 @@
 {
-  "edition": "Thursday 24 December 2026, 08:00 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 08:00 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 08:00 PKT",
+  "edition": "Thursday 24 December 2026, 09:03 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 09:03 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 09:03 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "09:03 PKT",
+      "src": "South China Morning Post",
+      "srcUrl": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
+      "place": "Yuncheng, China",
+      "slug": "china-shanxi-factory-explosion-yuncheng",
+      "en": "At least two people were killed and five are missing after an explosion at a chemical plant in Yuncheng, China's Shanxi province, with more than 1,000 residents evacuated, state media report",
+      "ar": "قتل شخصان على الأقل وفقد خمسة آخرون بعد انفجار في مصنع للمواد الكيميائية في يونتشنغ بمقاطعة شانشي الصينية، مع إجلاء أكثر من 1000 من السكان، بحسب وسائل إعلام رسمية",
+      "ur": "چین کے صوبہ شانشی کے شہر یونچینگ میں کیمیائی پلانٹ میں دھماکے کے بعد کم از کم دو افراد ہلاک اور پانچ لاپتا ہیں، جبکہ 1,000 سے زائد رہائشیوں کو منتقل کر دیا گیا ہے، سرکاری میڈیا کی خبر",
+      "sum": "At least two people were killed and five workers are missing after an explosion at a chemical plant in Yuncheng, in China's Shanxi province, state media reported, the South China Morning Post reports. More than 1,000 residents were evacuated as difficult conditions and the risk of secondary explosions hampered rescue efforts at the plant.",
+      "sumAr": "قتل شخصان على الأقل وفقد خمسة عمال بعد انفجار في مصنع للمواد الكيميائية في يونتشنغ بمقاطعة شانشي الصينية، بحسب وسائل إعلام رسمية، كما أفادت صحيفة ساوث تشاينا مورنينغ بوست. وأجلي أكثر من 1000 من السكان بينما أعاقت الظروف الصعبة وخطر حدوث انفجارات ثانوية جهود الإنقاذ في المصنع.",
+      "sumUr": "چین کے صوبہ شانشی کے شہر یونچینگ میں کیمیائی پلانٹ میں دھماکے کے بعد کم از کم دو افراد ہلاک اور پانچ کارکن لاپتا ہیں، سرکاری میڈیا نے خبر دی، ساؤتھ چائنا مارننگ پوسٹ کی رپورٹ۔ 1,000 سے زائد رہائشیوں کو منتقل کر دیا گیا جبکہ مشکل حالات اور مزید دھماکوں کے خطرے نے پلانٹ میں امدادی کارروائیوں کو مشکل بنا دیا۔",
+      "body": [
+        "At least two people were killed and five workers are missing after an explosion at a chemical plant in Yuncheng, in China's Shanxi province, state media reported, the South China Morning Post reports. The blast, at a facility run by Dexin Chemical Co in Xinjiang county, happened at around 10.10pm on Wednesday, according to state broadcaster CCTV, and its shock waves shattered windows in nearby homes.",
+        "CCTV said 15 workers were on duty at the time of the explosion, with at least two killed and nine rescued so far. State media reported on Thursday that five workers were missing and one person was lightly injured, while search and rescue work continued at the site.",
+        "More than 1,000 residents living near the plant were evacuated, after the shock waves injured multiple villagers and damaged homes around the facility. Difficult conditions at the plant and the risk of secondary explosions were hampering rescue efforts, state media reported.",
+        "The cause of the explosion has not yet been reported. The desk will update this story as state media and the local authorities in Yuncheng confirm the fate of the missing workers, the condition of the injured and what set the blast off.",
+        "The full South China Morning Post report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/china-shanxi-factory-explosion-yuncheng.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Africa",
+      "time": "09:02 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match",
+      "place": "Raphahlelo, South Africa",
+      "slug": "south-africa-lightning-kills-six-football-match",
+      "en": "Lightning killed six people and injured 11 others during a football match in Raphahlelo village in South Africa's Limpopo province, local officials say, Al Jazeera reports",
+      "ar": "قتلت صاعقة ستة أشخاص وأصابت 11 آخرين خلال مباراة كرة قدم في قرية رافاهليلو بمقاطعة ليمبوبو في جنوب أفريقيا، بحسب مسؤولين محليين، كما أفادت الجزيرة",
+      "ur": "جنوبی افریقا کے صوبہ لمپوپو کے گاؤں رافاہلیلو میں فٹبال میچ کے دوران آسمانی بجلی گرنے سے چھ افراد ہلاک اور 11 زخمی ہو گئے، مقامی حکام کا کہنا ہے، الجزیرہ کی خبر",
+      "sum": "Lightning killed six people and injured 11 others during a football match at a sports ground in Raphahlelo village, in South Africa's Limpopo province, on Wednesday, local officials said, Al Jazeera reports. The village is about 430 kilometres northeast of Johannesburg, and authorities had yet to release details about the victims.",
+      "sumAr": "قتلت صاعقة ستة أشخاص وأصابت 11 آخرين خلال مباراة كرة قدم في ملعب بقرية رافاهليلو في مقاطعة ليمبوبو بجنوب أفريقيا يوم الأربعاء، بحسب مسؤولين محليين، كما أفادت الجزيرة. وتقع القرية على بعد نحو 430 كيلومترا شمال شرق جوهانسبرغ، ولم تصدر السلطات بعد تفاصيل عن الضحايا.",
+      "sumUr": "جنوبی افریقا کے صوبہ لمپوپو کے گاؤں رافاہلیلو میں کھیل کے میدان میں فٹبال میچ کے دوران بدھ کو آسمانی بجلی گرنے سے چھ افراد ہلاک اور 11 زخمی ہو گئے، مقامی حکام نے کہا، الجزیرہ کی خبر۔ یہ گاؤں جوہانسبرگ سے تقریبا 430 کلومیٹر شمال مشرق میں ہے اور حکام نے ابھی تک متاثرین کی تفصیلات جاری نہیں کیں۔",
+      "body": [
+        "Lightning killed six people and injured 11 others while they were playing football in Raphahlelo village, in South Africa's Limpopo province, on Wednesday, local officials said, Al Jazeera reports. The incident happened at a sports ground in the village, about 430 kilometres northeast of Johannesburg, Mopani district mayor Dagma Mamanyoha said in a statement.",
+        "Mamanyoha said the incident had sent shockwaves through the local community, with families, friends and residents devastated by the loss of life. Authorities had yet to release details about the victims, and the condition of the 11 injured people was not immediately reported.",
+        "The tragedy came as South Africa experiences unsettled summer weather, with hot conditions in some parts of the country contrasting with heavy rain and thunderstorms elsewhere. The South African Weather Service had warned on Wednesday of severe thunderstorms in Limpopo, with heavy rain, strong winds, hail and frequent lightning, while parts of neighbouring Gauteng and Mpumalanga provinces were also under storm warnings.",
+        "It is not the first such tragedy at a football match in the country. In November 2021, two people were killed and 10 injured when lightning struck a group playing football in Sheepmoor, in Mpumalanga, and three years earlier top-flight South African footballer Luyanda Ntshangase, 21, died after being struck by lightning during a friendly match in KwaZulu-Natal.",
+        "The full Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/south-africa-lightning-kills-six-football-match.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -477,28 +523,6 @@
         "The Al Jazeera report is linked below, along with the earlier Al Jazeera report."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Asia",
-      "time": "21:35 PKT",
-      "src": "Xinhua via Reuters",
-      "srcUrl": "https://www.reuters.com/world/asia-pacific/factory-explosion-occurs-chinas-shanxi-xinhua-reports-2026-12-23/",
-      "place": "Yuncheng, China",
-      "slug": "china-shanxi-factory-explosion-yuncheng",
-      "en": "An explosion has occurred at a factory in Yuncheng City in China's Shanxi Province, with casualties unknown, Xinhua reports via Reuters",
-      "ar": "انفجار وقع في مصنع بمدينة يونتشنغ في مقاطعة شانشي الصينية، والخسائر البشرية غير معروفة، بحسب وكالة شينخوا عبر رويترز",
-      "ur": "چین کے صوبہ شانشی کے شہر یونچینگ میں ایک فیکٹری میں دھماکا ہوا ہے، جانی نقصان معلوم نہیں، شنہوا کی خبر بذریعہ رائٹرز",
-      "sum": "An explosion occurred at a factory in Yuncheng City in China's Shanxi Province on Wednesday, with casualties unknown, state-run Xinhua news agency reported, citing local authorities, Reuters reports. The report gave no further detail on the factory, the cause of the blast or whether anyone was hurt.",
-      "sumAr": "وقع انفجار في مصنع بمدينة يونتشنغ في مقاطعة شانشي الصينية يوم الأربعاء، والخسائر البشرية غير معروفة، بحسب ما ذكرته وكالة شينخوا الرسمية نقلا عن السلطات المحلية، كما أفادت رويترز. ولم يقدم التقرير مزيدا من التفاصيل عن المصنع أو سبب الانفجار أو ما إذا كان أحد قد أصيب.",
-      "sumUr": "چین کے صوبہ شانشی کے شہر یونچینگ میں بدھ کو ایک فیکٹری میں دھماکا ہوا، جانی نقصان معلوم نہیں، سرکاری خبر رساں ادارے شنہوا نے مقامی حکام کے حوالے سے خبر دی، رائٹرز کی رپورٹ۔ رپورٹ میں فیکٹری، دھماکے کی وجہ یا کسی کے زخمی ہونے کے بارے میں مزید تفصیل نہیں دی گئی۔",
-      "body": [
-        "An explosion occurred at a factory in Yuncheng City in China's Shanxi Province on Wednesday, with casualties unknown, state-run Xinhua news agency reported, citing local authorities, Reuters reports.",
-        "The report, carried by Reuters, gave no further detail on the factory where the blast happened, what caused it, or whether anyone was killed or injured. For now, the confirmed facts are the place, Yuncheng City in Shanxi Province, and the warning from local authorities, passed on by Xinhua, that the casualty toll is not yet known.",
-        "That leaves the questions that matter most after a factory explosion still open: how many people were inside, whether rescue work is under way, and what set the blast off. The desk will update this story as Xinhua and the local authorities in Yuncheng confirm the casualties, the cause and the state of the factory.",
-        "The full Reuters report, citing Xinhua, is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/china-shanxi-factory-explosion-yuncheng.html"
     },
     {
       "sec": "Politics",
