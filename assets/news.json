@@ -1,8 +1,96 @@
 {
-  "edition": "Friday 25 December 2026, 01:53 PKT",
-  "editionAr": "الجمعة 25 ديسمبر 2026، 01:53 بتوقيت باكستان",
-  "editionUr": "جمعہ 25 دسمبر 2026، 01:53 PKT",
+  "edition": "Friday 25 December 2026, 02:55 PKT",
+  "editionAr": "الجمعة 25 ديسمبر 2026، 02:55 بتوقيت باكستان",
+  "editionUr": "جمعہ 25 دسمبر 2026، 02:55 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "02:55 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/ukraine-anti-graft-police-say-officials-suspected-profiting-energy-facility-2026-12-24/",
+      "place": "Kyiv, Ukraine",
+      "slug": "ukraine-anti-graft-police-energy-contracts",
+      "en": "Ukraine's anti-graft police say officials profited from energy facility protection, with 24 contracts worth about $33 million awarded without bidding, Reuters reports",
+      "ar": "تقول شرطة مكافحة الفساد في أوكرانيا إن مسؤولين تربحوا من حماية منشآت الطاقة، إذ منحت 24 عقدا بقيمة نحو 33 مليون دولار من دون مناقصات، كما أفادت رويترز",
+      "ur": "یوکرین کی انسداد بدعنوانی پولیس کا کہنا ہے کہ حکام نے توانائی تنصیبات کے تحفظ سے فائدہ اٹھایا، تقریبا 33 ملین ڈالر مالیت کے 24 ٹھیکے بولی کے بغیر دیے گئے، روئٹرز نے رپورٹ کیا",
+      "sum": "Ukraine's anti-graft police say officials profited from energy facility protection, with 24 contracts worth about $33 million awarded without bidding, Reuters reports. The National Anti-Corruption Bureau of Ukraine said the contracts were to build protective structures around electrical substations outside Kyiv.",
+      "sumAr": "تقول شرطة مكافحة الفساد في أوكرانيا إن مسؤولين تربحوا من حماية منشآت الطاقة، إذ منحت 24 عقدا بقيمة نحو 33 مليون دولار من دون مناقصات، كما أفادت رويترز. وقال المكتب الوطني لمكافحة الفساد في أوكرانيا إن العقود كانت لبناء هياكل حماية حول محطات كهرباء فرعية خارج كييف.",
+      "sumUr": "یوکرین کی انسداد بدعنوانی پولیس کا کہنا ہے کہ حکام نے توانائی تنصیبات کے تحفظ سے فائدہ اٹھایا، تقریبا 33 ملین ڈالر مالیت کے 24 ٹھیکے بولی کے بغیر دیے گئے، روئٹرز نے رپورٹ کیا۔ یوکرین کے قومی انسداد بدعنوانی بیورو نے کہا کہ یہ ٹھیکے کیف کے باہر بجلی کے ذیلی اسٹیشنوں کے گرد حفاظتی ڈھانچے بنانے کے لیے تھے۔",
+      "body": [
+        "Ukraine's anti-corruption police have released new details of an investigation into a scheme they said involved officials and businessmen profiting from the construction of protective structures for energy facilities, Reuters reports. The National Anti-Corruption Bureau of Ukraine, known as NABU, said 24 contracts worth a total of around $33 million had been awarded without competitive bidding to build the structures around electrical substations outside the capital Kyiv.",
+        "A day earlier, the bureau said it had brought charges against a former senior official on suspicion of taking $50,000 in bribes, and a car worth around the same amount, for awarding favourable contracts to builders. It did not name the official, and the new details set out the scale of the contracts at the centre of the investigation.",
+        "NABU and its sister agency, SAPO, have stepped up investigations into high-level graft that have rocked the political establishment and angered Ukrainians, Reuters reports. Allegations of corruption in the energy sector are particularly sensitive as Ukraine struggles under sustained Russian bombardment of its power grid, which is why the protective structures around substations matter so much.",
+        "The desk will update this story as Reuters reports further details from the investigation. The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-anti-graft-police-energy-contracts.html"
+    },
+    {
+      "sec": "Politics",
+      "reg": "Americas",
+      "time": "02:54 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/government/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data-2026-12-24/",
+      "place": "Boston, United States",
+      "slug": "us-judge-blocks-migrant-locator-database-removal",
+      "en": "A US judge has temporarily blocked the Trump administration from removing migrant detainees' locations from a public immigration database, Reuters reports",
+      "ar": "منع قاض أميركي مؤقتا إدارة ترامب من إزالة مواقع المهاجرين المحتجزين من قاعدة بيانات عامة للهجرة، كما أفادت رويترز",
+      "ur": "امریکی جج نے ٹرمپ انتظامیہ کو مہاجر حراستی افراد کے مقامات عوامی امیگریشن ڈیٹا بیس سے ہٹانے سے عارضی طور پر روک دیا ہے، روئٹرز نے رپورٹ کیا",
+      "sum": "A US judge has temporarily blocked the Trump administration from removing migrant detainees' locations from a public immigration database, Reuters reports. The judge said the policy made it more difficult for detained migrants to connect with their lawyers or family members.",
+      "sumAr": "منع قاض أميركي مؤقتا إدارة ترامب من إزالة مواقع المهاجرين المحتجزين من قاعدة بيانات عامة للهجرة، كما أفادت رويترز. وقال القاضي إن السياسة جعلت تواصل المهاجرين المحتجزين مع محاميهم أو أفراد عائلاتهم أكثر صعوبة.",
+      "sumUr": "امریکی جج نے ٹرمپ انتظامیہ کو مہاجر حراستی افراد کے مقامات عوامی امیگریشن ڈیٹا بیس سے ہٹانے سے عارضی طور پر روک دیا ہے، روئٹرز نے رپورٹ کیا۔ جج نے کہا کہ اس پالیسی سے حراستی مہاجرین کے لیے اپنے وکلاء یا اہل خانہ سے رابطہ کرنا زیادہ مشکل ہو گیا تھا۔",
+      "body": [
+        "A US judge has temporarily blocked the Trump administration from removing migrants' locations from a publicly accessible immigration detention database, Reuters reports. The judge said the new policy made it more difficult for detained migrants to connect with their lawyers or family members.",
+        "US District Judge Allison Burroughs in Boston said nonprofit organizations that provide legal services to non-citizens are likely to prevail in their lawsuit over a September policy change by US Immigration and Customs Enforcement, known as ICE. Under that change, ICE started removing detainees from an online locator system after they were subject to final orders of removal from the United States, according to the ruling.",
+        "The policy was not announced or publicly explained, and it resulted in the removal of thousands of detainees from the online locator system, Reuters reports. The judge said it significantly impaired attorneys' ability to provide legal services to current and prospective clients, which is why ICE is now temporarily blocked from removing detainees from the database while the litigation continues.",
+        "ICE did not immediately respond to a request for comment, Reuters reports. The desk will update this story as the case moves forward, and the Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-judge-blocks-migrant-locator-database-removal.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "02:53 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
+      "place": "Ankara, Turkiye",
+      "slug": "turkiye-begins-s400-transfer",
+      "en": "Turkey is set to transfer its Russian S-400 missile systems to Indonesia in the coming hours, paving the way to buy US F-35 jets, sources tell Reuters",
+      "ar": "تستعد تركيا لنقل أنظمة صواريخ إس-400 الروسية إلى إندونيسيا في الساعات المقبلة، بما يمهد الطريق لشراء طائرات إف-35 الأميركية، كما قال مصدران لرويترز",
+      "ur": "ترکی روس کے ایس-400 میزائل نظام آئندہ چند گھنٹوں میں انڈونیشیا منتقل کرنے کے لیے تیار ہے، جس سے امریکی ایف-35 طیارے خریدنے کی راہ ہموار ہوگی، ذرائع نے روئٹرز کو بتایا",
+      "sum": "Turkey is set to transfer its Russian S-400 missile systems to Indonesia in the coming hours, paving the way to buy US F-35 jets, sources tell Reuters. Parts were being packed up on Thursday in preparation for the expected transfer, two people familiar with the matter said.",
+      "sumAr": "تستعد تركيا لنقل أنظمة صواريخ إس-400 الروسية إلى إندونيسيا في الساعات المقبلة، بما يمهد الطريق لشراء طائرات إف-35 الأميركية، كما قال مصدران لرويترز. وقال شخصان مطلعان على الأمر إن الأجزاء كانت تحزم يوم الخميس استعدادا للنقل المتوقع.",
+      "sumUr": "ترکی روس کے ایس-400 میزائل نظام آئندہ چند گھنٹوں میں انڈونیشیا منتقل کرنے کے لیے تیار ہے، جس سے امریکی ایف-35 طیارے خریدنے کی راہ ہموار ہوگی، ذرائع نے روئٹرز کو بتایا۔ معاملے سے واقف دو افراد نے کہا کہ متوقع منتقلی کی تیاری کے لیے جمعرات کو پرزے پیک کیے جا رہے تھے۔",
+      "body": [
+        "Turkey is set to start the transfer of Russian-made S-400 missile defence systems to Indonesia in the coming hours, two people, including a US official, told Reuters on Thursday. The step would pave the way for Ankara to purchase US-made F-35 fighter jets, and parts were being packed up on Thursday in preparation for the expected transfer, the two people familiar with the matter said.",
+        "Separately, Turkey's Defense Ministry said on Thursday it had started the process of relinquishing the S-400s, but it did not say where they were being shipped to and did not provide a timeline for the transfer, Reuters reports. Turkey's Foreign Ministry, its Defense Ministry and Indonesia's embassy in Washington did not immediately respond to requests for comment, and Indonesia's embassy in Ankara was not reachable outside working hours.",
+        "The S-400s have long stood between Turkey and the F-35 programme. Turkey's purchase of the Russian system prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later, with Washington saying the Russian system could compromise the data security of its stealth fighters, while Ankara maintained there was no conflict in using both systems at the same time.",
+        "With the transfer to Indonesia now expected within hours, the obstacle Ankara has been working to clear looks close to being removed. The desk will update this story as Reuters reports confirmation of the transfer, and the Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/turkiye-begins-s400-transfer.html"
+    },
+    {
+      "sec": "World",
+      "reg": "South America",
+      "time": "02:52 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/environment/death-toll-landslide-southern-peru-climbs-64-2026-12-24/",
+      "place": "San Gaban, Peru",
+      "slug": "peru-mudslide-death-toll-61",
+      "en": "The death toll from a landslide in southern Peru has climbed to at least 64 amid heavy El Nino rains, regional authorities say, Reuters reports",
+      "ar": "ارتفعت حصيلة قتلى انهيار أرضي في جنوب بيرو إلى 64 قتيلا على الأقل وسط أمطار غزيرة مرتبطة بظاهرة النينيو، كما قالت السلطات الإقليمية وأفادت رويترز",
+      "ur": "جنوبی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد ایل نینو کی شدید بارشوں کے دوران کم از کم 64 ہو گئی ہے، علاقائی حکام کا کہنا ہے، روئٹرز نے رپورٹ کیا",
+      "sum": "The death toll from a landslide in southern Peru has climbed to at least 64 amid heavy El Nino rains, regional authorities say, Reuters reports. The new number from the local prosecutor comes after authorities had confirmed 54 deaths on Wednesday.",
+      "sumAr": "ارتفعت حصيلة قتلى انهيار أرضي في جنوب بيرو إلى 64 قتيلا على الأقل وسط أمطار غزيرة مرتبطة بظاهرة النينيو، كما قالت السلطات الإقليمية وأفادت رويترز. وجاء الرقم الجديد من المدعي المحلي بعدما أكدت السلطات يوم الأربعاء وفاة 54 شخصا.",
+      "sumUr": "جنوبی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد ایل نینو کی شدید بارشوں کے دوران کم از کم 64 ہو گئی ہے، علاقائی حکام کا کہنا ہے، روئٹرز نے رپورٹ کیا۔ مقامی استغاثہ کی جانب سے نیا اعداد و شمار بدھ کو حکام کی جانب سے 54 ہلاکتوں کی تصدیق کے بعد سامنے آیا ہے۔",
+      "body": [
+        "A devastating landslide in southern Peru has killed at least 64 people, regional authorities said on Thursday, as the South American country battles the effects of heavy rains from the strongest El Nino weather phenomenon on record, Reuters reports. The new number from the local prosecutor comes after authorities had on Wednesday confirmed 54 deaths.",
+        "Monday night's landslide struck a 200-metre stretch of Peru's Interoceanic Highway, blocking transport between Puno and the country's Amazonian Madre de Dios region, Reuters reports. Earlier reporting described vehicles swept off the highway in the San Gaban district, with relatives assisting search efforts and authorities declaring a state of emergency there because of the danger from ongoing heavy rains.",
+        "The rising toll underlines how difficult the search has been in mud and rock along the highway, with rain still falling across parts of the south. Peru is in its usual rainy season, which runs from November to April, but the intensity of this El Nino has made the danger far greater than in a normal year.",
+        "The desk will update this story as regional authorities release further figures. The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html"
+    },
     {
       "sec": "Business",
       "reg": "Americas",
@@ -159,29 +247,6 @@
         "The Reuters report via The Straits Times is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html"
-    },
-    {
-      "sec": "World",
-      "reg": "South America",
-      "time": "00:47 PKT",
-      "src": "AFP via The Hindu",
-      "srcUrl": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-      "place": "San Gaban, Peru",
-      "slug": "peru-mudslide-death-toll-61",
-      "en": "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports",
-      "ar": "ارتفعت حصيلة قتلى انهيار طيني في جنوب شرق بيرو إلى 61 قتيلا، فيما لا يزال 60 شخصا في عداد المفقودين بعدما جرفت أمطار ظاهرة النينيو مركبات عن طريق سريع، كما أفادت وكالة فرانس برس",
-      "ur": "جنوب مشرقی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد 61 ہو گئی ہے، جبکہ ایل نینو بارشوں کے شاہراہ سے گاڑیاں بہا لے جانے کے بعد 60 افراد اب بھی لاپتہ ہیں، اے ایف پی نے رپورٹ کیا",
-      "sum": "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports. Civil defence officials gave the new toll for Monday's mud-and-rock avalanche in the San Gaban district, up from 54 dead, and authorities have declared a state of emergency there because of the danger from ongoing heavy rains.",
-      "sumAr": "ارتفعت حصيلة قتلى انهيار طيني في جنوب شرق بيرو إلى 61 قتيلا، فيما لا يزال 60 شخصا في عداد المفقودين بعدما جرفت أمطار ظاهرة النينيو مركبات عن طريق سريع، كما أفادت وكالة فرانس برس. وأعلن مسؤولو الدفاع المدني الحصيلة الجديدة لانهيار الطين والصخور يوم الاثنين في منطقة سان غابان، ارتفاعا من 54 قتيلا، وأعلنت السلطات حالة الطوارئ هناك بسبب خطر استمرار الأمطار الغزيرة.",
-      "sumUr": "جنوب مشرقی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد 61 ہو گئی ہے، جبکہ ایل نینو بارشوں کے شاہراہ سے گاڑیاں بہا لے جانے کے بعد 60 افراد اب بھی لاپتہ ہیں، اے ایف پی نے رپورٹ کیا۔ سول ڈیفنس حکام نے سان گابان ضلع میں پیر کی مٹی اور چٹانوں کی لینڈ سلائیڈنگ کی نئی تعداد بتائی جو 54 ہلاکتوں سے بڑھ گئی ہے، اور حکام نے جاری شدید بارشوں کے خطرے کے باعث وہاں ہنگامی حالت نافذ کر دی ہے۔",
-      "body": [
-        "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports. Civil defence officials said in a report seen by AFP that there were now 61 confirmed deaths and 60 people missing from Monday's mud-and-rock avalanche, up from a previous toll of 54 dead.",
-        "Crushed vehicles lay overturned in a riverbed filled with rocks and mud while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed. Two buses carrying dozens of passengers were among the vehicles struck by the avalanche, according to the National Institute of Civil Defense, and the disaster, about 1,400 kilometres southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes.",
-        "Authorities have declared a state of emergency in the San Gaban district because of the danger posed by ongoing heavy rains, and John Ccama, head of the regional Emergency Operations Center in Puno, said the situation was very critical, with several rescue units being mobilised and bodies swept away by the river. Some of the injured, covered in mud and suffering broken limbs, remain in hospital in San Gaban, and more than 50 military personnel have been deployed to reinforce the search operations, according to the defence ministry.",
-        "Peruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on 29 December to address the crisis, writing to US President Donald Trump that the emergency caused by the El Nino phenomenon required her to remain in Peru to directly lead the response and relief efforts. Parts of Peru are in the usual rainy season, which runs from November to April, but others have been battered by the most intense El Nino on record, and Monday night's incident came five days after a landslide buried dozens of homes in the central city of Huancavelica, killing 25 people.",
-        "The AFP report via The Hindu is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html"
     },
     {
       "sec": "Middle East",
@@ -493,29 +558,6 @@
         "The Al Jazeera report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/gaza-international-stabilisation-force-february.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Europe",
-      "time": "20:38 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
-      "place": "Ankara, Turkiye",
-      "slug": "turkiye-begins-s400-transfer",
-      "en": "Turkiye has begun transferring ownership of its Russian S-400 defence systems, a step Ankara says can clear the way to lift US sanctions and buy F-35 jets, Al Jazeera reports",
-      "ar": "بدأت تركيا نقل ملكية أنظمة الدفاع الروسية إس-400، وهي خطوة تقول أنقرة إنها يمكن أن تمهد الطريق لرفع العقوبات الأميركية وشراء طائرات إف-35، بحسب الجزيرة",
-      "ur": "ترکیہ نے اپنے روسی ایس-400 دفاعی نظاموں کی ملکیت منتقل کرنا شروع کر دی ہے، انقرہ کا کہنا ہے کہ یہ قدم امریکی پابندیاں اٹھانے اور ایف-35 طیارے خریدنے کی راہ ہموار کر سکتا ہے، الجزیرہ کی رپورٹ",
-      "sum": "Turkiye has begun transferring ownership of its Russian S-400 defence systems, a step Ankara says can clear the way to lift US sanctions and buy F-35 jets, Al Jazeera reports. Turkiye Defence Ministry said that once the transfer is completed, the process of lifting sanctions and overcoming legal obstacles to F-35 procurement can be carried out at the same time.",
-      "sumAr": "بدأت تركيا نقل ملكية أنظمة الدفاع الروسية إس-400، وهي خطوة تقول أنقرة إنها يمكن أن تمهد الطريق لرفع العقوبات الأميركية وشراء طائرات إف-35، بحسب الجزيرة. وقالت وزارة الدفاع التركية إنه بمجرد اكتمال النقل، يمكن تنفيذ عملية رفع العقوبات وتجاوز العقبات القانونية أمام شراء إف-35 في الوقت نفسه.",
-      "sumUr": "ترکیہ نے اپنے روسی ایس-400 دفاعی نظاموں کی ملکیت منتقل کرنا شروع کر دی ہے، انقرہ کا کہنا ہے کہ یہ قدم امریکی پابندیاں اٹھانے اور ایف-35 طیارے خریدنے کی راہ ہموار کر سکتا ہے، الجزیرہ کی رپورٹ۔ ترکیہ کی وزارت دفاع نے کہا کہ منتقلی مکمل ہوتے ہی پابندیاں اٹھانے اور ایف-35 خریداری کی قانونی رکاوٹیں دور کرنے کا عمل بیک وقت کیا جا سکتا ہے۔",
-      "body": [
-        "Turkiye has begun transferring ownership of its Russian S-400 defence systems, the country's Defence Ministry has said, as Ankara seeks to remove a key obstacle to a planned purchase of F-35 fighter jets from the United States, Al Jazeera reports. The ministry said the step can clear the way to lift US sanctions and buy the jets once the transfer is completed.",
-        "The announcement on Thursday comes after US President Donald Trump told Turkish President Recep Tayyip Erdogan at the G20 summit earlier this month that the F-35 and F-16 fighter jets Ankara wanted to buy were all set to go. Trump had promised to lift the sanctions when he met the Turkish president at the NATO Summit in Ankara in July, and said at the G20 summit in Florida that Turkiye had to get rid of the S-400.",
-        "Turkiye's purchase of the Russian made S-400 mobile surface to air missile system prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later under the Countering America's Adversaries Through Sanctions Act. Washington said the Russian system could compromise the data security of its stealth fighters, while Ankara has long maintained there is no conflict in using both systems at the same time, and had also said it needed permission from Moscow to sell off the Russian system.",
-        "Once the transfer of the S-400 air defence systems is completed, the process of lifting the sanctions and overcoming the legal obstacles to F-35 procurement can be carried out at the same time, the Defence Ministry said in a post on X. On December 1, Defence Minister Yasar Guler held talks in Washington with US Defense Secretary Pete Hegseth and said the issue would be resolved, Al Jazeera reports.",
-        "The Al Jazeera report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/turkiye-begins-s400-transfer.html"
     },
     {
       "sec": "World",
