@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-christmas-eve-storm-travel-disruption.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:38:00+05:00</news:publication_date>
+      <news:title>Severe storms are disrupting Christmas Eve travel across the US, with more than 10,000 flights delayed and over 400 cancelled, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-casualties-sohar-oman-projectile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:37:00+05:00</news:publication_date>
+      <news:title>Two Indian seafarers are missing and three injured after a tanker was hit off Shinas, Oman, India says, as search operations continue, Khaleej Times reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dutch-court-meta-smart-glasses-halt.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:36:00+05:00</news:publication_date>
+      <news:title>A Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands, ruling they pose an unacceptable privacy threat through covert filming, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-europe-extend-christmas-truce-january-8.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:35:00+05:00</news:publication_date>
+      <news:title>Ukraine and European allies want the 48-hour Christmas ceasefire with Russia extended to January 8, while the Kremlin says prolonging it has not been discussed, eNCA reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-college-sports-roster-limit-womens-hockey-warning.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -110,14 +142,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T15:20:00+05:00</news:publication_date>
       <news:title>Iran&#x27;s IRGC says it shot down a US MQ-9 Reaper drone south of Jask, bringing the total it claims to have destroyed to 60, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/tanker-casualties-sohar-oman-projectile.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T15:19:00+05:00</news:publication_date>
-      <news:title>Several casualties were reported after a tanker at anchor north of Sohar, Oman, was struck by an unknown projectile, UK Maritime Trade Operations says, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
