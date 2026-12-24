@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-drone-strikes-icrc-kyiv-offices.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T04:54:00+05:00</news:publication_date>
+      <news:title>A Russian drone struck the Kyiv offices of the International Committee of the Red Cross, injuring one person, Ukraine&#x27;s foreign minister says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-china-extend-trade-truce-july-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T04:53:00+05:00</news:publication_date>
+      <news:title>The US and China have agreed to extend their trade truce by six months to July 10, 2027, freezing tariff levels, Treasury Secretary Scott Bessent says, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T04:52:00+05:00</news:publication_date>
+      <news:title>Finland&#x27;s air force has shot down a suspected drone or missile that entered from the east over central Finland, with no injuries reported, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-excludes-canadian-military-two-exercises.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
