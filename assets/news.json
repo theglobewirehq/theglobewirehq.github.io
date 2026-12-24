@@ -1,8 +1,96 @@
 {
-  "edition": "Friday 25 December 2026, 00:50 PKT",
-  "editionAr": "الجمعة 25 ديسمبر 2026، 00:50 بتوقيت باكستان",
-  "editionUr": "جمعہ 25 دسمبر 2026، 00:50 PKT",
+  "edition": "Friday 25 December 2026, 01:53 PKT",
+  "editionAr": "الجمعة 25 ديسمبر 2026، 01:53 بتوقيت باكستان",
+  "editionUr": "جمعہ 25 دسمبر 2026، 01:53 PKT",
   "stories": [
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "01:53 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/transactional/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-2026-12-24/",
+      "place": "United States",
+      "slug": "us-attorneys-general-oppose-dave-bank-charter",
+      "en": "A coalition of 16 US state attorneys general has urged regulators to reject fintech firm Dave's national bank charter bid, warning it could circumvent state lending laws, Reuters reports",
+      "ar": "حث ائتلاف يضم 16 من المدعين العامين في الولايات الأمريكية الجهات التنظيمية على رفض طلب شركة التكنولوجيا المالية ديف الحصول على ترخيص بنك وطني، محذرا من أنه قد يلتف على قوانين الإقراض في الولايات، كما أفادت رويترز",
+      "ur": "16 امریکی ریاستی اٹارنی جنرلز کے اتحاد نے ریگولیٹرز پر زور دیا ہے کہ وہ فن ٹیک کمپنی ڈیو کی قومی بینک چارٹر کی درخواست مسترد کر دیں، اور خبردار کیا ہے کہ اس سے ریاستی قرض قوانین سے بچا جا سکتا ہے، روئٹرز نے رپورٹ کیا",
+      "sum": "A coalition of 16 US state attorneys general has urged regulators to reject fintech firm Dave's national bank charter bid, Reuters reports. The attorneys general warned that a national charter could allow the company to circumvent state lending laws.",
+      "sumAr": "حث ائتلاف يضم 16 من المدعين العامين في الولايات الأمريكية الجهات التنظيمية على رفض طلب شركة التكنولوجيا المالية ديف الحصول على ترخيص بنك وطني، كما أفادت رويترز. وحذر المدعون العامون من أن الترخيص الوطني قد يتيح للشركة الالتفاف على قوانين الإقراض في الولايات.",
+      "sumUr": "16 امریکی ریاستی اٹارنی جنرلز کے اتحاد نے ریگولیٹرز پر زور دیا ہے کہ وہ فن ٹیک کمپنی ڈیو کی قومی بینک چارٹر کی درخواست مسترد کر دیں، روئٹرز نے رپورٹ کیا۔ اٹارنی جنرلز نے خبردار کیا کہ قومی چارٹر سے کمپنی ریاستی قرض قوانین سے بچ سکتی ہے۔",
+      "body": [
+        "A coalition of 16 US state attorneys general has urged regulators to reject fintech firm Dave's national bank charter bid, Reuters reports. The state officials warned that granting the charter could allow the company to circumvent state lending laws.",
+        "The objection goes to the heart of what a national charter would change for Dave. The attorneys general argue that the bid should not become a route around the lending rules that states have put in place, and they have asked regulators to turn the application down rather than approve it.",
+        "The decision now rests with the regulators considering Dave's bid, with the coalition's warning putting state lending laws at the centre of the argument. The desk will update this story as Reuters reports any response from the company or a decision on the charter application.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-attorneys-general-oppose-dave-bank-charter.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:52 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275325",
+      "place": "Lebanon",
+      "slug": "un-confirms-unifil-mandate-ends-this-year",
+      "en": "The United Nations has confirmed UNIFIL's peacekeeping mandate in Lebanon will end this year, with a gradual withdrawal planned over the following year, Al Jazeera reports",
+      "ar": "أكدت الأمم المتحدة أن مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) لحفظ السلام ستنتهي هذا العام، مع التخطيط لانسحاب تدريجي خلال العام التالي، كما أفادت الجزيرة",
+      "ur": "اقوام متحدہ نے تصدیق کی ہے کہ لبنان میں یونیفل کی امن مشن کی مدت اس سال ختم ہو جائے گی، جبکہ اگلے سال کے دوران بتدریج انخلا کی منصوبہ بندی کی گئی ہے، الجزیرہ نے رپورٹ کیا",
+      "sum": "The United Nations has confirmed UNIFIL's peacekeeping mandate in Lebanon will end this year, Al Jazeera reports. A gradual withdrawal is planned over the following year.",
+      "sumAr": "أكدت الأمم المتحدة أن مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) لحفظ السلام ستنتهي هذا العام، كما أفادت الجزيرة. ومن المخطط أن يتم الانسحاب تدريجيا خلال العام التالي.",
+      "sumUr": "اقوام متحدہ نے تصدیق کی ہے کہ لبنان میں یونیفل کی امن مشن کی مدت اس سال ختم ہو جائے گی، الجزیرہ نے رپورٹ کیا۔ اگلے سال کے دوران بتدریج انخلا کی منصوبہ بندی کی گئی ہے۔",
+      "body": [
+        "The United Nations has confirmed that UNIFIL's peacekeeping mandate in Lebanon will end this year, Al Jazeera reports. The confirmation sets out the end of the mandate alongside a planned, gradual withdrawal over the following year.",
+        "The timetable means the peacekeeping presence will not simply stop when the mandate ends. Instead, the withdrawal is to be phased across the year that follows, giving the drawdown a gradual shape rather than an abrupt departure.",
+        "The desk will update this story as the United Nations or Al Jazeera report more on how the withdrawal will be carried out and what it will mean on the ground in Lebanon.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/un-confirms-unifil-mandate-ends-this-year.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:51 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275325",
+      "place": "al-Jurf, Iraq",
+      "slug": "iraq-al-jurf-air-strike-two-vehicles",
+      "en": "An air strike has targeted two vehicles in Iraq's al-Jurf district, north of Babil, Al Jazeera reports",
+      "ar": "استهدفت غارة جوية مركبتين في منطقة الجرف بالعراق، شمال بابل، كما أفادت الجزيرة",
+      "ur": "عراق کے علاقے الجرف میں، بابل کے شمال میں، فضائی حملے میں دو گاڑیوں کو نشانہ بنایا گیا، الجزیرہ نے رپورٹ کیا",
+      "sum": "An air strike has targeted two vehicles in Iraq's al-Jurf district, north of Babil, Al Jazeera reports. The update did not name who carried out the strike or say whether anyone was killed or injured.",
+      "sumAr": "استهدفت غارة جوية مركبتين في منطقة الجرف بالعراق، شمال بابل، كما أفادت الجزيرة. ولم يذكر التحديث من نفذ الغارة أو ما إذا كان هناك قتلى أو جرحى.",
+      "sumUr": "عراق کے علاقے الجرف میں، بابل کے شمال میں، فضائی حملے میں دو گاڑیوں کو نشانہ بنایا گیا، الجزیرہ نے رپورٹ کیا۔ اپڈیٹ میں یہ نہیں بتایا گیا کہ حملہ کس نے کیا یا کوئی ہلاک یا زخمی ہوا۔",
+      "body": [
+        "An air strike has targeted two vehicles in Iraq's al-Jurf district, north of Babil, Al Jazeera reports. The strike hit the vehicles in the district, according to the update.",
+        "The update did not name who carried out the air strike, and it did not say whether anyone was killed or injured in the attack on the two vehicles. No further details about the vehicles or those travelling in them were given.",
+        "The desk will update this story as Al Jazeera or Iraqi officials report more on the strike in al-Jurf, including who was responsible and whether there were any casualties.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/iraq-al-jurf-air-strike-two-vehicles.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:50 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275325",
+      "place": "Gaza City, Gaza",
+      "slug": "gaza-city-zeitoun-strike-industrial-residential",
+      "en": "An Israeli strike has targeted an industrial facility and a residential building in the Zeitoun neighbourhood of Gaza City, Al Jazeera reports",
+      "ar": "استهدفت غارة إسرائيلية منشأة صناعية ومبنى سكنيا في حي الزيتون بمدينة غزة، كما أفادت الجزيرة",
+      "ur": "اسرائیلی حملے میں غزہ شہر کے محلہ الزیتون میں ایک صنعتی تنصیب اور ایک رہائشی عمارت کو نشانہ بنایا گیا، الجزیرہ نے رپورٹ کیا",
+      "sum": "An Israeli strike has targeted an industrial facility and a residential building in the Zeitoun neighbourhood of Gaza City, Al Jazeera reports. The update did not give a casualty figure.",
+      "sumAr": "استهدفت غارة إسرائيلية منشأة صناعية ومبنى سكنيا في حي الزيتون بمدينة غزة، كما أفادت الجزيرة. ولم يذكر التحديث حصيلة للضحايا.",
+      "sumUr": "اسرائیلی حملے میں غزہ شہر کے محلہ الزیتون میں ایک صنعتی تنصیب اور ایک رہائشی عمارت کو نشانہ بنایا گیا، الجزیرہ نے رپورٹ کیا۔ اپڈیٹ میں ہلاکتوں یا زخمیوں کی تعداد نہیں بتائی گئی۔",
+      "body": [
+        "An Israeli strike has targeted an industrial facility and a residential building in the Zeitoun neighbourhood of Gaza City, Al Jazeera reports. Both sites in the neighbourhood were hit in the strike, according to the update.",
+        "The update did not give a casualty figure for the strike, and it did not say how badly the industrial facility or the residential building was damaged. No further details about the attack were given in the report.",
+        "The desk will update this story as Al Jazeera or medical sources report more on the strike in Zeitoun, including whether anyone was killed or injured.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/gaza-city-zeitoun-strike-industrial-residential.html"
+    },
     {
       "sec": "Health",
       "reg": "Europe",
