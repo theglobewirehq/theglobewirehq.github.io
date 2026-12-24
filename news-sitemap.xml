@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/macron-rasonque-accelerated-access-france.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T00:50:00+05:00</news:publication_date>
+      <news:title>France&#x27;s President Emmanuel Macron says drugmaker Revolution Medicines has agreed to accelerated access to pancreatic cancer drug Rasonque in France from January 2027, Mezha reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tasmania-boat-capsize-three-children-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T00:49:00+05:00</news:publication_date>
+      <news:title>Three bodies have been found in the search for a boat that went missing off Tasmania&#x27;s east coast with two men and three children on board, and the search is continuing for the remaining two people, police say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T00:48:00+05:00</news:publication_date>
+      <news:title>Rescuers have freed 26 miners trapped for nearly two days in a flooded gold mine in northern Bolivia, while one miner died, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T00:47:00+05:00</news:publication_date>
+      <news:title>The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/taiz-houthi-shelling-injures-eight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -686,14 +718,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T16:24:00+05:00</news:publication_date>
       <news:title>DNA tests confirm Afghan-born American Mahmood Habibi, who disappeared in Kabul in 2022, is dead, his family says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T15:25:00+05:00</news:publication_date>
-      <news:title>Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports</news:title>
     </news:news>
   </url>
   <url>
