@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sam-altman-urges-us-federal-ai-regulator.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T04:00:00+05:00</news:publication_date>
+      <news:title>OpenAI chief Sam Altman has urged the US to create a federal agency to regulate advanced AI, calling it an urgent moment, Moneycontrol reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-approves-new-investment-treaty-model.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T03:59:00+05:00</news:publication_date>
+      <news:title>India has approved a new bilateral investment treaty model, cutting the local court period before international arbitration to one year, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T03:58:00+05:00</news:publication_date>
+      <news:title>Ethiopia&#x27;s Prime Minister Abiy Ahmed has warned Sudan&#x27;s RSF to stay clear of the border, saying no attacks on Sudan will be launched from Ethiopian territory, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-christmas-eve-unity-appeal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T03:57:00+05:00</news:publication_date>
+      <news:title>Pope Leo has appealed for unity on Christmas Eve, lamenting a complicated world and urging charity, humility and self-giving, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-anti-graft-police-energy-contracts.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
