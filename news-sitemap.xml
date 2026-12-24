@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-air-strike-nabatieh-southern-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T16:24:00+05:00</news:publication_date>
+      <news:title>Israeli forces carried out an air strike near Nabatieh al-Fawqa in southern Lebanon and opened fire towards Wadi al-Slouqi near Chakra, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-mount-sabir-clashes-houthis.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T16:23:00+05:00</news:publication_date>
+      <news:title>Fierce clashes have broken out on Mount Sabir near Taiz as Yemen government forces battle Houthi fighters for the al-Arous highlands, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-al-rantisi-hospital-fuel-shutdown-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T16:22:00+05:00</news:publication_date>
+      <news:title>Gaza&#x27;s al-Rantisi Children&#x27;s Hospital, the only specialised paediatric hospital still operating in the Strip, will shut down within 24 hours without fuel, its director tells Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/spacex-starlink-ukraine-drone-use-extensive.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T16:21:00+05:00</news:publication_date>
+      <news:title>SpaceX says it found extensive unauthorised drone use on Starlink in Ukraine, lifting an 80 mph limit for civilian lines but keeping it in Russian-controlled areas, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/singapore-nhg-health-suspected-ai-hack.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
