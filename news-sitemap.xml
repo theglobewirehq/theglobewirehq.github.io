@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/chad-exiled-opposition-wary-congo-mediation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:29:00+05:00</news:publication_date>
+      <news:title>Exiled Chad opposition leaders say they are wary of Congo mediation to return home without proper security guarantees, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-jazan-emergency-alert-brief.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:28:00+05:00</news:publication_date>
+      <news:title>Saudi authorities briefly issued an emergency alert for Jazan province before saying the danger had passed, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-summons-samsung-ceo-tax-probe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:27:00+05:00</news:publication_date>
+      <news:title>Indian authorities have summoned Samsung Southwest Asia CEO J.B. Park and other senior executives in a tax evasion probe over high-end TV parts, sources tell Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/deir-el-balah-drone-attack-casualties.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:26:00+05:00</news:publication_date>
+      <news:title>Medical sources report casualties in an Israeli drone attack on Deir el-Balah in central Gaza, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/israeli-air-strike-nabatieh-southern-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
