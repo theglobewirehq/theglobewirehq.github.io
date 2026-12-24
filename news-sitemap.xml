@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/haiti-un-60-million-emergency-plan-carrefour.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T13:16:00+05:00</news:publication_date>
+      <news:title>The UN has launched a $60.1 million emergency plan for 184,000 people affected by gang violence in Carrefour, Haiti, where 340,000 need urgent help, ReliefWeb reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/france-2027-presidential-election-brought-forward.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T13:15:00+05:00</news:publication_date>
+      <news:title>France will hold its 2027 presidential election a week earlier than planned, on April 11 and April 25, the Elysee says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T13:14:00+05:00</news:publication_date>
+      <news:title>Ousted Bangladesh PM Sheikh Hasina plans to return home by Saturday night through a land border from India, ending more than two years in exile, an aide says, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T13:13:00+05:00</news:publication_date>
+      <news:title>At least 13 people were killed and 24 injured in a suicide blast during funeral prayers in Pakistan’s Khyber district, officials say, Dawn reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/five-air-strikes-yemen-communications-network-amran.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
