@@ -1,8 +1,100 @@
 {
-  "edition": "Thursday 24 December 2026, 23:47 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 23:47 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 23:47 PKT",
+  "edition": "Friday 25 December 2026, 00:50 PKT",
+  "editionAr": "الجمعة 25 ديسمبر 2026، 00:50 بتوقيت باكستان",
+  "editionUr": "جمعہ 25 دسمبر 2026، 00:50 PKT",
   "stories": [
+    {
+      "sec": "Health",
+      "reg": "Europe",
+      "time": "00:50 PKT",
+      "src": "Mezha",
+      "srcUrl": "https://mezha.net/eng/news/mezha-ddb3d1817e8381c7036a1536_macron_says_rasonque/",
+      "place": "Paris, France",
+      "slug": "macron-rasonque-accelerated-access-france",
+      "en": "France's President Emmanuel Macron says drugmaker Revolution Medicines has agreed to accelerated access to pancreatic cancer drug Rasonque in France from January 2027, Mezha reports",
+      "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إن شركة الأدوية ريفولوشن ميديسينز وافقت على إتاحة سريعة لدواء راسونك لسرطان البنكرياس في فرنسا اعتبارا من يناير 2027، كما أفادت ميجا",
+      "ur": "فرانس کے صدر ایمانوئل میکرون کا کہنا ہے کہ دوا ساز کمپنی ریوولوشن میڈیسنز نے فرانس میں لبلبے کے کینسر کی دوا راسونک تک جنوری 2027 سے تیز رفتار رسائی پر اتفاق کیا ہے، میژا نے رپورٹ کیا",
+      "sum": "France's President Emmanuel Macron says drugmaker Revolution Medicines has agreed to accelerated access to pancreatic cancer drug Rasonque in France from January 2027, Mezha reports. Macron said national health insurance coverage is expected from January, following a campaign by a patient with metastatic pancreatic cancer whose petition gathered more than 62,000 signatures.",
+      "sumAr": "قال الرئيس الفرنسي إيمانويل ماكرون إن شركة الأدوية ريفولوشن ميديسينز وافقت على إتاحة سريعة لدواء راسونك لسرطان البنكرياس في فرنسا اعتبارا من يناير 2027، كما أفادت ميجا. وقال ماكرون إن تغطية التأمين الصحي الوطني متوقعة اعتبارا من يناير، بعد حملة قادتها مريضة بسرطان البنكرياس المنتشر جمعت عريضتها أكثر من 62 ألف توقيع.",
+      "sumUr": "فرانس کے صدر ایمانوئل میکرون کا کہنا ہے کہ دوا ساز کمپنی ریوولوشن میڈیسنز نے فرانس میں لبلبے کے کینسر کی دوا راسونک تک جنوری 2027 سے تیز رفتار رسائی پر اتفاق کیا ہے، میژا نے رپورٹ کیا۔ میکرون نے کہا کہ قومی صحت بیمہ کی کوریج جنوری سے متوقع ہے، یہ اعلان میٹاسٹیٹک لبلبے کے کینسر کی ایک مریضہ کی مہم کے بعد آیا جس کی درخواست پر 62 ہزار سے زیادہ دستخط ہوئے۔",
+      "body": [
+        "France's President Emmanuel Macron says drugmaker Revolution Medicines has agreed to accelerated access to pancreatic cancer drug Rasonque in France from January 2027, Mezha reports, citing Euronews. In a post on X on 24 December, Macron said the company had agreed to accelerated access to Rasonque in France, with national health insurance coverage expected from January.",
+        "The announcement followed a campaign by Valerie Paecht, 65, who has a recurrence of metastatic pancreatic cancer and launched a petition seeking access to the medicine and coverage by national health insurance. Her petition had gathered more than 62,000 signatures by 24 December, and she argues that administrative delays are keeping patients from treatment even though her doctors say she has only a few months left to live. She also filed a complaint against Prime Minister Sebastien Lecornu and Health Minister Stephanie Rist alleging failure to assist a person in danger.",
+        "Rasonque is a daily tablet for adults with metastatic pancreatic cancer who have already received at least one treatment. Its active substance, daraxonrasib, blocks RAS proteins that can be abnormally activated in some pancreatic tumours and drive uncontrolled cancer cell growth. According to the European Medicines Agency, median survival was 12.4 months for patients treated with Rasonque, compared with 6.7 months for those receiving standard chemotherapy, so while the treatment does not cure the cancer it could significantly prolong the lives of some patients.",
+        "The medicine has been authorised in the European Union since 16 November and is available in the United States, Germany, Austria and Italy, but French patients still cannot obtain it with national reimbursement. It was estimated to cost more than 35,000 euros per month, and Revolution Medicines had initially decided not to seek early access in France, a procedure that can allow patients to receive treatment quickly with national health insurance coverage. After pressure from the Haute Autorite de sante and the government, Macron said he had secured the company's commitment to launch accelerated access, with a view to making Rasonque available from January 2027, in a country where nearly 16,000 new cases of pancreatic cancer are diagnosed each year.",
+        "The Mezha report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/macron-rasonque-accelerated-access-france.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Australia",
+      "time": "00:49 PKT",
+      "src": "Tasmania Police",
+      "srcUrl": "https://www.police.tas.gov.au/news-events/media-releases/three-bodies-located-during-search-for-missing-vessel-in-waters-off-bicheno/",
+      "place": "Bicheno, Tasmania",
+      "slug": "tasmania-boat-capsize-three-children-dead",
+      "en": "Three bodies have been found in the search for a boat that went missing off Tasmania's east coast with two men and three children on board, and the search is continuing for the remaining two people, police say",
+      "ar": "عثر على ثلاث جثث في عملية البحث عن قارب فقد قبالة الساحل الشرقي لتسمانيا وكان على متنه رجلان وثلاثة أطفال، فيما يتواصل البحث عن الشخصين المتبقيين، بحسب الشرطة",
+      "ur": "تسمانیہ کے مشرقی ساحل کے قریب لاپتہ ہونے والی کشتی کی تلاش میں تین لاشیں ملی ہیں، کشتی پر دو مرد اور تین بچے سوار تھے اور باقی دو افراد کی تلاش جاری ہے، پولیس کا کہنا ہے",
+      "sum": "Three bodies have been found in the search for a boat that went missing off Tasmania's east coast with two men and three children on board, and the search is continuing for the remaining two people, police say. The 5.1 metre boat left Bicheno on Wednesday morning to attend craypots and did not return as expected, and police said formal identification of the deceased was yet to take place.",
+      "sumAr": "عثر على ثلاث جثث في عملية البحث عن قارب فقد قبالة الساحل الشرقي لتسمانيا وكان على متنه رجلان وثلاثة أطفال، فيما يتواصل البحث عن الشخصين المتبقيين، بحسب الشرطة. وغادر القارب الذي يبلغ طوله 5.1 متر بيتشينو صباح الأربعاء لتفقد أقفاص جراد البحر ولم يعد كما كان متوقعا، وقالت الشرطة إن التعرف الرسمي على هوية المتوفين لم يتم بعد.",
+      "sumUr": "تسمانیہ کے مشرقی ساحل کے قریب لاپتہ ہونے والی کشتی کی تلاش میں تین لاشیں ملی ہیں، کشتی پر دو مرد اور تین بچے سوار تھے اور باقی دو افراد کی تلاش جاری ہے، پولیس کا کہنا ہے۔ 5.1 میٹر کی کشتی بدھ کی صبح بیچینو سے کری پاٹس دیکھنے نکلی تھی اور متوقع وقت پر واپس نہیں آئی، پولیس نے کہا کہ جاں بحق افراد کی باضابطہ شناخت ابھی باقی ہے۔",
+      "body": [
+        "Three bodies have been found in the search for a boat that went missing off Tasmania's east coast with two men and three children on board, and the search is continuing for the remaining two people, Tasmania Police say. Commander Jason Elmer said the 5.1 metre boat left Bicheno at about 6.45am on Wednesday to attend craypots in the Bicheno area, with five people on board, and a relative raised the alarm when the group did not return as expected by 1.30pm.",
+        "The two men on board were aged 62 and 57, and the three children were all aged under 15, with the group all from the Launceston area, police said. Officers checked boat ramps before launching a significant sea and air search using police vessels, two helicopters including the Westpac Rescue Helicopter, and the Australian Marine Safety Authority rescue jet, with the air search continuing through the night and police vessels resuming at first light on Thursday.",
+        "A first body was located in waters north of Bicheno near Chain of Lagoons at about 9.30am on Thursday, a second was found at about 11.40am off Ironhouse Point, and a third was located shortly afterwards at 11.45am, where the vessel was also found upturned in the water. Formal identification was yet to take place, but police believed the deceased were from the party of five on board the vessel, and said their priority was ensuring next of kin notifications had taken place and that they had the family's permission before releasing further details.",
+        "Police said there was significant concern for the welfare of the two remaining people who were yet to be located, calling it a tragic incident and an incredibly stressful time for the family and loved ones of those involved. A report will be prepared for the Coroner, and the desk will update this story as Tasmania Police release more information on the search and on the identities of those who died.",
+        "The Tasmania Police statement is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/tasmania-boat-capsize-three-children-dead.html"
+    },
+    {
+      "sec": "World",
+      "reg": "South America",
+      "time": "00:48 PKT",
+      "src": "Reuters via The Straits Times",
+      "srcUrl": "https://www.straitstimes.com/world/deadly-bolivian-floods-trap-34-gold-miners",
+      "place": "Sorata, Bolivia",
+      "slug": "bolivia-floods-kill-six-trap-35-miners",
+      "en": "Rescuers have freed 26 miners trapped for nearly two days in a flooded gold mine in northern Bolivia, while one miner died, Reuters reports",
+      "ar": "حرر رجال الإنقاذ 26 عامل منجم حوصروا قرابة يومين في منجم ذهب غمرته المياه في شمال بوليفيا، فيما توفي عامل منجم واحد، كما أفادت رويترز",
+      "ur": "امدادی کارکنوں نے شمالی بولیویا میں سیلاب زدہ سونے کی کان میں تقریبا دو دن سے پھنسے 26 کان کنوں کو نکال لیا ہے، جبکہ ایک کان کن جاں بحق ہو گیا، رائٹرز نے رپورٹ کیا",
+      "sum": "Rescuers have freed 26 miners trapped for nearly two days in a flooded gold mine in northern Bolivia, while one miner died, Reuters reports. The miners were brought out of the San Lorenzo gold mine on Wednesday night after heavy rains flooded and blocked the mine's entrances, and President Rodrigo Paz confirmed the death of one miner, saying efforts to recover his body continue.",
+      "sumAr": "حرر رجال الإنقاذ 26 عامل منجم حوصروا قرابة يومين في منجم ذهب غمرته المياه في شمال بوليفيا، فيما توفي عامل منجم واحد، كما أفادت رويترز. وأخرج عمال المناجم من منجم سان لورينزو للذهب مساء الأربعاء بعدما غمرت الأمطار الغزيرة مداخل المنجم وأغلقتها، وأكد الرئيس رودريغو باز وفاة عامل منجم واحد، قائلا إن جهود انتشال جثته متواصلة.",
+      "sumUr": "امدادی کارکنوں نے شمالی بولیویا میں سیلاب زدہ سونے کی کان میں تقریبا دو دن سے پھنسے 26 کان کنوں کو نکال لیا ہے، جبکہ ایک کان کن جاں بحق ہو گیا، رائٹرز نے رپورٹ کیا۔ کان کنوں کو بدھ کی رات سان لورینزو سونے کی کان سے نکالا گیا جہاں شدید بارشوں نے کان کے راستے سیلاب سے بند کر دیے تھے، صدر روڈریگو پاز نے ایک کان کن کی موت کی تصدیق کرتے ہوئے کہا کہ اس کی لاش نکالنے کی کوششیں جاری ہیں۔",
+      "body": [
+        "Rescuers have freed 26 miners trapped for nearly two days in a flooded gold mine in northern Bolivia, while one miner died, Reuters reports. The miners were rescued from the San Lorenzo gold mine on Wednesday night after spending nearly two days trapped underground when heavy rains flooded and blocked the mine's entrances, local media reported.",
+        "Local broadcaster Unitel shared footage of miners being pulled from the collapsed mine and lifted from the debris using ropes as rescue crews deployed pumps to drain the flooded entrance. At least one miner was transferred to a nearby hospital due to a lack of oxygen, and rescue team members wearing headlamps and helmets helped carry the rescued miners to safety, with some placed on makeshift stretchers while others walked out.",
+        "Bolivian President Rodrigo Paz confirmed the death of one of the miners, saying in a post on social media that efforts to recover his body continue. The mine is in the area of Sorata, about 150 kilometres from La Paz, where a nearby river overflowed and brought mud and debris into the mine, and a military helicopter was sent to bring water pumps and more equipment to drain it.",
+        "The rescue came as heavy rains tied to the strongest El Nino on record sweep South America, causing flash flooding, landslides and powerful storms. Bolivian authorities said they deployed 180 military personnel to help rescue efforts after flooding hit more than 450 families in La Paz, with four people still missing, and strong rains and floods have caused at least seven deaths across northern parts of La Paz.",
+        "The Reuters report via The Straits Times is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html"
+    },
+    {
+      "sec": "World",
+      "reg": "South America",
+      "time": "00:47 PKT",
+      "src": "AFP via The Hindu",
+      "srcUrl": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+      "place": "San Gaban, Peru",
+      "slug": "peru-mudslide-death-toll-61",
+      "en": "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports",
+      "ar": "ارتفعت حصيلة قتلى انهيار طيني في جنوب شرق بيرو إلى 61 قتيلا، فيما لا يزال 60 شخصا في عداد المفقودين بعدما جرفت أمطار ظاهرة النينيو مركبات عن طريق سريع، كما أفادت وكالة فرانس برس",
+      "ur": "جنوب مشرقی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد 61 ہو گئی ہے، جبکہ ایل نینو بارشوں کے شاہراہ سے گاڑیاں بہا لے جانے کے بعد 60 افراد اب بھی لاپتہ ہیں، اے ایف پی نے رپورٹ کیا",
+      "sum": "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports. Civil defence officials gave the new toll for Monday's mud-and-rock avalanche in the San Gaban district, up from 54 dead, and authorities have declared a state of emergency there because of the danger from ongoing heavy rains.",
+      "sumAr": "ارتفعت حصيلة قتلى انهيار طيني في جنوب شرق بيرو إلى 61 قتيلا، فيما لا يزال 60 شخصا في عداد المفقودين بعدما جرفت أمطار ظاهرة النينيو مركبات عن طريق سريع، كما أفادت وكالة فرانس برس. وأعلن مسؤولو الدفاع المدني الحصيلة الجديدة لانهيار الطين والصخور يوم الاثنين في منطقة سان غابان، ارتفاعا من 54 قتيلا، وأعلنت السلطات حالة الطوارئ هناك بسبب خطر استمرار الأمطار الغزيرة.",
+      "sumUr": "جنوب مشرقی پیرو میں لینڈ سلائیڈنگ سے جاں بحق افراد کی تعداد 61 ہو گئی ہے، جبکہ ایل نینو بارشوں کے شاہراہ سے گاڑیاں بہا لے جانے کے بعد 60 افراد اب بھی لاپتہ ہیں، اے ایف پی نے رپورٹ کیا۔ سول ڈیفنس حکام نے سان گابان ضلع میں پیر کی مٹی اور چٹانوں کی لینڈ سلائیڈنگ کی نئی تعداد بتائی جو 54 ہلاکتوں سے بڑھ گئی ہے، اور حکام نے جاری شدید بارشوں کے خطرے کے باعث وہاں ہنگامی حالت نافذ کر دی ہے۔",
+      "body": [
+        "The death toll from a mudslide in southeastern Peru has risen to 61, with 60 people still missing after El Nino rains swept vehicles off a highway, AFP reports. Civil defence officials said in a report seen by AFP that there were now 61 confirmed deaths and 60 people missing from Monday's mud-and-rock avalanche, up from a previous toll of 54 dead.",
+        "Crushed vehicles lay overturned in a riverbed filled with rocks and mud while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed. Two buses carrying dozens of passengers were among the vehicles struck by the avalanche, according to the National Institute of Civil Defense, and the disaster, about 1,400 kilometres southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes.",
+        "Authorities have declared a state of emergency in the San Gaban district because of the danger posed by ongoing heavy rains, and John Ccama, head of the regional Emergency Operations Center in Puno, said the situation was very critical, with several rescue units being mobilised and bodies swept away by the river. Some of the injured, covered in mud and suffering broken limbs, remain in hospital in San Gaban, and more than 50 military personnel have been deployed to reinforce the search operations, according to the defence ministry.",
+        "Peruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on 29 December to address the crisis, writing to US President Donald Trump that the emergency caused by the El Nino phenomenon required her to remain in Peru to directly lead the response and relief efforts. Parts of Peru are in the usual rainy season, which runs from November to April, but others have been battered by the most intense El Nino on record, and Monday night's incident came five days after a landslide buried dozens of homes in the central city of Huancavelica, killing 25 people.",
+        "The AFP report via The Hindu is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -1993,30 +2085,6 @@
         "The full Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/mahmood-habibi-death-confirmed-dna.html"
-    },
-    {
-      "sec": "World",
-      "reg": "South America",
-      "time": "15:25 PKT",
-      "src": "Xinhua",
-      "srcUrl": "https://english.news.cn/20261223/3fa1109147904f2bb93f07e018bd5189/c.html",
-      "place": "Mapiri, Bolivia",
-      "slug": "bolivia-floods-kill-six-trap-35-miners",
-      "en": "Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports",
-      "ar": "قتلت فيضانات مفاجئة في شمال بوليفيا ستة أشخاص وحاصرت 35 عامل منجم في منجم ذهب قرب مابيري، بحسب السلطات، كما أفادت وكالة شينخوا",
-      "ur": "شمالی بولیویا میں اچانک سیلاب سے چھ افراد ہلاک ہو گئے اور ماپیری کے قریب سونے کی کان میں 35 کان کن پھنس گئے، حکام کا کہنا ہے، شنہوا کی رپورٹ",
-      "sum": "Flash floods in northern Bolivia have killed six people and trapped 35 miners in a gold mine near Mapiri, authorities say, Xinhua reports. Intense rainfall, river overflows and mudslides have affected more than 450 families across Tipuani, Mapiri and Sorata in La Paz department. The trapped miners are believed to be alive in elevated parts of the mine, while rescuers say specialised machinery and suitable conditions are needed to reach them.",
-      "sumAr": "قتلت فيضانات مفاجئة في شمال بوليفيا ستة أشخاص وحاصرت 35 عامل منجم في منجم ذهب قرب مابيري، بحسب السلطات، كما أفادت وكالة شينخوا. وأثرت الأمطار الغزيرة وفيضان الأنهار والانهيارات الطينية على أكثر من 450 عائلة في تيبواني ومابيري وسوراتا في إدارة لاباز. ويعتقد أن عمال المنجم المحاصرين على قيد الحياة في أجزاء مرتفعة من المنجم، بينما يقول رجال الإنقاذ إنهم يحتاجون إلى معدات متخصصة وظروف مناسبة للوصول إليهم.",
-      "sumUr": "شمالی بولیویا میں اچانک سیلاب سے چھ افراد ہلاک ہو گئے اور ماپیری کے قریب سونے کی کان میں 35 کان کن پھنس گئے، حکام کا کہنا ہے، شنہوا کی رپورٹ۔ شدید بارش، دریاؤں کے بہاؤ اور لینڈ سلائیڈنگ سے لا پاز ڈیپارٹمنٹ کے ٹیپوانی، ماپیری اور سوراتا میں 450 سے زائد خاندان متاثر ہوئے ہیں۔ پھنسے ہوئے کان کنوں کے بارے میں خیال ہے کہ وہ کان کے بلند حصوں میں زندہ ہیں، جبکہ ریسکیو اہلکاروں کا کہنا ہے کہ ان تک پہنچنے کے لیے خصوصی مشینری اور مناسب حالات درکار ہیں۔",
-      "body": [
-        "Flash floods and mudslides in northern Bolivia have killed six people, affected more than 450 families and left 35 miners trapped in a mine near Mapiri, authorities said on Tuesday, Xinhua reports. The disaster followed intense rainfall and river overflows across the municipalities of Tipuani, Mapiri and Sorata in La Paz department, where flooding and mudslides damaged communities, infrastructure and roads.",
-        "Deputy Minister of Civil Defense Roberto Rivero said the six deaths had been reported in different areas, including Sorata and Tipuani. He said an overflowing river had blocked the exit of the mine in Mapiri, about 300 kilometres from the capital, La Paz, with water and accumulated debris, trapping the 35 miners inside.",
-        "Angel Lopez, commander of the military emergency and ecology unit, said the trapped miners are believed to be alive and have taken refuge in elevated parts of the mine. Rescue will require specialised machinery and suitable conditions, he said, given the difficult geography of the area, and authorities have also received a preliminary report of about 60 missing people, a figure that has yet to be confirmed.",
-        "Specialised personnel from the Air Force, Navy and Army have been deployed for search, rescue and humanitarian assistance. Planned measures include deploying a helicopter, setting up a supply camp and distributing tents, blankets, food and other basic supplies, though geography, altitude and technical conditions restrict air operations, especially at night.",
-        "The flooding comes as El Nino, the naturally recurring weather pattern that warms the waters of the tropical Pacific, causes havoc across Latin America, intensifying droughts in some places and bringing deadly flooding to others. For the families in Tipuani, Mapiri and Sorata, and for the miners waiting in the higher parts of the flooded mine, the coming hours will depend on whether rescuers can clear a way through the water and debris. The desk will update this story as officials confirm the fate of the trapped miners and the missing.",
-        "The full Xinhua report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/bolivia-floods-kill-six-trap-35-miners.html"
     },
     {
       "sec": "Politics",
