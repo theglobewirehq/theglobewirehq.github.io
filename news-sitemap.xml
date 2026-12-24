@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-police-chief-warns-against-renewed-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T05:56:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s police chief has warned security forces will not tolerate renewed anti-government protests ahead of the January uprising anniversary, Gulf News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/west-bank-settler-attacks-record-high-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T05:55:00+05:00</news:publication_date>
+      <news:title>Israeli settler attacks on Palestinians in the occupied West Bank hit a record high in 2026, with more than 2,650 attacks causing casualties or damage, the UN says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russian-drone-strikes-icrc-kyiv-offices.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
