@@ -1,8 +1,100 @@
 {
-  "edition": "Thursday 24 December 2026, 06:57 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 06:57 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 06:57 PKT",
+  "edition": "Thursday 24 December 2026, 08:00 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 08:00 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 08:00 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "08:00 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/",
+      "place": "Riyadh, Saudi Arabia",
+      "slug": "houthis-claim-saudi-attacks",
+      "en": "The Saudi-led coalition says it intercepted a Houthi ballistic missile fired towards eastern Saudi Arabia, as the Houthis claimed attacks on Riyadh and Yanbu, Reuters reports",
+      "ar": "يقول التحالف بقيادة السعودية إنه اعترض صاروخا باليستيا أطلقه الحوثيون باتجاه شرق السعودية، بينما أعلن الحوثيون تنفيذ هجمات على الرياض وينبع، بحسب رويترز",
+      "ur": "سعودی قیادت والے اتحاد کا کہنا ہے کہ اس نے مشرقی سعودی عرب کی طرف داغا گیا حوثیوں کا بیلسٹک میزائل روک لیا، جبکہ حوثیوں نے ریاض اور ینبع پر حملوں کا دعویٰ کیا ہے، رائٹرز کی خبر",
+      "sum": "The Saudi-led coalition says it intercepted and destroyed a ballistic missile fired by Yemen's Houthis towards oil-rich eastern Saudi Arabia on Thursday, with falling shrapnel causing no injuries, Reuters reports. The Houthis later claimed three attacks on the kingdom, including a power station and a refinery in Riyadh and a distillation tower at the Yanbu refinery in western Saudi Arabia.",
+      "sumAr": "يقول التحالف بقيادة السعودية إنه اعترض ودمر يوم الخميس صاروخا باليستيا أطلقه الحوثيون في اليمن باتجاه شرق السعودية الغني بالنفط، ولم يتسبب سقوط الشظايا في إصابات، بحسب رويترز. وأعلن الحوثيون لاحقا تنفيذ ثلاثة هجمات على المملكة، شملت محطة كهرباء ومصفاة في الرياض وبرج تقطير في مصفاة ينبع غرب السعودية.",
+      "sumUr": "سعودی قیادت والے اتحاد کا کہنا ہے کہ اس نے جمعرات کو یمن کے حوثیوں کی جانب سے تیل سے مالا مال مشرقی سعودی عرب کی طرف داغا گیا بیلسٹک میزائل روک کر تباہ کر دیا اور گرنے والے ٹکڑوں سے کوئی زخمی نہیں ہوا، رائٹرز کی خبر۔ حوثیوں نے بعد میں مملکت پر تین حملوں کا دعویٰ کیا، جن میں ریاض میں بجلی گھر اور ریفائنری اور مغربی سعودی عرب میں ینبع ریفائنری کا ڈسٹلیشن ٹاور شامل ہیں۔",
+      "body": [
+        "The Saudi-led coalition fighting Yemen's Houthis says it intercepted and destroyed a ballistic missile fired towards oil-rich eastern Saudi Arabia on Thursday, Reuters reports. The coalition said falling shrapnel from the interception caused no injuries, and the exchange showed cross-border hostilities between the kingdom and the Iran-aligned group showing no sign of easing.",
+        "The Houthis later said they had carried out three attacks targeting Saudi Arabia, including a power station and a refinery in the capital Riyadh, as well as a distillation tower at the Yanbu refinery in western Saudi Arabia. The group did not specify when the attacks took place, and Saudi authorities did not immediately respond to a request for comment outside business hours.",
+        "Cross-border fighting between Saudi Arabia and the Houthis resumed in July, ending years of relative calm under a 2022 UN-brokered truce. The Houthis have since stepped up missile and drone attacks on Saudi energy infrastructure, airports and commercial sites, while Saudi Arabia has carried out air strikes in Yemen, keeping the kingdom's energy heartland and its capital under recurring threat.",
+        "The desk will update this story as the coalition gives further detail on the interception, as the Houthis respond, and if any damage or casualties from the claimed attacks are confirmed.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-attacks.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "07:59 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+      "place": "South Korea",
+      "slug": "south-korea-kepco-breach-classified-documents",
+      "en": "A breach at South Korea's state power company KEPCO leaked more than 460 documents, including six classified military documents, the company says, Reuters reports",
+      "ar": "أدى اختراق في شركة الكهرباء الحكومية في كوريا الجنوبية كيبكو إلى تسريب أكثر من 460 وثيقة، بينها ست وثائق عسكرية سرية، بحسب الشركة ورويترز",
+      "ur": "جنوبی کوریا کی سرکاری بجلی کمپنی کیپکو میں ڈیٹا چوری سے 460 سے زائد دستاویزات لیک ہو گئیں، جن میں چھ خفیہ فوجی دستاویزات بھی شامل ہیں، کمپنی کا کہنا ہے، رائٹرز کی خبر",
+      "sum": "A data breach at South Korea's state power company KEPCO leaked more than 460 documents, including six classified military documents linked to a joint project with the Air Force to update power facilities, the company said on Thursday, Reuters reports. KEPCO apologised for the leak, said it was treating the incident as a serious security breach, and said it had taken steps to strengthen data security.",
+      "sumAr": "قالت شركة الكهرباء الحكومية في كوريا الجنوبية كيبكو يوم الخميس إن اختراقا للبيانات أدى إلى تسريب أكثر من 460 وثيقة، بينها ست وثائق عسكرية سرية مرتبطة بمشروع مشترك مع القوات الجوية لتحديث منشآت الكهرباء، بحسب رويترز. واعتذرت الشركة عن التسريب وقالت إنها تتعامل مع الحادث بوصفه خرقا أمنيا خطيرا وإنها اتخذت خطوات لتعزيز أمن البيانات.",
+      "sumUr": "جنوبی کوریا کی سرکاری بجلی کمپنی کیپکو نے جمعرات کو کہا کہ ڈیٹا چوری سے 460 سے زائد دستاویزات لیک ہو گئیں، جن میں فضائیہ کے ساتھ بجلی کی تنصیبات کی تجدید کے مشترکہ منصوبے سے جڑی چھ خفیہ فوجی دستاویزات بھی شامل ہیں، رائٹرز کی خبر۔ کیپکو نے لیک پر معذرت کی، کہا کہ وہ واقعے کو سنگین سکیورٹی خلاف ورزی سمجھ رہی ہے اور ڈیٹا سکیورٹی مضبوط کرنے کے اقدامات کیے ہیں۔",
+      "body": [
+        "A data security breach at South Korea's state power company led to the leak of six confidential military documents last month, related to a project to update power facilities conducted jointly with the Air Force, the Korea Electric Power Corp, known as KEPCO, said on Thursday, Reuters reports. The disclosure puts a state utility at the centre of a leak involving restricted military material.",
+        "More than 460 documents were leaked in total in the breach, which occurred on November 19, including the six batches of blueprints that were classified as restricted access, the company said in a statement. The remaining documents were materials that formed part of bidding for military procurement, with key words such as air force indicating that they were military related, it said.",
+        "The breach was initially reported by South Korean media late on Wednesday. KEPCO apologised for the leak, said it was handling the incident as a serious security breach, and said it had taken steps to bolster data security.",
+        "A growing number of financial, communication and public institutions in South Korea have come under cyberattacks this year. The government has said it plans to toughen punishment for cybercrimes and deploy artificial intelligence to counter increasingly sophisticated cyberattacks, a backdrop that makes a leak from the state power company a wider test of how public institutions protect sensitive files.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/south-korea-kepco-breach-classified-documents.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "07:58 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/malaysias-king-orders-cabinet-ministers-who-quit-remain-government-2026-12-24/",
+      "place": "Kuala Lumpur, Malaysia",
+      "slug": "malaysia-king-orders-resigned-ministers-remain",
+      "en": "Malaysia's king has ordered cabinet ministers who resigned to remain in government, after Barisan Nasional said it had lost confidence in PM Anwar Ibrahim, Reuters reports",
+      "ar": "أمر ملك ماليزيا الوزراء الذين استقالوا من الحكومة بالبقاء في مناصبهم، بعد أن قال تحالف باريسان ناسيونال إنه فقد الثقة في رئيس الوزراء أنور إبراهيم، بحسب رويترز",
+      "ur": "ملائیشیا کے بادشاہ نے مستعفی ہونے والے وزرا کو حکومت میں رہنے کا حکم دیا ہے، اس کے بعد کہ باریسن نیشنل نے کہا تھا کہ اسے وزیر اعظم انور ابراہیم پر اعتماد نہیں رہا، رائٹرز کی خبر",
+      "sum": "Malaysia's King Sultan Ibrahim has ordered ministers and deputy ministers who resigned from the cabinet to remain in their posts, citing the need to maintain government stability, Reuters reports. The order came after the Barisan Nasional coalition said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers would step down.",
+      "sumAr": "أمر ملك ماليزيا السلطان إبراهيم الوزراء ونواب الوزراء الذين استقالوا من الحكومة بالبقاء في مناصبهم، مشيرا إلى الحاجة إلى الحفاظ على استقرار الحكومة، بحسب رويترز. وجاء الأمر بعد أن قال تحالف باريسان ناسيونال إنه فقد الثقة في رئيس الوزراء أنور إبراهيم وإن جميع وزرائه سيستقيلون.",
+      "sumUr": "ملائیشیا کے بادشاہ سلطان ابراہیم نے کابینہ سے مستعفی ہونے والے وزرا اور نائب وزرا کو اپنے عہدوں پر رہنے کا حکم دیا ہے اور حکومتی استحکام برقرار رکھنے کی ضرورت کا حوالہ دیا ہے، رائٹرز کی خبر۔ یہ حکم اس کے بعد آیا کہ باریسن نیشنل اتحاد نے کہا تھا کہ اسے وزیر اعظم انور ابراہیم پر اعتماد نہیں رہا اور اس کے تمام وزرا مستعفی ہو جائیں گے۔",
+      "body": [
+        "Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who recently resigned from the cabinet to remain in their posts, citing the need to maintain government stability, Reuters reports. The intervention keeps the government intact for now, even as one of its coalition partners says it no longer backs the prime minister.",
+        "The order came after the Barisan Nasional coalition, which includes the once-dominant United Malays National Organisation, known as UMNO, said this week that it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers would step down. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received resignation letters from the bloc's ministers.",
+        "The national palace said on Thursday that King Sultan Ibrahim had received from Anwar a list of ministers and deputy ministers who had expressed their intention to resign. The monarch, however, asked for them to remain in their posts to allow the government to serve out its full term, the palace said in a statement.",
+        "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation, Sultan Ibrahim said, according to the palace. The desk will update this story as Barisan Nasional and the prime minister respond to the king's order.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/malaysia-king-orders-resigned-ministers-remain.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "07:57 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/",
+      "place": "Singapore",
+      "slug": "singapore-police-shoot-bus-driver-dead",
+      "en": "Singapore police shot dead a bus driver after dangerous driving on major expressways injured 21 people and damaged 45 vehicles, Reuters reports",
+      "ar": "أطلقت شرطة سنغافورة النار على سائق حافلة فقتلته بعد قيادة خطيرة على طرق سريعة رئيسية أسفرت عن إصابة 21 شخصا وتضرر 45 مركبة، بحسب رويترز",
+      "ur": "سنگاپور پولیس نے بس ڈرائیور کو گولی مار کر ہلاک کر دیا، اس کی خطرناک ڈرائیونگ سے بڑی شاہراہوں پر 21 افراد زخمی اور 45 گاڑیاں تباہ ہوئیں، رائٹرز کی خبر",
+      "sum": "Singapore police shot dead a bus driver late on Wednesday after erratic and dangerous driving on major expressways injured 21 people and damaged 45 vehicles, Reuters reports. Police said the 40-year-old man was repeatedly warned to stop the bus, that there was no evidence the incident was terror related, and that he is believed to have acted alone.",
+      "sumAr": "أطلقت شرطة سنغافورة النار على سائق حافلة في وقت متأخر من يوم الأربعاء فقتلته، بعد قيادة متهورة وخطيرة على طرق سريعة رئيسية أسفرت عن إصابة 21 شخصا وتضرر 45 مركبة، بحسب رويترز. وقالت الشرطة إن الرجل البالغ من العمر 40 عاما حذر مرارا لوقف الحافلة، وإنه لا توجد أدلة على أن الحادث مرتبط بالإرهاب، ويعتقد أنه تصرف بمفرده.",
+      "sumUr": "سنگاپور پولیس نے بدھ کی رات بس ڈرائیور کو گولی مار کر ہلاک کر دیا، اس کی بے قابو اور خطرناک ڈرائیونگ سے بڑی شاہراہوں پر 21 افراد زخمی اور 45 گاڑیاں تباہ ہوئیں، رائٹرز کی خبر۔ پولیس کا کہنا ہے کہ 40 سالہ شخص کو بس روکنے کی بار بار تنبیہ کی گئی، واقعے کے دہشت گردی سے جڑے ہونے کا کوئی ثبوت نہیں اور خیال ہے کہ اس نے اکیلے کارروائی کی۔",
+      "body": [
+        "A bus driver was shot dead by police in Singapore late on Wednesday after erratic and dangerous driving along major expressways injured 21 people and damaged 45 vehicles, the police said, Reuters reports. The shooting ended a chase across the city state's expressways that left a trail of damaged vehicles behind it.",
+        "The unnamed bus driver, described as a 40-year-old male Indian national, was shot by police at 9:10 p.m. on the Bukit Timah Expressway and died later in hospital. The driver was repeatedly warned by the police to stop the bus, with Special Operations Command officers deployed after multiple vehicles had been rammed.",
+        "The police said they received a call at 6:50 p.m. about the driver, who had a history of mental illness and exhibited signs of an altered state of mind. They added that there was no evidence the incident was terror related and that the man is believed to have acted alone.",
+        "In a Facebook post on Thursday, Senior Minister K Shanmugam said he had told the police that public safety comes first, and that if anyone threatens public safety, police should use lethal force as necessary and justified under the law. Police shootings are rare in Singapore, and the last time the police opened fire on a suspect was in 2024, when a man repeatedly ignited an improvised flamethrower at officers.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/singapore-police-shoot-bus-driver-dead.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
@@ -212,30 +304,6 @@
         "The full Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/spain-right-takes-both-parliament-houses.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "02:49 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-      "place": "Riyadh, Saudi Arabia",
-      "slug": "houthis-claim-saudi-attacks",
-      "en": "The Saudi-led coalition says it intercepted and destroyed four drones launched by the Houthis towards the Riyadh region, Al Jazeera reports",
-      "ar": "يقول التحالف بقيادة السعودية إنه اعترض ودمر أربع طائرات مسيرة أطلقها الحوثيون باتجاه منطقة الرياض، بحسب الجزيرة",
-      "ur": "سعودی قیادت والے اتحاد کا کہنا ہے کہ اس نے حوثیوں کی جانب سے ریاض کے علاقے کی طرف داغے گئے چار ڈرون روک کر تباہ کر دیے، الجزیرہ کی خبر",
-      "sum": "The Saudi-led coalition says it intercepted and destroyed four drones launched by Yemen's Houthis towards the Riyadh region, Al Jazeera reports. The coalition did not say when it intercepted the attacks. Earlier, the Houthis said they had attacked oil and gas facilities and power stations across Saudi Arabia, including Riyadh, Jizan and the Eastern Province, Reuters reported.",
-      "sumAr": "يقول التحالف بقيادة السعودية إنه اعترض ودمر أربع طائرات مسيرة أطلقها الحوثيون في اليمن باتجاه منطقة الرياض، بحسب الجزيرة. ولم يقل التحالف متى اعترض الهجمات. وفي وقت سابق، قال الحوثيون إنهم هاجموا منشآت للنفط والغاز ومحطات لتوليد الكهرباء في أنحاء السعودية، شملت الرياض وجيزان والمنطقة الشرقية، وفق ما أفادت رويترز.",
-      "sumUr": "سعودی قیادت والے اتحاد کا کہنا ہے کہ اس نے یمن کے حوثیوں کی جانب سے ریاض کے علاقے کی طرف داغے گئے چار ڈرون روک کر تباہ کر دیے، الجزیرہ کی خبر۔ اتحاد نے یہ نہیں بتایا کہ اس نے حملے کب روکے۔ اس سے پہلے حوثیوں کا کہنا تھا کہ انہوں نے ریاض، جازان اور مشرقی صوبے سمیت سعودی عرب بھر میں تیل و گیس تنصیبات اور بجلی گھروں پر حملے کیے ہیں، رائٹرز نے رپورٹ کیا تھا۔",
-      "body": [
-        "The Saudi-led coalition says it intercepted and destroyed four drones launched by Yemen's Houthis towards the Riyadh region, Al Jazeera reports. The coalition announced the interceptions on Wednesday but did not say when the drones were brought down, and it gave no word of any damage or casualties from the attack.",
-        "The four drones were aimed at the region around the Saudi capital, the latest in a run of Houthi drone and missile launches towards Saudi cities and energy sites. Air defences around Riyadh have repeatedly been called on to stop such attacks, and each new launch keeps the capital on alert even when the drones are destroyed before they reach their targets.",
-        "Earlier, Yemen's Houthi movement said it had carried out attacks on oil and gas facilities and power stations across Saudi Arabia, in one of its broadest claims of strikes against the kingdom's energy network. The group said its targets included sites in the capital Riyadh, in Jizan near the Yemeni border and in the Eastern Province, the heartland of Saudi oil production and home to some of the largest energy installations in the world.",
-        "Energy facilities in the Eastern Province handle a large share of Saudi crude exports, and any confirmed hit on power stations or oil and gas plants would mark a serious escalation in the Houthis' long campaign against Saudi infrastructure during the war in Yemen and the wider regional conflict. Reuters reported that earlier Houthi claim of attacks on energy facilities and power stations across Saudi Arabia, including Riyadh, Jizan and the Eastern Province.",
-        "The desk will update this story as the coalition gives further detail on the interceptions, as the Houthis respond, and if any damage or casualties are confirmed.",
-        "The full Al Jazeera live report is linked below, with earlier reporting from Reuters."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-attacks.html"
     },
     {
       "sec": "Middle East",

@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T08:00:00+05:00</news:publication_date>
+      <news:title>The Saudi-led coalition says it intercepted a Houthi ballistic missile fired towards eastern Saudi Arabia, as the Houthis claimed attacks on Riyadh and Yanbu, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-kepco-breach-classified-documents.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T07:59:00+05:00</news:publication_date>
+      <news:title>A breach at South Korea&#x27;s state power company KEPCO leaked more than 460 documents, including six classified military documents, the company says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/malaysia-king-orders-resigned-ministers-remain.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T07:58:00+05:00</news:publication_date>
+      <news:title>Malaysia&#x27;s king has ordered cabinet ministers who resigned to remain in government, after Barisan Nasional said it had lost confidence in PM Anwar Ibrahim, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/singapore-police-shoot-bus-driver-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T07:57:00+05:00</news:publication_date>
+      <news:title>Singapore police shot dead a bus driver after dangerous driving on major expressways injured 21 people and damaged 45 vehicles, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/jimmy-lai-hospitalised-ft.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -70,14 +102,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T03:51:00+05:00</news:publication_date>
       <news:title>Spain&#x27;s right has taken charge of both houses of the new parliament, cementing control by the People&#x27;s Party and Vox as government talks continue, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-attacks.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T02:49:00+05:00</news:publication_date>
-      <news:title>The Saudi-led coalition says it intercepted and destroyed four drones launched by the Houthis towards the Riyadh region, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
