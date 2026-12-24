@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iss-urgent-christmas-eve-spacewalk.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T20:40:00+05:00</news:publication_date>
+      <news:title>Two astronauts have begun an urgent Christmas Eve spacewalk outside the International Space Station to replace a failed cooling pump, NASA says, with a second outing planned Saturday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-international-stabilisation-force-february.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T20:39:00+05:00</news:publication_date>
+      <news:title>An International Stabilisation Force is expected to deploy to Gaza by February 2027, Board of Peace adviser Josh Gruenbaum tells Al Jazeera, with Hamas demilitarisation demanded first</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/turkiye-begins-s400-transfer.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T20:38:00+05:00</news:publication_date>
+      <news:title>Turkiye has begun transferring ownership of its Russian S-400 defence systems, a step Ankara says can clear the way to lift US sanctions and buy F-35 jets, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/afghanistan-strike-claim-pakistan-denies.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T20:37:00+05:00</news:publication_date>
+      <news:title>Afghanistan&#x27;s Taliban government says it struck a Pakistani intelligence facility in North Waziristan overnight, a claim Pakistan dismisses as baseless and frivolous, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-christmas-eve-storm-travel-disruption.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
