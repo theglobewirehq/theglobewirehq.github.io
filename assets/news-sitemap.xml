@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-houthi-shelling-injures-eight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:47:00+05:00</news:publication_date>
+      <news:title>Houthi shelling and sniper fire in and around Taiz has injured eight civilians, including four children, Yemen&#x27;s government says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/damascus-taxi-explosion-mezzeh-injures-five.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:46:00+05:00</news:publication_date>
+      <news:title>An explosion in a taxi in the Mezzeh district of Damascus has killed at least three people and injured seven, Syrian authorities say, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:45:00+05:00</news:publication_date>
+      <news:title>Another tanker has hit a naval mine east of the Strait of Hormuz and caught fire, Iran&#x27;s navy says, taking the two-day total of vessels ablaze to 12, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-appeals-eisenkot-act-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:44:00+05:00</news:publication_date>
+      <news:title>Benjamin Netanyahu says he has appealed to Prime Minister Gadi Eisenkot to act against Iran, claiming Tehran is trying to restore its nuclear capability, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-sign-chip-export-controls-soon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:43:00+05:00</news:publication_date>
+      <news:title>President Trump says he will sign sweeping US chip export controls into law soon, tightening curbs on Chinese access to sensitive American technology, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/who-china-mers-no-epidemiological-links.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -38,14 +78,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T21:42:00+05:00</news:publication_date>
       <news:title>Iran&#x27;s President Pezeshkian told France&#x27;s Macron that foreign aggression and interference are the source of regional insecurity, state broadcaster IRIB says, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/damascus-taxi-explosion-mezzeh-injures-five.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T21:41:00+05:00</news:publication_date>
-      <news:title>An explosion in a taxi has injured at least five people in the Mezzeh district of Damascus, Syria&#x27;s Health Ministry says, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -334,14 +366,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T12:10:00+05:00</news:publication_date>
       <news:title>Ukrainian drone strikes killed two people and injured six others in Russia&#x27;s Rostov and Bryansk regions overnight, the regional governors say, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T11:10:00+05:00</news:publication_date>
-      <news:title>Iran&#x27;s army says four more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, bringing the two-day total to 11 vessels, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>

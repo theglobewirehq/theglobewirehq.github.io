@@ -1,8 +1,118 @@
 {
-  "edition": "Thursday 24 December 2026, 22:45 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 22:45 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 22:45 PKT",
+  "edition": "Thursday 24 December 2026, 23:47 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 23:47 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 23:47 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:47 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275134",
+      "place": "Taiz, Yemen",
+      "slug": "taiz-houthi-shelling-injures-eight",
+      "en": "Houthi shelling and sniper fire in and around Taiz has injured eight civilians, including four children, Yemen's government says, Al Jazeera reports",
+      "ar": "قالت الحكومة اليمنية إن قصف الحوثيين ونيران قناصتهم في تعز وحولها أصابا ثمانية مدنيين، بينهم أربعة أطفال، كما أفادت الجزيرة",
+      "ur": "یمن کی حکومت کا کہنا ہے کہ تعز اور اس کے گردونواح میں حوثیوں کی گولہ باری اور سنائپر فائرنگ سے چار بچوں سمیت آٹھ شہری زخمی ہو گئے، الجزیرہ نے رپورٹ کیا",
+      "sum": "Houthi shelling and sniper fire in and around Taiz has injured eight civilians, including four children, Yemen's government says, Al Jazeera reports. The internationally recognised government's Office for Siege Affairs gave the casualty figure for the attacks in and around the city.",
+      "sumAr": "قالت الحكومة اليمنية إن قصف الحوثيين ونيران قناصتهم في تعز وحولها أصابا ثمانية مدنيين، بينهم أربعة أطفال، كما أفادت الجزيرة. وأعلن مكتب شؤون الحصار التابع للحكومة المعترف بها دوليا حصيلة الإصابات جراء الهجمات في المدينة وحولها.",
+      "sumUr": "یمن کی حکومت کا کہنا ہے کہ تعز اور اس کے گردونواح میں حوثیوں کی گولہ باری اور سنائپر فائرنگ سے چار بچوں سمیت آٹھ شہری زخمی ہو گئے، الجزیرہ نے رپورٹ کیا۔ بین الاقوامی طور پر تسلیم شدہ حکومت کے محاصرہ امور کے دفتر نے شہر اور اس کے گردونواح میں حملوں سے زخمیوں کی تعداد بتائی۔",
+      "body": [
+        "Houthi shelling and sniper fire in and around Taiz has injured eight civilians, including four children, Yemen's government says, Al Jazeera reports. The figure came from the internationally recognised government's Office for Siege Affairs, which reported the injuries from attacks in and around the city.",
+        "Half of those hurt were children, according to the office, underlining the toll the fighting around Taiz continues to take on residents who are not taking part in the battle. The update did not give the condition of the eight injured or name the neighbourhoods where the shelling and sniper fire landed.",
+        "The injuries were reported as government forces and Houthi fighters continue to battle around the besieged city, where civilians have repeatedly been caught between shelling, sniper fire and the wider fighting on the fronts around Taiz. The desk will update this story as Yemen's government or Al Jazeera report more on the condition of the injured and on where the attacks took place.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/taiz-houthi-shelling-injures-eight.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:46 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275134",
+      "place": "Damascus, Syria",
+      "slug": "damascus-taxi-explosion-mezzeh-injures-five",
+      "en": "An explosion in a taxi in the Mezzeh district of Damascus has killed at least three people and injured seven, Syrian authorities say, Al Jazeera reports",
+      "ar": "قالت السلطات السورية إن انفجارا في سيارة أجرة في حي المزة بدمشق قتل ثلاثة أشخاص على الأقل وأصاب سبعة آخرين، كما أفادت الجزيرة",
+      "ur": "شامی حکام کا کہنا ہے کہ دمشق کے علاقے المزہ میں ٹیکسی میں دھماکے سے کم از کم تین افراد ہلاک اور سات زخمی ہو گئے، الجزیرہ نے رپورٹ کیا",
+      "sum": "An explosion in a taxi in the Mezzeh district of Damascus has killed at least three people and injured seven, Syrian authorities say, Al Jazeera reports. The blast took place in al-Huda Square and was caused by an explosive device detonating inside the car, according to the report.",
+      "sumAr": "قالت السلطات السورية إن انفجارا في سيارة أجرة في حي المزة بدمشق قتل ثلاثة أشخاص على الأقل وأصاب سبعة آخرين، كما أفادت الجزيرة. ووقع الانفجار في ساحة الهدى وتسبب فيه انفجار عبوة ناسفة داخل السيارة، بحسب التقرير.",
+      "sumUr": "شامی حکام کا کہنا ہے کہ دمشق کے علاقے المزہ میں ٹیکسی میں دھماکے سے کم از کم تین افراد ہلاک اور سات زخمی ہو گئے، الجزیرہ نے رپورٹ کیا۔ دھماکا الہدیٰ اسکوائر میں ہوا اور رپورٹ کے مطابق گاڑی کے اندر دھماکا خیز مواد پھٹنے سے ہوا۔",
+      "body": [
+        "An explosion in a taxi in the Mezzeh district of Damascus has killed at least three people and injured seven, Syrian authorities say, Al Jazeera reports. The blast took place in al-Huda Square in Mezzeh, southwest of the Syrian capital, and was caused by an explosive device detonating inside the car. Syria's Ministry of Health gave the toll of three dead and seven injured, updating an earlier report that five people had been hurt.",
+        "Syria's Internal Security Forces said the explosion occurred in a taxi and that the relevant authorities were cordoning off the scene and launching an investigation to determine the nature and circumstances of the blast. Local security forces told Al Jazeera the vehicle exploded near a security checkpoint, and it was not clear whether any of the personnel manning the checkpoint were among the casualties. Members of the Syrian Civil Defence were at the scene, the report said.",
+        "Authorities have not commented on who they suspect might be behind the attack, and no one has so far claimed responsibility, according to Al Jazeera. Colonel Wisam al Ahmad, head of security for the 5th Security Zone in Damascus, blamed the attack on Syria's enemies, who he said do not want peace and security in the country. The desk will update this story as Syrian officials or Al Jazeera report more on the investigation and the condition of the injured.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/damascus-taxi-explosion-mezzeh-injures-five.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:45 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275134",
+      "place": "Strait of Hormuz",
+      "slug": "hormuz-tanker-hits-naval-mine-fire",
+      "en": "Another tanker has hit a naval mine east of the Strait of Hormuz and caught fire, Iran's navy says, taking the two-day total of vessels ablaze to 12, Al Jazeera reports",
+      "ar": "قالت البحرية الإيرانية إن ناقلة أخرى اصطدمت بلغم بحري شرق مضيق هرمز واشتعلت فيها النيران، ليرتفع إجمالي السفن المشتعلة خلال يومين إلى 12، كما أفادت الجزيرة",
+      "ur": "ایرانی بحریہ کا کہنا ہے کہ ایک اور ٹینکر آبنائے ہرمز کے مشرق میں بحری بارودی سرنگ سے ٹکرا کر آگ کی لپیٹ میں آ گیا، جس سے دو دن میں آگ لگنے والے جہازوں کی تعداد 12 ہو گئی، الجزیرہ نے رپورٹ کیا",
+      "sum": "Another tanker has hit a naval mine east of the Strait of Hormuz and caught fire, Iran's navy says, taking the two-day total of vessels ablaze to 12, Al Jazeera reports. The tanker caught fire and came to a halt after hitting the mine, state news agency IRNA reported, citing the navy.",
+      "sumAr": "قالت البحرية الإيرانية إن ناقلة أخرى اصطدمت بلغم بحري شرق مضيق هرمز واشتعلت فيها النيران، ليرتفع إجمالي السفن المشتعلة خلال يومين إلى 12، كما أفادت الجزيرة. وذكرت وكالة أنباء إرنا الرسمية، نقلا عن البحرية، أن الناقلة اشتعلت فيها النيران وتوقفت بعد اصطدامها باللغم.",
+      "sumUr": "ایرانی بحریہ کا کہنا ہے کہ ایک اور ٹینکر آبنائے ہرمز کے مشرق میں بحری بارودی سرنگ سے ٹکرا کر آگ کی لپیٹ میں آ گیا، جس سے دو دن میں آگ لگنے والے جہازوں کی تعداد 12 ہو گئی، الجزیرہ نے رپورٹ کیا۔ سرکاری خبر رساں ایجنسی ارنا نے بحریہ کے حوالے سے بتایا کہ ٹینکر سرنگ سے ٹکرانے کے بعد آگ کی لپیٹ میں آ کر رک گیا۔",
+      "body": [
+        "Another tanker has hit a naval mine east of the Strait of Hormuz and caught fire, Iran's navy says, taking the two-day total of vessels ablaze to 12, Al Jazeera reports. The oil tanker caught fire and came to a halt after striking the mine, state news agency IRNA reported, citing the navy, and the number of vessels Iran describes as offending that have caught fire after striking mines has risen to 12 over the past two days, according to IRNA.",
+        "The latest incident adds to a run of fires in and around the strait that Iran has blamed on vessels transiting while concealing their positions and ignoring passage requirements. Earlier on Thursday, Iran's army said four more oil tankers had caught fire after hitting sea mines east of the strait between 10pm local time on Wednesday and early Thursday, bringing the two-day total at that point to 11 vessels.",
+        "Separately, the United Kingdom Maritime Trade Operations centre said it had received word of another security incident off the coast of Oman, 19 nautical miles north-east of Khasab, involving a tanker completing an outbound transit of the Strait of Hormuz. The vessel's entire crew was safe and accounted for, the centre added. The desk will update this story as Iran's navy, maritime authorities or Al Jazeera report more on the tanker that hit the mine and on its crew.",
+        "The Al Jazeera report is linked below, along with the earlier Al Jazeera reporting."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "23:44 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275134",
+      "place": "Israel",
+      "slug": "netanyahu-appeals-eisenkot-act-iran",
+      "en": "Benjamin Netanyahu says he has appealed to Prime Minister Gadi Eisenkot to act against Iran, claiming Tehran is trying to restore its nuclear capability, Al Jazeera reports",
+      "ar": "قال بنيامين نتنياهو إنه ناشد رئيس الوزراء غادي آيزنكوت التحرك ضد إيران، مدعيا أن طهران تحاول استعادة قدرتها النووية، كما أفادت الجزيرة",
+      "ur": "بنیامین نیتن یاہو کا کہنا ہے کہ انہوں نے وزیر اعظم گاڈی آئزنکوٹ سے ایران کے خلاف اقدام کی اپیل کی ہے، یہ دعویٰ کرتے ہوئے کہ تہران اپنی جوہری صلاحیت بحال کرنے کی کوشش کر رہا ہے، الجزیرہ نے رپورٹ کیا",
+      "sum": "Benjamin Netanyahu says he has appealed to Prime Minister Gadi Eisenkot to act against Iran, claiming Tehran is trying to restore its nuclear capability, Al Jazeera reports. Netanyahu said a joint operation he had planned with the United States had repeatedly been postponed, in comments carried by Israel's Channel 12.",
+      "sumAr": "قال بنيامين نتنياهو إنه ناشد رئيس الوزراء غادي آيزنكوت التحرك ضد إيران، مدعيا أن طهران تحاول استعادة قدرتها النووية، كما أفادت الجزيرة. وقال نتنياهو، في تصريحات نقلتها القناة 12 الإسرائيلية، إن عملية مشتركة كان قد خطط لها مع الولايات المتحدة تأجلت مرارا.",
+      "sumUr": "بنیامین نیتن یاہو کا کہنا ہے کہ انہوں نے وزیر اعظم گاڈی آئزنکوٹ سے ایران کے خلاف اقدام کی اپیل کی ہے، یہ دعویٰ کرتے ہوئے کہ تہران اپنی جوہری صلاحیت بحال کرنے کی کوشش کر رہا ہے، الجزیرہ نے رپورٹ کیا۔ اسرائیل کے چینل 12 کی نشر کردہ بات چیت میں نیتن یاہو نے کہا کہ امریکا کے ساتھ ان کی منصوبہ بند مشترکہ کارروائی بار بار ملتوی ہوئی۔",
+      "body": [
+        "Benjamin Netanyahu says he has appealed to Prime Minister Gadi Eisenkot to act against Iran, claiming Tehran is trying to restore its nuclear capability, Al Jazeera reports. In comments carried by Israel's Channel 12, the former prime minister said a joint operation he had planned with the United States had repeatedly been postponed, and he reiterated his claim that the Iranian government has nuclear ambitions that pose a threat to Israel.",
+        "\"The current regime in Iran is trying to restore its nuclear capability and develop other capabilities that are very dangerous to the State of Israel,\" Netanyahu said, according to the report. His appeal puts further public pressure on Eisenkot, who now leads the government Netanyahu once headed, to take action against Iran.",
+        "The comments add to a sharp public exchange between the two men over how Israel should respond to Iran and over the operation Netanyahu says he had planned. The desk will update this story as Eisenkot, Netanyahu or Al Jazeera report more on the appeal and on any response from the prime minister's office.",
+        "The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/netanyahu-appeals-eisenkot-act-iran.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "23:43 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "place": "United States",
+      "slug": "trump-sign-chip-export-controls-soon",
+      "en": "President Trump says he will sign sweeping US chip export controls into law soon, tightening curbs on Chinese access to sensitive American technology, Reuters reports",
+      "ar": "قال الرئيس ترامب إنه سيوقع قريبا على ضوابط أمريكية واسعة لتصدير الرقائق لتصبح قانونا، مشددا القيود على وصول الصين إلى التكنولوجيا الأمريكية الحساسة، كما أفادت رويترز",
+      "ur": "صدر ٹرمپ کا کہنا ہے کہ وہ جلد امریکی چپ برآمدات پر وسیع پابندیوں کو قانون کی صورت میں دستخط کریں گے، جس سے حساس امریکی ٹیکنالوجی تک چین کی رسائی پر پابندیاں سخت ہو جائیں گی، رائٹرز نے رپورٹ کیا",
+      "sum": "President Trump says he will sign sweeping US chip export controls into law soon, tightening curbs on Chinese access to sensitive American technology, Reuters reports. Trump told NBC News on Thursday that he would approve the crackdown and sign a sweeping overhaul of US export controls prompted by the scandal at AI chip leader Nvidia.",
+      "sumAr": "قال الرئيس ترامب إنه سيوقع قريبا على ضوابط أمريكية واسعة لتصدير الرقائق لتصبح قانونا، مشددا القيود على وصول الصين إلى التكنولوجيا الأمريكية الحساسة، كما أفادت رويترز. وقال ترامب لشبكة إن بي سي نيوز يوم الخميس إنه سيوافق على الحملة ويوقع إصلاحا واسعا لضوابط التصدير الأمريكية دفع إليه الفضيحة في شركة إنفيديا الرائدة في رقائق الذكاء الاصطناعي.",
+      "sumUr": "صدر ٹرمپ کا کہنا ہے کہ وہ جلد امریکی چپ برآمدات پر وسیع پابندیوں کو قانون کی صورت میں دستخط کریں گے، جس سے حساس امریکی ٹیکنالوجی تک چین کی رسائی پر پابندیاں سخت ہو جائیں گی، رائٹرز نے رپورٹ کیا۔ ٹرمپ نے جمعرات کو این بی سی نیوز کو بتایا کہ وہ اس کریک ڈاؤن کی منظوری دیں گے اور مصنوعی ذہانت کی چپ ساز کمپنی اینویڈیا کے اسکینڈل کے بعد امریکی برآمدی پابندیوں کی وسیع تبدیلی پر دستخط کریں گے۔",
+      "body": [
+        "President Trump says he will sign sweeping US chip export controls into law soon, tightening curbs on Chinese access to sensitive American technology, Reuters reports. Trump told NBC News on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of US export controls prompted by the scandal at AI chip leader Nvidia. \"I think it's a bill that can cause lots of problems, but I'm going to sign it,\" Trump told NBC News by phone.",
+        "Once signed, the new US restrictions on AI chip and chipmaking equipment exports are expected to escalate tensions between Washington and Beijing, which has threatened to retaliate. Reuters reported on Wednesday that the Chinese government was considering broad new restrictions on exports of rare earths, including a possible outright ban, if the legislation became law, and products across the economy depend on rare earths and the magnets made from them.",
+        "Trump gave his decision after the United States said it had agreed to extend a trade truce with China by six months. Under the previous deal, Washington pledged to delay restrictions that would bar thousands of Chinese firms from receiving US technology, while Beijing agreed to suspend new export controls on rare earths, but a senior Trump administration official said the extension is narrowly focused and does not cover export controls. The legislation will also affect US allies, including the Netherlands and Japan, home to major suppliers of chipmaking equipment. The desk will update this story as Trump signs the controls into law or as Reuters reports more on China's response.",
+        "The Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/trump-sign-chip-export-controls-soon.html"
+    },
     {
       "sec": "Health",
       "reg": "Asia",
@@ -112,28 +222,6 @@
         "The Al Jazeera report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/pezeshkian-macron-foreign-interference-insecurity.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "21:41 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
-      "place": "Damascus, Syria",
-      "slug": "damascus-taxi-explosion-mezzeh-injures-five",
-      "en": "An explosion in a taxi has injured at least five people in the Mezzeh district of Damascus, Syria's Health Ministry says, Al Jazeera reports",
-      "ar": "أدى انفجار في سيارة أجرة إلى إصابة خمسة أشخاص على الأقل في حي المزة بدمشق، بحسب ما قالت وزارة الصحة السورية، كما أفادت الجزيرة",
-      "ur": "دمشق کے علاقے المزہ میں ٹیکسی میں دھماکے سے کم از کم پانچ افراد زخمی ہو گئے، شام کی وزارت صحت کا کہنا ہے، الجزیرہ نے رپورٹ کیا",
-      "sum": "An explosion in a taxi has injured at least five people in the Mezzeh district of Damascus, Syria's Health Ministry says, Al Jazeera reports. The ministry gave the casualty figure for the blast in the Syrian capital, according to the report.",
-      "sumAr": "أدى انفجار في سيارة أجرة إلى إصابة خمسة أشخاص على الأقل في حي المزة بدمشق، بحسب ما قالت وزارة الصحة السورية، كما أفادت الجزيرة. وقدمت الوزارة حصيلة الإصابات جراء الانفجار في العاصمة السورية، بحسب التقرير.",
-      "sumUr": "دمشق کے علاقے المزہ میں ٹیکسی میں دھماکے سے کم از کم پانچ افراد زخمی ہو گئے، شام کی وزارت صحت کا کہنا ہے، الجزیرہ نے رپورٹ کیا۔ وزارت نے شامی دارالحکومت میں دھماکے سے زخمیوں کی تعداد بتائی، رپورٹ کے مطابق۔",
-      "body": [
-        "An explosion in a taxi has injured at least five people in the Mezzeh district of Damascus, Syria's Health Ministry says, Al Jazeera reports. The blast happened in a taxi in Mezzeh, a district of the Syrian capital, and the ministry put the number of injured at five or more.",
-        "The report gave the casualty figure from the Health Ministry, with no further detail in the update on what caused the explosion or on the condition of those hurt. The figure is described as at least five, leaving open the possibility that the toll could change as officials confirm more information.",
-        "The desk will update this story as Syrian officials or Al Jazeera report more on the cause of the explosion, the condition of the injured and any response from the authorities in Damascus.",
-        "The Al Jazeera report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/damascus-taxi-explosion-mezzeh-injures-five.html"
     },
     {
       "sec": "Middle East",
@@ -954,29 +1042,6 @@
         "The full Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/ukrainian-drones-kill-two-rostov-bryansk.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "11:10 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5273054",
-      "place": "Strait of Hormuz",
-      "slug": "hormuz-tanker-hits-naval-mine-fire",
-      "en": "Iran's army says four more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, bringing the two-day total to 11 vessels, Al Jazeera reports",
-      "ar": "الجيش الإيراني يقول إن أربع ناقلات نفط أخرى اشتعلت فيها النيران بعد اصطدامها بألغام بحرية شرق مضيق هرمز، ليرتفع إجمالي يومين إلى 11 سفينة، بحسب الجزيرة",
-      "ur": "ایران کی فوج کا کہنا ہے کہ آبنائے ہرمز کے مشرق میں سمندری بارودی سرنگوں سے ٹکرانے کے بعد مزید چار آئل ٹینکر آگ کی لپیٹ میں آ گئے، جس سے دو دن میں متاثرہ جہازوں کی تعداد 11 ہو گئی، الجزیرہ کی خبر",
-      "sum": "Iran's army says four more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, bringing the two-day total to 11 vessels, Al Jazeera reports. In a statement carried by the semi-official Tasnim news agency, the army said the tankers were transiting the waterway between 10pm local time on Wednesday and early Thursday while concealing their positions and ignoring passage requirements.",
-      "sumAr": "يقول الجيش الإيراني إن أربع ناقلات نفط أخرى اشتعلت فيها النيران بعد اصطدامها بألغام بحرية شرق مضيق هرمز، ليرتفع إجمالي يومين إلى 11 سفينة، بحسب الجزيرة. وقال الجيش في بيان نقلته وكالة تسنيم شبه الرسمية إن الناقلات كانت تعبر الممر المائي بين الساعة العاشرة مساء بالتوقيت المحلي يوم الأربعاء وفجر الخميس وهي تخفي مواقعها وتتجاهل متطلبات العبور.",
-      "sumUr": "ایران کی فوج کا کہنا ہے کہ آبنائے ہرمز کے مشرق میں سمندری بارودی سرنگوں سے ٹکرانے کے بعد مزید چار آئل ٹینکر آگ کی لپیٹ میں آ گئے، جس سے دو دن میں متاثرہ جہازوں کی تعداد 11 ہو گئی، الجزیرہ کی خبر۔ نیم سرکاری تسنیم خبر رساں ادارے کے ذریعے جاری بیان میں فوج نے کہا کہ یہ ٹینکر بدھ کی رات دس بجے مقامی وقت سے جمعرات کی صبح تک اپنی پوزیشن چھپا کر اور گزرنے کے تقاضے نظر انداز کر کے آبی گزرگاہ سے گزر رہے تھے۔",
-      "body": [
-        "Iran's army says four more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, bringing the two-day total to 11 vessels, Al Jazeera reports. The latest statement adds another night of fires to a run of incidents that has made the crossing increasingly dangerous for commercial shipping.",
-        "In a statement carried by the semi-official Tasnim news agency, the army said the tankers were transiting the waterway between 10pm local time on Wednesday and early Thursday while concealing their positions and ignoring passage requirements. The statement said the total number of violating tankers and ships that had struck sea mines and caught fire east of the Strait of Hormuz and in the western Gulf of Oman over the past two days had reached 11.",
-        "The update follows earlier Iranian reports on Wednesday that six oil tankers had hit sea mines and caught fire while trying to cross the strait, and that another gas vessel had been hit near its eastern end. Iran's navy had also said an oil tanker struck a naval mine and caught fire east of Hormuz after turning off its navigation system and moving through what Iran considers a restricted zone, while the navy of the Islamic Revolutionary Guard Corps said four commercial vessels had caught fire in the strait.",
-        "The desk will update this story as Iran's army, navy or the IRGC give more detail on the 11 vessels and their crews, as shipping authorities report on the fires, and if more tankers are reported hit in or near the strait.",
-        "The Al Jazeera report is linked below, along with the earlier Al Jazeera reporting."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html"
     },
     {
       "sec": "Middle East",
