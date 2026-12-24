@@ -1,8 +1,80 @@
 {
-  "edition": "Thursday 24 December 2026, 03:52 PKT",
-  "editionAr": "الخميس 24 ديسمبر 2026، 03:52 بتوقيت باكستان",
-  "editionUr": "جمعرات 24 دسمبر 2026، 03:52 PKT",
+  "edition": "Thursday 24 December 2026, 04:54 PKT",
+  "editionAr": "الخميس 24 ديسمبر 2026، 04:54 بتوقيت باكستان",
+  "editionUr": "جمعرات 24 دسمبر 2026، 04:54 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "04:54 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/russia-strikes-kyiv-offices-international-committee-red-cross-ukrainian-minister-2026-12-23/",
+      "place": "Kyiv, Ukraine",
+      "slug": "russian-drone-strikes-icrc-kyiv-offices",
+      "en": "A Russian drone struck the Kyiv offices of the International Committee of the Red Cross, injuring one person, Ukraine's foreign minister says, Reuters reports",
+      "ar": "قال وزير الخارجية الأوكراني إن طائرة مسيرة روسية ضربت مكاتب اللجنة الدولية للصليب الأحمر في كييف، ما أدى إلى إصابة شخص واحد، بحسب رويترز",
+      "ur": "یوکرین کے وزیر خارجہ کا کہنا ہے کہ روسی ڈرون نے کیف میں ریڈ کراس کی بین الاقوامی کمیٹی کے دفاتر کو نشانہ بنایا، جس سے ایک شخص زخمی ہوا، رائٹرز کی خبر",
+      "sum": "A Russian drone struck the Kyiv offices of the International Committee of the Red Cross on Wednesday, slightly injuring one person, Ukraine's foreign minister said, Reuters reports. The ICRC said all its staff were accounted for, condemned the incident, and said the building was clearly marked and its location had been duly notified.",
+      "sumAr": "قال وزير الخارجية الأوكراني إن طائرة مسيرة روسية ضربت يوم الأربعاء مكاتب اللجنة الدولية للصليب الأحمر في كييف، ما أدى إلى إصابة شخص واحد بجروح طفيفة، بحسب رويترز. وقالت اللجنة إن جميع موظفيها بخير، وأدانت الحادث، وقالت إن المبنى كان موسوما بوضوح وإن موقعه كان مبلغا به على النحو الواجب.",
+      "sumUr": "یوکرین کے وزیر خارجہ نے کہا کہ بدھ کو روسی ڈرون نے کیف میں ریڈ کراس کی بین الاقوامی کمیٹی کے دفاتر کو نشانہ بنایا، جس سے ایک شخص معمولی زخمی ہوا، رائٹرز کی خبر۔ آئی سی آر سی نے کہا کہ اس کا تمام عملہ محفوظ ہے، واقعے کی مذمت کی، اور کہا کہ عمارت واضح طور پر نشان زد تھی اور اس کے مقام سے باقاعدہ آگاہ کیا گیا تھا۔",
+      "body": [
+        "A Russian drone struck the Kyiv offices of the International Committee of the Red Cross on Wednesday, slightly injuring one person, Ukraine's foreign minister said, Reuters reports. The ICRC demanded that international humanitarian law be upheld after the hit on its building in the Ukrainian capital.",
+        "The offices were struck during a day of steady Russian barrages on Kyiv and other cities, only hours before the first of a series of holiday ceasefires was due to take effect in the nearly five-year-old war between Ukraine and Russia. Reuters Television footage showed the building and its roof ablaze in the heart of the capital, with parts of its facade damaged.",
+        "ICRC President Mirjana Spoljaric said in a statement issued at the organisation's Swiss headquarters that the ICRC strongly condemns the incident, adding that the building was clearly marked and its location was duly notified. She said the incident reflects the dangerous reality people in Ukraine, including ICRC colleagues, have been living through for years, and that civilians and civilian objects, including humanitarian facilities, must be spared at all times.",
+        "The statement said all ICRC staff were accounted for, but parts of the building are non-operational as a result of the incident. Moscow and Kyiv both say they do not target civilians.",
+        "Foreign Minister Andrii Sybiha, writing on social media platform X, had earlier announced the hit on the ICRC offices after a night and a day of relentless attacks on Ukrainian civilians. He called it hard to imagine a more cynical attack than one against an organisation alleviating human suffering in armed conflicts, and described it as an assault on the principles of humanity and respect for human life that underpin international humanitarian law. The desk will update this story as the ICRC and Ukrainian officials give more detail on the damage and the injured person.",
+        "The full Reuters report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/russian-drone-strikes-icrc-kyiv-offices.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "04:53 PKT",
+      "src": "AP via Arab News",
+      "srcUrl": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
+      "place": "Washington, United States",
+      "slug": "us-china-extend-trade-truce-july-2027",
+      "en": "The US and China have agreed to extend their trade truce by six months to July 10, 2027, freezing tariff levels, Treasury Secretary Scott Bessent says, AP reports",
+      "ar": "قال وزير الخزانة سكوت بيسنت إن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما ستة أشهر حتى 10 يوليو 2027، مع تجميد مستويات الرسوم الجمركية، بحسب أسوشيتد برس",
+      "ur": "وزیر خزانہ اسکاٹ بیسنٹ کا کہنا ہے کہ امریکا اور چین نے تجارتی جنگ بندی میں چھ ماہ کی توسیع کر کے اسے 10 جولائی 2027 تک بڑھا دیا ہے اور ٹیرف کی سطحیں منجمد کر دی ہیں، اے پی کی خبر",
+      "sum": "The US and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced on Wednesday, AP reports. The extension keeps tariff rates low on both sides and eases export restrictions, including on China's rare earth products, about a week after President Donald Trump met Chinese leader Xi Jinping on the sidelines of the Group of 20 summit in the Miami area.",
+      "sumAr": "أعلنت إدارة الرئيس دونالد ترامب يوم الأربعاء أن الولايات المتحدة والصين ستمددان الهدنة التجارية بينهما ستة أشهر حتى 10 يوليو 2027، بحسب أسوشيتد برس. ويبقي التمديد معدلات الرسوم الجمركية منخفضة لدى الجانبين ويخفف قيود التصدير، بما فيها على منتجات المعادن النادرة الصينية، وذلك بعد نحو أسبوع من لقاء ترامب بالزعيم الصيني شي جين بينغ على هامش قمة مجموعة العشرين في منطقة ميامي.",
+      "sumUr": "ٹرمپ انتظامیہ نے بدھ کو اعلان کیا کہ امریکا اور چین اپنی تجارتی جنگ بندی میں چھ ماہ کی توسیع کر کے اسے 10 جولائی 2027 تک بڑھائیں گے، اے پی کی خبر۔ اس توسیع سے دونوں طرف ٹیرف کی شرحیں کم رہیں گی اور برآمدی پابندیوں میں نرمی آئے گی، جن میں چین کی نایاب زمینی مصنوعات بھی شامل ہیں، اور یہ اعلان صدر ڈونلڈ ٹرمپ کی میامی کے علاقے میں گروپ آف 20 سربراہی اجلاس کے موقع پر چینی رہنما شی جن پنگ سے ملاقات کے تقریبا ایک ہفتے بعد ہوا۔",
+      "body": [
+        "The US and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced on Wednesday, AP reports. The announcement came about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit in the Miami area.",
+        "Through the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China's rare earth products that are essential to manufacturing products ranging from electric vehicles to fighter jets and missiles. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a statement that extending the truce again avoids unnecessary disruption to the economy while efforts intensify to restore critical industries.",
+        "The truce followed a tariff war Trump waged in early 2025 with China, pushing the tariff on Chinese imports as high as 145 percent. After rounds of negotiations by their trade teams, the two leaders met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10, 2027, before this further six-month extension.",
+        "The Chinese Embassy did not immediately respond to a request for comment, but Beijing had welcomed the first extension, and the truce has offered China much-needed stability for its economic development. Trump, speaking on Wednesday at Mar-a-Lago in Florida, touted his strong relationship with Xi and said both sides will avoid further escalation, adding that that means tariffs.",
+        "The extension comes shortly after Congress passed a bill that would ramp up restrictions against China and further curb its access to powerful US computing chips, a move Beijing has warned could bring countermeasures that upset the trade truce. Trump has yet to sign the bill into law, and on Wednesday he said the US will continue to sell chips overseas but at a little bit lower level. The desk will update this story as Beijing responds and as details of the extension are published.",
+        "The full AP report, via Arab News, is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/us-china-extend-trade-truce-july-2027.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "04:52 PKT",
+      "src": "Reuters via ThePrint",
+      "srcUrl": "https://theprint.in/world/finland-shoots-down-flying-object-in-latest-security-scare/3134900/",
+      "place": "Central Finland",
+      "slug": "finland-shoots-down-suspected-drone-missile",
+      "en": "Finland's air force has shot down a suspected drone or missile that entered from the east over central Finland, with no injuries reported, Reuters reports",
+      "ar": "أسقطت القوات الجوية الفنلندية طائرة مسيرة أو صاروخا مشتبها به دخل من الشرق فوق وسط فنلندا، دون ورود تقارير عن إصابات، بحسب رويترز",
+      "ur": "فن لینڈ کی فضائیہ نے مشرق سے داخل ہونے والے مشتبہ ڈرون یا میزائل کو وسطی فن لینڈ کے اوپر مار گرایا ہے، اور کسی جانی نقصان کی اطلاع نہیں ہے، رائٹرز کی خبر",
+      "sum": "A Finnish air force fighter jet shot down a suspected missile or drone over central Finland on Wednesday, the NATO member state's military said, Reuters reports. Finland tracked the unidentified aircraft for more than 30 minutes before opening fire above Havukkamaki, a sparsely populated area, and there were no reports of any injuries.",
+      "sumAr": "قالت القوات المسلحة الفنلندية إن مقاتلة تابعة للقوات الجوية أسقطت يوم الأربعاء صاروخا أو طائرة مسيرة مشتبها بها فوق وسط فنلندا، بحسب رويترز. وتتبعت فنلندا الطائرة المجهولة أكثر من 30 دقيقة قبل إطلاق النار عليها فوق هافوكاماكي، وهي منطقة قليلة السكان، ولم ترد تقارير عن أي إصابات.",
+      "sumUr": "نیٹو کے رکن ملک فن لینڈ کی فوج نے کہا کہ فضائیہ کے لڑاکا طیارے نے بدھ کو وسطی فن لینڈ کے اوپر مشتبہ میزائل یا ڈرون کو مار گرایا، رائٹرز کی خبر۔ فن لینڈ نے نامعلوم طیارے کا 30 منٹ سے زیادہ تعاقب کیا اور پھر کم آبادی والے علاقے ہاووکاماکی کے اوپر فائر کھولا، اور کسی زخمی ہونے کی اطلاع نہیں ملی۔",
+      "body": [
+        "A Finnish air force fighter jet shot down a suspected missile or drone over central Finland on Wednesday, the NATO member state's military said, Reuters reports. It was the latest security incident to affect the Nordic-Baltic region this year.",
+        "The air force said radar imagery showed an unmanned aircraft crossing into Finnish airspace from the east, but it declined to say whether this meant it had originated in Russia, with which Finland shares a 1,340-kilometre eastern border. Finland said it tracked the unidentified aircraft with fighter jets for more than 30 minutes before opening fire at 11:55 a.m. local time, 0955 GMT, above Havukkamaki in central Finland, a sparsely populated area, to minimise the risk to people.",
+        "Aerial photographs of the crash site released by the air force showed a bright but limited fire burning in a snow-covered forest, with thick grey smoke rising from the scene. There were no reports of any injuries, and Defence Minister Antti Hakkanen said he had granted permission to shoot down the object in a safe area.",
+        "Finland's border guard said it was investigating the case as a suspected airspace violation and was in contact with Russia's border guard service on the matter. The Russian embassy in Helsinki did not immediately respond to a request for comment.",
+        "President Alexander Stubb wrote on social media platform X that war is being waged close to Finland's borders and the country is feeling the effects, adding that the day served as another demonstration that Finland remains alert and prepared at all times. Military drones have repeatedly strayed into the airspace of countries on NATO's eastern flank during Russia's war in Ukraine, Italian fighter jets under NATO command shot down drones in Latvian and Lithuanian airspace in August and September this year, and Swedish Prime Minister Ulf Kristersson said he was closely following the situation and Sweden was always ready to help its neighbour. The desk will update this story as Finland identifies the object and the border guard investigation proceeds.",
+        "The full Reuters report, via ThePrint, is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html"
+    },
     {
       "sec": "World",
       "reg": "Americas",
