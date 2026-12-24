@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T11:10:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s army says four more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, bringing the two-day total to 11 vessels, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/khan-younis-couple-killed-israeli-attack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T11:09:00+05:00</news:publication_date>
+      <news:title>An Israeli attack on a home in the Khan Younis refugee camp in southern Gaza has killed a Palestinian man and his wife and injured their children, a medical source at Nasser Hospital tells Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-seize-taiz-hilltop-al-arous.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T11:08:00+05:00</news:publication_date>
+      <news:title>Houthi fighters have seized the strategic al-Arous area at the summit of Jabal Sabr overlooking Taiz in southwestern Yemen, military sources tell Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/megaspeed-international-singapore-charges.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T11:07:00+05:00</news:publication_date>
+      <news:title>Singapore cloud firm Megaspeed International will be charged on Monday with offences linked to handling criminal proceeds, court records show, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-says-us-violated-wto-obligations.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -198,14 +230,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T21:38:00+05:00</news:publication_date>
       <news:title>Serbia&#x27;s Student List movement has named former central bank governor Dejan Soskic as its designate for prime minister, N1 reports via Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T21:36:00+05:00</news:publication_date>
-      <news:title>Iran says six oil tankers have hit sea mines and caught fire trying to cross the Strait of Hormuz since last night, as another gas vessel was hit near its eastern end, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
