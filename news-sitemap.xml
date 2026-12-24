@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/peru-puno-landslide-kills-23.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T14:18:00+05:00</news:publication_date>
+      <news:title>The death toll from a landslide in Peru’s southern Puno region has risen to at least 54, with 60 people missing and buses still trapped under debris, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uzbek-president-fires-uzbekneftegaz-head.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T14:17:00+05:00</news:publication_date>
+      <news:title>Uzbekistan’s president has ordered the removal of the head of state oil and gas company Uzbekneftegaz as the country faces fuel shortages, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T14:16:00+05:00</news:publication_date>
+      <news:title>Hezbollah says it will suspend anti-government protests in Lebanon on December 24 and 25 over fears they would disrupt Christmas celebrations, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-monitors-ukraine-christmas-ceasefire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T14:15:00+05:00</news:publication_date>
+      <news:title>The US has launched a monitoring mechanism for the Russia-Ukraine Christmas ceasefire, housed in US European Command with Ukrainian and Russian representatives, Kyiv says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/haiti-un-60-million-emergency-plan-carrefour.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -358,14 +390,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T18:30:00+05:00</news:publication_date>
       <news:title>President Trump says he will back Israeli military action against Hamas in Gaza if the group refuses to disarm, after meeting Prime Minister Gadi Eisenkot, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/peru-puno-landslide-kills-23.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:30:00+05:00</news:publication_date>
-      <news:title>A landslide in southern Peru&#x27;s Puno region has killed at least 23 people and injured 47, with more feared trapped under debris, authorities say, Reuters reports via Business Recorder</news:title>
     </news:news>
   </url>
   <url>
