@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-shanxi-factory-explosion-yuncheng.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T09:03:00+05:00</news:publication_date>
+      <news:title>At least two people were killed and five are missing after an explosion at a chemical plant in Yuncheng, China&#x27;s Shanxi province, with more than 1,000 residents evacuated, state media report</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-africa-lightning-kills-six-football-match.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T09:02:00+05:00</news:publication_date>
+      <news:title>Lightning killed six people and injured 11 others during a football match in Raphahlelo village in South Africa&#x27;s Limpopo province, local officials say, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-attacks.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -158,14 +174,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T21:36:00+05:00</news:publication_date>
       <news:title>Iran says six oil tankers have hit sea mines and caught fire trying to cross the Strait of Hormuz since last night, as another gas vessel was hit near its eastern end, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/china-shanxi-factory-explosion-yuncheng.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T21:35:00+05:00</news:publication_date>
-      <news:title>An explosion has occurred at a factory in Yuncheng City in China&#x27;s Shanxi Province, with casualties unknown, Xinhua reports via Reuters</news:title>
     </news:news>
   </url>
   <url>
