@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-college-sports-roster-limit-womens-hockey-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T18:32:00+05:00</news:publication_date>
+      <news:title>A US college sports bill limiting non-US roster spots to 20% could have catastrophic effects on women’s hockey, figures in the game warn, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-nasscom-us-offshoring-review.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T18:31:00+05:00</news:publication_date>
+      <news:title>India’s Nasscom urges the Trump administration to weigh wider economic benefits in its review of US white-collar job offshoring, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-on-edge-us-military-action-reports.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T18:30:00+05:00</news:publication_date>
+      <news:title>Cubans are on edge over reports the US is weighing possible military action against the island, as Havana steps up defence preparations, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T18:29:00+05:00</news:publication_date>
+      <news:title>At least 27 people were killed and 37 injured in a suicide bombing at a funeral in Pakistan’s Khyber district, officials say, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/chad-exiled-opposition-wary-congo-mediation.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -150,14 +182,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T13:14:00+05:00</news:publication_date>
       <news:title>Ousted Bangladesh PM Sheikh Hasina plans to return home by Saturday night through a land border from India, ending more than two years in exile, an aide says, AP reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:13:00+05:00</news:publication_date>
-      <news:title>At least 13 people were killed and 24 injured in a suicide blast during funeral prayers in Pakistan’s Khyber district, officials say, Dawn reports</news:title>
     </news:news>
   </url>
   <url>
