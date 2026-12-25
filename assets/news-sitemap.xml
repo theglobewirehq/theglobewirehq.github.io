@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-rare-earth-push-minamitori-island.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T07:08:00+05:00</news:publication_date>
+      <news:title>Japan plans to spend $2.3 billion over five years developing rare earth-rich mud near Minamitori Island, aiming for commercial production from fiscal 2031, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-cabinet-approves-record-budget.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T07:07:00+05:00</news:publication_date>
+      <news:title>Japan&#x27;s cabinet has approved a record $937 billion budget for the next fiscal year, backing Prime Minister Sanae Takaichi&#x27;s push on defence, public investment and tax relief, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-east-coast-christmas-day-storms.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T07:06:00+05:00</news:publication_date>
+      <news:title>Australia&#x27;s east coast is being battered by rare Christmas Day storms, with Sydney facing its coldest Christmas since 2007, gusts up to 117 km/h and waves up to 6 metres, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kuwait-intercepts-hostile-drones-again.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
