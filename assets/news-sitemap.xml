@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mongolia-provinces-face-winter-dzud.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T12:21:00+05:00</news:publication_date>
+      <news:title>Eleven of Mongolia&#x27;s 21 provinces face a harsh winter dzud, with snow covering 79% of the country, Xinhua reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-speaks-top-democrats-jeffries-schumer.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T12:20:00+05:00</news:publication_date>
+      <news:title>Israeli Prime Minister Gadi Eisenkot spoke with top US Democrats Hakeem Jeffries and Chuck Schumer to reset ties, discussing Gaza and the West Bank, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uganda-releases-mugisha-muntu.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T12:19:00+05:00</news:publication_date>
+      <news:title>Uganda has released former military chief and opposition leader Mugisha Muntu without charge after detaining him since December 15, his party says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-customs-ai-hack-860000.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T12:18:00+05:00</news:publication_date>
+      <news:title>South Korea&#x27;s customs agency says a suspected AI-assisted hack may have exposed personal data of about 860,000 people, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/thailand-exports-rise-29-7-november.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
