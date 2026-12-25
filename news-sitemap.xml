@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kyrgyzstan-power-curbs-winter-crisis.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T14:29:00+05:00</news:publication_date>
+      <news:title>Kyrgyzstan&#x27;s president has proposed curbs on economic activity and power use to tackle a winter electricity supply crisis, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/crimea-bridge-limited-traffic-resumes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T14:28:00+05:00</news:publication_date>
+      <news:title>Limited car traffic has resumed on the Crimea bridge under a temporary scheme, Russian authorities say, with trucks and electric cars still barred, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zaporizhzhia-strikes-several-injured.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T14:27:00+05:00</news:publication_date>
+      <news:title>Several people were injured in drone, artillery and missile strikes on Ukraine&#x27;s Zaporizhzhia region over the past 24 hours, officials say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
