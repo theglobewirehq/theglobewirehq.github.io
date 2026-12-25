@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tripoli-international-airport-reopened-12-years.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T15:29:00+05:00</news:publication_date>
+      <news:title>Libya has reopened Tripoli International Airport to commercial flights after 12 years of closure due to conflict, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/araghchi-hormuz-reopening-us-halt-aggression.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T15:28:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s Foreign Minister Abbas Araghchi says reopening the Strait of Hormuz depends on the US halting aggression and ending the war, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-warns-ai-christmas-sermon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T15:27:00+05:00</news:publication_date>
+      <news:title>Pope Leo has warned of the risks of artificial intelligence in his Christmas sermon, decrying economic interests he says seek to control humanity, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kyrgyzstan-power-curbs-winter-crisis.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
