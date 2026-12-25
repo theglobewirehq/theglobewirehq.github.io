@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T13:26:00+05:00</news:publication_date>
+      <news:title>The death toll from a suicide bombing at a funeral in Pakistan&#x27;s Khyber district has risen to at least 27, with dozens wounded, officials say, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T13:25:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s army says two more tankers hit sea mines and caught fire east of the Strait of Hormuz, taking the total to 14 incidents in two days, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-record-us-troop-hosting-payment.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T13:24:00+05:00</news:publication_date>
+      <news:title>Japan will raise its payment for hosting US troops by more than 50% to a record $10.25 billion over five years, the government says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T13:23:00+05:00</news:publication_date>
+      <news:title>Sudan&#x27;s army says RSF fighters crossed the border from Ethiopia at dawn and attacked its positions in Gedaref State, opening a new front in the civil war, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/mongolia-provinces-face-winter-dzud.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -257,14 +289,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T03:58:00+05:00</news:publication_date>
-      <news:title>Ethiopia&#x27;s Prime Minister Abiy Ahmed has warned Sudan&#x27;s RSF to stay clear of the border, saying no attacks on Sudan will be launched from Ethiopian territory, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-christmas-eve-unity-appeal.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -366,14 +390,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T23:46:00+05:00</news:publication_date>
       <news:title>An explosion in a taxi in the Mezzeh district of Damascus has killed at least three people and injured seven, Syrian authorities say, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T23:45:00+05:00</news:publication_date>
-      <news:title>Another tanker has hit a naval mine east of the Strait of Hormuz and caught fire, Iran&#x27;s navy says, taking the two-day total of vessels ablaze to 12, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -510,14 +526,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T18:30:00+05:00</news:publication_date>
       <news:title>Cubans are on edge over reports the US is weighing possible military action against the island, as Havana steps up defence preparations, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/khyber-funeral-suicide-blast-kills-13.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T18:29:00+05:00</news:publication_date>
-      <news:title>At least 27 people were killed and 37 injured in a suicide bombing at a funeral in Pakistan’s Khyber district, officials say, AFP reports</news:title>
     </news:news>
   </url>
   <url>
