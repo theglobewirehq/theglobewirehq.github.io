@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-75-air-strikes-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:40:00+05:00</news:publication_date>
+      <news:title>Yemen's government forces say they carried out 75 air strikes on Houthi positions along the front lines in Taiz and thwarted an attack on the eastern and Sabir fronts, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tehran-designates-australian-navy-terrorist.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:39:00+05:00</news:publication_date>
+      <news:title>Tehran has designated the Australian navy as a terrorist organisation after Canberra labelled Iran's IRGC a state sponsor of terrorism last year, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-threat-us-ai-infrastructure-ashes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:38:00+05:00</news:publication_date>
+      <news:title>Iran's IRGC spokesman Brigadier General Hossein Mohebbi has warned Iran will turn US artificial intelligence infrastructure into ashes if hostilities resume, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ras-isa-port-air-strikes-yemen.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:37:00+05:00</news:publication_date>
+      <news:title>Air strikes have hit Yemen's Ras Isa port, killing one person and wounding 10, Houthi-affiliated media say via Al Jazeera, as a vessel unloading fuel was also struck, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/west-bank-settlers-fire-palestinian-vehicles.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
