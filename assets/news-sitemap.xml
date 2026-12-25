@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/paris-pantin-twins-thrown-window-one-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T05:02:00+05:00</news:publication_date>
+      <news:title>A man allegedly threw his former partner&#x27;s three-month-old twin girls from a third-floor window in Pantin near Paris, killing one and critically injuring the other, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/imperial-brands-prepared-recommend-takeover.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T05:01:00+05:00</news:publication_date>
+      <news:title>Imperial Brands says it would be prepared to recommend Altria and Japan Tobacco&#x27;s 40 pounds a share takeover proposal, valuing it at about 30.2 billion pounds, if a formal offer is made, The Wall Street Journal reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/two-fatah-officials-injured-el-bireh.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T05:00:00+05:00</news:publication_date>
+      <news:title>Two Fatah officials have been injured by Israeli gunfire during a raid in el-Bireh, north of Ramallah in the occupied West Bank, Wafa reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bessent-says-irgc-lying-hormuz-mines.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T04:59:00+05:00</news:publication_date>
+      <news:title>US Treasury Secretary Scott Bessent says Iran&#x27;s IRGC is lying about tankers hitting mines in the Strait of Hormuz, claiming the strait is open for all except the IRGC, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/sam-altman-urges-us-federal-ai-regulator.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>

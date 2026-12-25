@@ -1,8 +1,94 @@
 {
-  "edition": "Friday 25 December 2026, 04:00 PKT",
-  "editionAr": "الجمعة 25 ديسمبر 2026، 04:00 بتوقيت باكستان",
-  "editionUr": "جمعہ 25 دسمبر 2026، 04:00 PKT",
+  "edition": "Friday 25 December 2026, 05:02 PKT",
+  "editionAr": "الجمعة 25 ديسمبر 2026، 05:02 بتوقيت باكستان",
+  "editionUr": "جمعہ 25 دسمبر 2026، 05:02 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "05:02 PKT",
+      "src": "Arab News (AFP)",
+      "srcUrl": "https://www.arabnews.com/world/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment-3017708",
+      "place": "Pantin, France",
+      "slug": "paris-pantin-twins-thrown-window-one-dead",
+      "en": "A man allegedly threw his former partner's three-month-old twin girls from a third-floor window in Pantin near Paris, killing one and critically injuring the other, AFP reports",
+      "ar": "يزعم أن رجلا ألقى ابنتي شريكته السابقة التوأم البالغتين من العمر ثلاثة أشهر من نافذة في الطابق الثالث في بانتان قرب باريس، ما أدى إلى مقتل إحداهما وإصابة الأخرى بجروح خطيرة، كما أفادت وكالة فرانس برس",
+      "ur": "الزام ہے کہ ایک شخص نے پیرس کے قریب پانٹن میں اپنی سابقہ ساتھی کی تین ماہ کی جڑواں بیٹیوں کو تیسری منزل کی کھڑکی سے پھینک دیا، جس سے ایک ہلاک اور دوسری شدید زخمی ہو گئی، اے ایف پی نے رپورٹ کیا",
+      "sum": "A man allegedly threw his former partner's three-month-old twin girls from a third-floor window in Pantin near Paris, killing one and critically injuring the other, AFP reports. The 48-year-old suspect, who was not the babies' father, was beaten by witnesses and is now in custody as police investigate intentional homicide of a minor",
+      "sumAr": "يزعم أن رجلا ألقى ابنتي شريكته السابقة التوأم البالغتين من العمر ثلاثة أشهر من نافذة في الطابق الثالث في بانتان قرب باريس، ما أدى إلى مقتل إحداهما وإصابة الأخرى بجروح خطيرة، كما أفادت وكالة فرانس برس. والمشتبه به البالغ من العمر 48 عاما، وهو ليس والد الطفلتين، تعرض للضرب من شهود وهو الآن قيد الاحتجاز بينما تحقق الشرطة في جريمة قتل عمد لقاصر",
+      "sumUr": "الزام ہے کہ ایک شخص نے پیرس کے قریب پانٹن میں اپنی سابقہ ساتھی کی تین ماہ کی جڑواں بیٹیوں کو تیسری منزل کی کھڑکی سے پھینک دیا، جس سے ایک ہلاک اور دوسری شدید زخمی ہو گئی، اے ایف پی نے رپورٹ کیا۔ 48 سالہ مشتبہ شخص، جو بچیوں کا والد نہیں تھا، کو عینی شاہدین نے مارا پیٹا اور اب وہ حراست میں ہے جبکہ پولیس نابالغ کے ارادی قتل کی تحقیقات کر رہی ہے",
+      "body": [
+        "French authorities on Thursday set up a psychological support team for residents of Pantin, a suburb of Paris, who saw a man throw three-month-old twin girls from a third-floor window on Wednesday, killing one baby and leaving the other critically injured, AFP reports. Witnesses beat the 48-year-old man, who was not the father of the infants, and he was taken to hospital with serious injuries before being moved into police custody.",
+        "Prosecutor Alexandre de Bosschere said police are investigating the case as intentional homicide of a minor, and a psychological emergency response team was placed in a district centre near the building to support witnesses. About a hundred residents gathered outside on Thursday, where candles and handwritten messages had been left opposite the building, and neighbours described the block as normally quiet and home to families.",
+        "According to preliminary findings cited by the prosecutor, the suspect lives in Italy and had gone to his former partner's home. He had been separated from the twins' mother for several years but kept contact with their two older children, aged 11 and 14, who live with her, and after discovering she had had two more children he allegedly tried to throw the woman from the window before attacking the babies. He also allegedly assaulted his 14-year-old son during the incident, the prosecutor said.",
+        "One of the twin girls died almost immediately, while the other remains in intensive care in a life-threatening condition. Their mother was treated for shock in hospital alongside her two older children, who witnessed the attack, and has since been discharged, while Pantin mayor Bertrand Kern said she was in a totally desperate state after he spoke to her by telephone. The desk will update this story as further details emerge. The Arab News (AFP) report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/paris-pantin-twins-thrown-window-one-dead.html"
+    },
+    {
+      "sec": "Business",
+      "reg": "Europe",
+      "time": "05:01 PKT",
+      "src": "The Wall Street Journal",
+      "srcUrl": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e",
+      "place": "London, United Kingdom",
+      "slug": "imperial-brands-prepared-recommend-takeover",
+      "en": "Imperial Brands says it would be prepared to recommend Altria and Japan Tobacco's 40 pounds a share takeover proposal, valuing it at about 30.2 billion pounds, if a formal offer is made, The Wall Street Journal reports",
+      "ar": "قالت إمبريال براندز إنها ستكون مستعدة للتوصية بعرض الاستحواذ المقدم من ألتريا وجابان توباكو بسعر 40 جنيها للسهم، والذي يقيمها بنحو 30.2 مليار جنيه، إذا قدم عرض رسمي، كما أفادت صحيفة وول ستريت جورنال",
+      "ur": "امپیریل برانڈز کا کہنا ہے کہ اگر باضابطہ پیشکش کی گئی تو وہ الٹریا اور جاپان ٹوبیکو کی 40 پاؤنڈ فی شیئر ٹیک اوور تجویز کی سفارش کرنے کے لیے تیار ہو گی، جس سے اس کی مالیت تقریبا 30.2 ارب پاؤنڈ بنتی ہے، وال اسٹریٹ جرنل نے رپورٹ کیا",
+      "sum": "Imperial Brands says it would be prepared to recommend Altria and Japan Tobacco's 40 pounds a share takeover proposal, valuing it at about 30.2 billion pounds, if a formal offer is made, The Wall Street Journal reports. The board said value and deliverability were central to its assessment, while remaining confident in the company's standalone prospects, and talks will continue ahead of a January 15 deadline",
+      "sumAr": "قالت إمبريال براندز إنها ستكون مستعدة للتوصية بعرض الاستحواذ المقدم من ألتريا وجابان توباكو بسعر 40 جنيها للسهم، والذي يقيمها بنحو 30.2 مليار جنيه، إذا قدم عرض رسمي، كما أفادت صحيفة وول ستريت جورنال. وقال مجلس الإدارة إن القيمة وقابلية التنفيذ كانتا محوريتين في تقييمه، مع بقائه واثقا من آفاق الشركة المستقلة، وستستمر المحادثات قبل الموعد النهائي في 15 يناير",
+      "sumUr": "امپیریل برانڈز کا کہنا ہے کہ اگر باضابطہ پیشکش کی گئی تو وہ الٹریا اور جاپان ٹوبیکو کی 40 پاؤنڈ فی شیئر ٹیک اوور تجویز کی سفارش کرنے کے لیے تیار ہو گی، جس سے اس کی مالیت تقریبا 30.2 ارب پاؤنڈ بنتی ہے، وال اسٹریٹ جرنل نے رپورٹ کیا۔ بورڈ نے کہا کہ اس کے جائزے میں مالیت اور تکمیل کی صلاحیت مرکزی حیثیت رکھتی تھیں، جبکہ وہ کمپنی کے آزاد مستقبل پر پراعتماد رہا، اور 15 جنوری کی آخری تاریخ سے پہلے مذاکرات جاری رہیں گے",
+      "body": [
+        "Imperial Brands has said it would be prepared to recommend the latest takeover proposal from Marlboro maker Altria and Japan Tobacco if a formal offer is made, and it will now engage further with the two potential buyers to progress talks, The Wall Street Journal reports. The British maker of Davidoff and Gauloises cigarettes said its board regards both value and deliverability as central to its assessment of what the consortium calls its best and final proposal, while adding that it remains confident in the company's standalone prospects.",
+        "Imperial, which had rejected four previous proposals from the pair, agreed to extend the deadline for them to make a formal offer or walk away to January 15, from 1700 GMT on December 24. Altria and Japan Tobacco said they appreciated the additional time to advance discussions with the Imperial board and reach an outcome that delivers value for all stakeholders.",
+        "The consortium raised its proposal on Wednesday to 40 pounds for each Imperial share, valuing the London-listed company at 30.15 billion pounds, or about $38.46 billion. Shareholders who accept would also receive any dividends declared or payable before completion, valued at up to 170.06 pence, and the price represents a 32 percent premium to Imperial's last closing price before the takeover interest became public and a 47.5 percent premium to its average share price over the previous three months. The previous proposal, announced on Monday, was 38.50 pounds a share, or 39.77 pounds including dividends.",
+        "Imperial shares rose 5 percent to 38.39 pounds in midmorning European trading on Thursday, their highest level since April 2017 and up 55 percent over the past three months, topping the FTSE 100 risers. Altria chief executive Sal Mancuso said the improved proposal balanced substantial and certain value for Imperial shareholders with discipline for the consortium's own investors, and any successful deal would be another blow to the London Stock Exchange after a run of takeovers and listings moving to the United States. The desk will update this story as further details emerge. The Wall Street Journal report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/imperial-brands-prepared-recommend-takeover.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "05:00 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+      "place": "el-Bireh, occupied West Bank",
+      "slug": "two-fatah-officials-injured-el-bireh",
+      "en": "Two Fatah officials have been injured by Israeli gunfire during a raid in el-Bireh, north of Ramallah in the occupied West Bank, Wafa reports via Al Jazeera",
+      "ar": "أصيب مسؤولان في حركة فتح بنيران إسرائيلية خلال مداهمة في البيرة شمال رام الله في الضفة الغربية المحتلة، كما أفادت وكالة وفا عبر الجزيرة",
+      "ur": "مقبوضہ مغربی کنارے میں رام اللہ کے شمال میں واقع البیرہ میں ایک چھاپے کے دوران دو فتح عہدیدار اسرائیلی فائرنگ سے زخمی ہو گئے، وفا نے الجزیرہ کے ذریعے رپورٹ کیا",
+      "sum": "Two Fatah officials have been injured by Israeli gunfire during a raid in el-Bireh, north of Ramallah in the occupied West Bank, Wafa reports via Al Jazeera. Palestinian security sources said Israeli forces opened fire on a vehicle carrying Khaled Zaid and Mohammed Abu al-Naj, two officials linked to the nearby Jalazone refugee camp",
+      "sumAr": "أصيب مسؤولان في حركة فتح بنيران إسرائيلية خلال مداهمة في البيرة شمال رام الله في الضفة الغربية المحتلة، كما أفادت وكالة وفا عبر الجزيرة. وقالت مصادر أمنية فلسطينية إن القوات الإسرائيلية أطلقت النار على مركبة كانت تقل خالد زايد ومحمد أبو النج، وهما مسؤولان مرتبطان بمخيم الجلزون القريب للاجئين",
+      "sumUr": "مقبوضہ مغربی کنارے میں رام اللہ کے شمال میں واقع البیرہ میں ایک چھاپے کے دوران دو فتح عہدیدار اسرائیلی فائرنگ سے زخمی ہو گئے، وفا نے الجزیرہ کے ذریعے رپورٹ کیا۔ فلسطینی سیکیورٹی ذرائع نے کہا کہ اسرائیلی فورسز نے قریبی جلزون پناہ گزین کیمپ سے منسلک دو عہدیداروں خالد زید اور محمد ابو النج کی گاڑی پر فائرنگ کی",
+      "body": [
+        "Two officials of the Palestinian political party Fatah have been injured by Israeli gunfire during a raid in el-Bireh, north of Ramallah in the occupied West Bank, the Palestinian news agency Wafa reports, according to Al Jazeera. Palestinian security sources said Israeli forces opened fire during the raid on a vehicle carrying the two men, and both were reportedly injured.",
+        "The sources named the injured officials as Khaled Zaid, secretary of Fatah's organisational committee for the nearby Jalazone refugee camp, and Mohammed Abu al-Naj, head of the camp's popular committee. No further details were given in the report about the severity of their injuries or whether anyone else was hurt in the raid.",
+        "Fatah dominates political control of the Palestinian Authority, the Palestinian political body that governs the Palestinian areas of the occupied West Bank. The shooting was reported late on Thursday as Israeli raids continued across the territory, and there was no immediate comment from the Israeli military in the Al Jazeera report. The desk will update this story as further details emerge. The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/two-fatah-officials-injured-el-bireh.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "04:59 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?update=5275506",
+      "place": "Strait of Hormuz",
+      "slug": "bessent-says-irgc-lying-hormuz-mines",
+      "en": "US Treasury Secretary Scott Bessent says Iran's IRGC is lying about tankers hitting mines in the Strait of Hormuz, claiming the strait is open for all except the IRGC, Al Jazeera reports",
+      "ar": "قال وزير الخزانة الأمريكي سكوت بيسنت إن الحرس الثوري الإيراني يكذب بشأن اصطدام ناقلات بألغام في مضيق هرمز، مدعيا أن المضيق مفتوح للجميع باستثناء الحرس الثوري، كما أفادت الجزيرة",
+      "ur": "امریکی وزیر خزانہ اسکاٹ بیسنٹ کا کہنا ہے کہ ایران کا آئی آر جی سی آبنائے ہرمز میں ٹینکروں کے بارودی سرنگوں سے ٹکرانے کے بارے میں جھوٹ بول رہا ہے اور دعویٰ کیا کہ آبنائے آئی آر جی سی کے سوا سب کے لیے کھلی ہے، الجزیرہ نے رپورٹ کیا",
+      "sum": "US Treasury Secretary Scott Bessent says Iran's IRGC is lying about tankers hitting mines in the Strait of Hormuz, claiming the strait is open for all except the IRGC, Al Jazeera reports. Bessent said the US naval blockade and economic pressure had stopped Iranian oil exports, after Iran said another tanker had struck a mine and caught fire east of the strait",
+      "sumAr": "قال وزير الخزانة الأمريكي سكوت بيسنت إن الحرس الثوري الإيراني يكذب بشأن اصطدام ناقلات بألغام في مضيق هرمز، مدعيا أن المضيق مفتوح للجميع باستثناء الحرس الثوري، كما أفادت الجزيرة. وقال بيسنت إن الحصار البحري الأمريكي والضغط الاقتصادي أوقفا صادرات النفط الإيرانية، بعد أن قالت إيران إن ناقلة أخرى اصطدمت بلغم واشتعلت فيها النيران شرق المضيق",
+      "sumUr": "امریکی وزیر خزانہ اسکاٹ بیسنٹ کا کہنا ہے کہ ایران کا آئی آر جی سی آبنائے ہرمز میں ٹینکروں کے بارودی سرنگوں سے ٹکرانے کے بارے میں جھوٹ بول رہا ہے اور دعویٰ کیا کہ آبنائے آئی آر جی سی کے سوا سب کے لیے کھلی ہے، الجزیرہ نے رپورٹ کیا۔ بیسنٹ نے کہا کہ امریکی بحری ناکہ بندی اور اقتصادی دباؤ نے ایرانی تیل کی برآمدات روک دی ہیں، اس کے بعد کہ ایران نے کہا کہ ایک اور ٹینکر سرنگ سے ٹکرا کر آبنائے کے مشرق میں آگ کی لپیٹ میں آ گیا",
+      "body": [
+        "US Treasury Secretary Scott Bessent has said Iranian reports of oil tankers striking naval mines in the Strait of Hormuz are false, accusing the Islamic Revolutionary Guard Corps of lying about the incidents, Al Jazeera reports. In a post on X on Thursday, Bessent wrote that the crumbling IRGC leadership is lying when it claims that oil tankers are hitting mines in the strait, and he said the waterway is open for all except the IRGC.",
+        "Bessent added that the US naval blockade and the economic pressure campaign against Iran have managed to stop Iranian oil exports. His statement came after Iran's navy said another oil tanker had struck a naval mine and caught fire east of the Strait of Hormuz, which it described as the 12th such incident involving a tanker hitting a mine in the area in two days.",
+        "Iran's army later said two more oil tankers had caught fire after striking naval mines in the eastern part of the strait, according to the Fars news agency, adding that the vessels had been concealing their positions while transiting the waterway several hours earlier. The United Kingdom Maritime Trade Operations centre separately reported three security incidents on Thursday involving vessels off the coast of Oman, including a tanker struck by an unknown projectile that caused several casualties. The desk will update this story as further details emerge. The Al Jazeera report is linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bessent-says-irgc-lying-hormuz-mines.html"
+    },
     {
       "sec": "Technology",
       "reg": "Americas",
