@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jake-paul-vows-return-knockout-doumbe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T23:50:00+05:00</news:publication_date>
+      <news:title>Jake Paul says he will return to boxing after being knocked out by Cedric Doumbe in Dubai on Christmas Eve, adding that a CT scan came back with a good result, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nexi-hackers-steal-payment-card-data.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T23:49:00+05:00</news:publication_date>
+      <news:title>Hackers stole payment transaction data, including card details, from Italian payments group Nexi in an incident detected on December 10, the company says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-christmas-storms-200000-without-power.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T23:48:00+05:00</news:publication_date>
+      <news:title>Winter storms have left more than 200,000 customers without power across the US on Christmas Day, with about 360 flights cancelled and 1,800 delayed, BBC reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/israel-destroys-five-hezbollah-tunnels-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
