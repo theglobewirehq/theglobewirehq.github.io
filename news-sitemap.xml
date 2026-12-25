@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-destroys-five-hezbollah-tunnels-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T22:48:00+05:00</news:publication_date>
+      <news:title>Israel says its forces destroyed five Hezbollah tunnel routes in southern Lebanon, with Defence Minister Avigdor Lieberman vowing to keep pursuing the group, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/meghalaya-coal-mine-explosion-five-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T22:47:00+05:00</news:publication_date>
+      <news:title>At least five workers have been killed and several others are feared trapped after an explosion at an illegal coal mine in India&#x27;s northeastern Meghalaya state, local media report via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T22:46:00+05:00</news:publication_date>
+      <news:title>Kuwait says drone attacks on the country on Thursday were launched from Iraqi territory by armed groups and militias, its foreign ministry says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
