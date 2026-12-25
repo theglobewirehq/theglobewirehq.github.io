@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-intercepts-hostile-drones-again.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T06:05:00+05:00</news:publication_date>
+      <news:title>Kuwait&#x27;s army says its air defences are intercepting hostile drone attacks, the second such attack reported this week, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/haftar-hands-command-son-saddam.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T06:04:00+05:00</news:publication_date>
+      <news:title>Libya&#x27;s eastern commander Khalifa Haftar says he is handing command to his son Saddam Haftar, who was appointed commander-in-chief this week, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-sign-chip-export-controls-soon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T06:03:00+05:00</news:publication_date>
+      <news:title>President Trump says he will sign a bill tightening US export controls on advanced chips to China and will not veto it, despite warning it could cause problems, NBC News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-cuba-military-decision-weeks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T06:02:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump says he will decide in the next couple of weeks whether military operations against Cuba are necessary, NBC News reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/paris-pantin-twins-thrown-window-one-dead.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -182,14 +214,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T23:44:00+05:00</news:publication_date>
       <news:title>Benjamin Netanyahu says he has appealed to Prime Minister Gadi Eisenkot to act against Iran, claiming Tehran is trying to restore its nuclear capability, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/trump-sign-chip-export-controls-soon.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T23:43:00+05:00</news:publication_date>
-      <news:title>President Trump says he will sign sweeping US chip export controls into law soon, tightening curbs on Chinese access to sensitive American technology, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
