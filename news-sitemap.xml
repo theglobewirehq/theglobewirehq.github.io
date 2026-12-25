@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-warns-us-chip-bill-supply-chain-chaos.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T20:44:00+05:00</news:publication_date>
+      <news:title>China says it will take resolute countermeasures if the US enacts a bill curbing advanced AI chip exports, warning of enormous shocks and chaos in global supply chains, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nigeria-calabar-crowd-crush-19-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T20:43:00+05:00</news:publication_date>
+      <news:title>At least 19 people have been killed and 12 injured in a crowd crush in Calabar, Nigeria, after false reports of a Christmas rice handout drew large crowds, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/yemen-75-air-strikes-taiz.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
