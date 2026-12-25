@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nvidia-chips-found-iranian-drones.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T16:33:00+05:00</news:publication_date>
+      <news:title>US intelligence agencies have found Nvidia chips integrated into Iranian drones used in attacks on American forces in the Middle East, The New York Times reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-warplanes-wadi-zibqin-mayfdoun.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T16:32:00+05:00</news:publication_date>
+      <news:title>Israeli warplanes have targeted Wadi Zibqin and Mayfdoun in southern Lebanon, Lebanon&#x27;s National News Agency reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-coalition-air-strikes-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T16:31:00+05:00</news:publication_date>
+      <news:title>Saudi-led coalition forces say they carried out a series of air strikes on Houthi positions east and west of Taiz in Yemen, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T16:30:00+05:00</news:publication_date>
+      <news:title>Finland&#x27;s president says the object shot down in Finnish airspace on Wednesday was likely a Russian cruise missile launched from an aircraft, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/tripoli-international-airport-reopened-12-years.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -902,14 +934,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T04:53:00+05:00</news:publication_date>
       <news:title>The US and China have agreed to extend their trade truce by six months to July 10, 2027, freezing tariff levels, Treasury Secretary Scott Bessent says, AP reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T04:52:00+05:00</news:publication_date>
-      <news:title>Finland&#x27;s air force has shot down a suspected drone or missile that entered from the east over central Finland, with no injuries reported, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
