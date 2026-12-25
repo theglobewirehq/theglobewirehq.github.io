@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T03:02:00+05:00</news:publication_date>
+      <news:title>Finland says a Russian military aircraft is suspected of violating its airspace over the Baltic Sea on Friday evening, days after it downed a likely Russian cruise missile, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/japan-cabinet-approves-record-budget.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T03:01:00+05:00</news:publication_date>
+      <news:title>Japan&#x27;s Cabinet has approved a record defence budget of more than 13.4 trillion yen ($82.8 billion), up nearly 50 percent, focusing on drones and stealth strike capability, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-china-j10ce-fighter-jets-deal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T03:00:00+05:00</news:publication_date>
+      <news:title>Bangladesh has signed a government to government deal with China to buy 20 J-10CE multirole fighter jets, in a package estimated at $2.3 billion, local media report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pakistan-closes-al-jazeera-islamabad-bureau.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -30,14 +54,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T00:57:00+05:00</news:publication_date>
       <news:title>South African sprinter Clarence Munyai, the national 200 metres record holder, has died at the age of 28, his family says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T00:56:00+05:00</news:publication_date>
-      <news:title>Finland has summoned Russia&#x27;s ambassador over a likely Russian cruise missile shot down in Finnish airspace, as NATO vows to strengthen its eastern defences, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -446,14 +462,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T07:08:00+05:00</news:publication_date>
       <news:title>Japan plans to spend $2.3 billion over five years developing rare earth-rich mud near Minamitori Island, aiming for commercial production from fiscal 2031, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/japan-cabinet-approves-record-budget.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T07:07:00+05:00</news:publication_date>
-      <news:title>Japan&#x27;s cabinet has approved a record $937 billion budget for the next fiscal year, backing Prime Minister Sanae Takaichi&#x27;s push on defence, public investment and tax relief, Reuters reports</news:title>
     </news:news>
   </url>
   <url>

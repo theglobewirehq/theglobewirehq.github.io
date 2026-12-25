@@ -1,8 +1,77 @@
 {
-  "edition": "Saturday 26 December 2026, 02:00 PKT",
-  "editionAr": "السبت 26 ديسمبر 2026، 02:00 بتوقيت باكستان",
-  "editionUr": "ہفتہ 26 دسمبر 2026، 02:00 PKT",
+  "edition": "Saturday 26 December 2026, 03:02 PKT",
+  "editionAr": "السبت 26 ديسمبر 2026، 03:02 بتوقيت باكستان",
+  "editionUr": "ہفتہ 26 دسمبر 2026، 03:02 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "03:02 PKT",
+      "src": "Reuters via The Jerusalem Post",
+      "srcUrl": "https://www.jpost.com/international/article-919357",
+      "place": "Helsinki, Finland",
+      "slug": "finland-shoots-down-suspected-drone-missile",
+      "en": "Finland says a Russian military aircraft is suspected of violating its airspace over the Baltic Sea on Friday evening, days after it downed a likely Russian cruise missile, Reuters reports",
+      "ar": "قالت فنلندا إن طائرة عسكرية روسية يشتبه في انتهاكها أجواءها فوق بحر البلطيق مساء الجمعة، بعد أيام من إسقاطها صاروخ كروز روسيا محتملا، بحسب رويترز",
+      "ur": "فن لینڈ کا کہنا ہے کہ ایک روسی فوجی طیارے پر جمعے کی شام بحیرہ بالٹک کے اوپر اس کی فضائی حدود کی خلاف ورزی کا شبہ ہے، ممکنہ روسی کروز میزائل مار گرانے کے چند دن بعد، رائٹرز کی رپورٹ",
+      "sum": "Finland says a Russian military aircraft is suspected of violating its airspace over the Baltic Sea on Friday evening, days after it downed a likely Russian cruise missile, Reuters reports. Defence Minister Antti Hakkanen said the aircraft crossed Finland's maritime border and an investigation began immediately, while President Alexander Stubb called Wednesday's missile incident very serious but not a deliberate act against Finland.",
+      "sumAr": "قالت فنلندا إن طائرة عسكرية روسية يشتبه في انتهاكها أجواءها فوق بحر البلطيق مساء الجمعة، بعد أيام من إسقاطها صاروخ كروز روسيا محتملا، بحسب رويترز. وقال وزير الدفاع أنتي هاكانن إن الطائرة عبرت الحدود البحرية لفنلندا وبدأ تحقيق على الفور، بينما وصف الرئيس ألكسندر ستوب حادثة الصاروخ يوم الأربعاء بأنها خطيرة جدا لكنها ليست عملا متعمدا ضد فنلندا.",
+      "sumUr": "فن لینڈ کا کہنا ہے کہ ایک روسی فوجی طیارے پر جمعے کی شام بحیرہ بالٹک کے اوپر اس کی فضائی حدود کی خلاف ورزی کا شبہ ہے، ممکنہ روسی کروز میزائل مار گرانے کے چند دن بعد، رائٹرز کی رپورٹ۔ وزیر دفاع انٹی ہاکانن نے کہا کہ طیارے نے فن لینڈ کی سمندری سرحد عبور کی اور فوری تحقیقات شروع کر دی گئیں، جبکہ صدر الیگزینڈر اسٹب نے بدھ کے میزائل واقعے کو بہت سنگین مگر فن لینڈ کے خلاف دانستہ کارروائی نہیں قرار دیا۔",
+      "body": [
+        "Finland says a Russian military aircraft is suspected of violating its airspace on Friday evening over the Baltic Sea, in the latest of several such incidents in recent years, Reuters reports. Defence Minister Antti Hakkanen said the aircraft crossed the Nordic country's maritime border, adding that Helsinki takes the suspected territorial violation seriously and that an investigation was started immediately.",
+        "The suspected violation came two days after Finland shot down an object in its airspace that President Alexander Stubb said was highly likely to have been a Russian cruise missile, in the first such reported intercept in the Nordic and Baltic region during the Ukraine war. Stubb told a news conference the missile was armed with explosives and was suspected to have been a Russian Kh-101 fired from an aircraft, and Finnish air force chief Timo Herranen said Helsinki had received a warning shortly beforehand from air traffic control in St Petersburg that an unidentified object was headed towards Finnish airspace. The suspected missile was brought down on Wednesday about 30 kilometres from the Haapajarvi ammunition depot, where Finland stores artillery and mortar ammunition, and Stubb said its proximity to the depot was one reason for the decision to shoot it down.",
+        "Stubb said there were no grounds to assume the missile incident was a deliberate act against Finland and that the country is not facing a direct military threat, while calling the episode very serious and exceptional. He said Russia's war of aggression in Ukraine had reached Finland's neighbourhood and was leading to reckless and dangerous situations, warning that the risk of unintended escalation is real and that Europe must act together to end the war.",
+        "European leaders and officials denounced the missile incident, blaming Russia for a steady increase in security incidents over the past year. European Commission President Ursula von der Leyen commended the Finnish authorities for their swift and decisive response, EU foreign policy chief Kaja Kallas called it the latest in an ever-growing series of reckless provocations by Moscow, and NATO Secretary General Mark Rutte said the alliance stands in full solidarity with Finland and will continue to strengthen defences along its eastern flank. Finland, which shares a 1,340 kilometre eastern border with Russia, joined NATO in 2023, and there was no immediate comment from Moscow on either incident on Friday.",
+        "The desk will update this story as more details emerge. Read the source for details in the Reuters report published by The Jerusalem Post and linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "03:01 PKT",
+      "src": "AP via The Hindu",
+      "srcUrl": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+      "place": "Tokyo, Japan",
+      "slug": "japan-cabinet-approves-record-budget",
+      "en": "Japan's Cabinet has approved a record defence budget of more than 13.4 trillion yen ($82.8 billion), up nearly 50 percent, focusing on drones and stealth strike capability, AP reports",
+      "ar": "وافق مجلس الوزراء الياباني على ميزانية دفاع قياسية تزيد على 13.4 تريليون ين (82.8 مليار دولار)، بزيادة تقارب 50 بالمئة، مع التركيز على الطائرات المسيرة وقدرة الضربات الشبحية، بحسب أسوشيتد برس",
+      "ur": "جاپان کی کابینہ نے 13.4 کھرب ین (82.8 ارب ڈالر) سے زائد کا ریکارڈ دفاعی بجٹ منظور کر لیا ہے، جو تقریبا 50 فیصد زیادہ ہے اور جس میں ڈرونز اور اسٹیلتھ اسٹرائیک صلاحیت پر توجہ دی گئی ہے، اے پی کی رپورٹ",
+      "sum": "Japan's Cabinet has approved a record defence budget of more than 13.4 trillion yen ($82.8 billion), up nearly 50 percent, focusing on drones and stealth strike capability, AP reports. The draft for the fiscal year beginning in April marks the first year of a multiyear national security strategy adopted by Prime Minister Sanae Takaichi's government, as Japan accelerates its military buildup in response to China's extensive naval activity in the deeper Pacific.",
+      "sumAr": "وافق مجلس الوزراء الياباني على ميزانية دفاع قياسية تزيد على 13.4 تريليون ين (82.8 مليار دولار)، بزيادة تقارب 50 بالمئة، مع التركيز على الطائرات المسيرة وقدرة الضربات الشبحية، بحسب أسوشيتد برس. ويمثل مشروع السنة المالية التي تبدأ في أبريل السنة الأولى من استراتيجية أمن قومي متعددة السنوات تبنتها حكومة رئيسة الوزراء ساناي تاكايتشي، بينما تسرع اليابان بناءها العسكري ردا على النشاط البحري الصيني الواسع في عمق المحيط الهادئ.",
+      "sumUr": "جاپان کی کابینہ نے 13.4 کھرب ین (82.8 ارب ڈالر) سے زائد کا ریکارڈ دفاعی بجٹ منظور کر لیا ہے، جو تقریبا 50 فیصد زیادہ ہے اور جس میں ڈرونز اور اسٹیلتھ اسٹرائیک صلاحیت پر توجہ دی گئی ہے، اے پی کی رپورٹ۔ اپریل سے شروع ہونے والے مالی سال کا مسودہ وزیراعظم سانائے تاکائیچی کی حکومت کی کثیر سالہ قومی سلامتی حکمت عملی کا پہلا سال ہے، جبکہ جاپان بحرالکاہل کی گہرائی میں چین کی وسیع بحری سرگرمیوں کے جواب میں اپنی فوجی تعمیر تیز کر رہا ہے۔",
+      "body": [
+        "Japan's Cabinet on Friday approved a record defence budget of more than 13.4 trillion yen ($82.8 billion) for the coming year, focusing on drones and stealth strike capability as the country further accelerates its military buildup in response to China's extensive naval activity in the deeper Pacific, AP reports. The draft budget for the fiscal year beginning in April jumped nearly 50 percent from 9 trillion yen in 2026, and it marks the first year of a multiyear national security strategy that Prime Minister Sanae Takaichi's government adopted last week.",
+        "Japan has prioritised drones to adapt to the new warfare seen in Ukraine, and officials say uncrewed weapons are also key to addressing the challenges posed by the country's rapidly declining and ageing population. The draft allocates 400 billion yen ($2.5 billion) to develop and mass-produce drones for reconnaissance, targeting and attack, including nearly 3 billion yen ($18.5 million) for research and development of drones that deploy low-cost, long-range missiles, and Japan will also establish a new navy unit dedicated to drones and other uncrewed vehicle operations.",
+        "To acquire faster and stealthier naval capability, Japan will allocate about 22 billion yen ($136 million) to develop a hypersonic arsenal and another 43 billion yen ($266 million) to develop a diesel-powered submarine with vertical launching system capability, allowing vessels to launch and store missiles vertically while submerged. Japan is also considering developing a nuclear-powered submarine with greater stealth capability, a divisive plan in a country that suffered two atomic attacks at the end of the Second World War and the 2011 Fukushima disaster, and Takaichi said her government will determine whether to develop one by March 2028, although defence officials said the coming budget includes no funding for its development or research.",
+        "The budget also allocates 3.8 trillion yen ($23.5 billion) to improve the military's response capability, resilience, munitions production and maintenance, along with 350 billion yen to ensure blood and other medical supplies as well as first-aid and surgical simulation training. The newly adopted strategy calls for record defence spending of 66.3 trillion yen ($410 billion) over the next five years, taking annual military spending in 2031 to about 20 trillion yen ($124 billion), or about 3 percent of gross domestic product, still short of the 3.5 percent or more that Washington has requested.",
+        "The approval came as Defence Minister Shinjiro Koizumi faced criticism over his delayed disclosure of preliminary findings into a widening army scandal involving an officer's death, and Takaichi told reporters she expects Koizumi to put all his efforts into resolving the case and come up with preventive measures. The desk will update this story as more details emerge. Read the source for details in the AP report published by The Hindu and linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/japan-cabinet-approves-record-budget.html"
+    },
+    {
+      "sec": "World",
+      "reg": "Asia",
+      "time": "03:00 PKT",
+      "src": "South China Morning Post",
+      "srcUrl": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+      "place": "Dhaka, Bangladesh",
+      "slug": "bangladesh-china-j10ce-fighter-jets-deal",
+      "en": "Bangladesh has signed a government to government deal with China to buy 20 J-10CE multirole fighter jets, in a package estimated at $2.3 billion, local media report",
+      "ar": "وقعت بنغلاديش اتفاقا حكوميا مع الصين لشراء 20 طائرة مقاتلة متعددة المهام من طراز J-10CE، في صفقة تقدر قيمتها بنحو 2.3 مليار دولار، بحسب وسائل إعلام محلية",
+      "ur": "بنگلہ دیش نے چین کے ساتھ 20 جے-10 سی ای کثیر المقاصد لڑاکا طیارے خریدنے کا حکومتی سطح کا معاہدہ کر لیا ہے، جس کا تخمینہ 2.3 ارب ڈالر لگایا گیا ہے، مقامی میڈیا کی رپورٹ",
+      "sum": "Bangladesh has signed a government to government deal with China to buy 20 J-10CE multirole fighter jets, in a package estimated at $2.3 billion, local media report. The agreement was signed on Thursday between the Bangladesh Air Force and China National Aero-Technology Import and Export Corporation at air force headquarters in Dhaka, the Inter-Services Public Relations said, with neither the final contract value nor the delivery schedule disclosed.",
+      "sumAr": "وقعت بنغلاديش اتفاقا حكوميا مع الصين لشراء 20 طائرة مقاتلة متعددة المهام من طراز J-10CE، في صفقة تقدر قيمتها بنحو 2.3 مليار دولار، بحسب وسائل إعلام محلية. ووقع الاتفاق يوم الخميس بين القوات الجوية البنغلاديشية وشركة الصين الوطنية لاستيراد وتصدير تكنولوجيا الطيران في مقر القوات الجوية في دكا، بحسب العلاقات العامة للخدمات المشتركة، دون الكشف عن قيمة العقد النهائية أو جدول التسليم.",
+      "sumUr": "بنگلہ دیش نے چین کے ساتھ 20 جے-10 سی ای کثیر المقاصد لڑاکا طیارے خریدنے کا حکومتی سطح کا معاہدہ کر لیا ہے، جس کا تخمینہ 2.3 ارب ڈالر لگایا گیا ہے، مقامی میڈیا کی رپورٹ۔ معاہدے پر جمعرات کو ڈھاکا میں فضائیہ کے ہیڈکوارٹر میں بنگلہ دیش فضائیہ اور چائنا نیشنل ایرو ٹیکنالوجی امپورٹ اینڈ ایکسپورٹ کارپوریشن کے درمیان دستخط ہوئے، آئی ایس پی آر کے مطابق، جبکہ حتمی قیمت اور ترسیل کا شیڈول ظاہر نہیں کیا گیا۔",
+      "body": [
+        "Bangladesh has signed a government to government agreement with China to acquire 20 J-10CE multirole fighter jets, in a package estimated at $2.3 billion, local media report, in a deal the South China Morning Post described as another breakthrough for Beijing in the global market for advanced combat aircraft. The agreement was signed on Thursday between the Bangladesh Air Force and China National Aero-Technology Import and Export Corporation at the air force's headquarters in Dhaka, Bangladesh's Inter-Services Public Relations said in a statement, and Bangladesh is set to join Pakistan and Uzbekistan in operating the Chinese fighters.",
+        "Bangladesh's Armed Forces Division previously estimated the cost of the acquisition at $2.3 billion including training, logistical support and infrastructure, according to Bangladeshi media reports, although neither the final contract value nor the delivery schedule was disclosed in the statement. AKM Shamsul Islam, defence adviser to Bangladesh's prime minister, described the agreement as a historic milestone in the modernisation of the country's air force and said Dhaka hopes the partnership will grow into sustainable cooperation in training, technical expertise, maintenance and institutional capacity building, while the Inter-Services Public Relations said the acquisition would strengthen air defence and operational capabilities and enhance defence cooperation between Bangladesh and China.",
+        "The agreement opens a new chapter in a military aviation relationship stretching back nearly five decades, from Bangladesh's first Chinese-made F-6 jets in 1977 and F-7s in the 1980s to China becoming its main supplier of combat aircraft. Bangladesh's existing fighter fleet consists largely of ageing Chinese-made F-7s alongside a smaller number of Russian-made MiG-29s, so the J-10CEs represent a considerable technological leap, and cost appears to have weighed heavily in Dhaka's decision, with the aircraft priced at $62.7 million each under the procurement proposal and the estimated cost including associated expenses rising to about $115 million per aircraft.",
+        "The J-10C introduced a Chinese-developed active electronically scanned array radar, improved data links and electronic systems, and later a domestically produced engine, laying the foundation for the export-oriented J-10CE, and its international profile was further boosted during last year's four-day conflict between India and Pakistan. Two US officials told Reuters that Pakistani J-10s had shot down at least two Indian aircraft, with one saying a French-built Rafale was among them, although India has disputed Pakistan's claims about its aircraft losses, and Bangladesh had already begun pursuing the acquisition before that conflict.",
+        "Pakistan became the J-10CE's first foreign operator in March 2022 and Uzbekistan its second confirmed foreign operator in August, while Indonesia reportedly plans to acquire at least 42 J-10 fighters, and there is no indication that Bangladesh's order includes the YJ-21E/S air-launched ballistic missile or the twin-seat J-10CSE variant displayed at this month's Zhuhai air show. The desk will update this story as more details emerge. Read the source for details in the South China Morning Post report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/bangladesh-china-j10ce-fighter-jets-deal.html"
+    },
     {
       "sec": "World",
       "reg": "Asia",
@@ -93,29 +162,6 @@
         "The desk will update this story as more details emerge. Read the source for details in the Reuters report linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/south-african-sprinter-clarence-munyai-dies-28.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Europe",
-      "time": "00:56 PKT",
-      "src": "Al Jazeera",
-      "srcUrl": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-      "place": "Helsinki, Finland",
-      "slug": "finland-shoots-down-suspected-drone-missile",
-      "en": "Finland has summoned Russia's ambassador over a likely Russian cruise missile shot down in Finnish airspace, as NATO vows to strengthen its eastern defences, Al Jazeera reports",
-      "ar": "استدعت فنلندا سفير روسيا بشأن صاروخ كروز روسي محتمل أسقط في الأجواء الفنلندية، بينما تعهد حلف الناتو بتعزيز دفاعاته الشرقية، بحسب الجزيرة",
-      "ur": "فن لینڈ نے اپنی فضائی حدود میں مار گرائے گئے ممکنہ روسی کروز میزائل پر روسی سفیر کو طلب کر لیا ہے، جبکہ نیٹو نے اپنے مشرقی دفاع کو مضبوط بنانے کا عہد کیا ہے، الجزیرہ کی رپورٹ",
-      "sum": "Finland has summoned Russia's ambassador over a likely Russian cruise missile shot down in Finnish airspace, as NATO vows to strengthen its eastern defences, Al Jazeera reports. President Alexander Stubb said the object was highly likely an armed Russian air-launched cruise missile, while stressing there was no evidence Finland was deliberately targeted.",
-      "sumAr": "استدعت فنلندا سفير روسيا بشأن صاروخ كروز روسي محتمل أسقط في الأجواء الفنلندية، بينما تعهد حلف الناتو بتعزيز دفاعاته الشرقية، بحسب الجزيرة. وقال الرئيس ألكسندر ستوب إن الجسم كان على الأرجح صاروخ كروز روسيا مسلحا أطلق من الجو، مؤكدا في الوقت نفسه عدم وجود دليل على أن فنلندا استهدفت عمدا.",
-      "sumUr": "فن لینڈ نے اپنی فضائی حدود میں مار گرائے گئے ممکنہ روسی کروز میزائل پر روسی سفیر کو طلب کر لیا ہے، جبکہ نیٹو نے اپنے مشرقی دفاع کو مضبوط بنانے کا عہد کیا ہے، الجزیرہ کی رپورٹ۔ صدر الیگزینڈر اسٹب نے کہا کہ یہ جسم غالبا طیارے سے داغا گیا مسلح روسی کروز میزائل تھا، تاہم انہوں نے زور دیا کہ اس بات کا کوئی ثبوت نہیں کہ فن لینڈ کو جان بوجھ کر نشانہ بنایا گیا تھا۔",
-      "body": [
-        "Finland has summoned Russia's ambassador to demand an explanation after its air force shot down an object that President Alexander Stubb says was highly likely an armed Russian air-launched cruise missile, Al Jazeera reports. Foreign Minister Elina Valtonen announced the summons on Friday, two days after the object was brought down in a remote part of central Finland.",
-        "Finnish authorities said they had received a warning from Russian air traffic controllers in St Petersburg that an object was approaching Finnish airspace. According to the Finnish Border Guard, it remained in Finnish airspace for about 35 minutes after entering from Russia, before air force jets intercepted and shot it down over a forest in central Finland. Nobody was injured. Stubb identified the suspected missile as a Kh-101, launched from a strategic bomber and flying at low altitude to avoid detection, with a warhead of about 450 kilogrammes of the kind extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
-        "Stubb stressed that nothing so far indicated Russia had intentionally targeted Finland, adding that the country is not facing a direct military threat, while underlining the seriousness of the incident. If confirmed, it would mark the first interception of a Russian cruise missile in the Nordic and Baltic region since Russia launched its full-scale invasion of Ukraine in February 2022, and Finnish air force commander Timo Herranen said the interception was believed to be the country's first military engagement with a hostile target on Finnish territory since the Second World War. Kremlin spokesman Dmitry Peskov said he would await an investigation before commenting.",
-        "NATO has vowed to strengthen its eastern defences as allies rallied behind Helsinki, with Secretary-General Mark Rutte blaming the incident on Russia's war in Ukraine and European Union foreign policy chief Kaja Kallas saying any threat to Finland's security concerns the whole bloc. Finland, which shares a 1,340 kilometre border with Russia, joined NATO in 2023, and Poland has urged fellow members to consider intercepting drones and missiles threatening their territory.",
-        "The desk will update this story as more details emerge. Read the source for details in the Al Jazeera report linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html"
     },
     {
       "sec": "World",
@@ -1239,28 +1285,6 @@
         "In fiscal 2027, Japan will use the deep-sea drilling vessel Chikyu to test ways to increase sediment recovery, offshore dewatering and transfers, while studying designs for specialised extraction, dewatering and transport vessels, Reuters reports. The government will work with research institutions and private companies to lower production costs, a key hurdle to commercialisation, and it said in November it would begin full-scale test mining of the seabed mud in February 2027. The desk will update this story as further details emerge. The Reuters report is linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/japan-rare-earth-push-minamitori-island.html"
-    },
-    {
-      "sec": "Business",
-      "reg": "Asia",
-      "time": "07:07 PKT",
-      "src": "Reuters",
-      "srcUrl": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
-      "place": "Tokyo, Japan",
-      "slug": "japan-cabinet-approves-record-budget",
-      "en": "Japan's cabinet has approved a record $937 billion budget for the next fiscal year, backing Prime Minister Sanae Takaichi's push on defence, public investment and tax relief, Reuters reports",
-      "ar": "وافق مجلس الوزراء الياباني على ميزانية قياسية بقيمة 937 مليار دولار للسنة المالية المقبلة، دعما لدفع رئيسة الوزراء ساناي تاكايتشي بشأن الدفاع والاستثمار العام والتخفيف الضريبي، كما أفادت رويترز",
-      "ur": "جاپان کی کابینہ نے اگلے مالی سال کے لیے 937 ارب ڈالر کا ریکارڈ بجٹ منظور کر لیا ہے، جو وزیراعظم سانائے تاکائیچی کے دفاع، عوامی سرمایہ کاری اور ٹیکس ریلیف کے عزم کی حمایت کرتا ہے، رائٹرز نے رپورٹ کیا",
-      "sum": "Japan's cabinet has approved a record $937 billion budget for the next fiscal year, backing Prime Minister Sanae Takaichi's push on defence, public investment and tax relief, Reuters reports. The plan caps new bond issuance at 39.5 trillion yen, but it raises fresh doubts about long-term fiscal sustainability as debt-servicing costs climb to a record.",
-      "sumAr": "وافق مجلس الوزراء الياباني على ميزانية قياسية بقيمة 937 مليار دولار للسنة المالية المقبلة، دعما لدفع رئيسة الوزراء ساناي تاكايتشي بشأن الدفاع والاستثمار العام والتخفيف الضريبي، كما أفادت رويترز. وتحد الخطة من إصدار سندات جديدة عند 39.5 تريليون ين، لكنها تثير شكوكا جديدة بشأن الاستدامة المالية على المدى الطويل مع صعود تكاليف خدمة الدين إلى مستوى قياسي.",
-      "sumUr": "جاپان کی کابینہ نے اگلے مالی سال کے لیے 937 ارب ڈالر کا ریکارڈ بجٹ منظور کر لیا ہے، جو وزیراعظم سانائے تاکائیچی کے دفاع، عوامی سرمایہ کاری اور ٹیکس ریلیف کے عزم کی حمایت کرتا ہے، رائٹرز نے رپورٹ کیا۔ اس منصوبے میں نئے بانڈز کے اجرا کی حد 39.5 کھرب ین رکھی گئی ہے، لیکن قرض کی ادائیگی کے اخراجات ریکارڈ سطح پر پہنچنے سے طویل مدتی مالی استحکام پر نئے خدشات پیدا ہو گئے ہیں۔",
-      "body": [
-        "Prime Minister Sanae Takaichi's cabinet on Friday approved a record $937 billion budget for the next fiscal year, putting her aggressive spending agenda into action while raising fresh doubts about its long-term fiscal sustainability, Reuters reports. The 151.7 trillion yen budget, nearly 30 trillion yen above this year's initial plan, underscores Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
-        "Despite the spending surge, the government capped new bond issuance at 39.5 trillion yen, honouring Takaichi's pledge to keep borrowing around 40 trillion yen, largely thanks to a projected jump in tax revenue, Reuters reports. That balancing act could soothe immediate market concerns over Japan's fiscal discipline, analysts say, but it also lays bare a central vulnerability in her strategy, since inflation is swelling government coffers for now while rising prices and interest rates will eventually push up spending on debt servicing, social security and other programmes.",
-        "Japan's tax revenue is projected to rise to 99.8 trillion yen in fiscal 2027, up from an estimated 94.1 trillion yen this fiscal year, despite a two-year cut in the consumption tax rate on food to be introduced in April next year. The increase reflects stronger nominal economic growth, with inflation, robust corporate profits and wage gains boosting tax receipts, though Koji Hamada, senior economist at Daiwa Securities, described the projection as a considerably bullish forecast.",
-        "The delayed cost is already visible in the numbers. Debt-servicing costs are projected to reach a record 34.7 trillion yen in fiscal 2027, up from 31.3 trillion yen this fiscal year, and the finance ministry estimated in February that they could climb to 41.3 trillion yen by fiscal 2029, illustrating how rising borrowing costs could gradually erode the fiscal benefits of inflation, Reuters reports. The desk will update this story as further details emerge. The Reuters report is linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/japan-cabinet-approves-record-budget.html"
     },
     {
       "sec": "Weather",
