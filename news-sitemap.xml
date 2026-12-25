@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pakistan-closes-al-jazeera-islamabad-bureau.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T02:00:00+05:00</news:publication_date>
+      <news:title>Pakistan has closed Al Jazeera&#x27;s Islamabad bureau, withdrawing its operating permission after criticism of its Reko Diq attack coverage, a move the network strongly condemns, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-maritime-enforcement-east-of-taiwan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T01:59:00+05:00</news:publication_date>
+      <news:title>Taiwan has urged ships around the island to defy Chinese maritime traffic control orders after Beijing launched a special law enforcement operation east of Taiwan, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/brazil-police-raid-lula-inauguration-plot.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T01:58:00+05:00</news:publication_date>
+      <news:title>Brazilian police raided eight states targeting a network suspected of planning attacks in Brasilia around President Lula&#x27;s January 5 inauguration, seizing explosives in Sao Paulo, police say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/south-african-sprinter-clarence-munyai-dies-28.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -974,14 +998,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T10:04:00+05:00</news:publication_date>
       <news:title>The BBC has filed an appeal to the United Nations after an Iranian military official described the broadcaster as a military target, the BBC says, The Straits Times reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/china-maritime-enforcement-east-of-taiwan.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T10:03:00+05:00</news:publication_date>
-      <news:title>China has launched a second special maritime law enforcement operation and rescue drills in waters east of Taiwan, state broadcaster CCTV reports, calling it a response to Japan and the Philippines, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
