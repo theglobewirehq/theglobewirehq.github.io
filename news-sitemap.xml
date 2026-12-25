@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/west-bank-settlers-fire-palestinian-vehicles.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T17:35:00+05:00</news:publication_date>
+      <news:title>Israeli settlers set fire to five Palestinian vehicles in Majdal Bani Fadil, south of Nablus, early on Friday, Wafa reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-water-shortages-900000.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T17:34:00+05:00</news:publication_date>
+      <news:title>Nearly 900,000 people in Taiz could face severe drinking water shortages without external supplies, as only 31 boreholes remain in the Yemeni city, a UN agency says via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T17:33:00+05:00</news:publication_date>
+      <news:title>Russia says Ukraine violated the Christmas ceasefire 3,210 times in 24 hours, while Ukraine says Russian attacks killed two people in Donetsk, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/nvidia-chips-found-iranian-drones.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
