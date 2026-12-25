@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T04:05:00+05:00</news:publication_date>
+      <news:title>Iraq&#x27;s Kataib Hezbollah says it targeted US forces in Bahrain and a US base in Kuwait on Thursday, in response to US aggression launched from there, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/qatar-un-letters-al-shamal-tanker.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T04:04:00+05:00</news:publication_date>
+      <news:title>Qatar has sent identical letters to the UN chief and Security Council condemning Iran&#x27;s targeting of its LNG tanker Al Shamal, calling it a hostile act, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-christmas-message-gaza-ukraine-sudan.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T04:03:00+05:00</news:publication_date>
+      <news:title>Pope Leo XIV has lamented the suffering of children in Gaza, Ukraine and Sudan in his Christmas message, calling for an end to wars and injustice, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/finland-shoots-down-suspected-drone-missile.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -102,14 +126,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T22:47:00+05:00</news:publication_date>
       <news:title>At least five workers have been killed and several others are feared trapped after an explosion at an illegal coal mine in India&#x27;s northeastern Meghalaya state, local media report via Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T22:46:00+05:00</news:publication_date>
-      <news:title>Kuwait says drone attacks on the country on Thursday were launched from Iraqi territory by armed groups and militias, its foreign ministry says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
