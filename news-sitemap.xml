@@ -1,19 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/houthi-attacks-kill-one-civilian-taiz.html</loc>
+    <loc>https://theglobewirehq.github.io/assets/articles/bayer-roundup-settlement-appeals-cancer-patients.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T08:09:00+05:00</news:publication_date>
-      <news:title>Houthi attacks have killed one civilian and wounded 16 others in Yemen&#x27;s Taiz governorate, a local official says, Al Jazeera reports</news:title>
+      <news:publication_date>2026-12-25T09:13:00+05:00</news:publication_date>
+      <news:title>Dozens of US cancer patients have appealed approval of Bayer&#x27;s $7.25 billion Roundup settlement, threatening a deal meant to resolve tens of thousands of lawsuits, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/navient-investigates-1-1-million-records-theft.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T09:12:00+05:00</news:publication_date>
+      <news:title>US student loan firm Navient is investigating claims a cyber extortion group stole about 1.1 million loan records, including credit scores and debt details, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tokyo-core-inflation-3-1-december.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T09:11:00+05:00</news:publication_date>
+      <news:title>Core inflation in Japan&#x27;s capital Tokyo rose 3.1% in December from a year earlier, staying above the central bank&#x27;s 2% target for a fourth straight month, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iraq-al-jurf-air-strike-two-vehicles.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T08:08:00+05:00</news:publication_date>
-      <news:title>Iraq says it found no evidence of an air strike or casualties in Jurf al-Nasr south of Baghdad, contradicting reports of a deadly blast there, Al Jazeera reports</news:title>
+      <news:publication_date>2026-12-25T09:10:00+05:00</news:publication_date>
+      <news:title>At least five people were killed in an incident involving vehicles of Iraq&#x27;s Iran-backed Kataib Hezbollah militia south of Baghdad, with the cause disputed, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthi-attacks-kill-one-civilian-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:09:00+05:00</news:publication_date>
+      <news:title>Houthi attacks have killed one civilian and wounded 16 others in Yemen&#x27;s Taiz governorate, a local official says, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
