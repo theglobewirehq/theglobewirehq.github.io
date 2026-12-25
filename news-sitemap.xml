@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T21:45:00+05:00</news:publication_date>
+      <news:title>Ousted Bangladeshi Prime Minister Sheikh Hasina will return on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-warns-us-ground-forces-high-costs.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T21:44:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s IRGC spokesman has warned the US of high costs if it deploys ground forces against Iran, saying US carriers have moved at least 700km away, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-75-air-strikes-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T21:43:00+05:00</news:publication_date>
+      <news:title>Yemeni government forces say they neutralised 987 Houthi fighters in 1,257 operations, including 85 air strikes, across several fronts, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-warns-us-chip-bill-supply-chain-chaos.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -14,14 +38,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T20:43:00+05:00</news:publication_date>
       <news:title>At least 19 people have been killed and 12 injured in a crowd crush in Calabar, Nigeria, after false reports of a Christmas rice handout drew large crowds, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/yemen-75-air-strikes-taiz.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T18:40:00+05:00</news:publication_date>
-      <news:title>Yemen's government forces say they carried out 75 air strikes on Houthi positions along the front lines in Taiz and thwarted an attack on the eastern and Sabir fronts, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -814,14 +830,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T13:15:00+05:00</news:publication_date>
       <news:title>France will hold its 2027 presidential election a week earlier than planned, on April 11 and April 25, the Elysee says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:14:00+05:00</news:publication_date>
-      <news:title>Ousted Bangladesh PM Sheikh Hasina plans to return home by Saturday night through a land border from India, ending more than two years in exile, an aide says, AP reports</news:title>
     </news:news>
   </url>
   <url>
