@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthi-attacks-kill-one-civilian-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:09:00+05:00</news:publication_date>
+      <news:title>Houthi attacks have killed one civilian and wounded 16 others in Yemen&#x27;s Taiz governorate, a local official says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-al-jurf-air-strike-two-vehicles.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:08:00+05:00</news:publication_date>
+      <news:title>Iraq says it found no evidence of an air strike or casualties in Jurf al-Nasr south of Baghdad, contradicting reports of a deadly blast there, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-government-325-houthi-killed-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:07:00+05:00</news:publication_date>
+      <news:title>Yemen&#x27;s government forces say at least 325 Houthi fighters have been killed and more than 570 wounded in clashes and air attacks in Taiz, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iss-urgent-christmas-eve-spacewalk.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:06:00+05:00</news:publication_date>
+      <news:title>Two astronauts have concluded a six-hour spacewalk outside the International Space Station, beginning repairs to a faulty cooling pump, NASA says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/japan-rare-earth-push-minamitori-island.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -169,14 +201,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/iraq-al-jurf-air-strike-two-vehicles.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T01:51:00+05:00</news:publication_date>
-      <news:title>An air strike has targeted two vehicles in Iraq&#x27;s al-Jurf district, north of Babil, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-city-zeitoun-strike-industrial-residential.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -294,14 +318,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T21:39:00+05:00</news:publication_date>
       <news:title>Health authorities in rebel-held eastern DR Congo have recorded 44 Ebola cases and 24 deaths, four times the national figures for those areas, documents reviewed by Reuters show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/iss-urgent-christmas-eve-spacewalk.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T20:40:00+05:00</news:publication_date>
-      <news:title>Two astronauts have begun an urgent Christmas Eve spacewalk outside the International Space Station to replace a failed cooling pump, NASA says, with a second outing planned Saturday</news:title>
     </news:news>
   </url>
   <url>
