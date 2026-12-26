@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/boko-haram-kills-56-chadian-soldiers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T13:30:00+05:00</news:publication_date>
+      <news:title>A Boko Haram attack has killed 56 Chadian soldiers and injured 145 others, Chad&#x27;s army says, in one of the deadliest recent cross-border attacks by the Nigeria-based group, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/turkiye-begins-s400-transfer.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T13:29:00+05:00</news:publication_date>
+      <news:title>Indonesia says it is not planning to buy Russian-made S-400 air defence systems from Turkey, denying reports of a transfer and saying no agreement exists, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T13:28:00+05:00</news:publication_date>
+      <news:title>Ethiopia has called fighting near its Sudan border alarming and denied claims that recent RSF attacks were launched from Ethiopian territory, urging an immediate ceasefire, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bandipora-avalanche-kills-three.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T13:27:00+05:00</news:publication_date>
+      <news:title>An avalanche has killed at least three people in Indian Kashmir and a falling boulder killed four tourists, as heavy snowfall suspended Srinagar airport flights, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -78,14 +110,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T09:19:00+05:00</news:publication_date>
       <news:title>Hezbollah supporters clashed with security forces near Beirut&#x27;s Grand Serail as protests resumed after a Christmas pause, with firecrackers thrown and gunfire reported, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/bandipora-avalanche-kills-three.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T09:18:00+05:00</news:publication_date>
-      <news:title>Three people, including a five-year-old boy, have been killed and a five-year-old girl is missing after a snow avalanche buried homes in Bandipora, Jammu and Kashmir, officials say</news:title>
     </news:news>
   </url>
   <url>
@@ -457,14 +481,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T13:23:00+05:00</news:publication_date>
-      <news:title>Sudan&#x27;s army says RSF fighters crossed the border from Ethiopia at dawn and attacked its positions in Gedaref State, opening a new front in the civil war, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/mongolia-provinces-face-winter-dzud.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -734,14 +750,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T02:54:00+05:00</news:publication_date>
       <news:title>A US judge has temporarily blocked the Trump administration from removing migrant detainees&#x27; locations from a public immigration database, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/turkiye-begins-s400-transfer.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T02:53:00+05:00</news:publication_date>
-      <news:title>Turkey is set to transfer its Russian S-400 missile systems to Indonesia in the coming hours, paving the way to buy US F-35 jets, sources tell Reuters</news:title>
     </news:news>
   </url>
   <url>
