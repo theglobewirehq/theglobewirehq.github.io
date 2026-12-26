@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T09:19:00+05:00</news:publication_date>
+      <news:title>Hezbollah supporters clashed with security forces near Beirut&#x27;s Grand Serail as protests resumed after a Christmas pause, with firecrackers thrown and gunfire reported, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bandipora-avalanche-kills-three.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T09:18:00+05:00</news:publication_date>
+      <news:title>Three people, including a five-year-old boy, have been killed and a five-year-old girl is missing after a snow avalanche buried homes in Bandipora, Jammu and Kashmir, officials say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-50-2-rain-boxing-day-test.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T09:17:00+05:00</news:publication_date>
+      <news:title>Australia reached 50 for 2 before rain cut short the opening session of the Boxing Day Test against New Zealand at the MCG, with Travis Head unbeaten on 35, ESPNcricinfo reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/burnham-falklands-remain-british.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -982,14 +1006,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T14:17:00+05:00</news:publication_date>
       <news:title>Uzbekistan’s president has ordered the removal of the head of state oil and gas company Uzbekneftegaz as the country faces fuel shortages, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T14:16:00+05:00</news:publication_date>
-      <news:title>Hezbollah says it will suspend anti-government protests in Lebanon on December 24 and 25 over fears they would disrupt Christmas celebrations, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
