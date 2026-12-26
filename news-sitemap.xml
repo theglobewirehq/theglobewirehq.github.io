@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T22:52:00+05:00</news:publication_date>
+      <news:title>Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, blocking travellers for hours and forcing passengers to climb a sand berm, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -78,14 +86,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T17:41:00+05:00</news:publication_date>
       <news:title>Bangladesh&#x27;s ousted PM Sheikh Hasina says she will return home on Monday via Benapole despite a death sentence in absentia, as the government dismisses her plan, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:40:00+05:00</news:publication_date>
-      <news:title>Hezbollah supporters have blocked all roads leading to Beirut&#x27;s airport in renewed anti-government protests over a seized explosives case, The Times of Israel reports</news:title>
     </news:news>
   </url>
   <url>
