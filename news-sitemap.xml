@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T16:41:00+05:00</news:publication_date>
+      <news:title>About 15,000 supporters of Bangladesh&#x27;s ousted PM Sheikh Hasina rallied in Faridpur, throwing Molotov cocktails and blocking highways ahead of her planned Monday return, police say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-ebola-cases-exceed-official-figures.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T16:40:00+05:00</news:publication_date>
+      <news:title>The death toll from the Ebola outbreak in DR Congo has surpassed 7,000, government data shows, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T16:39:00+05:00</news:publication_date>
+      <news:title>Sudan&#x27;s foreign minister says Ethiopian aggression through the RSF is a declaration of war, calling for immediate international intervention, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-nuclear-submarine-process-begins.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T16:38:00+05:00</news:publication_date>
+      <news:title>South Korea has begun the process to build a nuclear-powered submarine and is securing budget and detailed design work while seeking US nuclear fuel, President Lee says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/shati-drone-strike-kills-two.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -81,14 +113,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-abiy-warns-sudan-rsf-border.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T13:28:00+05:00</news:publication_date>
-      <news:title>Ethiopia has called fighting near its Sudan border alarming and denied claims that recent RSF attacks were launched from Ethiopian territory, urging an immediate ceasefire, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/bandipora-avalanche-kills-three.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -126,14 +150,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T11:24:00+05:00</news:publication_date>
       <news:title>Israel&#x27;s Defence Minister Avigdor Lieberman has asked for an investigation into former Prime Minister Benjamin Netanyahu over alleged preparations for an attack on Iran, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T11:23:00+05:00</news:publication_date>
-      <news:title>One person has been killed in fresh clashes in Bangladesh&#x27;s Shariatpur district, raising the toll linked to Sheikh Hasina&#x27;s planned December 28 return to 10, News18 reports</news:title>
     </news:news>
   </url>
   <url>
@@ -918,14 +934,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T21:40:00+05:00</news:publication_date>
       <news:title>Yemeni government forces say they neutralised 546 Houthi fighters and damaged 107 items of military equipment in 1,112 operations across battle fronts, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/congo-ebola-cases-exceed-official-figures.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T21:39:00+05:00</news:publication_date>
-      <news:title>Health authorities in rebel-held eastern DR Congo have recorded 44 Ebola cases and 24 deaths, four times the national figures for those areas, documents reviewed by Reuters show</news:title>
     </news:news>
   </url>
   <url>
