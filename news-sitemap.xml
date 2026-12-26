@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/poland-russian-drone-crash.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T03:02:00+05:00</news:publication_date>
+      <news:title>Poland says a Russian drone breached its airspace for about 2 minutes 30 seconds and crashed near Mietkie-Kolonia, with no injuries or damage, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/osce-future-chairs-deal.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T03:01:00+05:00</news:publication_date>
+      <news:title>The OSCE has agreed its next four chairs, Norway, Azerbaijan, Austria and Armenia, overcoming an impasse that threatened the body&#x27;s future, Switzerland says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
