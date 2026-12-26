@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T05:07:00+05:00</news:publication_date>
+      <news:title>Russian missiles have targeted Kyiv about an hour after the 48-hour Christmas truce with Ukraine ended, with blasts heard in the capital, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/king-charles-ai-warning-christmas-message.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T05:06:00+05:00</news:publication_date>
+      <news:title>King Charles has warned in his Christmas message that artificial intelligence must never eclipse humanity, saying technology can bring great harm as well as good, CNA reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/queens-con-edison-explosion-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T05:05:00+05:00</news:publication_date>
+      <news:title>An explosion and fire at a Con Edison substation in Queens, New York, sent smoke over the city early on Christmas Day, with 79 firefighters responding and no injuries reported, NY Post reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -206,14 +230,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T17:34:00+05:00</news:publication_date>
       <news:title>Nearly 900,000 people in Taiz could face severe drinking water shortages without external supplies, as only 31 boreholes remain in the Yemeni city, a UN agency says via Al Jazeera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T17:33:00+05:00</news:publication_date>
-      <news:title>Russia says Ukraine violated the Christmas ceasefire 3,210 times in 24 hours, while Ukraine says Russian attacks killed two people in Donetsk, AP reports</news:title>
     </news:news>
   </url>
   <url>
