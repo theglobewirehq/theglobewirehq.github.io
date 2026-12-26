@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ras-isa-port-air-strikes-yemen.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T07:12:00+05:00</news:publication_date>
+      <news:title>Air strikes have hit Yemen&#x27;s Ras Isa and as-Salif ports at dawn on Saturday, the second attack on Ras Isa in less than 24 hours, Houthi-aligned media report via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ecuador-landslides-kill-17-esmeraldas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T07:11:00+05:00</news:publication_date>
+      <news:title>At least 17 people have been killed in landslides triggered by heavy rains in northern Ecuador&#x27;s Esmeraldas province amid El Nino flooding, the infrastructure minister says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-warship-spotted-off-cuba.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T07:10:00+05:00</news:publication_date>
+      <news:title>A US Navy warship has been spotted off Cuba&#x27;s coast as fears of a possible US military strike mount, with footage verified by Reuters showing it near Playa Covarrubias</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/indonesia-sulawesi-earthquake-5-5-minahasa.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -230,14 +254,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T18:38:00+05:00</news:publication_date>
       <news:title>Iran's IRGC spokesman Brigadier General Hossein Mohebbi has warned Iran will turn US artificial intelligence infrastructure into ashes if hostilities resume, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ras-isa-port-air-strikes-yemen.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T18:37:00+05:00</news:publication_date>
-      <news:title>Air strikes have hit Yemen's Ras Isa port, killing one person and wounding 10, Houthi-affiliated media say via Al Jazeera, as a vessel unloading fuel was also struck, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
