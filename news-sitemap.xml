@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/indonesia-sulawesi-earthquake-5-5-minahasa.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:10:00+05:00</news:publication_date>
+      <news:title>A magnitude 5.5 earthquake has struck Minahasa in Indonesia&#x27;s Sulawesi region at a depth of 35km, the European-Mediterranean Seismological Centre says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/north-korea-kim-samjiyon-ski-resort-opening.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:09:00+05:00</news:publication_date>
+      <news:title>North Korean leader Kim Jong Un has attended the grand opening of the Samjiyon ski resort with his family, hailing it as a revolutionary success, state media say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jammu-srinagar-boulder-crushes-cab-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:08:00+05:00</news:publication_date>
+      <news:title>Four tourists from Odisha have been killed and four others injured after a massive boulder crushed their cab on the Jammu-Srinagar highway near Banihal, officials say, PTI reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
