@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T14:33:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s navy says a third oil tanker has caught fire east of the Strait of Hormuz after striking a naval mine overnight, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-april-15-hamas-disarm-deadline.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T14:32:00+05:00</news:publication_date>
+      <news:title>Israel has reportedly set April 15, 2027 as the deadline for Hamas to disarm in Gaza, warning operations could resume if it fails, Channel 13 reports via Turkiye Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bangladesh-measles-death-toll-1495.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T14:31:00+05:00</news:publication_date>
+      <news:title>Two more children have died with measles-like symptoms in Bangladesh, taking the combined confirmed and suspected measles death toll to 1,495 this year, TBS reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/beit-lahiya-artillery-kills-two.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T14:30:00+05:00</news:publication_date>
+      <news:title>Two Palestinians have been killed and several wounded in an Israeli artillery attack on Beit Lahiya in northern Gaza, local medical sources told Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/boko-haram-kills-56-chadian-soldiers.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -462,14 +494,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T13:26:00+05:00</news:publication_date>
       <news:title>The death toll from a suicide bombing at a funeral in Pakistan&#x27;s Khyber district has risen to at least 27, with dozens wounded, officials say, AFP reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T13:25:00+05:00</news:publication_date>
-      <news:title>Iran&#x27;s army says two more tankers hit sea mines and caught fire east of the Strait of Hormuz, taking the total to 14 incidents in two days, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
