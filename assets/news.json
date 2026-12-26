@@ -1,8 +1,30 @@
 {
-  "edition": "Saturday 26 December 2026, 21:50 PKT",
-  "editionAr": "السبت 26 ديسمبر 2026، 21:50 بتوقيت باكستان",
-  "editionUr": "ہفتہ 26 دسمبر 2026، 21:50 PKT",
+  "edition": "Saturday 26 December 2026, 22:52 PKT",
+  "editionAr": "السبت 26 ديسمبر 2026، 22:52 بتوقيت باكستان",
+  "editionUr": "ہفتہ 26 دسمبر 2026، 22:52 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "22:52 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/",
+      "place": "Beirut, Lebanon",
+      "slug": "hezbollah-suspends-lebanon-protests-christmas",
+      "en": "Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, blocking travellers for hours and forcing passengers to climb a sand berm, Reuters reports",
+      "ar": "نظم حزب الله يوم السبت أطول اعتصام له حتى الآن خارج مطار بيروت، ما عرقل المسافرين لساعات وأجبر الركاب على تسلق ساتر رملي، كما أفادت رويترز",
+      "ur": "حزب اللہ نے ہفتے کو بیروت ایئرپورٹ کے باہر اب تک کا سب سے طویل دھرنا دیا، جس سے مسافر گھنٹوں رکے رہے اور انہیں ریت کے بند پر چڑھنا پڑا، رائٹرز کی رپورٹ",
+      "sum": "Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, blocking travellers for hours and forcing passengers to climb a sand berm, Reuters reports. The sit-in began just after noon local time and the road was still blocked six hours later, while Middle East Airlines cancelled an evening flight to Doha citing the current circumstances.",
+      "sumAr": "نظم حزب الله يوم السبت أطول اعتصام له حتى الآن خارج مطار بيروت، ما عرقل المسافرين لساعات وأجبر الركاب على تسلق ساتر رملي، كما أفادت رويترز. وبدأ الاعتصام بعد ظهر اليوم بقليل وظل الطريق مغلقا بعد ست ساعات، فيما ألغت شركة طيران الشرق الأوسط رحلة مسائية إلى الدوحة بسبب الظروف الحالية.",
+      "sumUr": "حزب اللہ نے ہفتے کو بیروت ایئرپورٹ کے باہر اب تک کا سب سے طویل دھرنا دیا، جس سے مسافر گھنٹوں رکے رہے اور انہیں ریت کے بند پر چڑھنا پڑا، رائٹرز کی رپورٹ۔ دھرنا مقامی وقت کے مطابق دوپہر کے فورا بعد شروع ہوا اور چھ گھنٹے بعد بھی سڑک بند تھی، جبکہ مڈل ایسٹ ایئرلائنز نے موجودہ صورتحال کا حوالہ دے کر دوحہ کی شام کی پرواز منسوخ کر دی۔",
+      "body": [
+        "Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, Reuters reports, blocking travellers from reaching Lebanon's main airport for hours. The sit-in began just after 12:00 p.m. local time and the road was still blocked six hours later, far longer than previous sit-ins, which lasted only a few hours.",
+        "The group created a sand berm outside the airport, and passengers who had either arrived in Beirut or had departing flights were forced to climb across the dirt to get through. Middle East Airlines said it had cancelled an outgoing evening flight to Doha, citing the current circumstances, though it did not cite the protests and other evening flights were still scheduled, according to the airport's website.",
+        "Saturday's action marked the resumption of Hezbollah's demonstrations after it suspended protests over Christmas Eve and Christmas Day. The Iran-backed group has been protesting for weeks in a bid to reverse government decisions banning its military activities, and the airport sit-in showed the campaign returning at its most disruptive yet.",
+        "The desk will update this story as more details emerge. Read the source for details in the Reuters report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -213,28 +235,6 @@
         "Hasina, 79, was deposed in August 2024 after a mass student-led uprising, and a court in Bangladesh later sentenced her to death in absentia over her government's deadly crackdown on protesters, a charge she denied. Bangladesh has said she can only return through extradition from India to face legal charges, and clashes between rival political factions have killed at least 26 people since November, according to police and rights groups. The desk will update this story as more details emerge. Read the source for details in the Reuters report linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "17:40 PKT",
-      "src": "The Times of Israel",
-      "srcUrl": "https://www.timesofisrael.com/liveblog-december-26-2026/",
-      "place": "Beirut, Lebanon",
-      "slug": "hezbollah-suspends-lebanon-protests-christmas",
-      "en": "Hezbollah supporters have blocked all roads leading to Beirut's airport in renewed anti-government protests over a seized explosives case, The Times of Israel reports",
-      "ar": "أغلق أنصار حزب الله جميع الطرق المؤدية إلى مطار بيروت في احتجاجات متجددة مناهضة للحكومة بشأن قضية متفجرات مصادرة، بحسب صحيفة تايمز أوف إسرائيل",
-      "ur": "حزب اللہ کے حامیوں نے ضبط شدہ دھماکہ خیز مواد کے کیس پر حکومت مخالف نئے احتجاج میں بیروت ایئرپورٹ کی طرف جانے والی تمام سڑکیں بند کر دی ہیں، ٹائمز آف اسرائیل کی رپورٹ",
-      "sum": "Hezbollah supporters have blocked all roads leading to Beirut's airport in renewed anti-government protests over a seized explosives case, The Times of Israel reports. The action came as the group's demonstrations resumed after a pause for Christmas, following clashes near the Grand Serail earlier on Saturday.",
-      "sumAr": "أغلق أنصار حزب الله جميع الطرق المؤدية إلى مطار بيروت في احتجاجات متجددة مناهضة للحكومة بشأن قضية متفجرات مصادرة، بحسب صحيفة تايمز أوف إسرائيل. وجاء هذا التحرك مع استئناف مظاهرات الجماعة بعد توقف بمناسبة عيد الميلاد، عقب اشتباكات قرب السراي الكبير في وقت سابق يوم السبت.",
-      "sumUr": "حزب اللہ کے حامیوں نے ضبط شدہ دھماکہ خیز مواد کے کیس پر حکومت مخالف نئے احتجاج میں بیروت ایئرپورٹ کی طرف جانے والی تمام سڑکیں بند کر دی ہیں، ٹائمز آف اسرائیل کی رپورٹ۔ یہ اقدام کرسمس کے وقفے کے بعد گروہ کے مظاہروں کے دوبارہ آغاز پر سامنے آیا، ہفتے کو پہلے گرینڈ سرائے کے قریب جھڑپیں بھی ہوئیں۔",
-      "body": [
-        "Hezbollah supporters have blocked all roads leading to Beirut's airport, The Times of Israel reports, as the group's anti-government protests gathered pace again on Saturday. The renewed action is over a seized explosives case, and it cut off the routes into Lebanon's main airport in the capital.",
-        "Earlier on Saturday, Hezbollah supporters clashed with security forces near the Grand Serail in Beirut as the demonstrations resumed after a pause for Christmas. Firecrackers were thrown during the confrontation near the seat of government, and gunfire was also reported as demonstrators returned to the streets of the capital.",
-        "The resumption came after Hezbollah suspended its protests on December 24 and 25, saying the pause was out of consideration for fellow citizens observing Christmas, and that the demonstrations would start again once the holiday had passed. Before the break, the group had been staging daily protests, blocking roads across Beirut and beyond, in some of the most widespread action it had mounted since the campaign began.",
-        "The protests are aimed at pressing the Lebanese government to walk back decisions banning Hezbollah's military activities and prosecuting people accused of smuggling weapons on its behalf. The government, led by President Joseph Aoun and Prime Minister Nawaf Salam, has defended the measures as part of an effort to enforce a state monopoly on arms, while the demonstrations have raised fears of renewed sectarian tension in a country still marked by its 1975 to 1990 civil war. The desk will update this story as more details emerge. Read the source for details in The Times of Israel live coverage linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html"
     },
     {
       "sec": "Middle East",
