@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T12:27:00+05:00</news:publication_date>
+      <news:title>The death toll from an El Nino linked mudslide near San Gaban in southeastern Peru has risen to 73, with about 60 people still missing, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/brazil-retirement-home-fire-kills-14.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T12:26:00+05:00</news:publication_date>
+      <news:title>At least 14 people have been killed and eight injured in a Christmas Day fire at a retirement home in Porto Belo, southern Brazil, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/new-zealand-west-melton-wildfire-16-homes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T12:25:00+05:00</news:publication_date>
+      <news:title>A wildfire in West Melton, New Zealand, has destroyed 16 homes, burned more than 2,900 hectares and forced more than 600 people to evacuate, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/lieberman-seeks-netanyahu-investigation-iran.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -718,14 +742,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T02:53:00+05:00</news:publication_date>
       <news:title>Turkey is set to transfer its Russian S-400 missile systems to Indonesia in the coming hours, paving the way to buy US F-35 jets, sources tell Reuters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/peru-mudslide-death-toll-61.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T02:52:00+05:00</news:publication_date>
-      <news:title>The death toll from a landslide in southern Peru has climbed to at least 64 amid heavy El Nino rains, regional authorities say, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
