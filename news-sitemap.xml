@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lieberman-seeks-netanyahu-investigation-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T11:24:00+05:00</news:publication_date>
+      <news:title>Israel&#x27;s Defence Minister Avigdor Lieberman has asked for an investigation into former Prime Minister Benjamin Netanyahu over alleged preparations for an attack on Iran, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T11:23:00+05:00</news:publication_date>
+      <news:title>One person has been killed in fresh clashes in Bangladesh&#x27;s Shariatpur district, raising the toll linked to Sheikh Hasina&#x27;s planned December 28 return to 10, News18 reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bannu-two-terrorists-asi-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T11:22:00+05:00</news:publication_date>
+      <news:title>Police killed two alleged terrorists in an exchange of fire in Bannu, while a Special Branch assistant sub-inspector was shot dead in a separate targeted attack, The Express Tribune reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/araghchi-hormuz-reopening-us-halt-aggression.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -254,14 +278,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T22:48:00+05:00</news:publication_date>
       <news:title>Israel says its forces destroyed five Hezbollah tunnel routes in southern Lebanon, with Defence Minister Avigdor Lieberman vowing to keep pursuing the group, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T21:45:00+05:00</news:publication_date>
-      <news:title>Ousted Bangladeshi Prime Minister Sheikh Hasina will return on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
