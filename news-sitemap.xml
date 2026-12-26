@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-school-strike-kills-seven.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:44:00+05:00</news:publication_date>
+      <news:title>Seven people have been killed in a strike on a school in Yemen&#x27;s central city of Taiz amid escalating fighting between the Houthis and the Saudi-backed government, medical sources told Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bauchi-christmas-crowd-crush-kills-20.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:43:00+05:00</news:publication_date>
+      <news:title>A Christmas crowd crush has killed at least 20 people in Nigeria&#x27;s Bauchi state as people gathered at Government House for an annual gift distribution, the governor says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:42:00+05:00</news:publication_date>
+      <news:title>Russian strikes after the Christmas truce ended have killed at least four people and injured 22 across Ukraine, leaving large parts of Kyiv without water and power, officials say, CNN reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lower-orakzai-drone-kills-constable.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:41:00+05:00</news:publication_date>
+      <news:title>A militant drone attack on a police post in Lower Orakzai, Khyber Pakhtunkhwa, has killed a police constable and wounded two labourers, police say, Arab News reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -270,14 +302,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T06:08:00+05:00</news:publication_date>
       <news:title>Four tourists from Odisha have been killed and four others injured after a massive boulder crushed their cab on the Jammu-Srinagar highway near Banihal, officials say, PTI reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T05:07:00+05:00</news:publication_date>
-      <news:title>Russian missiles have targeted Kyiv about an hour after the 48-hour Christmas truce with Ukraine ended, with blasts heard in the capital, AFP reports</news:title>
     </news:news>
   </url>
   <url>
