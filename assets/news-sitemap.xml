@@ -1,11 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T17:42:00+05:00</news:publication_date>
+      <news:title>Iraq&#x27;s Kataib Hezbollah has warned people living near the US embassy in Baghdad to move away and threatened business partners of PM Ali al-Zaidi, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T16:41:00+05:00</news:publication_date>
-      <news:title>About 15,000 supporters of Bangladesh&#x27;s ousted PM Sheikh Hasina rallied in Faridpur, throwing Molotov cocktails and blocking highways ahead of her planned Monday return, police say</news:title>
+      <news:publication_date>2026-12-26T17:41:00+05:00</news:publication_date>
+      <news:title>Bangladesh&#x27;s ousted PM Sheikh Hasina says she will return home on Monday via Benapole despite a death sentence in absentia, as the government dismisses her plan, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T17:40:00+05:00</news:publication_date>
+      <news:title>Hezbollah supporters have blocked all roads leading to Beirut&#x27;s airport in renewed anti-government protests over a seized explosives case, The Times of Israel reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T17:39:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s military says four tankers caught fire after hitting mines near the Strait of Hormuz today while using channels not authorised by Tehran, state TV reports</news:title>
     </news:news>
   </url>
   <url>
@@ -62,14 +86,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T15:33:00+05:00</news:publication_date>
       <news:title>A swarm of 127 earthquakes in under 17 hours struck the Phlegraean Fields volcanic caldera near Naples on December 22-23, including a magnitude 4.0 tremor, Euronews reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T14:33:00+05:00</news:publication_date>
-      <news:title>Iran&#x27;s navy says a third oil tanker has caught fire east of the Strait of Hormuz after striking a naval mine overnight, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -182,14 +198,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T10:21:00+05:00</news:publication_date>
       <news:title>At least eight workers have been killed in an explosion at an illegal rat-hole coal mine in Meghalaya&#x27;s East Jaintia Hills, with several others feared trapped, PTI reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T09:19:00+05:00</news:publication_date>
-      <news:title>Hezbollah supporters clashed with security forces near Beirut&#x27;s Grand Serail as protests resumed after a Christmas pause, with firecrackers thrown and gunfire reported, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
