@@ -1,8 +1,29 @@
 {
-  "edition": "Sunday 27 December 2026, 00:57 PKT",
-  "editionAr": "الأحد 27 ديسمبر 2026، 00:57 بتوقيت باكستان",
-  "editionUr": "اتوار 27 دسمبر 2026، 00:57 PKT",
+  "edition": "Sunday 27 December 2026, 01:59 PKT",
+  "editionAr": "الأحد 27 ديسمبر 2026، 01:59 بتوقيت باكستان",
+  "editionUr": "اتوار 27 دسمبر 2026، 01:59 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "01:59 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/",
+      "place": "Tel Aviv, Israel",
+      "slug": "netanyahu-tel-aviv-protest-tonight",
+      "en": "Pro-Netanyahu protesters have clashed with Israeli police and set fires after blocking a main highway in Tel Aviv during a protest against the new government, Reuters reports",
+      "ar": "اشتبك متظاهرون مؤيدون لنتنياهو مع الشرطة الإسرائيلية وأشعلوا النيران بعد إغلاق طريق سريع رئيسي في تل أبيب خلال احتجاج ضد الحكومة الجديدة، بحسب رويترز",
+      "ur": "نیتن یاہو کے حامی مظاہرین نے تل ابیب میں نئی حکومت کے خلاف احتجاج کے دوران ایک اہم شاہراہ بند کرنے کے بعد اسرائیلی پولیس سے جھڑپیں کیں اور آگ لگا دی، روئٹرز کی رپورٹ",
+      "sum": "Pro-Netanyahu protesters have clashed with Israeli police and set fires after blocking a main highway in Tel Aviv during a protest against the new government, Reuters reports. The clashes followed the blocking of a main highway in Tel Aviv during the protest against the new government.",
+      "sumAr": "اشتبك متظاهرون مؤيدون لنتنياهو مع الشرطة الإسرائيلية وأشعلوا النيران بعد إغلاق طريق سريع رئيسي في تل أبيب خلال احتجاج ضد الحكومة الجديدة، بحسب رويترز. وجاءت الاشتباكات بعد إغلاق طريق سريع رئيسي في تل أبيب خلال الاحتجاج ضد الحكومة الجديدة.",
+      "sumUr": "نیتن یاہو کے حامی مظاہرین نے تل ابیب میں نئی حکومت کے خلاف احتجاج کے دوران ایک اہم شاہراہ بند کرنے کے بعد اسرائیلی پولیس سے جھڑپیں کیں اور آگ لگا دی، روئٹرز کی رپورٹ۔ یہ جھڑپیں نئی حکومت کے خلاف احتجاج کے دوران تل ابیب میں ایک اہم شاہراہ بند کیے جانے کے بعد ہوئیں۔",
+      "body": [
+        "Pro-Netanyahu protesters clashed with Israeli police in Tel Aviv and set fires after blocking a main highway in the city, Reuters reports. The confrontation came during a protest against the new government.",
+        "The protest brought supporters of Netanyahu onto a main highway in Tel Aviv, where they blocked the road before clashing with police and setting fires. The desk is awaiting further details on the scale of the gathering and any response from the authorities.",
+        "The desk will update this story as more details emerge from Tel Aviv. Read the source for details in the Reuters report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -67,6 +88,27 @@
       "url": "https://theglobewirehq.github.io/assets/articles/rogers-canada-cyber-incident.html"
     },
     {
+      "sec": "Business",
+      "reg": "Americas",
+      "time": "00:54 PKT",
+      "src": "Reuters",
+      "srcUrl": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/",
+      "place": "Brazil",
+      "slug": "lula-davos-return-20-years",
+      "en": "Brazil's President Lula says he will attend the World Economic Forum in Davos for the first time in 20 years to advocate for multilateralism, Reuters reports",
+      "ar": "قال رئيس البرازيل لولا إنه سيحضر المنتدى الاقتصادي العالمي في دافوس لأول مرة منذ 20 عاما للدفاع عن تعددية الأطراف، بحسب رويترز",
+      "ur": "برازیل کے صدر لولا کا کہنا ہے کہ وہ کثیر الجہتی تعاون کی حمایت کے لیے 20 سال میں پہلی بار ڈیووس میں عالمی اقتصادی فورم میں شرکت کریں گے، روئٹرز کی رپورٹ",
+      "sum": "Brazil's President Lula says he will attend the World Economic Forum in Davos for the first time in 20 years to advocate for multilateralism, Reuters reports. Lula said he would use the return to Davos to advocate for multilateralism.",
+      "sumAr": "قال رئيس البرازيل لولا إنه سيحضر المنتدى الاقتصادي العالمي في دافوس لأول مرة منذ 20 عاما للدفاع عن تعددية الأطراف، بحسب رويترز. وقال لولا إنه سيستخدم عودته إلى دافوس للدفاع عن تعددية الأطراف.",
+      "sumUr": "برازیل کے صدر لولا کا کہنا ہے کہ وہ کثیر الجہتی تعاون کی حمایت کے لیے 20 سال میں پہلی بار ڈیووس میں عالمی اقتصادی فورم میں شرکت کریں گے، روئٹرز کی رپورٹ۔ لولا نے کہا کہ وہ ڈیووس واپسی کو کثیر الجہتی تعاون کی حمایت کے لیے استعمال کریں گے۔",
+      "body": [
+        "Brazil's President Lula says he will attend the World Economic Forum in Davos for the first time in 20 years, Reuters reports. Lula said he would use the visit to advocate for multilateralism.",
+        "The planned return would bring Lula back to the annual gathering in Davos after two decades away, with multilateralism at the centre of his message. The desk is awaiting further details on his programme at the forum.",
+        "The desk will update this story as more details emerge. Read the source for details in the Reuters report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/lula-davos-return-20-years.html"
+    },
+    {
       "sec": "World",
       "reg": "Europe",
       "time": "23:56 PKT",
@@ -109,27 +151,6 @@
         "The desk will update this story as more details emerge. Read the source for details in the Reuters report linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html"
-    },
-    {
-      "sec": "Middle East",
-      "reg": "Middle East",
-      "time": "21:50 PKT",
-      "src": "AFP",
-      "srcUrl": "https://www.dawn.com/news/2053921",
-      "place": "Tel Aviv, Israel",
-      "slug": "netanyahu-tel-aviv-protest-tonight",
-      "en": "Former Israeli PM Benjamin Netanyahu has called supporters to a fresh anti-government protest in Tel Aviv tonight, a week after clashes injured 43 people, AFP reports",
-      "ar": "دعا رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو أنصاره إلى احتجاج جديد مناهض للحكومة في تل أبيب الليلة، بعد أسبوع من اشتباكات أصيب فيها 43 شخصا، كما أفادت وكالة فرانس برس",
-      "ur": "سابق اسرائیلی وزیر اعظم بنجمن نیتن یاہو نے حامیوں کو آج رات تل ابیب میں حکومت مخالف نئے احتجاج کی دعوت دی ہے، ایک ہفتہ قبل جھڑپوں میں 43 افراد زخمی ہوئے تھے، اے ایف پی کی رپورٹ",
-      "sum": "Former Israeli PM Benjamin Netanyahu has called supporters to a fresh anti-government protest in Tel Aviv tonight, a week after clashes injured 43 people, AFP reports. The call comes a week after clashes at an earlier protest left 43 people injured.",
-      "sumAr": "دعا رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو أنصاره إلى احتجاج جديد مناهض للحكومة في تل أبيب الليلة، بعد أسبوع من اشتباكات أصيب فيها 43 شخصا، كما أفادت وكالة فرانس برس. وتأتي الدعوة بعد أسبوع من اشتباكات في احتجاج سابق أسفرت عن إصابة 43 شخصا.",
-      "sumUr": "سابق اسرائیلی وزیر اعظم بنجمن نیتن یاہو نے حامیوں کو آج رات تل ابیب میں حکومت مخالف نئے احتجاج کی دعوت دی ہے، ایک ہفتہ قبل جھڑپوں میں 43 افراد زخمی ہوئے تھے، اے ایف پی کی رپورٹ۔ یہ دعوت ایک ہفتہ قبل کے احتجاج میں جھڑپوں کے بعد آئی ہے جن میں 43 افراد زخمی ہوئے تھے۔",
-      "body": [
-        "Former Israeli PM Benjamin Netanyahu has called supporters to a fresh anti-government protest in Tel Aviv tonight, AFP reports. The call comes a week after clashes injured 43 people, and it sets up another night of demonstrations in the city.",
-        "AFP reported Netanyahu's appeal to supporters to turn out again in Tel Aviv, following the injuries recorded during last week's clashes. The desk is awaiting further details on the size of tonight's gathering and any response from the authorities.",
-        "The desk will update this story as more details emerge. Read the source for details in the AFP report linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html"
     },
     {
       "sec": "World",

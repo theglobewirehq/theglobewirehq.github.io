@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T01:59:00+05:00</news:publication_date>
+      <news:title>Pro-Netanyahu protesters have clashed with Israeli police and set fires after blocking a main highway in Tel Aviv during a protest against the new government, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -25,6 +33,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lula-davos-return-20-years.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T00:54:00+05:00</news:publication_date>
+      <news:title>Brazil&#x27;s President Lula says he will attend the World Economic Forum in Davos for the first time in 20 years to advocate for multilateralism, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -38,14 +54,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T22:52:00+05:00</news:publication_date>
       <news:title>Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, blocking travellers for hours and forcing passengers to climb a sand berm, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T21:50:00+05:00</news:publication_date>
-      <news:title>Former Israeli PM Benjamin Netanyahu has called supporters to a fresh anti-government protest in Tel Aviv tonight, a week after clashes injured 43 people, AFP reports</news:title>
     </news:news>
   </url>
   <url>
