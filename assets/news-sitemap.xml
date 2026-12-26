@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T21:50:00+05:00</news:publication_date>
+      <news:title>Former Israeli PM Benjamin Netanyahu has called supporters to a fresh anti-government protest in Tel Aviv tonight, a week after clashes injured 43 people, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/maldives-christmas-reassurance.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T21:49:00+05:00</news:publication_date>
+      <news:title>The Maldives says tourists can continue Christmas and New Year celebrations as usual after a ban on festive displays drew US criticism, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/riyadh-shrapnel-kills-two-women.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
