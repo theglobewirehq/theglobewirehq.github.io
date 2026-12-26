@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T00:57:00+05:00</news:publication_date>
+      <news:title>Israel&#x27;s military says it struck a senior Hezbollah military wing member in Lebanon&#x27;s Mount Lebanon area to remove an immediate threat, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/florida-stabbing-three-children-woman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T00:56:00+05:00</news:publication_date>
+      <news:title>Three children and a woman were found stabbed to death in a St. Petersburg, Florida apartment after a man called 911 saying he had killed his family, police say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/rogers-canada-cyber-incident.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T00:55:00+05:00</news:publication_date>
+      <news:title>Canada&#x27;s Rogers says a cyber incident hit some internet and TV customers and a third party may have accessed names, addresses, emails and phone numbers, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
