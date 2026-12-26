@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T19:45:00+05:00</news:publication_date>
+      <news:title>Israeli strikes have killed eight Palestinians, including a child, in Gaza on Saturday, the Palestinian Civil Defense says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T19:44:00+05:00</news:publication_date>
+      <news:title>Iraq has put its security and military forces on the highest alert nationwide after Kataib Hezbollah threatened people near the US embassy in Baghdad, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/taiz-school-strike-kills-seven.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -30,14 +46,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T18:41:00+05:00</news:publication_date>
       <news:title>A militant drone attack on a police post in Lower Orakzai, Khyber Pakhtunkhwa, has killed a police constable and wounded two labourers, police say, Arab News reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:42:00+05:00</news:publication_date>
-      <news:title>Iraq&#x27;s Kataib Hezbollah has warned people living near the US embassy in Baghdad to move away and threatened business partners of PM Ali al-Zaidi, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
