@@ -1,8 +1,30 @@
 {
-  "edition": "Saturday 26 December 2026, 22:52 PKT",
-  "editionAr": "السبت 26 ديسمبر 2026، 22:52 بتوقيت باكستان",
-  "editionUr": "ہفتہ 26 دسمبر 2026، 22:52 PKT",
+  "edition": "Saturday 26 December 2026, 23:56 PKT",
+  "editionAr": "السبت 26 ديسمبر 2026، 23:56 بتوقيت باكستان",
+  "editionUr": "ہفتہ 26 دسمبر 2026، 23:56 PKT",
   "stories": [
+    {
+      "sec": "World",
+      "reg": "Europe",
+      "time": "23:56 PKT",
+      "src": "The Times",
+      "srcUrl": "https://www.thetimes.com/world/europe/article/russia-strikes-ukraine-ceasefire-christmas-2026-76nl56nlt",
+      "place": "Kyiv, Ukraine",
+      "slug": "ukraine-christmas-ceasefire-violations-3210",
+      "en": "President Zelensky says Russia used North Korean ballistic missiles against a Kyiv power plant after the Christmas truce ended and warns Moscow is preparing a new massive attack, The Times reports",
+      "ar": "قال الرئيس زيلينسكي إن روسيا استخدمت صواريخ باليستية من كوريا الشمالية ضد محطة طاقة في كييف بعد انتهاء هدنة عيد الميلاد، وحذر من أن موسكو تعد لهجوم ضخم جديد، بحسب صحيفة ذا تايمز",
+      "ur": "صدر زیلینسکی کا کہنا ہے کہ کرسمس جنگ بندی ختم ہونے کے بعد روس نے کیف کے ایک بجلی گھر کے خلاف شمالی کوریا کے بیلسٹک میزائل استعمال کیے اور خبردار کیا کہ ماسکو ایک نئے بڑے حملے کی تیاری کر رہا ہے، دی ٹائمز کی رپورٹ",
+      "sum": "President Zelensky says Russia used North Korean ballistic missiles against a Kyiv power plant after the Christmas truce ended and warns Moscow is preparing a new massive attack, The Times reports. Zelensky said Ukrainian military intelligence has clear information that Russia is preparing a massive attack a few days before New Year, after an assault on Kyiv that killed one person and injured at least 13.",
+      "sumAr": "قال الرئيس زيلينسكي إن روسيا استخدمت صواريخ باليستية من كوريا الشمالية ضد محطة طاقة في كييف بعد انتهاء هدنة عيد الميلاد، وحذر من أن موسكو تعد لهجوم ضخم جديد، بحسب صحيفة ذا تايمز. وقال زيلينسكي إن الاستخبارات العسكرية الأوكرانية لديها معلومات واضحة بأن روسيا تعد لهجوم ضخم قبل أيام من رأس السنة، بعد هجوم على كييف قتل فيه شخص وأصيب 13 على الأقل.",
+      "sumUr": "صدر زیلینسکی کا کہنا ہے کہ کرسمس جنگ بندی ختم ہونے کے بعد روس نے کیف کے ایک بجلی گھر کے خلاف شمالی کوریا کے بیلسٹک میزائل استعمال کیے اور خبردار کیا کہ ماسکو ایک نئے بڑے حملے کی تیاری کر رہا ہے، دی ٹائمز کی رپورٹ۔ زیلینسکی نے کہا کہ یوکرینی فوجی انٹیلی جنس کے پاس واضح معلومات ہیں کہ روس نئے سال سے چند دن پہلے ایک بڑے حملے کی تیاری کر رہا ہے، کیف پر حملے کے بعد جس میں ایک شخص ہلاک اور کم از کم 13 زخمی ہوئے۔",
+      "body": [
+        "President Zelensky says Russia used North Korean ballistic missiles against a power plant in Kyiv after the Christmas truce ended, The Times reports. In his evening address on Saturday, Zelensky said the Russians had used ballistic missiles from North Korea against the plant, and he warned that Moscow is preparing a new massive attack. The assault began early on Saturday, less than an hour after the brief Christmas ceasefire expired.",
+        "Zelensky said Russia used 11 ballistic missiles and dozens of jet-powered drones in the attack, hitting power plants, the electricity transmission system and a pumping station that supplies Kyiv with water. He said at least 3,000 apartment buildings in the capital were left without heating as a result of this attack and the previous one, while the city military administration said one person had died and at least 13 people were injured, with a high-rise building and an educational institution damaged in the Dnipro district. Mayor Vitali Klitschko told residents to seek shelter, said critical infrastructure had been hit, and reported that residents on the left side of the Dnipro River, and some on the right side, had no water supply.",
+        "The warning of more to come came as Zelensky said Ukrainian military intelligence had obtained clear information that Russia is preparing a massive attack a few days before New Year. He described Saturday's attack as despicable and said Russia's tactics of negating the ceasefire and diplomacy must receive a just and firm response. The ceasefire, negotiated by the United States, had expired at 11pm local time on Friday, 48 hours after it began, and Prime Minister Sergii Koretskyi said the first thing Russia did after it ended was launch ballistic missile and drone strikes on heating, power and water.",
+        "The desk will update this story as more details emerge from Ukraine. Read the source for details in The Times report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
@@ -171,27 +193,6 @@
         "The desk will update this story as more details emerge from Bauchi. Read the source for details in the Reuters report linked below."
       ],
       "url": "https://theglobewirehq.github.io/assets/articles/bauchi-christmas-crowd-crush-kills-20.html"
-    },
-    {
-      "sec": "World",
-      "reg": "Europe",
-      "time": "18:42 PKT",
-      "src": "CNN",
-      "srcUrl": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
-      "place": "Kyiv, Ukraine",
-      "slug": "ukraine-christmas-ceasefire-violations-3210",
-      "en": "Russian strikes after the Christmas truce ended have killed at least four people and injured 22 across Ukraine, leaving large parts of Kyiv without water and power, officials say, CNN reports",
-      "ar": "قتلت ضربات روسية بعد انتهاء هدنة عيد الميلاد ما لا يقل عن أربعة أشخاص وأصابت 22 آخرين في أنحاء أوكرانيا، وتركت أجزاء واسعة من كييف دون ماء وكهرباء، بحسب مسؤولين وشبكة سي إن إن",
-      "ur": "کرسمس جنگ بندی ختم ہونے کے بعد روسی حملوں میں یوکرین بھر میں کم از کم چار افراد ہلاک اور 22 زخمی ہو گئے ہیں، جبکہ کیف کے بڑے حصے پانی اور بجلی سے محروم ہو گئے ہیں، حکام کا کہنا ہے، سی این این کی رپورٹ",
-      "sum": "Russian strikes after the Christmas truce ended have killed at least four people and injured 22 across Ukraine, leaving large parts of Kyiv without water and power, officials say, CNN reports. The strikes came after the Christmas truce ended and left large parts of the capital, Kyiv, without water and power, officials said.",
-      "sumAr": "قتلت ضربات روسية بعد انتهاء هدنة عيد الميلاد ما لا يقل عن أربعة أشخاص وأصابت 22 آخرين في أنحاء أوكرانيا، وتركت أجزاء واسعة من كييف دون ماء وكهرباء، بحسب مسؤولين وشبكة سي إن إن. وجاءت الضربات بعد انتهاء هدنة عيد الميلاد وتركت أجزاء واسعة من العاصمة كييف دون ماء وكهرباء، بحسب المسؤولين.",
-      "sumUr": "کرسمس جنگ بندی ختم ہونے کے بعد روسی حملوں میں یوکرین بھر میں کم از کم چار افراد ہلاک اور 22 زخمی ہو گئے ہیں، جبکہ کیف کے بڑے حصے پانی اور بجلی سے محروم ہو گئے ہیں، حکام کا کہنا ہے، سی این این کی رپورٹ۔ یہ حملے کرسمس جنگ بندی ختم ہونے کے بعد ہوئے اور دارالحکومت کیف کے بڑے حصے پانی اور بجلی سے محروم ہو گئے، حکام کا کہنا ہے۔",
-      "body": [
-        "Russian strikes after the Christmas truce ended have killed at least four people and injured 22 across Ukraine, officials say, CNN reports. The strikes left large parts of Kyiv without water and power.",
-        "The attacks came after the Christmas truce ended, and officials put the toll at at least four people killed and 22 injured across the country. In the capital, large parts of Kyiv were left without water and power following the strikes.",
-        "The desk will update this story as more details emerge from Ukraine. Read the source for details in the CNN report linked below."
-      ],
-      "url": "https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html"
     },
     {
       "sec": "World",
