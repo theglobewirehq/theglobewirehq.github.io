@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T04:06:00+05:00</news:publication_date>
+      <news:title>Israel says it targeted Hezbollah military chief of staff Bilal Abu Issa south of Beirut and believes he was likely killed, in its first major Lebanon strike under Prime Minister Gadi Eisenkot, The Times of Israel reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T04:05:00+05:00</news:publication_date>
+      <news:title>Beirut airport will suspend flights on Sunday from 6am to noon as Hezbollah supporters blockade roads, with Middle East Airlines cancelling 36 flights, Arab News reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/poland-russian-drone-crash.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +38,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T01:59:00+05:00</news:publication_date>
       <news:title>Pro-Netanyahu protesters have clashed with Israeli police and set fires after blocking a main highway in Tel Aviv during a protest against the new government, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T00:57:00+05:00</news:publication_date>
-      <news:title>Israel&#x27;s military says it struck a senior Hezbollah military wing member in Lebanon&#x27;s Mount Lebanon area to remove an immediate threat, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -62,14 +70,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T23:56:00+05:00</news:publication_date>
       <news:title>President Zelensky says Russia used North Korean ballistic missiles against a Kyiv power plant after the Christmas truce ended and warns Moscow is preparing a new massive attack, The Times reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T22:52:00+05:00</news:publication_date>
-      <news:title>Hezbollah staged its longest sit-in yet outside Beirut airport on Saturday, blocking travellers for hours and forcing passengers to climb a sand berm, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
