@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/burnham-falklands-remain-british.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T08:16:00+05:00</news:publication_date>
+      <news:title>UK Prime Minister Andy Burnham has told Falkland Islanders their islands will remain British for as long as they wish, after Argentina&#x27;s President Javier Milei said alignment with Donald Trump will help recover them, SCMP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T08:15:00+05:00</news:publication_date>
+      <news:title>Bahrain and the Arab Parliament have strongly condemned drone attacks on Kuwait launched by armed groups from Iraqi territory, calling them a dangerous escalation, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/palestine-rejects-milei-terrorism-remarks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T08:14:00+05:00</news:publication_date>
+      <news:title>Palestine has strongly rejected Argentine President Javier Milei&#x27;s remarks accusing Palestinians of terrorism and linking them to 1990s bomb attacks in Argentina, Wafa reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ras-isa-port-air-strikes-yemen.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -70,14 +94,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T05:05:00+05:00</news:publication_date>
       <news:title>An explosion and fire at a Con Edison substation in Queens, New York, sent smoke over the city early on Christmas Day, with 79 firefighters responding and no injuries reported, NY Post reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kuwait-drone-attacks-launched-from-iraq.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T04:05:00+05:00</news:publication_date>
-      <news:title>Iraq&#x27;s Kataib Hezbollah says it targeted US forces in Bahrain and a US base in Kuwait on Thursday, in response to US aggression launched from there, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
