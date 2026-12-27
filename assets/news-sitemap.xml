@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-attacks-kill-12-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T22:06:00+05:00</news:publication_date>
+      <news:title>Russian attacks across Ukraine killed 12 people on Sunday as Moldova, Poland and Finland reported drone incursions and crashes, officials say, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bolivia-heatwave-13-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T22:05:00+05:00</news:publication_date>
+      <news:title>A heat wave in southern Bolivia has left 13 people dead over three days in Bermejo and Villa Montes, President Rodrigo Paz says, linking the extreme temperatures to El Nino, AFP reports via Arab News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-lawmakers-warn-cuba-action.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T22:04:00+05:00</news:publication_date>
+      <news:title>Lawmakers from both parties in the US Congress are warning against military action in Cuba and calling for congressional authorization before President Donald Trump acts, USA Today reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/saudi-strike-yemen-market.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
