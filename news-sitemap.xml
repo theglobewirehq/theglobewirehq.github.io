@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-nuclear-programme-stronger.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T16:55:00+05:00</news:publication_date>
+      <news:title>Iran will continue its nuclear activities stronger than before despite repeated US and Israeli attacks, Atomic Energy Organisation chief Mohammad Eslami says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-shelling-syria-water-station.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T16:54:00+05:00</news:publication_date>
+      <news:title>Israeli artillery shelling has damaged a water pumping station in Syria&#x27;s southern Quneitra province, putting it out of service and cutting supplies to around 15,000 people, Syria&#x27;s energy ministry says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cameroon-tiakola-concert-crush.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T16:53:00+05:00</news:publication_date>
+      <news:title>An unknown number of people were killed or injured in a crush at a concert by French-Congolese rapper Tiakola in Yaounde, Cameroon, as thousands of fans pushed through small entry points at a military stadium, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-us-trade-barrier-probes.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
