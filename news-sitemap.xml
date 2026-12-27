@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T06:12:00+05:00</news:publication_date>
+      <news:title>Israeli strikes have killed nine Palestinians, including a child, in Gaza, with Hamas saying official Shakib Al-Awiwi was also killed, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-tanker-planes-florida-cuba.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T06:11:00+05:00</news:publication_date>
+      <news:title>The US military has moved at least 22 tanker planes to Florida near Cuba in the past day as speculation grows over possible US action, AFP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-sudan-helicopter-crash-15.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T06:10:00+05:00</news:publication_date>
+      <news:title>A South Sudan military helicopter evacuating wounded people crashed on Christmas Day, killing all 15 aboard, authorities say, AP reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-christmas-ceasefire-violations-3210.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -102,14 +126,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T20:48:00+05:00</news:publication_date>
       <news:title>Two women have been killed and 24 people injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia&#x27;s Riyadh region, Saudi Civil Defence says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T19:45:00+05:00</news:publication_date>
-      <news:title>Israeli strikes have killed eight Palestinians, including a child, in Gaza on Saturday, the Palestinian Civil Defense says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
