@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-israel-madness-lebanon-strike.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T17:56:00+05:00</news:publication_date>
+      <news:title>Iran says Israel is gripped by a form of madness after an Israeli air strike in Lebanon killed Hezbollah commander Hajj Abu Issa and two other people, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-military-budget-13-percent.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T17:55:00+05:00</news:publication_date>
+      <news:title>Iran plans to devote almost 13 percent of its public budget to strengthening its military next year despite mounting financial pressure from the war with the United States, President Masoud Pezeshkian says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-navy-air-defence-commanders.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T17:54:00+05:00</news:publication_date>
+      <news:title>Iraq has appointed new commanders of its navy and air defence forces a day after raising security and military readiness to the highest level following threats by Iran-backed Kataib Hezbollah, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-nuclear-programme-stronger.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
