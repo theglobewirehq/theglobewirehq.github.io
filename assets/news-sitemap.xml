@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/electrolux-australia-cyberattack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T13:41:00+05:00</news:publication_date>
+      <news:title>Electrolux says a cyberattack on five Australian online stores may affect up to 18,000 customers, with credit card details at risk, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-qantara-arnoun-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T13:40:00+05:00</news:publication_date>
+      <news:title>Israel carried out air strikes on Qantara and Arnoun in southern Lebanon, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T13:39:00+05:00</news:publication_date>
+      <news:title>Iran says two tankers caught fire after hitting mines east of the Strait of Hormuz in a prohibited zone, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-strikes-cargo-ship-odesa.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T13:38:00+05:00</news:publication_date>
+      <news:title>Russia says it struck a cargo ship carrying military cargo 26 km northeast of Odesa, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -254,14 +286,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T17:41:00+05:00</news:publication_date>
       <news:title>Bangladesh&#x27;s ousted PM Sheikh Hasina says she will return home on Monday via Benapole despite a death sentence in absentia, as the government dismisses her plan, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hormuz-tanker-hits-naval-mine-fire.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:39:00+05:00</news:publication_date>
-      <news:title>Iran&#x27;s military says four tankers caught fire after hitting mines near the Strait of Hormuz today while using channels not authorised by Tehran, state TV reports</news:title>
     </news:news>
   </url>
   <url>
