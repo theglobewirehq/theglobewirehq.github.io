@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/serbia-presidential-early-results-saicic.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T01:10:00+05:00</news:publication_date>
+      <news:title>Radomir Saičić is set to win Serbia&#x27;s presidential election with 83.7 percent of votes, pollster Crta says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/smfg-yes-bank-majority-stake.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T02:14:00+05:00</news:publication_date>
+      <news:title>Japan&#x27;s SMFG plans to raise its stake in India&#x27;s Yes Bank to a majority 51 percent in a deal worth more than $8 billion, sources say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sudan-recalls-ambassador-ethiopia.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T01:11:00+05:00</news:publication_date>
+      <news:title>Sudan has recalled its ambassador in Ethiopia&#x27;s capital Addis Ababa for consultations after an escalating border conflict, its foreign minister says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kyiv-drone-strikes-kill-one.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
