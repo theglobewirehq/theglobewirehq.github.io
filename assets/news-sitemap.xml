@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T09:21:00+05:00</news:publication_date>
+      <news:title>Israeli forces killed 11 people, including a child and senior Hamas official Shakeeb Owewi, in Gaza on Saturday, AFP reports via Philstar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T09:20:00+05:00</news:publication_date>
+      <news:title>Kataib Hezbollah has told its fighters to hold off on any action and wait for orders from secretary-general Ahmad al-Hamidawi, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israeli-forces-kill-one-southern-syria.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T09:19:00+05:00</news:publication_date>
+      <news:title>Israeli forces killed a person who fired at one of their outposts in southern Syria and are searching the area for additional threats, the Israeli military says via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/sanaa-presidential-palace-air-raids.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -46,14 +70,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T07:12:00+05:00</news:publication_date>
       <news:title>China&#x27;s industrial profits rose 14.8 percent in January to November 2026 from a year earlier, official data showed on Sunday, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T06:12:00+05:00</news:publication_date>
-      <news:title>Israeli strikes have killed nine Palestinians, including a child, in Gaza, with Hamas saying official Shakib Al-Awiwi was also killed, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -166,14 +182,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T20:48:00+05:00</news:publication_date>
       <news:title>Two women have been killed and 24 people injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia&#x27;s Riyadh region, Saudi Civil Defence says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kataib-hezbollah-warns-us-embassy-baghdad.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T19:44:00+05:00</news:publication_date>
-      <news:title>Iraq has put its security and military forces on the highest alert nationwide after Kataib Hezbollah threatened people near the US embassy in Baghdad, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
