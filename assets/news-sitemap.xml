@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-strike-yemen-market.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T21:05:00+05:00</news:publication_date>
+      <news:title>Eleven people were killed and 21 wounded in a Saudi strike on a market in Yemen&#x27;s Taiz Governorate, Houthi-run Al Masirah TV says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-domestic-missiles-bryansk.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T21:04:00+05:00</news:publication_date>
+      <news:title>Ukraine struck a Russian missile components plant in the Bryansk region using only its own missiles for the first time, President Volodymyr Zelenskiy says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-vows-continue-protests.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
