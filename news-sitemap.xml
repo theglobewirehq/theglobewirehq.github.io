@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T12:30:00+05:00</news:publication_date>
+      <news:title>Hezbollah confirms its military chief of staff Bilal Abou Issa was killed in an Israeli strike south of Beirut, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-concern-iraq-tensions.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T12:29:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s foreign minister has voiced concern over political tensions in Iraq and called for peaceful dialogue, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/nepal-helicopter-crash-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T12:28:00+05:00</news:publication_date>
+      <news:title>Four people, including the pilot, were killed when a Simrik Air helicopter crashed in Bigu in northeast Nepal, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-ai-hack-payment-firms.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +46,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T11:25:00+05:00</news:publication_date>
       <news:title>Prime Minister Gadi Eisenkot will convene a special discussion on violence and incitement on Sunday after clashes in Tel Aviv, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T10:23:00+05:00</news:publication_date>
-      <news:title>Hezbollah confirms its military chief of staff Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli strike south of Beirut, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
