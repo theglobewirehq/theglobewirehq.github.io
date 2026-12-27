@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-ebola-cases-exceed-official-figures.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T14:42:00+05:00</news:publication_date>
+      <news:title>DR Congo has confirmed 14,001 Ebola cases across eight provinces, with the death toll reaching 7,066, government data shows, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-struck-off-jubail.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T14:41:00+05:00</news:publication_date>
+      <news:title>An energy tanker was struck by a projectile 128 km northeast of Saudi Arabia&#x27;s Jubail, hitting its engine room and starting a fire on the upper deck, UKMTO says via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-bekaa-valley-airstrikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T14:40:00+05:00</news:publication_date>
+      <news:title>Israel struck a building in Lebanon&#x27;s eastern Bekaa Valley with two airstrikes after an evacuation warning, and carried out more than 17 airstrikes on the Shaara Heights, security sources tell Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/electrolux-australia-cyberattack.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -286,14 +310,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T17:41:00+05:00</news:publication_date>
       <news:title>Bangladesh&#x27;s ousted PM Sheikh Hasina says she will return home on Monday via Benapole despite a death sentence in absentia, as the government dismisses her plan, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/congo-ebola-cases-exceed-official-figures.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T16:40:00+05:00</news:publication_date>
-      <news:title>The death toll from the Ebola outbreak in DR Congo has surpassed 7,000, government data shows, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
