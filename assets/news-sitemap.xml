@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-14-missiles-taiz.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:08:00+05:00</news:publication_date>
+      <news:title>Yemen&#x27;s internationally recognised government forces say the Houthis launched 14 ballistic missiles and several explosive drones towards Taiz over the past 24 hours, Al Jazeera reports via Dawn</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/fico-flies-moscow-putin.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:07:00+05:00</news:publication_date>
+      <news:title>Slovakia&#x27;s Prime Minister Robert Fico flew to Moscow on Sunday to meet Russian President Vladimir Putin, opposition leader Michal Simecka says, in what would be Fico&#x27;s fifth such meeting since 2022, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/drone-hits-kurdish-camp-erbil.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T23:06:00+05:00</news:publication_date>
+      <news:title>An explosive drone hit a camp belonging to an Iranian Kurdish opposition group northwest of Erbil in Iraq on Sunday, two security sources say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russian-attacks-kill-12-ukraine.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
