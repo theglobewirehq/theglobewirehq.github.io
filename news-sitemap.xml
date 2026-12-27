@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-will-not-surrender.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:59:00+05:00</news:publication_date>
+      <news:title>Cuba will not surrender in the face of aggression from the United States, President Miguel Diaz-Canel says, as speculation grows about a possible US military operation on the island, Granma reports via Arab News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gulf-markets-fall-tanker-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:58:00+05:00</news:publication_date>
+      <news:title>Most Gulf stock markets fell on Sunday as tanker attacks, Saudi-Houthi hostilities and Iran related risks weighed on investors, with Saudi Arabia&#x27;s benchmark index down 0.7 percent, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/malaysia-bn-remains-government.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:57:00+05:00</news:publication_date>
+      <news:title>Barisan Nasional will remain in Prime Minister Anwar Ibrahim&#x27;s unity government after Malaysia&#x27;s King decreed that its ministers and deputy ministers continue in their previous portfolios, Zahid Hamidi says, The Straits Times reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-israel-madness-lebanon-strike.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
