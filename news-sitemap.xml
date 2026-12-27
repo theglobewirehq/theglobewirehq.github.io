@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-export-controls-bill-no-signature.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T03:22:00+05:00</news:publication_date>
+      <news:title>President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature, calling it unnecessary, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-proposed-direct-talks-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T03:21:00+05:00</news:publication_date>
+      <news:title>US Vice President JD Vance proposed direct talks with Iran earlier this month to break a diplomatic stalemate, a senior Iranian official says, but Tehran has yet to respond, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tanker-struck-off-khasab-oman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T03:20:00+05:00</news:publication_date>
+      <news:title>A tanker has been struck by an unknown projectile 18 nautical miles northeast of Oman&#x27;s Khasab, the UKMTO says, with all crew reported safe, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/serbia-presidential-early-results-saicic.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
