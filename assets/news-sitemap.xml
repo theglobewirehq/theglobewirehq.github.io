@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-downs-us-drone-qeshm.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T04:28:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s military says its air defence forces downed a US MQM-170 drone near Qeshm Island, west of the Strait of Hormuz, the Mehr news agency reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-signed-off-hezbollah-commander-killing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T04:27:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump says he was made aware of Israel&#x27;s strike that killed Hezbollah chief of staff Bilal Abou Issa beforehand, liked it and signed off on it, Fox News reports via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/saudi-coalition-intercepts-houthi-drones.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T04:26:00+05:00</news:publication_date>
+      <news:title>The Saudi-led coalition says its air defences intercepted and destroyed three Houthi drones launched at Saudi Arabia, two towards western regions and one towards Riyadh, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/trump-export-controls-bill-no-signature.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
