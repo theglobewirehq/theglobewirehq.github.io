@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T10:23:00+05:00</news:publication_date>
+      <news:title>Hezbollah confirms its military chief of staff Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli strike south of Beirut, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T10:22:00+05:00</news:publication_date>
+      <news:title>Israeli police say about 100 people were arrested and 31 officers wounded as a pro-Netanyahu rally in Tel Aviv erupted into riots, Haaretz reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/queensland-tropical-cyclone-forming.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T10:21:00+05:00</news:publication_date>
+      <news:title>A tropical cyclone is expected to form off Australia&#x27;s Queensland coast on Sunday, bringing destructive winds, heavy rain and flooding, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -46,14 +70,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T08:15:00+05:00</news:publication_date>
       <news:title>Yemen&#x27;s government says breaking the Houthi siege of Taiz, where about one million people are trapped, is its top priority, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T07:15:00+05:00</news:publication_date>
-      <news:title>Israeli police say 31 officers were wounded and at least 29 people arrested at a right-wing antigovernment protest in Tel Aviv, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -110,14 +126,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T05:08:00+05:00</news:publication_date>
       <news:title>Heavy snowfall has brought Gilgit-Baltistan to a standstill, with six feet in upper areas, the Karakoram Highway blocked, people stranded and emergency measures ordered, Dawn reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T04:06:00+05:00</news:publication_date>
-      <news:title>Israel says it targeted Hezbollah military chief of staff Bilal Abu Issa south of Beirut and believes he was likely killed, in its first major Lebanon strike under Prime Minister Gadi Eisenkot, The Times of Israel reports</news:title>
     </news:news>
   </url>
   <url>
