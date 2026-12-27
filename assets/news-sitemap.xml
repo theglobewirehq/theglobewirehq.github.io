@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-ai-hack-payment-firms.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T11:27:00+05:00</news:publication_date>
+      <news:title>Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one firm losing millions of yuan, Caixin reports via Reuters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T11:26:00+05:00</news:publication_date>
+      <news:title>Hezbollah is suspending the sit-in blocking Beirut airport roads so its supporters can attend the funeral of slain chief of staff Bilal Abou Issa, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eisenkot-special-discussion-tel-aviv-clashes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T11:25:00+05:00</news:publication_date>
+      <news:title>Prime Minister Gadi Eisenkot will convene a special discussion on violence and incitement on Sunday after clashes in Tel Aviv, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/israel-strikes-senior-hezbollah-member.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -126,14 +150,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T05:08:00+05:00</news:publication_date>
       <news:title>Heavy snowfall has brought Gilgit-Baltistan to a standstill, with six feet in upper areas, the Karakoram Highway blocked, people stranded and emergency measures ordered, Dawn reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hezbollah-suspends-lebanon-protests-christmas.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T04:05:00+05:00</news:publication_date>
-      <news:title>Beirut airport will suspend flights on Sunday from 6am to noon as Hezbollah supporters blockade roads, with Middle East Airlines cancelling 36 flights, Arab News reports</news:title>
     </news:news>
   </url>
   <url>
