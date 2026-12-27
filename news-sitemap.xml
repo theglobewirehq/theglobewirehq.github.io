@@ -1,19 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-presidential-palace-air-raids.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T08:17:00+05:00</news:publication_date>
+      <news:title>The Houthis say Saudi forces carried out 197 air raids on Sanaa and 11 governorates in 24 hours, spokesman Yahya Saree says via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/araghchi-npt-commitment.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T08:16:00+05:00</news:publication_date>
+      <news:title>Iran Foreign Minister Abbas Araghchi says Tehran remains committed to the nuclear Non-Proliferation Treaty and peaceful nuclear energy, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-taiz-siege-priority.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T08:15:00+05:00</news:publication_date>
+      <news:title>Yemen&#x27;s government says breaking the Houthi siege of Taiz, where about one million people are trapped, is its top priority, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T07:15:00+05:00</news:publication_date>
       <news:title>Israeli police say 31 officers were wounded and at least 29 people arrested at a right-wing antigovernment protest in Tel Aviv, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-presidential-palace-air-raids.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T07:14:00+05:00</news:publication_date>
-      <news:title>Saudi-led forces have launched air raids on Yemen&#x27;s Presidential Palace and other sites in Houthi-controlled Sanaa, Houthi-affiliated media say via Al Jazeera</news:title>
     </news:news>
   </url>
   <url>
