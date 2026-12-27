@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T07:15:00+05:00</news:publication_date>
+      <news:title>Israeli police say 31 officers were wounded and at least 29 people arrested at a right-wing antigovernment protest in Tel Aviv, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sanaa-presidential-palace-air-raids.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T07:14:00+05:00</news:publication_date>
+      <news:title>Saudi-led forces have launched air raids on Yemen&#x27;s Presidential Palace and other sites in Houthi-controlled Sanaa, Houthi-affiliated media say via Al Jazeera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/sk-hynix-hbm4e-mass-production.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T07:13:00+05:00</news:publication_date>
+      <news:title>South Korea&#x27;s SK Hynix says it has started mass production of next-generation 8-layer HBM4E chips for AI data centres, as Samsung rivalry intensifies, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-industrial-profits-up-14-8.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T07:12:00+05:00</news:publication_date>
+      <news:title>China&#x27;s industrial profits rose 14.8 percent in January to November 2026 from a year earlier, official data showed on Sunday, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-strikes-kill-eight.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -78,14 +110,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T03:01:00+05:00</news:publication_date>
       <news:title>The OSCE has agreed its next four chairs, Norway, Azerbaijan, Austria and Armenia, overcoming an impasse that threatened the body&#x27;s future, Switzerland says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/netanyahu-tel-aviv-protest-tonight.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T01:59:00+05:00</news:publication_date>
-      <news:title>Pro-Netanyahu protesters have clashed with Israeli police and set fires after blocking a main highway in Tel Aviv during a protest against the new government, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
