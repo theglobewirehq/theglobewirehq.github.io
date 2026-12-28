@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pentagon-prepared-cuba-retaliation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T02:12:00+05:00</news:publication_date>
+      <news:title>Pentagon prepared for Cuban counterattacks and a risky evacuation of US diplomats from Havana before US strikes on drone facilities, but Cuba fired no shots and did not retaliate, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-fm-rodriguez-fight-die.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T02:11:00+05:00</news:publication_date>
+      <news:title>Cuba Foreign Minister Bruno Rodriguez vows top leaders will stay in Cuba and fight and die here if necessary after US strike on naval facility in Havana, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/rosstat-delays-data-cyberattack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T02:10:00+05:00</news:publication_date>
+      <news:title>Russia state statistics agency Rosstat delays key economic data publication for a second time after October cyberattack, with October industrial production figures now due in January, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/cuba-ends-diplomatic-relations-us.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
