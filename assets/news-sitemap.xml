@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/caricom-offers-mediate-cuba-us.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T07:41:00+05:00</news:publication_date>
+      <news:title>CARICOM offers to mediate between Cuba and the United States to de-escalate tensions and avert a military confrontation, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/global-stocks-hesitant-china-chip-bill.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -596,8 +604,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T17:41:00+05:00</news:publication_date>
-      <news:title>Bangladesh&#x27;s ousted PM Sheikh Hasina says she will return home on Monday via Benapole despite a death sentence in absentia, as the government dismisses her plan, Reuters reports</news:title>
+      <news:publication_date>2026-12-28T07:40:00+05:00</news:publication_date>
+      <news:title>Hundreds of Sheikh Hasina supporters rally near the India border ahead of her planned return to Bangladesh, as Dhaka says she faces arrest and must return through extradition, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
