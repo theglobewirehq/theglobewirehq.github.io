@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/beirut-dahiyeh-explosions-idf-denies.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T05:32:00+05:00</news:publication_date>
+      <news:title>Three explosions hit Dahiyeh in Beirut&#x27;s southern suburbs, a Hezbollah stronghold, two Lebanese security sources told Reuters, while Israel&#x27;s military denied carrying out a strike in the Beirut area</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-five-civilians-killed-houthi-shelling.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T05:31:00+05:00</news:publication_date>
+      <news:title>Five civilians were killed and nine injured by Houthi sniper fire and shelling in and around the besieged Yemeni city of Taiz, local officials said, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mistral-security-incident-sandboxes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T05:30:00+05:00</news:publication_date>
+      <news:title>French AI startup Mistral says a security incident affected some of its sandboxes, was contained within a few hours, and stolen credentials were revoked, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-downs-us-drone-qeshm.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
