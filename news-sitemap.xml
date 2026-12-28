@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hegseth-f35-cuba-retaliation-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T18:51:00+05:00</news:publication_date>
+      <news:title>US Defense Secretary Pete Hegseth says F-35 fighter jets carried out the strikes on Cuba, while President Donald Trump says more strikes are not expected unless Cuba retaliates, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-lawmakers-question-cuba-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T18:50:00+05:00</news:publication_date>
+      <news:title>US Representative Pramila Jayapal calls the strikes on Cuba an illegal and dangerous escalation, while Republican Senator Mike Lee asks why no war authorization was sought from Congress, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/haiti-bars-martelly-privert-moise.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T18:49:00+05:00</news:publication_date>
+      <news:title>Haiti&#x27;s electoral council has excluded former President Michel Martelly, former provisional President Jocelerme Privert and former first lady Martine Moïse from the preliminary candidate list for the 2027 presidential election, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/diaz-canel-rejects-us-strike-justification.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
