@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/diaz-canel-rejects-us-strike-justification.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T17:47:00+05:00</news:publication_date>
+      <news:title>Cuban President Miguel Diaz-Canel has rejected Washington&#x27;s justification for the US strike on the island, saying Cuba has no offensive weapons aimed at US territory and its armed forces are fully combat-ready to repel any aggression, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-no-talks-unless-sanctions-lifted.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T17:46:00+05:00</news:publication_date>
+      <news:title>Iran will not negotiate with the United States unless sanctions are lifted and the US naval blockade ends, Foreign Ministry spokesperson Esmaeil Baghaei says, after Washington offered direct talks that excluded both issues, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-futures-fall-cuba-chip-curbs.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -348,8 +364,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/cameroon-tiakola-concert-crush.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T20:00:00+05:00</news:publication_date>
-      <news:title>At least 21 people were killed and 31 injured in a crush at a stadium in Yaounde late on Saturday as fans queued for a concert by French-Congolese rapper Tiakola, the president&#x27;s office says, Reuters reports</news:title>
+      <news:publication_date>2026-12-28T17:45:00+05:00</news:publication_date>
+      <news:title>Cameroon authorities have detained the organisers of French-Congolese rapper Tiakola&#x27;s concert after a crowd crush at the Yaounde event killed at least 21 people and injured 31, the communications ministry says, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
