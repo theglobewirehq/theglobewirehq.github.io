@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/narail-clashes-3-killed-hasina-return.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T13:26:00+05:00</news:publication_date>
+      <news:title>Three people were killed and 25 others injured in clashes in Narail involving Awami League supporters travelling for Sheikh Hasina&#x27;s planned return, BNP activists and law enforcement personnel, TBS reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/singapore-charges-megaspeed-nvidia.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T13:25:00+05:00</news:publication_date>
+      <news:title>Singapore has charged Megaspeed International over the suspected illegal diversion of 576 servers containing Nvidia chips valued at $161.8 million, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/hasina-assassination-plot-arrests.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -244,8 +260,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/us-lawmakers-warn-cuba-action.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T06:38:00+05:00</news:publication_date>
-      <news:title>US President Donald Trump claims Cuba has missiles and drones and is building more, says the United States has an opportunity to free Cuba, and declines to discuss possible military action, Fox News reports via Xinhua and China Daily</news:title>
+      <news:publication_date>2026-12-28T13:27:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump says the US military launched a precision strike against Cuba that destroyed a military facility and naval shipyard in Havana, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
