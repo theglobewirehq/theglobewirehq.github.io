@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-futures-fall-cuba-chip-curbs.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T16:45:00+05:00</news:publication_date>
+      <news:title>US stock index futures fell as strikes on Cuba and looming chip curbs against China sapped risk appetite, with Nvidia down 2.7% in premarket trading, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/italy-ukraine-aid-decree-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T16:44:00+05:00</news:publication_date>
+      <news:title>Italy&#x27;s cabinet is set to approve a decree allowing aid to Ukraine through 2027, although new weapons shipments may wait until after the next election, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kremlin-condemns-cuba-strike.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -84,8 +100,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/trump-calls-taiwan-part-china.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T09:47:00+05:00</news:publication_date>
-      <news:title>US President Donald Trump has referred to Taiwan as part of China in a Truth Social post criticizing a bill aimed at keeping advanced AI chips from China, Reuters reports</news:title>
+      <news:publication_date>2026-12-28T16:43:00+05:00</news:publication_date>
+      <news:title>Taiwan has rejected erroneous remarks after US President Donald Trump referred to the island as part of China, saying Taiwan is Taiwan and made in Taiwan means made in Taiwan, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
