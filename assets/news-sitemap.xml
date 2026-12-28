@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-strikes-pantsir-adler.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T03:12:00+05:00</news:publication_date>
+      <news:title>Ukraine says its forces struck a Pantsir anti-aircraft centre near Adler in southern Russia and a drone port in Russian-held Donetsk, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-airspace-bans-flights-cancelled.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T03:11:00+05:00</news:publication_date>
+      <news:title>FAA extends Cuba airspace restrictions until 9 a.m. ET on Tuesday as major airlines halt Havana flights, with EASA advice running to January 4, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/moldovan-farmers-demand-import-licences.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T03:10:00+05:00</news:publication_date>
+      <news:title>More than 100 Moldovan farmers confront agriculture minister over plan to lift licences for Ukrainian grain and oilseed imports, warning cheap imports could bankrupt them, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pentagon-prepared-cuba-retaliation.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -142,14 +166,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T19:53:00+05:00</news:publication_date>
       <news:title>China strongly condemns the US strikes on Cuba and urges Washington to stop its military operations immediately, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/cuba-airspace-bans-flights-cancelled.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:52:00+05:00</news:publication_date>
-      <news:title>Lufthansa and American Airlines cancel Cuba flights and avoid Cuban airspace after the US strikes, while the FAA bars US carriers from the Havana flight region, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
