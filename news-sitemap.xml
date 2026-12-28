@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/california-sikh-temple-shooting-six-wounded.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:59:00+05:00</news:publication_date>
+      <news:title>Six people wounded in shooting at Sikh temple in Lathrop, California, as sheriff&#x27;s office says incident appears targeted and motive is under investigation, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/india-banks-cybersecurity-review.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:58:00+05:00</news:publication_date>
+      <news:title>India asks state-run banks to review cybersecurity preparedness, response and recovery plans after recent breaches at lenders including Bank of Maharashtra and Bank of India, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-removes-cxmt-pentagon-list.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:57:00+05:00</news:publication_date>
+      <news:title>US removes Chinese memory chipmaker CXMT from Pentagon list of Chinese military companies after August court decision, but reserves right to relist it, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/telecom-italia-drops-ai-gigafactory-bid.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
