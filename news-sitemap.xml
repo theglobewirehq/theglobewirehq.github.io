@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-ends-diplomatic-relations-us.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:03:00+05:00</news:publication_date>
+      <news:title>Cuba ends diplomatic relations with the United States after US strikes on Havana, as President Miguel Diaz-Canel says Washington is seeking to exterminate Cuba, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-warns-cuba-crippling-attack.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:02:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump warns Cuba of a crippling, devastating attack if it retaliates for US strikes on Havana, as Secretary of State Marco Rubio prepares major talks with senior Cuban officials, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zelenskiy-russia-mass-attack-70-missiles.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:01:00+05:00</news:publication_date>
+      <news:title>Ukrainian President Volodymyr Zelenskiy says Russia is preparing a new mass attack with around 70 missiles on energy facilities, critical infrastructure and water supply systems, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/california-sikh-temple-shooting-six-wounded.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
