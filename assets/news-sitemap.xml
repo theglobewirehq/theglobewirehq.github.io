@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/telecom-italia-drops-ai-gigafactory-bid.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T22:57:00+05:00</news:publication_date>
+      <news:title>Telecom Italia drops plans for a board meeting on Italy&#x27;s bid for an EU-backed AI gigafactory, a day before the December 30 proposal deadline, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-emergency-un-meetings.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T22:56:00+05:00</news:publication_date>
+      <news:title>Cuba calls for emergency UN Security Council and General Assembly meetings after US strikes, saying it had no plans to attack the United States, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/guterres-condemns-us-strikes-cuba.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
