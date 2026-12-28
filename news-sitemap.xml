@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hasina-assassination-plot-arrests.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T12:01:00+05:00</news:publication_date>
+      <news:title>West Bengal Police are investigating an alleged plot to assassinate Sheikh Hasina after three men were arrested with firearms near the India-Bangladesh border, ANI reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/leverkusen-flats-collapse-11-missing.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T11:59:00+05:00</news:publication_date>
+      <news:title>Eleven people are missing and one person has been rescued after a block of flats collapsed in the German city of Leverkusen, a city spokesperson says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukrainian-drones-injure-9-southern-russia.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -664,12 +680,12 @@
       <news:title>A militant drone attack on a police post in Lower Orakzai, Khyber Pakhtunkhwa, has killed a police constable and wounded two labourers, police say, Arab News reports</news:title>
     </news:news>
   </url>
-  <url>
+    <url>
     <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T07:40:00+05:00</news:publication_date>
-      <news:title>Hundreds of Sheikh Hasina supporters rally near the India border ahead of her planned return to Bangladesh, as Dhaka says she faces arrest and must return through extradition, Reuters reports</news:title>
+      <news:publication_date>2026-12-28T12:00:00+05:00</news:publication_date>
+      <news:title>Former Bangladesh prime minister Sheikh Hasina has crossed the Petrapole border towards Bangladesh after addressing the media in her first public appearance in two years, The Hindu reports</news:title>
     </news:news>
   </url>
   <url>
