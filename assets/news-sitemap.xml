@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cherkasov-plane-brazil-prisoner-swap.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T14:31:00+05:00</news:publication_date>
+      <news:title>A Russian government plane believed to be carrying Sergei Cherkasov is en route to Moscow after Brazil freed him in a prisoner swap that brought six Brazilians home from Russia, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/belgium-french-region-cyber-incident.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T14:30:00+05:00</news:publication_date>
+      <news:title>Belgium&#x27;s French-speaking regional government has been hit by a major cybersecurity incident that left some services unavailable or hard to reach, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/narail-clashes-3-killed-hasina-return.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -700,8 +716,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/sheikh-hasina-return-bangladesh-saturday.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T12:00:00+05:00</news:publication_date>
-      <news:title>Former Bangladesh prime minister Sheikh Hasina has crossed the Petrapole border towards Bangladesh after addressing the media in her first public appearance in two years, The Hindu reports</news:title>
+      <news:publication_date>2026-12-28T14:29:00+05:00</news:publication_date>
+      <news:title>Former Bangladesh prime minister Sheikh Hasina was denied entry to Bangladesh at the Petrapole border and says she will try again next month, The Hindu reports</news:title>
     </news:news>
   </url>
   <url>
