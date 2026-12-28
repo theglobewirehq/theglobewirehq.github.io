@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/global-stocks-hesitant-china-chip-bill.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T06:36:00+05:00</news:publication_date>
+      <news:title>Global stocks made a hesitant start to the final week of the year as a US bill to curb China&#x27;s access to advanced AI chips cast a shadow, with South Korea&#x27;s KOSPI down over 1 percent, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/beirut-dahiyeh-explosions-idf-denies.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -148,8 +156,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/us-lawmakers-warn-cuba-action.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T22:04:00+05:00</news:publication_date>
-      <news:title>Lawmakers from both parties in the US Congress are warning against military action in Cuba and calling for congressional authorization before President Donald Trump acts, USA Today reports</news:title>
+      <news:publication_date>2026-12-28T06:38:00+05:00</news:publication_date>
+      <news:title>US President Donald Trump claims Cuba has missiles and drones and is building more, says the United States has an opportunity to free Cuba, and declines to discuss possible military action, Fox News reports via Xinhua and China Daily</news:title>
     </news:news>
   </url>
   <url>
@@ -428,8 +436,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/sanaa-presidential-palace-air-raids.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T08:17:00+05:00</news:publication_date>
-      <news:title>The Houthis say Saudi forces carried out 197 air raids on Sanaa and 11 governorates in 24 hours, spokesman Yahya Saree says via Al Jazeera</news:title>
+      <news:publication_date>2026-12-28T06:37:00+05:00</news:publication_date>
+      <news:title>The Saudi-led coalition denies Houthi claims that it bombed Sanaa&#x27;s Republican Palace, coalition spokesman Major General Turki al-Maliki says via Al Jazeera</news:title>
     </news:news>
   </url>
   <url>
