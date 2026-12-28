@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/guterres-condemns-us-strikes-cuba.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T21:57:00+05:00</news:publication_date>
+      <news:title>UN chief Antonio Guterres condemns the US strikes on Cuba as a violation of international law and calls for de-escalation, restraint and dialogue, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/amnesty-callamard-cuba-strike-unlawful.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T21:56:00+05:00</news:publication_date>
+      <news:title>Amnesty International chief Agnes Callamard says the US strike on Cuba was likely unlawful under international law, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eight-nights-key-west-warnings-cuba-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T21:55:00+05:00</news:publication_date>
+      <news:title>Eight straight nights of airspace warnings off Key West preceded the US F-35 strikes on four Havana warehouses, mirroring the January Maduro raid, Military.com reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/allies-divide-us-attack-cuba.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
