@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/diaz-canel-no-negotiate-coercion.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T04:14:00+05:00</news:publication_date>
+      <news:title>Diaz-Canel says Cuba will not negotiate under pressure, coercion or intimidation and nobody here surrenders, rallying thousands outside the US embassy in Havana, Arab News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/schumer-no-shred-cuba-threat.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T04:12:00+05:00</news:publication_date>
+      <news:title>Schumer says Trump administration could not point to a shred of direct or imminent threat from Cuba in one-hour briefing, as Democrats vow to rein in military power, CNN reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ukraine-strikes-pantsir-adler.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
