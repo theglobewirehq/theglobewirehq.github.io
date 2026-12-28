@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-court-blocks-border-wall-tohono.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:46:00+05:00</news:publication_date>
+      <news:title>A divided US appeals court has temporarily blocked the Trump administration from beginning construction of a border wall on Tohono O&#x27;odham Nation land in Arizona, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/oil-falls-iran-talks-brent.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:45:00+05:00</news:publication_date>
+      <news:title>Oil prices fell on Monday as US efforts to open direct talks with Iran raised hopes of easing Middle East tensions, with Brent down 0.61 percent at $90.25 a barrel, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/samsung-cloud-breach-vendor.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:44:00+05:00</news:publication_date>
+      <news:title>Hackers breached Samsung Electronics cloud systems by infiltrating a vendor and leaked staff personal information, taking more than 1,600 telephone numbers and 145 names, a South Korean lawmaker says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gaza-five-killed-sunday-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:43:00+05:00</news:publication_date>
+      <news:title>Israeli strikes in Gaza killed at least five Palestinians on Sunday, including an 11-year-old girl shot in Deir el-Balah and a 16-year-old boy in Gaza City, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/caricom-offers-mediate-cuba-us.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
