@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-cuba-allegations-without-evidence.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T08:22:00+05:00</news:publication_date>
+      <news:title>Trump alleges without evidence that Cuba financed Black Lives Matter and protests in Minnesota, reviving Cold War era accusations against civil rights groups, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/colombia-backs-cuba-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T08:21:00+05:00</news:publication_date>
+      <news:title>Colombia President Abelardo de la Espriella backs US strikes on Cuba, applauding the military action and saying the time has come for Cuba to be free again, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/protests-worldwide-against-cuba-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T08:20:00+05:00</news:publication_date>
+      <news:title>Protests erupt around the world against US strikes on Cuba, with thousands marching in Havana and demonstrators gathering in Paris and Madrid, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/oil-edges-up-hormuz-brent.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
