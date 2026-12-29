@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cuba-emergency-un-meetings.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T20:43:00+05:00</news:publication_date>
+      <news:title>UN Security Council holds emergency meeting after US strikes on Cuba, as Guterres condemns strikes as violation of international law, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-ukraine-exchange-700-prisoners.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T20:42:00+05:00</news:publication_date>
+      <news:title>Russia and Ukraine to exchange 700 prisoners each on December 30 and 31, as Russian attacks kill three in Zaporizhzhia, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/americans-oppose-cuba-airstrikes-poll.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T20:41:00+05:00</news:publication_date>
+      <news:title>Americans oppose Trump Cuba airstrikes 58 percent to 27 percent in Washington Post poll, USA Today reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/tanker-projectile-iraq-hormuz.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -422,14 +446,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T22:57:00+05:00</news:publication_date>
       <news:title>Telecom Italia drops plans for a board meeting on Italy&#x27;s bid for an EU-backed AI gigafactory, a day before the December 30 proposal deadline, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/cuba-emergency-un-meetings.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T22:56:00+05:00</news:publication_date>
-      <news:title>Cuba calls for emergency UN Security Council and General Assembly meetings after US strikes, saying it had no plans to attack the United States, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
