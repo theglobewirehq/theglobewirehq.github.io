@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russian-drones-kill-seven-ukraine.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:15:00+05:00</news:publication_date>
+      <news:title>Russian jet-powered drones kill seven people in Ukraine&#x27;s Kharkiv and Sumy regions, with four dead in cars near Barvinkove and three killed near the northern border, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/two-tankers-struck-hormuz-oman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:14:00+05:00</news:publication_date>
+      <news:title>Two tankers struck by unknown projectiles near Oman while transiting the Strait of Hormuz, UKMTO says, with one crew member injured east of Kumzar, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/democrats-limit-trump-war-powers-cuba.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:13:00+05:00</news:publication_date>
+      <news:title>Democrats vow to limit Trump war powers after Cuba strikes, threatening to withhold military funding and pass resolutions to halt unauthorized operations, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/diaz-canel-no-negotiate-coercion.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
