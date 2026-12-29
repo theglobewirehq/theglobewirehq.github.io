@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-middle-east-security-alert-iran-houthi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T02:52:00+05:00</news:publication_date>
+      <news:title>US warns Americans in Middle East to exercise heightened vigilance over Iran and Houthi threat, Dawn reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/houthis-claim-saudi-energy-attacks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T02:51:00+05:00</news:publication_date>
+      <news:title>Yemen Houthis claim attacks on Saudi energy facilities in Najran, Jazan and east of Yanbu, FinancialJuice reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-russia-ukraine-new-year-ceasefire.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T02:50:00+05:00</news:publication_date>
+      <news:title>Trump says Russia-Ukraine New Year ceasefire will begin on December 31, Xinhua reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/zelenskiy-absurd-russia-cuba-solidarity.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
