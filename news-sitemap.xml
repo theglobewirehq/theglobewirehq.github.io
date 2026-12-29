@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/trump-calls-taiwan-part-china.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T10:24:00+05:00</news:publication_date>
+      <news:title>Trump describing Taiwan as part of China raises alarm in Taipei and prompts opposition demands for an explanation from President Lai, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/drone-attack-kills-indian-seafarer-ocean-freedom.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T10:23:00+05:00</news:publication_date>
+      <news:title>Drone attack on Antigua and Barbuda-flagged Ocean Freedom kills Indian seafarer, with ship diverted to UAE, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/malaysia-anwar-drops-deputy-pm.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T10:22:00+05:00</news:publication_date>
+      <news:title>Malaysia Prime Minister Anwar Ibrahim removes Ahmad Zahid Hamidi as deputy prime minister and offers him new cabinet role, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-opposes-us-action-cuba.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -446,14 +470,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T10:48:00+05:00</news:publication_date>
       <news:title>Thailand has approved $400 million in new investment by Delta Electronics to expand manufacturing for data centres and AI servers, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/trump-calls-taiwan-part-china.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T16:43:00+05:00</news:publication_date>
-      <news:title>Taiwan has rejected erroneous remarks after US President Donald Trump referred to the island as part of China, saying Taiwan is Taiwan and made in Taiwan means made in Taiwan, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
