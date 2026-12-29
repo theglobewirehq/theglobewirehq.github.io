@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/zelenskiy-absurd-russia-cuba-solidarity.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:53:00+05:00</news:publication_date>
+      <news:title>Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing strikes on Ukraine, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/lng-tankers-florida-straits-cuba.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:52:00+05:00</news:publication_date>
+      <news:title>Two LNG tankers change course away from Florida Straits after US strikes on Cuba, ship tracking data shows, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jazan-danger-passed-civil-defense.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:51:00+05:00</news:publication_date>
+      <news:title>Saudi Civil Defense says danger has passed in Jazan region after emergency alert, Ajel News reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/france-britain-break-us-cuba-un.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
