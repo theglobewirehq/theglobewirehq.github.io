@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/australia-does-not-support-cuba-strikes.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:17:00+05:00</news:publication_date>
+      <news:title>Australia does not support US strikes on Cuba and urges dialogue and diplomacy rather than escalation, Prime Minister Anthony Albanese says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/mocha-saudi-attack-ten-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:16:00+05:00</news:publication_date>
+      <news:title>More than 10 people killed and others wounded, including children, in a reported Saudi attack on Yemen&#x27;s Red Sea port city of Mocha, Houthi-run Saba agency says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/asia-shares-gain-cuba-relief.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:15:00+05:00</news:publication_date>
+      <news:title>Asian shares edge higher on relief that US strikes on Cuba drew no retaliation, with Japan&#x27;s Nikkei up 0.8 percent and South Korean stocks up 1.1 percent, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/russian-drones-kill-seven-ukraine.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
