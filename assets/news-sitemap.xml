@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/gucci-kering-backlash-shares-fall.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T20:20:00+05:00</news:publication_date>
+      <news:title>Kering shares fall as Gucci faces backlash over executives saying customers were ripped off and milked like cows, AP reports via Gulf News</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/kursk-ukrainian-attack-10-killed.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -140,8 +148,8 @@
     <loc>https://theglobewirehq.github.io/assets/articles/leverkusen-flats-collapse-11-missing.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T12:03:00+05:00</news:publication_date>
-      <news:title>Death toll rises to seven in Leverkusen building collapse, Reuters reports</news:title>
+      <news:publication_date>2026-12-30T20:19:00+05:00</news:publication_date>
+      <news:title>Death toll rises to eight in Leverkusen building collapse as resident is investigated, The Straits Times reports</news:title>
     </news:news>
   </url>
   <url>
