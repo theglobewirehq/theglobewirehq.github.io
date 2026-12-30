@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/cameroon-militants-kill-12-soldiers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:12:00+05:00</news:publication_date>
+      <news:title>Cameroon says militants killed 12 soldiers in border ambush near Nigeria, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-calls-us-cuba-talks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:11:00+05:00</news:publication_date>
+      <news:title>Pope Leo calls for sincere and constructive US and Cuba talks after airstrikes, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/german-prosecutors-russia-arson-probe.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:10:00+05:00</news:publication_date>
+      <news:title>German prosecutors intensify probe into suspected Russia-led arson plot, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/congo-sassou-pardons-challengers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:09:00+05:00</news:publication_date>
+      <news:title>Congo Republic president Sassou pardons two former challengers accused of amassing weapons, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/myanmar-rebel-armies-sit-out-peace-talks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:08:00+05:00</news:publication_date>
+      <news:title>Powerful rebel armies sit out Myanmar preliminary peace talks, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/pakistan-central-bank-cyber-warning.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
