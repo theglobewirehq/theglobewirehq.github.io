@@ -1,4 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/south-korea-blocks-naver-dunamu-takeover.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:01:00+05:00</news:publication_date>
+      <news:title>South Korea blocks Naver takeover of Dunamu, operator of Upbit crypto exchange, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/santos-goalkeeper-diogenes-missing-buzios.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:00:00+05:00</news:publication_date>
+      <news:title>Santos goalkeeper Diogenes missing after speedboat accident in Buzios, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/oil-prices-dip-houthi-strikes-saudi.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T08:59:00+05:00</news:publication_date>
+      <news:title>Oil prices dip despite fresh Houthi strikes on Saudi energy facilities, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jazan-danger-passed-civil-defense.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T08:58:00+05:00</news:publication_date>
+      <news:title>Saudi civil defence lifts danger warning in Jazan after Houthi threats, Reuters reports</news:title>
+    </news:news>
+  </url>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://theglobewirehq.github.io/assets/articles/china-naval-air-patrols-scarborough-shoal.html</loc>
@@ -86,14 +118,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T01:52:00+05:00</news:publication_date>
       <news:title>Two LNG tankers change course away from Florida Straits after US strikes on Cuba, ship tracking data shows, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/jazan-danger-passed-civil-defense.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T01:51:00+05:00</news:publication_date>
-      <news:title>Saudi Civil Defense says danger has passed in Jazan region after emergency alert, Ajel News reports</news:title>
     </news:news>
   </url>
   <url>
