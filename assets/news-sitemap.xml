@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-basic-services-paralysed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:29:00+05:00</news:publication_date>
+      <news:title>Military operations paralysing basic services in Taiz, local official says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pope-leo-urges-mozambique-protect-christians.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:28:00+05:00</news:publication_date>
+      <news:title>Pope Leo urges Mozambique to protect Christians after deadly attacks, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/eu-opposes-unilateral-taiwan-strait-change.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:27:00+05:00</news:publication_date>
+      <news:title>EU opposes any unilateral change across Taiwan Strait, spokesperson says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/taiz-mosque-shelling-dozens-casualties.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
