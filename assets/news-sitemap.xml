@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/historic-wave-women-minorities-congress.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T00:41:00+05:00</news:publication_date>
+      <news:title>Historic wave of women and minorities takes office as new Congress convenes, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/americans-stranded-cuba-trump.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T00:40:00+05:00</news:publication_date>
+      <news:title>Trump says administration is working to get Americans stranded in Cuba out, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemen-sanaa-airstrike-11-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T00:39:00+05:00</news:publication_date>
+      <news:title>Eleven killed and 17 wounded in Saudi airstrike north of Sanaa, Houthi-run TV says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/trump-advisers-split-iran-action.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
