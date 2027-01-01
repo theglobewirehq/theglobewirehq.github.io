@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/jeffries-urges-ai-pause.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T02:44:00+05:00</news:publication_date>
+      <news:title>Incoming US House Speaker Hakeem Jeffries urges pause in advanced AI development, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/newsom-commute-167-death-sentences.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T02:43:00+05:00</news:publication_date>
+      <news:title>California Governor Gavin Newsom says he will commute sentences of 167 death row prisoners, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/california-winter-storm-floods.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T02:42:00+05:00</news:publication_date>
+      <news:title>Prolonged winter storm drenches California with floods and mudslides on New Year's Day, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/uk-withdraws-tehran-embassy-staff.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -7505,14 +7529,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/canada-sanctions-iranian-individuals-entities.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T16:11:00+05:00</news:publication_date>
-      <news:title>Canada sanctions Iranian individuals and entities over rights violations</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-inflation-cools-3-7-percent-november.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -7782,14 +7798,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T13:51:00+05:00</news:publication_date>
       <news:title>Putin vows to strengthen military defences of Kaliningrad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/rubio-russia-ukraine-war-likely-continue.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T13:50:00+05:00</news:publication_date>
-      <news:title>Rubio says Russia-Ukraine war likely to continue, urges NATO to prepare</news:title>
     </news:news>
   </url>
   <url>
