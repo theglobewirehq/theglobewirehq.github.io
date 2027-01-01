@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/taiz-mosque-shelling-dozens-casualties.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T16:27:00+05:00</news:publication_date>
+      <news:title>Dozens of casualties reported in Houthi shelling of Taiz mosque during Friday prayers, local officials say, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/yemeni-forces-142-houthi-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T16:26:00+05:00</news:publication_date>
+      <news:title>Yemeni government forces say at least 142 Houthi fighters killed in air strikes around Taiz, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/tehran-hosts-regional-foreign-ministers.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T16:25:00+05:00</news:publication_date>
+      <news:title>Tehran to host regional foreign ministers as Iran pushes regional security talks, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/gaza-death-toll-rises-15-new-year.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
