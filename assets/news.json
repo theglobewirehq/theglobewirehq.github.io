@@ -1,8 +1,78 @@
 {
-  "edition": "Friday 1 January 2027, 15:26 PKT",
-  "editionAr": "الجمعة 1 يناير 2027، 15:26 بتوقيت باكستان",
-  "editionUr": "جمعہ 1 جنوری 2027، 15:26 PKT",
+  "edition": "Friday 1 January 2027, 16:27 PKT",
+  "editionAr": "الجمعة 1 يناير 2027، 16:27 بتوقيت باكستان",
+  "editionUr": "جمعہ 1 جنوری 2027، 16:27 PKT",
   "stories": [
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "16:27 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "place": "Taiz, Yemen",
+      "slug": "taiz-mosque-shelling-dozens-casualties",
+      "en": "Dozens of casualties reported in Houthi shelling of Taiz mosque during Friday prayers, local officials say, Al Jazeera reports",
+      "ar": "عشرات الإصابات في قصف حوثي على مسجد في تعز أثناء صلاة الجمعة، بحسب مسؤولين محليين والجزيرة",
+      "ur": "تعز میں جمعہ کی نماز کے دوران مسجد پر حوثی گولہ باری میں درجنوں ہلاکتوں اور زخمیوں کی اطلاعات، مقامی حکام اور الجزیرہ کی رپورٹ",
+      "sum": "Dozens of casualties reported in Houthi shelling of Taiz mosque during Friday prayers, local officials say, Al Jazeera reports. Dozens of casualties have been reported after Houthi shelling hit the Uqba ibn Nafi Mosque in Taiz city during Friday prayers, local officials say, Al Jazeera reports. The city's Office of Siege Affairs said the attack took place while worshippers were gathered for Friday prayers, and further details on the number of dead and injured were still awaited.",
+      "sumAr": "عشرات الإصابات في قصف حوثي على مسجد في تعز أثناء صلاة الجمعة، بحسب مسؤولين محليين والجزيرة. أفادت تقارير بوقوع عشرات الإصابات بعد قصف حوثي استهدف مسجد عقبة بن نافع في مدينة تعز أثناء صلاة الجمعة، بحسب مسؤولين محليين والجزيرة. وقال مكتب شؤون الحصار في المدينة إن الهجوم وقع أثناء تجمع المصلين لصلاة الجمعة، فيما لا تزال تفاصيل أعداد القتلى والجرحى غير مؤكدة.",
+      "sumUr": "تعز میں جمعہ کی نماز کے دوران مسجد پر حوثی گولہ باری میں درجنوں ہلاکتوں اور زخمیوں کی اطلاعات، مقامی حکام اور الجزیرہ کی رپورٹ. مقامی حکام کے مطابق تعز شہر میں عقبہ بن نافع مسجد پر جمعہ کی نماز کے دوران حوثی گولہ باری سے درجنوں افراد ہلاک اور زخمی ہوئے، الجزیرہ کی رپورٹ۔ شہر کے محاصرہ امور کے دفتر نے کہا کہ حملہ اس وقت ہوا جب نمازی جمعہ کی نماز کے لیے جمع تھے، اور ہلاک اور زخمی افراد کی تعداد کی مزید تفصیلات کا انتظار تھا۔",
+      "body": [
+        "Dozens of casualties have been reported after Houthi shelling hit the Uqba ibn Nafi Mosque in Taiz city during Friday prayers, local officials say, Al Jazeera reports.",
+        "The city's Office of Siege Affairs said the attack took place while worshippers were gathered for Friday prayers, and further details on the number of dead and injured were still awaited.",
+        "The shelling comes as military operations around Taiz continue to disrupt basic services, including healthcare, education, food access and freedom of movement, a local official told Al Jazeera earlier on Friday.",
+        "Dalia Mohammed, deputy director of the city's Siege Affairs Office, said residents, especially women, children, the elderly and people with disabilities, are suffering from persistent shelling and sniper fire, soaring prices and reduced income.",
+        "The desk will update this story as it develops. Read the source for details in the Al Jazeera report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/taiz-mosque-shelling-dozens-casualties.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "16:26 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "place": "Taiz, Yemen",
+      "slug": "yemeni-forces-142-houthi-killed",
+      "en": "Yemeni government forces say at least 142 Houthi fighters killed in air strikes around Taiz, Al Jazeera reports",
+      "ar": "قوات الحكومة اليمنية تقول إن 142 مقاتلا حوثيا على الأقل قتلوا في غارات جوية حول تعز، بحسب الجزيرة",
+      "ur": "یمنی حکومتی فورسز کا دعویٰ ہے کہ تعز کے گرد فضائی حملوں میں کم از کم 142 حوثی جنگجو ہلاک ہوئے، الجزیرہ کی رپورٹ",
+      "sum": "Yemeni government forces say at least 142 Houthi fighters killed in air strikes around Taiz, Al Jazeera reports. Yemen's government forces say at least 142 Houthi fighters were killed when warplanes targeted Houthi positions in and around Taiz on Thursday, Al Jazeera reports. At least 42 air strikes were launched on positions on the outskirts of the city, in Mashra'a and Hadnan, on Mount Sabir, in Al-Hawban and in western Taiz, the forces said in a statement.",
+      "sumAr": "قوات الحكومة اليمنية تقول إن 142 مقاتلا حوثيا على الأقل قتلوا في غارات جوية حول تعز، بحسب الجزيرة. قالت قوات الحكومة اليمنية إن 142 مقاتلا حوثيا على الأقل قتلوا عندما استهدفت طائرات حربية مواقع حوثية في تعز ومحيطها يوم الخميس، بحسب الجزيرة. وأضافت القوات في بيان أن 42 غارة جوية على الأقل شنت على مواقع في ضواحي المدينة، في المشرعة وحدنان وجبل صبر والحوابان وغرب تعز.",
+      "sumUr": "یمنی حکومتی فورسز کا دعویٰ ہے کہ تعز کے گرد فضائی حملوں میں کم از کم 142 حوثی جنگجو ہلاک ہوئے، الجزیرہ کی رپورٹ. یمن کی حکومتی فورسز کا کہنا ہے کہ جمعرات کو جنگی طیاروں نے تعز اور اس کے گرد حوثی ٹھکانوں کو نشانہ بنایا جس میں کم از کم 142 حوثی جنگجو ہلاک ہوئے، الجزیرہ کی رپورٹ۔ فورسز نے بیان میں کہا کہ شہر کے مضافات، مشرعہ و حدنان، جبل صبر، الحوبان اور مغربی تعز میں ٹھکانوں پر کم از کم 42 فضائی حملے کیے گئے۔",
+      "body": [
+        "Yemen's government forces say at least 142 Houthi fighters were killed when warplanes targeted Houthi positions in and around Taiz on Thursday, Al Jazeera reports.",
+        "At least 42 air strikes were launched on positions on the outskirts of the city, in Mashra'a and Hadnan, on Mount Sabir, in Al-Hawban and in western Taiz, the forces said in a statement.",
+        "The strikes hit several military targets, including four weapons depots, a drone launch platform and 13 sniper positions, according to the statement.",
+        "Fighting around Taiz has intensified in recent days, with shelling and air strikes reported across the governorate and basic services in the city under severe strain.",
+        "The desk will update this story as it develops. Read the source for details in the Al Jazeera report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/yemeni-forces-142-houthi-killed.html"
+    },
+    {
+      "sec": "Middle East",
+      "reg": "Middle East",
+      "time": "16:25 PKT",
+      "src": "Al Jazeera",
+      "srcUrl": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "place": "Tehran, Iran",
+      "slug": "tehran-hosts-regional-foreign-ministers",
+      "en": "Tehran to host regional foreign ministers as Iran pushes regional security talks, Al Jazeera reports",
+      "ar": "طهران تستضيف وزراء خارجية المنطقة مع دفع إيران نحو محادثات أمن إقليمي، بحسب الجزيرة",
+      "ur": "ایران کی علاقائی سلامتی مذاکرات کی کوششوں کے دوران تہران علاقائی وزرائے خارجہ کی میزبانی کرے گا، الجزیرہ کی رپورٹ",
+      "sum": "Tehran to host regional foreign ministers as Iran pushes regional security talks, Al Jazeera reports. Iran says the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected to travel to Tehran this week for talks on regional security, Al Jazeera reports. Foreign Ministry spokesman Esmaeil Baghaei said the visit is meant to continue efforts to strengthen regional security, as Tehran prepares to host the six-nation meeting.",
+      "sumAr": "طهران تستضيف وزراء خارجية المنطقة مع دفع إيران نحو محادثات أمن إقليمي، بحسب الجزيرة. قالت إيران إن وزراء خارجية باكستان وتركيا ومصر والسعودية وقطر من المتوقع أن يسافروا إلى طهران هذا الأسبوع لإجراء محادثات حول الأمن الإقليمي، بحسب الجزيرة. وقال المتحدث باسم وزارة الخارجية إسماعيل بقائي إن الزيارة تهدف إلى مواصلة الجهود لتعزيز الأمن الإقليمي، فيما تستعد طهران لاستضافة الاجتماع الذي يضم ست دول.",
+      "sumUr": "ایران کی علاقائی سلامتی مذاکرات کی کوششوں کے دوران تہران علاقائی وزرائے خارجہ کی میزبانی کرے گا، الجزیرہ کی رپورٹ. ایران کا کہنا ہے کہ پاکستان، ترکیہ، مصر، سعودی عرب اور قطر کے وزرائے خارجہ علاقائی سلامتی پر مذاکرات کے لیے اس ہفتے تہران آنے والے ہیں، الجزیرہ کی رپورٹ۔ وزارت خارجہ کے ترجمان اسماعیل بقائی نے کہا کہ اس دورے کا مقصد علاقائی سلامتی مضبوط بنانے کی کوششیں جاری رکھنا ہے، اور تہران چھ ملکی اجلاس کی میزبانی کی تیاری کر رہا ہے۔",
+      "body": [
+        "Iran says the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected to travel to Tehran this week for talks on regional security, Al Jazeera reports.",
+        "Foreign Ministry spokesman Esmaeil Baghaei said the visit is meant to continue efforts to strengthen regional security, as Tehran prepares to host the six-nation meeting.",
+        "No official timing for the meeting has been announced, but senior Iranian officials say it will take place soon, Al Jazeera reported from Tehran.",
+        "The talks are expected to focus on breaking the deadlock between Iran and the United States and on building a regional security mechanism among the attending countries, which share common interests and threats.",
+        "Qatar, Saudi Arabia, Egypt and Turkiye all have direct relations with Washington and could serve as a channel for renewed mediation, Al Jazeera reported.",
+        "The desk will update this story as it develops. Read the source for details in the Al Jazeera report linked below."
+      ],
+      "url": "https://theglobewirehq.github.io/assets/articles/tehran-hosts-regional-foreign-ministers.html"
+    },
     {
       "sec": "Middle East",
       "reg": "Middle East",
