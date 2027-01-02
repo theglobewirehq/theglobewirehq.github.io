@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/modi-reschedules-cm-meeting-ccs-review.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:05:00+05:00</news:publication_date>
+      <news:title>PM Modi reschedules meeting with chief ministers as CCS reviews West Asia war, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-weaponize-fentanyl.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:04:00+05:00</news:publication_date>
+      <news:title>Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-closes-airspace-24-hours.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:03:00+05:00</news:publication_date>
+      <news:title>Iraq closes airspace for 24 hours after deadly strikes, state media says, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-attacks-us-bases-israel-defence-ministry.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:02:00+05:00</news:publication_date>
+      <news:title>IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-intel-chemical-weapons-warheads.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -982,22 +1014,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T14:50:00+05:00</news:publication_date>
       <news:title>Major Gulf bourses retreat on report Trump is weighing fresh Iran strikes, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/araghchi-iran-ready-for-war.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:50:00+05:00</news:publication_date>
-      <news:title>Araghchi says Iran is ready for war as Trump weighs strikes, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/israeli-air-strikes-southern-lebanon-al-hariq.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:49:00+05:00</news:publication_date>
-      <news:title>Israeli air strikes target al-Hariq area in southern Lebanon, Al Jazeera reports</news:title>
     </news:news>
   </url>
 </urlset>
