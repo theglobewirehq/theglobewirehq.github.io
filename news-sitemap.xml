@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-worldwide-caution-emirates-dubai-halt.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:59:00+05:00</news:publication_date>
+      <news:title>US issues worldwide caution as Emirates halts Dubai check-in after Iran strikes, SCMP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/strikes-hit-27-iran-provinces-unsc.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:58:00+05:00</news:publication_date>
+      <news:title>US-Israeli strikes hit 27 of Iran&#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/fordow-targeted-no-radiation.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:57:00+05:00</news:publication_date>
+      <news:title>Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/oil-prices-upward-pressure-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:56:00+05:00</news:publication_date>
+      <news:title>Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/saudi-intercepts-five-iran-missiles.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
