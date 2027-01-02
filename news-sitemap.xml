@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-bans-oil-tanker-docking.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:03:00+05:00</news:publication_date>
+      <news:title>Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iraq-pmf-10-killed-10-wounded.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:02:00+05:00</news:publication_date>
+      <news:title>At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dubai-debris-death.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:01:00+05:00</news:publication_date>
+      <news:title>One killed, two injured by falling debris from air defence interception in Dubai, media office says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ali-bagheri-kani-killed-tasnim.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:00:00+05:00</news:publication_date>
+      <news:title>Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-worldwide-caution-emirates-dubai-halt.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
