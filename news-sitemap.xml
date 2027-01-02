@@ -73,6 +73,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:02:00+05:00</news:publication_date>
+      <news:title>One killed, 12 injured by debris from air defence interception in Dubai, media office says, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/air-france-suspends-dubai-tel-aviv-beirut-flights.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -125,7 +133,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-02T14:04:00+05:00</news:publication_date>
-      <news:title>Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports</news:title>
+      <news:title>Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -157,7 +165,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-02T09:10:00+05:00</news:publication_date>
-      <news:title>US-Israeli strikes kill 13 and wound more than 20 in Iran&#x27;s Fars province, state media says</news:title>
+      <news:title>US-Israeli strikes kill 13 and wound more than 20 in Iran's Fars province, state media says</news:title>
     </news:news>
   </url>
   <url>
@@ -225,14 +233,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2027-01-02T09:01:00+05:00</news:publication_date>
-      <news:title>One killed, two injured by falling debris from air defence interception in Dubai, media office says</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/ali-bagheri-kani-killed-tasnim.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -253,7 +253,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-02T08:58:00+05:00</news:publication_date>
-      <news:title>US-Israeli strikes hit 27 of Iran&#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports</news:title>
+      <news:title>US-Israeli strikes hit 27 of Iran's 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports</news:title>
     </news:news>
   </url>
   <url>
@@ -637,7 +637,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T18:29:00+05:00</news:publication_date>
-      <news:title>Lebanon says 24 security personnel wounded in New Year&#x27;s Eve protests, Reuters reports</news:title>
+      <news:title>Lebanon says 24 security personnel wounded in New Year's Eve protests, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -749,7 +749,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T13:23:00+05:00</news:publication_date>
-      <news:title>Four dead, 14 missing after flash flood in Indonesia&#x27;s Central Sulawesi, Reuters reports</news:title>
+      <news:title>Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -773,7 +773,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T12:22:00+05:00</news:publication_date>
-      <news:title>Australia&#x27;s Woolworths loses about A$1 billion in sales to cyberattacks, Channel News Asia reports</news:title>
+      <news:title>Australia's Woolworths loses about A$1 billion in sales to cyberattacks, Channel News Asia reports</news:title>
     </news:news>
   </url>
   <url>
@@ -861,7 +861,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T09:14:00+05:00</news:publication_date>
-      <news:title>Two air strikes hit Yemen&#x27;s as-Salif port as death toll reaches 15, Al Jazeera reports</news:title>
+      <news:title>Two air strikes hit Yemen's as-Salif port as death toll reaches 15, Al Jazeera reports</news:title>
     </news:news>
   </url>
   <url>
@@ -965,7 +965,7 @@
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T03:06:00+05:00</news:publication_date>
-      <news:title>India&#x27;s SpiceJet delays overdue June quarter results until 30 January amid funding crisis, Reuters reports</news:title>
+      <news:title>India's SpiceJet delays overdue June quarter results until 30 January amid funding crisis, Reuters reports</news:title>
     </news:news>
   </url>
   <url>
@@ -1038,6 +1038,30 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T19:45:00+05:00</news:publication_date>
       <news:title>Yemeni army says it repelled Houthi attack on Taiz, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-strips-chen-jining-parliamentary-post.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:15:00+05:00</news:publication_date>
+      <news:title>China strips Politburo member Chen Jining of parliamentary post, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/hungary-roma-girl-shot-dead.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T18:56:00+05:00</news:publication_date>
+      <news:title>Man suspected of racist threats shoots dead nine-year-old Roma girl in Hungary, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kashmir-avalanche-65-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T18:55:00+05:00</news:publication_date>
+      <news:title>Avalanche kills at least 65 people in village in Indian-administered Kashmir, Al Jazeera reports</news:title>
     </news:news>
   </url>
 </urlset>
