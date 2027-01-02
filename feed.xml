@@ -1,411 +1,723 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
   <title>The Globe Wire HQ - Breaking News Today, World News Live</title>
   <link>https://theglobewirehq.github.io/</link>
   <description>Live breaking news from Iran and the Middle East, plus world news, politics, business and sport, updated 24/7 by The Globe Wire HQ.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 02 Jan 2027 17:06:00 +0500</lastBuildDate>
+  <copyright>Copyright 2027 The Globe Wire HQ</copyright>
+  <pubDate>Sat, 02 Jan 2027 18:09:00 +0500</pubDate>
+  <lastBuildDate>Sat, 02 Jan 2027 18:09:00 +0500</lastBuildDate>
+  <ttl>15</ttl>
   <atom:link href="https://theglobewirehq.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://theglobewirehq.github.io/ur/feed.xml" rel="alternate" type="application/rss+xml" hreflang="ur"/>
+  <atom:link href="https://theglobewirehq.github.io/ar/feed.xml" rel="alternate" type="application/rss+xml" hreflang="ar"/>
+  <image>
+    <url>https://theglobewirehq.github.io/assets/world-map.webp</url>
+    <title>The Globe Wire HQ - Breaking News Today, World News Live</title>
+    <link>https://theglobewirehq.github.io/</link>
+    <width>144</width>
+    <height>54</height>
+  </image>
+  <item>
+    <title>Airlines cancel flights across Middle East as airspace over Iran, Iraq, Kuwait and Israel sits virtually empty, Reuters reports</title>
+    <link>https://theglobewirehq.github.io/assets/articles/airlines-cancel-middle-east-flights-airspace-empty.html</link>
+    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/airlines-cancel-middle-east-flights-airspace-empty.html</guid>
+    <description>Airlines cancel flights across Middle East as airspace over Iran, Iraq, Kuwait and Israel sits virtually empty, Reuters reports. Airlines cancelled flights across the Middle East on Saturday after the United States and Israel launched fresh strikes on Iran, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Airlines cancel flights across Middle East as airspace over Iran, Iraq, Kuwait and Israel sits virtually empty, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Airlines cancel flights across Middle East as airspace over Iran, Iraq, Kuwait and Israel sits virtually empty, Reuters reports. Airlines cancelled flights across the Middle East on Saturday after the United States and Israel launched fresh strikes on Iran, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/airlines-cancel-middle-east-flights-airspace-empty.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/">Reuters</source>
+    <pubDate>Sat, 02 Jan 2027 18:09:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
+  </item>
+  <item>
+    <title>Middle East ports order vessels to leave after Iran threatens tankers and energy infrastructure, Reuters reports</title>
+    <link>https://theglobewirehq.github.io/assets/articles/middle-east-ports-vessels-leave-iran-threats.html</link>
+    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/middle-east-ports-vessels-leave-iran-threats.html</guid>
+    <description>Middle East ports order vessels to leave after Iran threatens tankers and energy infrastructure, Reuters reports. Major ports in the Middle East have ordered vessels to leave as Iran threatened to attack tankers and energy infrastructure across the Gulf, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Middle East ports order vessels to leave after Iran threatens tankers and energy infrastructure, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Middle East ports order vessels to leave after Iran threatens tankers and energy infrastructure, Reuters reports. Major ports in the Middle East have ordered vessels to leave as Iran threatened to attack tankers and energy infrastructure across the Gulf, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/middle-east-ports-vessels-leave-iran-threats.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/">Reuters</source>
+    <pubDate>Sat, 02 Jan 2027 18:08:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
+  </item>
+  <item>
+    <title>Qatar suspends sailing and maritime activities until further notice, Al Jazeera reports</title>
+    <link>https://theglobewirehq.github.io/assets/articles/qatar-suspends-maritime-activities.html</link>
+    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/qatar-suspends-maritime-activities.html</guid>
+    <description>Qatar suspends sailing and maritime activities until further notice, Al Jazeera reports. Qatar Ministry of Transport has advised owners and users of boats to temporarily suspend sailing and all maritime activities until further notice, Al Jazeera reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Qatar suspends sailing and maritime activities until further notice, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Qatar suspends sailing and maritime activities until further notice, Al Jazeera reports. Qatar Ministry of Transport has advised owners and users of boats to temporarily suspend sailing and all maritime activities until further notice, Al Jazeera reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/qatar-suspends-maritime-activities.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5300093"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5300093">Al Jazeera</source>
+    <pubDate>Sat, 02 Jan 2027 18:07:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
+  </item>
+  <item>
+    <title>Three Egyptians killed by falling debris in Iranian attacks on Kuwait, three wounded, Al Jazeera reports</title>
+    <link>https://theglobewirehq.github.io/assets/articles/kuwait-three-egyptians-killed-debris.html</link>
+    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/kuwait-three-egyptians-killed-debris.html</guid>
+    <description>Three Egyptians killed by falling debris in Iranian attacks on Kuwait, three wounded, Al Jazeera reports. Three Egyptian nationals were killed and three other people wounded in Iranian attacks on Kuwait, the country defence ministry said, Al Jazeera reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Three Egyptians killed by falling debris in Iranian attacks on Kuwait, three wounded, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Three Egyptians killed by falling debris in Iranian attacks on Kuwait, three wounded, Al Jazeera reports. Three Egyptian nationals were killed and three other people wounded in Iranian attacks on Kuwait, the country defence ministry said, Al Jazeera reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/kuwait-three-egyptians-killed-debris.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/amp/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/amp/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes">Al Jazeera</source>
+    <pubDate>Sat, 02 Jan 2027 18:06:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
+  </item>
   <item>
     <title>IAEA says Iran informed it Isfahan nuclear complex was hit in aerial and missile attacks, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/iaea-isfahan-nuclear-complex-hit.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iaea-isfahan-nuclear-complex-hit.html</guid>
     <description>IAEA says Iran informed it Isfahan nuclear complex was hit in aerial and missile attacks, Reuters reports. The International Atomic Energy Agency said on Saturday it had been informed by Iran that the Isfahan nuclear complex was subjected to aerial and missile attacks early in the morning, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="IAEA says Iran informed it Isfahan nuclear complex was hit in aerial and missile attacks, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;IAEA says Iran informed it Isfahan nuclear complex was hit in aerial and missile attacks, Reuters reports. The International Atomic Energy Agency said on Saturday it had been informed by Iran that the Isfahan nuclear complex was subjected to aerial and missile attacks early in the morning, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iaea-isfahan-nuclear-complex-hit.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/iaea-says-irans-isfahan-nuclear-complex-was-hit-attacks-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/iaea-says-irans-isfahan-nuclear-complex-was-hit-attacks-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 17:06:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>UAE strongly condemns Iranian ballistic missile attacks, says one killed and 13 injured, Gulf News reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/uae-condemns-iranian-missiles.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/uae-condemns-iranian-missiles.html</guid>
     <description>UAE strongly condemns Iranian ballistic missile attacks, says one killed and 13 injured, Gulf News reports. The UAE has strongly condemned what it described as unprovoked Iranian aggression involving ballistic missiles targeting the country, saying the attacks were intercepted by air defence systems, Gulf News reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="UAE strongly condemns Iranian ballistic missile attacks, says one killed and 13 injured, Gulf News reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;UAE strongly condemns Iranian ballistic missile attacks, says one killed and 13 injured, Gulf News reports. The UAE has strongly condemned what it described as unprovoked Iranian aggression involving ballistic missiles targeting the country, saying the attacks were intercepted by air defence systems, Gulf News reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/uae-condemns-iranian-missiles.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://gulfnews.com/uae/abu-dhabi/uae-condemns-iranian-aggression-after-one-killed-13-injured-warns-of-response-1.500803334"&gt;Gulf News&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://gulfnews.com/uae/abu-dhabi/uae-condemns-iranian-aggression-after-one-killed-13-injured-warns-of-response-1.500803334">Gulf News</source>
     <pubDate>Sat, 02 Jan 2027 17:05:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Russia Ukraine New Year truce ends with Ukraine saying 16 civilians killed in 9,775 violations, Kyiv Post reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/russia-ukraine-new-year-truce-ends-16-killed.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/russia-ukraine-new-year-truce-ends-16-killed.html</guid>
     <description>Russia Ukraine New Year truce ends with Ukraine saying 16 civilians killed in 9,775 violations, Kyiv Post reports. Russia violated the 48-hour New Year ceasefire 9,775 times, killing 16 civilians and injuring another 44, Ukraine General Staff said on January 2, Kyiv Post reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Russia Ukraine New Year truce ends with Ukraine saying 16 civilians killed in 9,775 violations, Kyiv Post reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Russia Ukraine New Year truce ends with Ukraine saying 16 civilians killed in 9,775 violations, Kyiv Post reports. Russia violated the 48-hour New Year ceasefire 9,775 times, killing 16 civilians and injuring another 44, Ukraine General Staff said on January 2, Kyiv Post reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/russia-ukraine-new-year-truce-ends-16-killed.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.kyivpost.com/post/94360"&gt;Kyiv Post&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>World</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.kyivpost.com/post/94360">Kyiv Post</source>
     <pubDate>Sat, 02 Jan 2027 17:04:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Kashmir avalanches death toll rises to 72 with 10 still missing as rescue continues, Channel News Asia reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/kashmir-avalanches-toll-72.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/kashmir-avalanches-toll-72.html</guid>
     <description>Kashmir avalanches death toll rises to 72 with 10 still missing as rescue continues, Channel News Asia reports. Indian police said on Friday that the death toll from avalanches that buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors, Channel News Asia reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Kashmir avalanches death toll rises to 72 with 10 still missing as rescue continues, Channel News Asia reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Kashmir avalanches death toll rises to 72 with 10 still missing as rescue continues, Channel News Asia reports. Indian police said on Friday that the death toll from avalanches that buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors, Channel News Asia reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/kashmir-avalanches-toll-72.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121"&gt;Channel News Asia&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>World</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121">Channel News Asia</source>
     <pubDate>Sat, 02 Jan 2027 17:03:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Three members of Iran Revolutionary Guards killed in US-Israeli strikes in northwest, state media says, The Hindu reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/iran-three-guards-killed-northwest.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iran-three-guards-killed-northwest.html</guid>
     <description>Three members of Iran Revolutionary Guards killed in US-Israeli strikes in northwest, state media says, The Hindu reports. Iranian state media said on Saturday that three members of Iran Revolutionary Guards were killed in US-Israeli strikes in the northwest of the country, The Hindu reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Three members of Iran Revolutionary Guards killed in US-Israeli strikes in northwest, state media says, The Hindu reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Three members of Iran Revolutionary Guards killed in US-Israeli strikes in northwest, state media says, The Hindu reports. Iranian state media said on Saturday that three members of Iran Revolutionary Guards were killed in US-Israeli strikes in the northwest of the country, The Hindu reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iran-three-guards-killed-northwest.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"&gt;The Hindu&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece">The Hindu</source>
     <pubDate>Sat, 02 Jan 2027 16:46:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran state TV says Natanz nuclear site has been attacked again in renewed US-Israeli strikes, AFP reports via The Hindu</title>
     <link>https://theglobewirehq.github.io/assets/articles/natanz-nuclear-site-attacked-again.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/natanz-nuclear-site-attacked-again.html</guid>
     <description>Iran state TV says Natanz nuclear site has been attacked again in renewed US-Israeli strikes, AFP reports via The Hindu. Iran state television said on Saturday that renewed US-Israeli strikes had targeted the Natanz nuclear enrichment site in the centre of the country, AFP reports via The Hindu.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran state TV says Natanz nuclear site has been attacked again in renewed US-Israeli strikes, AFP reports via The Hindu" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran state TV says Natanz nuclear site has been attacked again in renewed US-Israeli strikes, AFP reports via The Hindu. Iran state television said on Saturday that renewed US-Israeli strikes had targeted the Natanz nuclear enrichment site in the centre of the country, AFP reports via The Hindu.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/natanz-nuclear-site-attacked-again.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"&gt;AFP via The Hindu&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece">AFP via The Hindu</source>
     <pubDate>Sat, 02 Jan 2027 16:45:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>QatarEnergy suspends all port operations, orders vessels to clear Ras Laffan and Mesaieed ports, The New Indian Express reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/qatarenergy-suspends-port-operations.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/qatarenergy-suspends-port-operations.html</guid>
     <description>QatarEnergy suspends all port operations, orders vessels to clear Ras Laffan and Mesaieed ports, The New Indian Express reports. QatarEnergy announced on Saturday that it was suspending all port operations until further notice after Iran threatened to attack terminals in the Gulf and Sea of Oman if they continued servicing tankers, The New Indian Express reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="QatarEnergy suspends all port operations, orders vessels to clear Ras Laffan and Mesaieed ports, The New Indian Express reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;QatarEnergy suspends all port operations, orders vessels to clear Ras Laffan and Mesaieed ports, The New Indian Express reports. QatarEnergy announced on Saturday that it was suspending all port operations until further notice after Iran threatened to attack terminals in the Gulf and Sea of Oman if they continued servicing tankers, The New Indian Express reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/qatarenergy-suspends-port-operations.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.newindianexpress.com/amp/story/live/2027/Jan/02/west-asia-conflict-live-updates"&gt;The New Indian Express&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.newindianexpress.com/amp/story/live/2027/Jan/02/west-asia-conflict-live-updates">The New Indian Express</source>
     <pubDate>Sat, 02 Jan 2027 16:44:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran cuts internet access for most of its 90 million people as strikes begin, NetBlocks says, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/iran-cutting-internet-netblocks.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iran-cutting-internet-netblocks.html</guid>
     <description>Iran cuts internet access for most of its 90 million people as strikes begin, NetBlocks says, Al Jazeera reports. Within minutes of the first US and Israeli strikes landing in Tehran, Mashhad and cities in most Iranian provinces, Iranian authorities began cutting off internet access to most of the 90 million population, Al Jazeera reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran cuts internet access for most of its 90 million people as strikes begin, NetBlocks says, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran cuts internet access for most of its 90 million people as strikes begin, NetBlocks says, Al Jazeera reports. Within minutes of the first US and Israeli strikes landing in Tehran, Mashhad and cities in most Iranian provinces, Iranian authorities began cutting off internet access to most of the 90 million population, Al Jazeera reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iran-cutting-internet-netblocks.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/amp/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/amp/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 16:04:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
-    <item>
+  <item>
     <title>Oman Sohar port tells ships to move to international waters after Iran threatens tankers, Dawn reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/oman-sohar-port-ships-international-waters.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/oman-sohar-port-ships-international-waters.html</guid>
     <description>Oman Sohar port tells ships to move to international waters after Iran threatens tankers, Dawn reports. Oman Sohar port has told ships to move to international waters after Iran threatened to target tankers docked at oil terminals in the Gulf, two sources told Reuters, Dawn reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Oman Sohar port tells ships to move to international waters after Iran threatens tankers, Dawn reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Oman Sohar port tells ships to move to international waters after Iran threatens tankers, Dawn reports. Oman Sohar port has told ships to move to international waters after Iran threatened to target tankers docked at oil terminals in the Gulf, two sources told Reuters, Dawn reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/oman-sohar-port-ships-international-waters.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.dawn.com/news/2055502"&gt;Dawn&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.dawn.com/news/2055502">Dawn</source>
     <pubDate>Sat, 02 Jan 2027 16:03:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
-    <item>
+  <item>
     <title>One killed, 12 injured by debris from air defence interception in Dubai, media office says, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html</guid>
     <description>One killed, 12 injured by debris from air defence interception in Dubai, media office says, Reuters reports. An Indian national was killed and 12 others injured after debris from an air defence interception came down on a building in Dubai Nad Al Sheba area, the Dubai Media Office said on Saturday, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="One killed, 12 injured by debris from air defence interception in Dubai, media office says, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;One killed, 12 injured by debris from air defence interception in Dubai, media office says, Reuters reports. An Indian national was killed and 12 others injured after debris from an air defence interception came down on a building in Dubai Nad Al Sheba area, the Dubai Media Office said on Saturday, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/asia-pacific/one-killed-12-injured-by-debris-air-defence-interception-dubai-media-office-says-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/asia-pacific/one-killed-12-injured-by-debris-air-defence-interception-dubai-media-office-says-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 16:02:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
-    <item>
+  <item>
     <title>Air France suspends Dubai, Tel Aviv and Beirut flights for two days over security situation, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/air-france-suspends-dubai-tel-aviv-beirut-flights.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/air-france-suspends-dubai-tel-aviv-beirut-flights.html</guid>
     <description>Air France suspends Dubai, Tel Aviv and Beirut flights for two days over security situation, Reuters reports. All Air France flights to and from Dubai, Tel Aviv and Beirut have been suspended for two days, the French airline said on Saturday, citing the security situation in the region, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Air France suspends Dubai, Tel Aviv and Beirut flights for two days over security situation, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Air France suspends Dubai, Tel Aviv and Beirut flights for two days over security situation, Reuters reports. All Air France flights to and from Dubai, Tel Aviv and Beirut have been suspended for two days, the French airline said on Saturday, citing the security situation in the region, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/air-france-suspends-dubai-tel-aviv-beirut-flights.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 16:01:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
-    <item>
+  <item>
     <title>US suspends security support for Hormuz transit, cannot guarantee safety of vessels, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/us-suspends-hormuz-transit-support.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-suspends-hormuz-transit-support.html</guid>
     <description>US suspends security support for Hormuz transit, cannot guarantee safety of vessels, Reuters reports. The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh airstrikes against Iran, Bloomberg News reported, citing people involved in oil and gas shipments through Hormuz, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US suspends security support for Hormuz transit, cannot guarantee safety of vessels, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US suspends security support for Hormuz transit, cannot guarantee safety of vessels, Reuters reports. The US military told shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh airstrikes against Iran, Bloomberg News reported, citing people involved in oil and gas shipments through Hormuz, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/us-suspends-hormuz-transit-support.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 15:04:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Drones strike US embassy in Riyadh three times, fire and smoke reported, diplomats tell AFP, The Daily Star reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/drones-us-embassy-riyadh-three-times.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/drones-us-embassy-riyadh-three-times.html</guid>
     <description>Drones strike US embassy in Riyadh three times, fire and smoke reported, diplomats tell AFP, The Daily Star reports. Drones struck the US embassy in the Saudi Arabian capital Riyadh three times on Saturday, Western diplomats told AFP, with one reporting a fire at the facility, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Drones strike US embassy in Riyadh three times, fire and smoke reported, diplomats tell AFP, The Daily Star reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Drones strike US embassy in Riyadh three times, fire and smoke reported, diplomats tell AFP, The Daily Star reports. Drones struck the US embassy in the Saudi Arabian capital Riyadh three times on Saturday, Western diplomats told AFP, with one reporting a fire at the facility, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/drones-us-embassy-riyadh-three-times.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 15:03:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/china-condemns-us-israeli-strikes-iran.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/china-condemns-us-israeli-strikes-iran.html</guid>
-    <description>China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports. China&#x27;s foreign ministry said on Saturday it opposes and condemns renewed strikes on Iran by the United States and Israel, calling for an immediate cessation of military operations, The Daily Star reports.</description>
+    <description>China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports. China's foreign ministry said on Saturday it opposes and condemns renewed strikes on Iran by the United States and Israel, calling for an immediate cessation of military operations, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports. China&amp;#x27;s foreign ministry said on Saturday it opposes and condemns renewed strikes on Iran by the United States and Israel, calling for an immediate cessation of military operations, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/china-condemns-us-israeli-strikes-iran.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 15:02:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/shazand-petrochemical-eight-casualties.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/shazand-petrochemical-eight-casualties.html</guid>
-    <description>US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports. Iran&#x27;s state media said on Saturday that renewed US-Israeli strikes hit a major petrochemical company in the country&#x27;s west, causing multiple casualties, The Daily Star reports.</description>
+    <description>US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports. Iran's state media said on Saturday that renewed US-Israeli strikes hit a major petrochemical company in the country's west, causing multiple casualties, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports. Iran&amp;#x27;s state media said on Saturday that renewed US-Israeli strikes hit a major petrochemical company in the country&amp;#x27;s west, causing multiple casualties, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/shazand-petrochemical-eight-casualties.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 15:01:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>PM Modi reschedules meeting with chief ministers as CCS reviews West Asia war, The Hindu reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/modi-reschedules-cm-meeting-ccs-review.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/modi-reschedules-cm-meeting-ccs-review.html</guid>
     <description>PM Modi reschedules meeting with chief ministers as CCS reviews West Asia war, The Hindu reports. Prime Minister Narendra Modi has rescheduled a meeting with state chief ministers because of the situation in West Asia and a meeting of the Cabinet Committee on Security, The Hindu reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="PM Modi reschedules meeting with chief ministers as CCS reviews West Asia war, The Hindu reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;PM Modi reschedules meeting with chief ministers as CCS reviews West Asia war, The Hindu reports. Prime Minister Narendra Modi has rescheduled a meeting with state chief ministers because of the situation in West Asia and a meeting of the Cabinet Committee on Security, The Hindu reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/modi-reschedules-cm-meeting-ccs-review.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"&gt;The Hindu&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>World</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece">The Hindu</source>
     <pubDate>Sat, 02 Jan 2027 14:05:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
-    <title>Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports</title>
+    <title>Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/iran-weaponize-fentanyl.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iran-weaponize-fentanyl.html</guid>
-    <description>Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports. Iran&#x27;s effort to weaponize the powerful synthetic opioid fentanyl, aiming to find a way to disperse the drug from the air, started after the United States and Israel launched the war on Iran in February, two people familiar with US intelligence reporting told Reuters.</description>
+    <description>Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports. Iran's effort to weaponize the powerful synthetic opioid fentanyl, aiming to find a way to disperse the drug from the air, started after the United States and Israel launched the war on Iran in February, two people familiar with US intelligence reporting told Reuters.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran&amp;#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran&amp;#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say, Reuters reports. Iran&amp;#x27;s effort to weaponize the powerful synthetic opioid fentanyl, aiming to find a way to disperse the drug from the air, started after the United States and Israel launched the war on Iran in February, two people familiar with US intelligence reporting told Reuters.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iran-weaponize-fentanyl.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 14:04:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iraq closes airspace for 24 hours after deadly strikes, state media says, The Hindu reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/iraq-closes-airspace-24-hours.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iraq-closes-airspace-24-hours.html</guid>
     <description>Iraq closes airspace for 24 hours after deadly strikes, state media says, The Hindu reports. Iraq has announced the closure of its airspace for 24 hours following deadly strikes on the country, state media reported on Saturday, The Hindu reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iraq closes airspace for 24 hours after deadly strikes, state media says, The Hindu reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iraq closes airspace for 24 hours after deadly strikes, state media says, The Hindu reports. Iraq has announced the closure of its airspace for 24 hours following deadly strikes on the country, state media reported on Saturday, The Hindu reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iraq-closes-airspace-24-hours.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"&gt;The Hindu&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece">The Hindu</source>
     <pubDate>Sat, 02 Jan 2027 14:03:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/irgc-attacks-us-bases-israel-defence-ministry.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/irgc-attacks-us-bases-israel-defence-ministry.html</guid>
-    <description>IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports. Iran&#x27;s Islamic Revolutionary Guards said on Saturday they had attacked US bases in the region and Israel&#x27;s Defence Ministry in response to renewed US-Israeli strikes, The Hindu reports.</description>
+    <description>IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports. Iran's Islamic Revolutionary Guards said on Saturday they had attacked US bases in the region and Israel's Defence Ministry in response to renewed US-Israeli strikes, The Hindu reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;IRGC says it attacked US bases in Gulf and Israel Defence Ministry in response to renewed strikes, The Hindu reports. Iran&amp;#x27;s Islamic Revolutionary Guards said on Saturday they had attacked US bases in the region and Israel&amp;#x27;s Defence Ministry in response to renewed US-Israeli strikes, The Hindu reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/irgc-attacks-us-bases-israel-defence-ministry.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"&gt;The Hindu&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece">The Hindu</source>
     <pubDate>Sat, 02 Jan 2027 14:02:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>US intelligence chiefs say Iran was accelerating chemical weapons warhead development before latest strikes</title>
     <link>https://theglobewirehq.github.io/assets/articles/us-intel-chemical-weapons-warheads.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-intel-chemical-weapons-warheads.html</guid>
     <description>US intelligence chiefs say Iran was accelerating chemical weapons warhead development before latest strikes. US intelligence chiefs said on Saturday that Iran had been accelerating the development of chemical weapons-filled warheads before the latest US-Israeli strikes on the country, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US intelligence chiefs say Iran was accelerating chemical weapons warhead development before latest strikes" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US intelligence chiefs say Iran was accelerating chemical weapons warhead development before latest strikes. US intelligence chiefs said on Saturday that Iran had been accelerating the development of chemical weapons-filled warheads before the latest US-Israeli strikes on the country, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/us-intel-chemical-weapons-warheads.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:11:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
-    <title>US-Israeli strikes kill 13 and wound more than 20 in Iran&#x27;s Fars province, state media says</title>
+    <title>US-Israeli strikes kill 13 and wound more than 20 in Iran's Fars province, state media says</title>
     <link>https://theglobewirehq.github.io/assets/articles/fars-13-killed-20-wounded.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/fars-13-killed-20-wounded.html</guid>
-    <description>US-Israeli strikes kill 13 and wound more than 20 in Iran&#x27;s Fars province, state media says. At least 13 people were killed and more than 20 others were wounded in Iran&#x27;s southern Fars province in renewed US-Israeli attacks, state media reported on Saturday, The Daily Star reports.</description>
+    <description>US-Israeli strikes kill 13 and wound more than 20 in Iran's Fars province, state media says. At least 13 people were killed and more than 20 others were wounded in Iran's southern Fars province in renewed US-Israeli attacks, state media reported on Saturday, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US-Israeli strikes kill 13 and wound more than 20 in Iran&amp;#x27;s Fars province, state media says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US-Israeli strikes kill 13 and wound more than 20 in Iran&amp;#x27;s Fars province, state media says. At least 13 people were killed and more than 20 others were wounded in Iran&amp;#x27;s southern Fars province in renewed US-Israeli attacks, state media reported on Saturday, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/fars-13-killed-20-wounded.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:10:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces</title>
     <link>https://theglobewirehq.github.io/assets/articles/pezeshkian-subjugate-27-provinces.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/pezeshkian-subjugate-27-provinces.html</guid>
-    <description>Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces. Iranian President Masoud Pezeshkian on Saturday accused the US and Israel of trying to subjugate his country by force after fresh strikes hit at least 27 of Iran&#x27;s 31 provinces, WION reports.</description>
+    <description>Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces. Iranian President Masoud Pezeshkian on Saturday accused the US and Israel of trying to subjugate his country by force after fresh strikes hit at least 27 of Iran's 31 provinces, WION reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces. Iranian President Masoud Pezeshkian on Saturday accused the US and Israel of trying to subjugate his country by force after fresh strikes hit at least 27 of Iran&amp;#x27;s 31 provinces, WION reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/pezeshkian-subjugate-27-provinces.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.wionews.com/world/sinister-and-evil-intention-pezeshkian-accuses-us-israel-of-trying-to-subjugate-iran-1798875947296"&gt;WION&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.wionews.com/world/sinister-and-evil-intention-pezeshkian-accuses-us-israel-of-trying-to-subjugate-iran-1798875947296">WION</source>
     <pubDate>Sat, 02 Jan 2027 09:09:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities</title>
     <link>https://theglobewirehq.github.io/assets/articles/irgc-fifth-fleet-bahrain-oman.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/irgc-fifth-fleet-bahrain-oman.html</guid>
-    <description>Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities. Iran&#x27;s Revolutionary Guards said on Saturday they had destroyed communications and support infrastructure of the US Navy&#x27;s Fifth Fleet in Bahrain, as well as radar and satellite communications facilities in Oman, with no immediate confirmation from Bahrain, Oman or the United States, The Daily Star reports.</description>
+    <description>Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities. Iran's Revolutionary Guards said on Saturday they had destroyed communications and support infrastructure of the US Navy's Fifth Fleet in Bahrain, as well as radar and satellite communications facilities in Oman, with no immediate confirmation from Bahrain, Oman or the United States, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities. Iran&amp;#x27;s Revolutionary Guards said on Saturday they had destroyed communications and support infrastructure of the US Navy&amp;#x27;s Fifth Fleet in Bahrain, as well as radar and satellite communications facilities in Oman, with no immediate confirmation from Bahrain, Oman or the United States, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/irgc-fifth-fleet-bahrain-oman.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:08:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran security chief Mohsen Rezaei calls for national unity after renewed US-Israeli strikes</title>
     <link>https://theglobewirehq.github.io/assets/articles/rezaei-unity-call.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/rezaei-unity-call.html</guid>
     <description>Iran security chief Mohsen Rezaei calls for national unity after renewed US-Israeli strikes. Iranian security chief Mohsen Rezaei on Saturday called on Iranians to maintain unity following a new round of US and Israeli strikes on the country, in a video message aired by state television, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran security chief Mohsen Rezaei calls for national unity after renewed US-Israeli strikes" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran security chief Mohsen Rezaei calls for national unity after renewed US-Israeli strikes. Iranian security chief Mohsen Rezaei on Saturday called on Iranians to maintain unity following a new round of US and Israeli strikes on the country, in a video message aired by state television, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/rezaei-unity-call.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:07:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Israeli military says it struck hundreds of military targets in Iran in opening hours of joint attack</title>
     <link>https://theglobewirehq.github.io/assets/articles/israel-hundreds-targets-iran.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/israel-hundreds-targets-iran.html</guid>
     <description>Israeli military says it struck hundreds of military targets in Iran in opening hours of joint attack. Israel said on Saturday it struck hundreds of purported military targets in Iran in the opening hours of the latest joint US-Israeli attack, including launch sites, weapons storage facilities and air defence systems in western and central Iran, The Daily Star reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Israeli military says it struck hundreds of military targets in Iran in opening hours of joint attack" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Israeli military says it struck hundreds of military targets in Iran in opening hours of joint attack. Israel said on Saturday it struck hundreds of purported military targets in Iran in the opening hours of the latest joint US-Israeli attack, including launch sites, weapons storage facilities and air defence systems in western and central Iran, The Daily Star reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/israel-hundreds-targets-iran.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:06:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Four killed including one-year-old girl in US-Israeli strikes on Bandar Abbas, Iranian state TV says</title>
     <link>https://theglobewirehq.github.io/assets/articles/bandar-abbas-four-killed.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/bandar-abbas-four-killed.html</guid>
     <description>Four killed including one-year-old girl in US-Israeli strikes on Bandar Abbas, Iranian state TV says. Iranian state television published the names of four people it said were killed in US and Israeli strikes on the southern port city of Bandar Abbas, including two women, a teenage boy and a one-year-old girl killed in the early hours of Saturday, The Times reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Four killed including one-year-old girl in US-Israeli strikes on Bandar Abbas, Iranian state TV says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Four killed including one-year-old girl in US-Israeli strikes on Bandar Abbas, Iranian state TV says. Iranian state television published the names of four people it said were killed in US and Israeli strikes on the southern port city of Bandar Abbas, including two women, a teenage boy and a one-year-old girl killed in the early hours of Saturday, The Times reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/bandar-abbas-four-killed.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thetimes.com/us/news-today/article/explosions-us-airstrikes-iran-live-0v0n9g99c"&gt;The Times&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thetimes.com/us/news-today/article/explosions-us-airstrikes-iran-live-0v0n9g99c">The Times</source>
     <pubDate>Sat, 02 Jan 2027 09:05:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies</title>
     <link>https://theglobewirehq.github.io/assets/articles/ghalibaf-devastating-blows-warning.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/ghalibaf-devastating-blows-warning.html</guid>
-    <description>Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies. Iran&#x27;s parliament speaker Mohammad Bagher Ghalibaf, who has acted as chief negotiator in talks with the United States, said Tehran would inflict devastating blows on the US, Israel and their allies after renewed strikes on the country, WION reports.</description>
+    <description>Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies. Iran's parliament speaker Mohammad Bagher Ghalibaf, who has acted as chief negotiator in talks with the United States, said Tehran would inflict devastating blows on the US, Israel and their allies after renewed strikes on the country, WION reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies. Iran&amp;#x27;s parliament speaker Mohammad Bagher Ghalibaf, who has acted as chief negotiator in talks with the United States, said Tehran would inflict devastating blows on the US, Israel and their allies after renewed strikes on the country, WION reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/ghalibaf-devastating-blows-warning.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.wionews.com/world/live-blog-us-israel-iran-war-live-updates-donald-trump-mojtaba-khamenei-eisenkot-op-true-alliance-tehran-mother-of-all-bombs-b1-1798852168933"&gt;WION&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.wionews.com/world/live-blog-us-israel-iran-war-live-updates-donald-trump-mojtaba-khamenei-eisenkot-op-true-alliance-tehran-mother-of-all-bombs-b1-1798852168933">WION</source>
     <pubDate>Sat, 02 Jan 2027 09:04:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says</title>
     <link>https://theglobewirehq.github.io/assets/articles/irgc-bans-oil-tanker-docking.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/irgc-bans-oil-tanker-docking.html</guid>
-    <description>Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says. Iran&#x27;s Revolutionary Guards said they were prohibiting oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5 p.m. Tehran time (1330 GMT), warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported.</description>
+    <description>Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says. Iran's Revolutionary Guards said they were prohibiting oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5 p.m. Tehran time (1330 GMT), warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals, state TV says. Iran&amp;#x27;s Revolutionary Guards said they were prohibiting oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5 p.m. Tehran time (1330 GMT), warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/irgc-bans-oil-tanker-docking.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:03:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says</title>
     <link>https://theglobewirehq.github.io/assets/articles/iraq-pmf-10-killed-10-wounded.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iraq-pmf-10-killed-10-wounded.html</guid>
-    <description>At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says. At least 10 people were killed and another 10 wounded in strikes on Iraq&#x27;s Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran. The PMF said one of the attacks targeted the Chief of Staff headquarters of the PMF in Baghdad&#x27;s Green Zone and gave no indication of who was responsible.</description>
+    <description>At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says. At least 10 people were killed and another 10 wounded in strikes on Iraq's Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran. The PMF said one of the attacks targeted the Chief of Staff headquarters of the PMF in Baghdad's Green Zone and gave no indication of who was responsible.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;At least 10 killed, 10 wounded in strikes on Iraq Popular Mobilisation Forces, PMF says. At least 10 people were killed and another 10 wounded in strikes on Iraq&amp;#x27;s Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran. The PMF said one of the attacks targeted the Chief of Staff headquarters of the PMF in Baghdad&amp;#x27;s Green Zone and gave no indication of who was responsible.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iraq-pmf-10-killed-10-wounded.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:02:00 +0500</pubDate>
-  </item>
-  <item>
-    <title>One killed, two injured by falling debris from air defence interception in Dubai, media office says</title>
-    <link>https://theglobewirehq.github.io/assets/articles/dubai-debris-death.html</link>
-    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/dubai-debris-death.html</guid>
-    <description>One killed, two injured by falling debris from air defence interception in Dubai, media office says. An Indian national was killed and two people injured after debris from a successful air defence interception fell on a building in Dubai&#x27;s Nad Al Sheba area, the Dubai Media Office said on Saturday.</description>
-    <category>Middle East</category>
-    <pubDate>Sat, 02 Jan 2027 09:01:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation</title>
     <link>https://theglobewirehq.github.io/assets/articles/ali-bagheri-kani-killed-tasnim.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/ali-bagheri-kani-killed-tasnim.html</guid>
-    <description>Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation. Iran&#x27;s deputy secretary of the Supreme National Security Council, Ali Bagheri Kani, was killed in US-Israeli attacks early on Saturday, the semi-official Tasnim news agency reported. There was no official confirmation from Iran.</description>
+    <description>Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation. Iran's deputy secretary of the Supreme National Security Council, Ali Bagheri Kani, was killed in US-Israeli attacks early on Saturday, the semi-official Tasnim news agency reported. There was no official confirmation from Iran.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran security official Ali Bagheri Kani killed in US-Israeli attacks, Tasnim reports, no official confirmation. Iran&amp;#x27;s deputy secretary of the Supreme National Security Council, Ali Bagheri Kani, was killed in US-Israeli attacks early on Saturday, the semi-official Tasnim news agency reported. There was no official confirmation from Iran.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/ali-bagheri-kani-killed-tasnim.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 09:00:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>US issues worldwide caution as Emirates halts Dubai check-in after Iran strikes, SCMP reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/us-worldwide-caution-emirates-dubai-halt.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-worldwide-caution-emirates-dubai-halt.html</guid>
     <description>US issues worldwide caution as Emirates halts Dubai check-in after Iran strikes, SCMP reports. The US State Department issued a Worldwide Caution for Americans, including US businesses and other institutions, after the renewed US and Israeli strikes on Iran, while Emirates temporarily halted check-in for flights leaving Dubai and advised passengers to stay away from the airport until further notice.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US issues worldwide caution as Emirates halts Dubai check-in after Iran strikes, SCMP reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US issues worldwide caution as Emirates halts Dubai check-in after Iran strikes, SCMP reports. The US State Department issued a Worldwide Caution for Americans, including US businesses and other institutions, after the renewed US and Israeli strikes on Iran, while Emirates temporarily halted check-in for flights leaving Dubai and advised passengers to stay away from the airport until further notice.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/us-worldwide-caution-emirates-dubai-halt.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"&gt;SCMP&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike">SCMP</source>
     <pubDate>Sat, 02 Jan 2027 08:59:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
-    <title>US-Israeli strikes hit 27 of Iran&#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports</title>
+    <title>US-Israeli strikes hit 27 of Iran's 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/strikes-hit-27-iran-provinces-unsc.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/strikes-hit-27-iran-provinces-unsc.html</guid>
-    <description>US-Israeli strikes hit 27 of Iran&#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports. US-Israeli strikes hit 27 of Iran&#x27;s 31 provinces, the Iranian Red Crescent said on Saturday, as Iran called for an emergency meeting of the UN Security Council after the fresh strikes nearly a year into the war.</description>
+    <description>US-Israeli strikes hit 27 of Iran's 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports. US-Israeli strikes hit 27 of Iran's 31 provinces, the Iranian Red Crescent said on Saturday, as Iran called for an emergency meeting of the UN Security Council after the fresh strikes nearly a year into the war.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US-Israeli strikes hit 27 of Iran&amp;#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US-Israeli strikes hit 27 of Iran&amp;#x27;s 31 provinces as Tehran seeks emergency UN Security Council meeting, Gulf News reports. US-Israeli strikes hit 27 of Iran&amp;#x27;s 31 provinces, the Iranian Red Crescent said on Saturday, as Iran called for an emergency meeting of the UN Security Council after the fresh strikes nearly a year into the war.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/strikes-hit-27-iran-provinces-unsc.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"&gt;Gulf News&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959">Gulf News</source>
     <pubDate>Sat, 02 Jan 2027 08:58:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/fordow-targeted-no-radiation.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/fordow-targeted-no-radiation.html</guid>
-    <description>Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports. Iran&#x27;s Atomic Energy Organisation said the country&#x27;s Fordow nuclear facility was targeted in the renewed US and Israeli strikes, state television reported, adding that there was no risk of radiation contamination.</description>
+    <description>Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports. Iran's Atomic Energy Organisation said the country's Fordow nuclear facility was targeted in the renewed US and Israeli strikes, state television reported, adding that there was no risk of radiation contamination.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran says Fordow nuclear facility targeted in US-Israel strikes, no radiation risk, SCMP reports. Iran&amp;#x27;s Atomic Energy Organisation said the country&amp;#x27;s Fordow nuclear facility was targeted in the renewed US and Israeli strikes, state television reported, adding that there was no risk of radiation contamination.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/fordow-targeted-no-radiation.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"&gt;SCMP&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike">SCMP</source>
     <pubDate>Sat, 02 Jan 2027 08:57:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/oil-prices-upward-pressure-iran.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/oil-prices-upward-pressure-iran.html</guid>
-    <description>Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports. US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with West Texas Intermediate crude futures jumping nearly 8 percent in weekend trading on brokerage IG&#x27;s platform.</description>
+    <description>Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports. US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with West Texas Intermediate crude futures jumping nearly 8 percent in weekend trading on brokerage IG's platform.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Renewed attacks on Iran put fresh upward pressure on oil prices, Reuters reports. US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with West Texas Intermediate crude futures jumping nearly 8 percent in weekend trading on brokerage IG&amp;#x27;s platform.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/oil-prices-upward-pressure-iran.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Business</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 08:56:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Saudi Arabia intercepts five missiles launched from Iran, reserves right to respond, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/saudi-intercepts-five-iran-missiles.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/saudi-intercepts-five-iran-missiles.html</guid>
-    <description>Saudi Arabia intercepts five missiles launched from Iran, reserves right to respond, Reuters reports. Saudi Arabia&#x27;s defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh. The ministry&#x27;s spokesperson said the Iranian attack was a flagrant violation of international law, adding that the kingdom reserved the right to respond at the appropriate time and place.</description>
+    <description>Saudi Arabia intercepts five missiles launched from Iran, reserves right to respond, Reuters reports. Saudi Arabia's defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh. The ministry's spokesperson said the Iranian attack was a flagrant violation of international law, adding that the kingdom reserved the right to respond at the appropriate time and place.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Saudi Arabia intercepts five missiles launched from Iran, reserves right to respond, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Saudi Arabia intercepts five missiles launched from Iran, reserves right to respond, Reuters reports. Saudi Arabia&amp;#x27;s defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh. The ministry&amp;#x27;s spokesperson said the Iranian attack was a flagrant violation of international law, adding that the kingdom reserved the right to respond at the appropriate time and place.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/saudi-intercepts-five-iran-missiles.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 08:55:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Iran former chief nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says</title>
     <link>https://theglobewirehq.github.io/assets/articles/saeed-jalili-killed.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/saeed-jalili-killed.html</guid>
-    <description>Iran former chief nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says. Iran&#x27;s former chief nuclear negotiator and presidential candidate Saeed Jalili was killed in US and Israeli strikes on Saturday, state media reported. The IRNA state news agency said Jalili, who was the supreme leader&#x27;s representative on Iran&#x27;s Supreme National Security Council, was killed along with his wife and child in an attack earlier in the day.</description>
+    <description>Iran former chief nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says. Iran's former chief nuclear negotiator and presidential candidate Saeed Jalili was killed in US and Israeli strikes on Saturday, state media reported. The IRNA state news agency said Jalili, who was the supreme leader's representative on Iran's Supreme National Security Council, was killed along with his wife and child in an attack earlier in the day.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Iran former chief nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Iran former chief nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says. Iran&amp;#x27;s former chief nuclear negotiator and presidential candidate Saeed Jalili was killed in US and Israeli strikes on Saturday, state media reported. The IRNA state news agency said Jalili, who was the supreme leader&amp;#x27;s representative on Iran&amp;#x27;s Supreme National Security Council, was killed along with his wife and child in an attack earlier in the day.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/saeed-jalili-killed.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586">The Daily Star</source>
     <pubDate>Sat, 02 Jan 2027 08:54:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Trump says 50-50 chance Khamenei and IRGC chief were killed in US strike, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/trump-50-50-khamenei-irgc-chief-killed.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/trump-50-50-khamenei-irgc-chief-killed.html</guid>
-    <description>Trump says 50-50 chance Khamenei and IRGC chief were killed in US strike, Al Jazeera reports. President Donald Trump has told The New York Times there is a 50-50, maybe 70-30, chance that Iran&#x27;s supreme leader and the head of the Islamic Revolutionary Guard Corps were killed in a US strike on a meeting they were believed to be attending. Trump also said he was not interested in more negotiations with Iran.</description>
+    <description>Trump says 50-50 chance Khamenei and IRGC chief were killed in US strike, Al Jazeera reports. President Donald Trump has told The New York Times there is a 50-50, maybe 70-30, chance that Iran's supreme leader and the head of the Islamic Revolutionary Guard Corps were killed in a US strike on a meeting they were believed to be attending. Trump also said he was not interested in more negotiations with Iran.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Trump says 50-50 chance Khamenei and IRGC chief were killed in US strike, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Trump says 50-50 chance Khamenei and IRGC chief were killed in US strike, Al Jazeera reports. President Donald Trump has told The New York Times there is a 50-50, maybe 70-30, chance that Iran&amp;#x27;s supreme leader and the head of the Islamic Revolutionary Guard Corps were killed in a US strike on a meeting they were believed to be attending. Trump also said he was not interested in more negotiations with Iran.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/trump-50-50-khamenei-irgc-chief-killed.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/amp/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/amp/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 08:53:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>US drops Mother of All Bombs on Iranian island used by IRGC, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/us-moab-iranian-island.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-moab-iranian-island.html</guid>
-    <description>US drops Mother of All Bombs on Iranian island used by IRGC, Al Jazeera reports. The US military has said it dropped a GBU-43 Massive Ordnance Air Blast bomb, commonly known as the Mother of All Bombs, on an Iranian island during the first hour of its resumed Operation Epic Fury. US Central Command said the island was used by Iran&#x27;s Islamic Revolutionary Guard Corps to threaten regional neighbours and commercial shipping transiting the Strait of Hormuz.</description>
+    <description>US drops Mother of All Bombs on Iranian island used by IRGC, Al Jazeera reports. The US military has said it dropped a GBU-43 Massive Ordnance Air Blast bomb, commonly known as the Mother of All Bombs, on an Iranian island during the first hour of its resumed Operation Epic Fury. US Central Command said the island was used by Iran's Islamic Revolutionary Guard Corps to threaten regional neighbours and commercial shipping transiting the Strait of Hormuz.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US drops Mother of All Bombs on Iranian island used by IRGC, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US drops Mother of All Bombs on Iranian island used by IRGC, Al Jazeera reports. The US military has said it dropped a GBU-43 Massive Ordnance Air Blast bomb, commonly known as the Mother of All Bombs, on an Iranian island during the first hour of its resumed Operation Epic Fury. US Central Command said the island was used by Iran&amp;#x27;s Islamic Revolutionary Guard Corps to threaten regional neighbours and commercial shipping transiting the Strait of Hormuz.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/us-moab-iranian-island.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/amp/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/amp/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 08:52:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Israel says Iran assault will take time, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/israel-iran-assault-will-take-time.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/israel-iran-assault-will-take-time.html</guid>
     <description>Israel says Iran assault will take time, Reuters reports. Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and mass destruction capabilities. An Israeli military official said those capabilities included chemical weapons, while Eisenkot said Israel was determined to remove a grave threat even if the effort was prolonged.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Israel says Iran assault will take time, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Israel says Iran assault will take time, Reuters reports. Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and mass destruction capabilities. An Israeli military official said those capabilities included chemical weapons, while Eisenkot said Israel was determined to remove a grave threat even if the effort was prolonged.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/israel-iran-assault-will-take-time.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 07:53:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>US-Israel attacks raise question over fate of Mojtaba Khamenei, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/us-israel-attacks-fate-mojtaba-khamenei.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-israel-attacks-fate-mojtaba-khamenei.html</guid>
-    <description>US-Israel attacks raise question over fate of Mojtaba Khamenei, Reuters reports. Saturday&#x27;s renewed US and Israeli strikes on Iran targeted senior leadership, according to a person familiar with the plan, raising new questions over the fate and whereabouts of Supreme Leader Mojtaba Khamenei. Khamenei has not appeared in public since his appointment 10 months ago, even in a photograph or audio recording, Reuters reports.</description>
+    <description>US-Israel attacks raise question over fate of Mojtaba Khamenei, Reuters reports. Saturday's renewed US and Israeli strikes on Iran targeted senior leadership, according to a person familiar with the plan, raising new questions over the fate and whereabouts of Supreme Leader Mojtaba Khamenei. Khamenei has not appeared in public since his appointment 10 months ago, even in a photograph or audio recording, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="US-Israel attacks raise question over fate of Mojtaba Khamenei, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;US-Israel attacks raise question over fate of Mojtaba Khamenei, Reuters reports. Saturday&amp;#x27;s renewed US and Israeli strikes on Iran targeted senior leadership, according to a person familiar with the plan, raising new questions over the fate and whereabouts of Supreme Leader Mojtaba Khamenei. Khamenei has not appeared in public since his appointment 10 months ago, even in a photograph or audio recording, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/us-israel-attacks-fate-mojtaba-khamenei.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 07:52:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Saudi civil defence issues warning in Al Kharj Governorate, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/saudi-al-kharj-civil-defence-warning.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/saudi-al-kharj-civil-defence-warning.html</guid>
-    <description>Saudi civil defence issues warning in Al Kharj Governorate, Al Jazeera reports. Saudi Arabia&#x27;s civil defence has issued an early warning in the Al Kharj Governorate to alert residents to potential danger, Al Jazeera reports in its live coverage of the Iran war. The warning came as the US and Israel launched fresh air strikes on Iran and regional tensions escalated.</description>
+    <description>Saudi civil defence issues warning in Al Kharj Governorate, Al Jazeera reports. Saudi Arabia's civil defence has issued an early warning in the Al Kharj Governorate to alert residents to potential danger, Al Jazeera reports in its live coverage of the Iran war. The warning came as the US and Israel launched fresh air strikes on Iran and regional tensions escalated.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Saudi civil defence issues warning in Al Kharj Governorate, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Saudi civil defence issues warning in Al Kharj Governorate, Al Jazeera reports. Saudi Arabia&amp;#x27;s civil defence has issued an early warning in the Al Kharj Governorate to alert residents to potential danger, Al Jazeera reports in its live coverage of the Iran war. The warning came as the US and Israel launched fresh air strikes on Iran and regional tensions escalated.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/saudi-al-kharj-civil-defence-warning.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298052"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298052">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 07:51:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Syria closes southern airspace and suspends Damascus airport flights, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/syria-closes-southern-airspace.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/syria-closes-southern-airspace.html</guid>
-    <description>Syria closes southern airspace and suspends Damascus airport flights, Al Jazeera reports. Syria has closed its southern airspace and suspended flights to and from Damascus international airport for 24 hours amid escalating regional tensions, Al Jazeera reports. Omar al-Husari, head of Syria&#x27;s General Authority of Civil Aviation and Air Transport, said the decision was a precautionary measure to ensure aviation safety.</description>
+    <description>Syria closes southern airspace and suspends Damascus airport flights, Al Jazeera reports. Syria has closed its southern airspace and suspended flights to and from Damascus international airport for 24 hours amid escalating regional tensions, Al Jazeera reports. Omar al-Husari, head of Syria's General Authority of Civil Aviation and Air Transport, said the decision was a precautionary measure to ensure aviation safety.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Syria closes southern airspace and suspends Damascus airport flights, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Syria closes southern airspace and suspends Damascus airport flights, Al Jazeera reports. Syria has closed its southern airspace and suspended flights to and from Damascus international airport for 24 hours amid escalating regional tensions, Al Jazeera reports. Omar al-Husari, head of Syria&amp;#x27;s General Authority of Civil Aviation and Air Transport, said the decision was a precautionary measure to ensure aviation safety.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/syria-closes-southern-airspace.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298052"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298052">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 07:50:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>People killed in attacks on Iraq Popular Mobilisation Forces, group says</title>
     <link>https://theglobewirehq.github.io/assets/articles/iraq-pmf-attacks-killed.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/iraq-pmf-attacks-killed.html</guid>
-    <description>People killed in attacks on Iraq Popular Mobilisation Forces, group says. Iraq&#x27;s Popular Mobilisation Forces said on Saturday that four of its locations had been targeted in attacks, including the chief of staff headquarters of the PMF in Baghdad&#x27;s Green Zone, adding that the strikes caused casualties. The PMF said the attacks resulted in a number of people being killed and wounded, as well as material damage that had not yet been assessed because of the current security conditions, Reuters reports.</description>
+    <description>People killed in attacks on Iraq Popular Mobilisation Forces, group says. Iraq's Popular Mobilisation Forces said on Saturday that four of its locations had been targeted in attacks, including the chief of staff headquarters of the PMF in Baghdad's Green Zone, adding that the strikes caused casualties. The PMF said the attacks resulted in a number of people being killed and wounded, as well as material damage that had not yet been assessed because of the current security conditions, Reuters reports.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="People killed in attacks on Iraq Popular Mobilisation Forces, group says" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;People killed in attacks on Iraq Popular Mobilisation Forces, group says. Iraq&amp;#x27;s Popular Mobilisation Forces said on Saturday that four of its locations had been targeted in attacks, including the chief of staff headquarters of the PMF in Baghdad&amp;#x27;s Green Zone, adding that the strikes caused casualties. The PMF said the attacks resulted in a number of people being killed and wounded, as well as material damage that had not yet been assessed because of the current security conditions, Reuters reports.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/iraq-pmf-attacks-killed.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 06:51:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Jordan says armed forces are responding to missiles in its airspace, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/jordan-missiles-airspace.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/jordan-missiles-airspace.html</guid>
-    <description>Jordan says armed forces are responding to missiles in its airspace, Al Jazeera reports. Jordanian armed forces are responding to missiles that have entered the country&#x27;s airspace, government spokesperson Mohammad al-Momani has said, Al Jazeera reports in its live coverage of the Iran war. Jordan will not allow anyone to violate its airspace, al-Momani said in a post on X.</description>
+    <description>Jordan says armed forces are responding to missiles in its airspace, Al Jazeera reports. Jordanian armed forces are responding to missiles that have entered the country's airspace, government spokesperson Mohammad al-Momani has said, Al Jazeera reports in its live coverage of the Iran war. Jordan will not allow anyone to violate its airspace, al-Momani said in a post on X.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Jordan says armed forces are responding to missiles in its airspace, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Jordan says armed forces are responding to missiles in its airspace, Al Jazeera reports. Jordanian armed forces are responding to missiles that have entered the country&amp;#x27;s airspace, government spokesperson Mohammad al-Momani has said, Al Jazeera reports in its live coverage of the Iran war. Jordan will not allow anyone to violate its airspace, al-Momani said in a post on X.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/jordan-missiles-airspace.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5297964"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5297964">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 06:50:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>UAE detects missile threat, urges residents to stay in safe places, Al Jazeera reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/uae-missile-threat.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/uae-missile-threat.html</guid>
     <description>UAE detects missile threat, urges residents to stay in safe places, Al Jazeera reports. The United Arab Emirates has said its air defence systems have detected a missile threat to the country, Al Jazeera reports in its live coverage of the Iran war. In a post on X, the National Emergency Crisis and Disaster Management Authority urged residents to remain in a safe place and follow warnings and updates from official sources.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="UAE detects missile threat, urges residents to stay in safe places, Al Jazeera reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;UAE detects missile threat, urges residents to stay in safe places, Al Jazeera reports. The United Arab Emirates has said its air defence systems have detected a missile threat to the country, Al Jazeera reports in its live coverage of the Iran war. In a post on X, the National Emergency Crisis and Disaster Management Authority urged residents to remain in a safe place and follow warnings and updates from official sources.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/uae-missile-threat.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5297964"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5297964">Al Jazeera</source>
     <pubDate>Sat, 02 Jan 2027 06:49:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
   <item>
     <title>Britain advises against travel to Middle Eastern countries, Reuters reports</title>
     <link>https://theglobewirehq.github.io/assets/articles/britain-travel-advisory-middle-east.html</link>
     <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/britain-travel-advisory-middle-east.html</guid>
-    <description>Britain advises against travel to Middle Eastern countries, Reuters reports. Britain&#x27;s Foreign Office on Friday advised against all but essential travel to Lebanon, Israel, Palestine, Jordan and Saudi Arabia, and to parts of Egypt, Reuters reports. The office also advised against all travel to Syria and Yemen.</description>
+    <description>Britain advises against travel to Middle Eastern countries, Reuters reports. Britain's Foreign Office on Friday advised against all but essential travel to Lebanon, Israel, Palestine, Jordan and Saudi Arabia, and to parts of Egypt, Reuters reports. The office also advised against all travel to Syria and Yemen.</description>
+    <content:encoded>&lt;p&gt;&lt;img src="https://theglobewirehq.github.io/assets/world-map.webp" alt="Britain advises against travel to Middle Eastern countries, Reuters reports" width="1200" height="450"/&gt;&lt;/p&gt;&lt;p&gt;Britain advises against travel to Middle Eastern countries, Reuters reports. Britain&amp;#x27;s Foreign Office on Friday advised against all but essential travel to Lebanon, Israel, Palestine, Jordan and Saudi Arabia, and to parts of Egypt, Reuters reports. The office also advised against all travel to Syria and Yemen.&lt;/p&gt;&lt;p&gt;&lt;a href="https://theglobewirehq.github.io/assets/articles/britain-travel-advisory-middle-east.html"&gt;Read the full story&lt;/a&gt; - Source: &lt;a href="https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content:encoded>
     <category>Middle East</category>
+    <dc:creator>The Globe Wire Desk</dc:creator>
+    <source url="https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/">Reuters</source>
     <pubDate>Sat, 02 Jan 2027 06:48:00 +0500</pubDate>
-  </item>
-  <item>
-    <title>US and Israel launch new wave of major air attacks on Tehran, Reuters reports</title>
-    <link>https://theglobewirehq.github.io/assets/articles/us-israel-new-wave-tehran-attacks.html</link>
-    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/us-israel-new-wave-tehran-attacks.html</guid>
-    <description>US and Israel launch new wave of major air attacks on Tehran, Reuters reports. The United States and Israel launched a new wave of major air attacks on Tehran on Saturday, Reuters reports in its live coverage of the Iran war. The attacks follow fresh US and Israeli strikes on Iran on Friday, reported by an Axios reporter citing a US and Israeli source.</description>
-    <category>Middle East</category>
-    <pubDate>Sat, 02 Jan 2027 05:48:00 +0500</pubDate>
-  </item>
-  <item>
-    <title>At least six killed, dozens injured in Bangladesh violence, local media says</title>
-    <link>https://theglobewirehq.github.io/assets/articles/bangladesh-violence-six-killed.html</link>
-    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/bangladesh-violence-six-killed.html</guid>
-    <description>At least six killed, dozens injured in Bangladesh violence, local media says. At least six people were killed and dozens were injured when army-led security forces in Bangladesh opened fire on supporters of exiled former Prime Minister Sheikh Hasina during a crackdown, local media reported on Saturday, Reuters reports. Security forces opened fire on Friday as Awami League activists gathered in central Bangladesh to protest against the arrests of party leaders and the killing of fellow supporters, the reports said.</description>
-    <category>World</category>
-    <pubDate>Sat, 02 Jan 2027 05:47:00 +0500</pubDate>
-  </item>
-  <item>
-    <title>Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports</title>
-    <link>https://theglobewirehq.github.io/assets/articles/israel-tried-assassinate-mojtaba-khamenei.html</link>
-    <guid isPermaLink="true">https://theglobewirehq.github.io/assets/articles/israel-tried-assassinate-mojtaba-khamenei.html</guid>
-    <description>Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports. Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, an Axios reporter said in a post on X on Friday, citing sources, Reuters reports. The report came as the United States and Israel launched fresh strikes on Iran on Friday, according to the same Axios reporter, citing a US and Israeli source.</description>
-    <category>Middle East</category>
-    <pubDate>Sat, 02 Jan 2027 04:47:00 +0500</pubDate>
+    <media:content url="https://theglobewirehq.github.io/assets/world-map.webp" medium="image" type="image/webp" width="2560" height="960"/>
+    <media:thumbnail url="https://theglobewirehq.github.io/assets/world-map.webp" width="2560" height="960"/>
+    <enclosure url="https://theglobewirehq.github.io/assets/world-map.webp" length="556870" type="image/webp"/>
   </item>
 </channel>
 </rss>
