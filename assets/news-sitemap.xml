@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-intel-chemical-weapons-warheads.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:11:00+05:00</news:publication_date>
+      <news:title>US intelligence chiefs say Iran was accelerating chemical weapons warhead development before latest strikes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/fars-13-killed-20-wounded.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:10:00+05:00</news:publication_date>
+      <news:title>US-Israeli strikes kill 13 and wound more than 20 in Iran&#x27;s Fars province, state media says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/pezeshkian-subjugate-27-provinces.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:09:00+05:00</news:publication_date>
+      <news:title>Iran president Pezeshkian accuses US and Israel of trying to subjugate Iran after strikes hit 27 provinces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/irgc-fifth-fleet-bahrain-oman.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:08:00+05:00</news:publication_date>
+      <news:title>Iran Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain and targeted Oman facilities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/rezaei-unity-call.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
