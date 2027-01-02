@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/us-suspends-hormuz-transit-support.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T15:04:00+05:00</news:publication_date>
+      <news:title>US suspends security support for Hormuz transit, cannot guarantee safety of vessels, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/drones-us-embassy-riyadh-three-times.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T15:03:00+05:00</news:publication_date>
+      <news:title>Drones strike US embassy in Riyadh three times, fire and smoke reported, diplomats tell AFP, The Daily Star reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/china-condemns-us-israeli-strikes-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T15:02:00+05:00</news:publication_date>
+      <news:title>China condemns US-Israeli strikes on Iran, calls for immediate cessation of military operations, The Daily Star reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/shazand-petrochemical-eight-casualties.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T15:01:00+05:00</news:publication_date>
+      <news:title>US-Israeli strikes hit Shazand petrochemical plant in western Iran, eight casualties, state media says, The Daily Star reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/modi-reschedules-cm-meeting-ccs-review.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -982,38 +1014,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T16:52:00+05:00</news:publication_date>
       <news:title>Ukrainian attacks on Russia&#x27;s Belgorod region kill five people in 24 hours, governor says, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ethiopia-accuses-sudan-shelling-metema.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:52:00+05:00</news:publication_date>
-      <news:title>Ethiopia accuses Sudan army of shelling that killed scores of civilians in Metema, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/russia-accuses-ukraine-truce-violations-pow-exchange.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:51:00+05:00</news:publication_date>
-      <news:title>Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/woolworths-australia-cyberattacks-sales-loss.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:51:00+05:00</news:publication_date>
-      <news:title>Australia&#x27;s Woolworths loses about A$1 billion in sales to cyberattacks, recovery under way, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/gulf-bourses-retreat-trump-iran-strikes.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:50:00+05:00</news:publication_date>
-      <news:title>Major Gulf bourses retreat on report Trump is weighing fresh Iran strikes, Reuters reports</news:title>
     </news:news>
   </url>
 </urlset>
