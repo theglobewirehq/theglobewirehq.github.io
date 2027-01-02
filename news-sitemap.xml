@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iaea-isfahan-nuclear-complex-hit.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:06:00+05:00</news:publication_date>
+      <news:title>IAEA says Iran informed it Isfahan nuclear complex was hit in aerial and missile attacks, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/uae-condemns-iranian-missiles.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:05:00+05:00</news:publication_date>
+      <news:title>UAE strongly condemns Iranian ballistic missile attacks, says one killed and 13 injured, Gulf News reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/russia-ukraine-new-year-truce-ends-16-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:04:00+05:00</news:publication_date>
+      <news:title>Russia Ukraine New Year truce ends with Ukraine saying 16 civilians killed in 9,775 violations, Kyiv Post reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/kashmir-avalanches-toll-72.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:03:00+05:00</news:publication_date>
+      <news:title>Kashmir avalanches death toll rises to 72 with 10 still missing as rescue continues, Channel News Asia reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-three-guards-killed-northwest.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -1006,38 +1038,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T19:45:00+05:00</news:publication_date>
       <news:title>Yemeni army says it repelled Houthi attack on Taiz, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/china-strips-chen-jining-parliamentary-post.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T19:15:00+05:00</news:publication_date>
-      <news:title>China strips Politburo member Chen Jining of parliamentary post, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/hungary-roma-girl-shot-dead.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T18:56:00+05:00</news:publication_date>
-      <news:title>Man suspected of racist threats shoots dead nine-year-old Roma girl in Hungary, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/kashmir-avalanche-65-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T18:55:00+05:00</news:publication_date>
-      <news:title>Avalanche kills at least 65 people in village in Indian-administered Kashmir, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/trump-signs-us-aviation-safety-law.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:55:00+05:00</news:publication_date>
-      <news:title>Trump signs US aviation safety law requiring nearby aircraft technology after fatal collision, Reuters reports</news:title>
     </news:news>
   </url>
 </urlset>
