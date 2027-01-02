@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-three-guards-killed-northwest.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:46:00+05:00</news:publication_date>
+      <news:title>Three members of Iran Revolutionary Guards killed in US-Israeli strikes in northwest, state media says, The Hindu reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/natanz-nuclear-site-attacked-again.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:45:00+05:00</news:publication_date>
+      <news:title>Iran state TV says Natanz nuclear site has been attacked again in renewed US-Israeli strikes, AFP reports via The Hindu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/qatarenergy-suspends-port-operations.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:44:00+05:00</news:publication_date>
+      <news:title>QatarEnergy suspends all port operations, orders vessels to clear Ras Laffan and Mesaieed ports, The New Indian Express reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/iran-cutting-internet-netblocks.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -1014,30 +1038,6 @@
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T17:55:00+05:00</news:publication_date>
       <news:title>Trump signs US aviation safety law requiring nearby aircraft technology after fatal collision, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/trump-refined-copper-tariff-january.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:54:00+05:00</news:publication_date>
-      <news:title>Trump imposes 15 percent tariff on refined copper imports from 1 January 2027, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/oil-prices-surge-brent-8743-iran.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T16:53:00+05:00</news:publication_date>
-      <news:title>Oil prices surge nearly 4 percent, Brent crude rises to $87.43 a barrel as Iran tensions intensify, Al Jazeera reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/ukraine-attacks-belgorod-five-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T16:52:00+05:00</news:publication_date>
-      <news:title>Ukrainian attacks on Russia&#x27;s Belgorod region kill five people in 24 hours, governor says, Reuters reports</news:title>
     </news:news>
   </url>
 </urlset>
