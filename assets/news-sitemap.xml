@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/iran-cutting-internet-netblocks.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:04:00+05:00</news:publication_date>
+      <news:title>Iran cuts internet access for most of its 90 million people as strikes begin, NetBlocks says, Al Jazeera reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/oman-sohar-port-ships-international-waters.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:03:00+05:00</news:publication_date>
+      <news:title>Oman Sohar port tells ships to move to international waters after Iran threatens tankers, Dawn reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/air-france-suspends-dubai-tel-aviv-beirut-flights.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T16:01:00+05:00</news:publication_date>
+      <news:title>Air France suspends Dubai, Tel Aviv and Beirut flights for two days over security situation, Reuters reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/us-suspends-hormuz-transit-support.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
@@ -145,7 +169,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://theglobewirehq.github.io/assets/articles/dubai-debris-death.html</loc>
+    <loc>https://theglobewirehq.github.io/assets/articles/dubai-debris-one-killed-12-injured.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-02T09:01:00+05:00</news:publication_date>
