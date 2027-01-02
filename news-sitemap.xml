@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/rezaei-unity-call.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:07:00+05:00</news:publication_date>
+      <news:title>Iran security chief Mohsen Rezaei calls for national unity after renewed US-Israeli strikes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/israel-hundreds-targets-iran.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:06:00+05:00</news:publication_date>
+      <news:title>Israeli military says it struck hundreds of military targets in Iran in opening hours of joint attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/bandar-abbas-four-killed.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:05:00+05:00</news:publication_date>
+      <news:title>Four killed including one-year-old girl in US-Israeli strikes on Bandar Abbas, Iranian state TV says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://theglobewirehq.github.io/assets/articles/ghalibaf-devastating-blows-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:04:00+05:00</news:publication_date>
+      <news:title>Iran parliament speaker Ghalibaf warns Tehran will inflict devastating blows on US, Israel and allies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://theglobewirehq.github.io/assets/articles/irgc-bans-oil-tanker-docking.html</loc>
     <news:news>
       <news:publication><news:name>The Globe Wire HQ</news:name><news:language>en</news:language></news:publication>
